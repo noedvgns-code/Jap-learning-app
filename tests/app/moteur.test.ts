@@ -12,11 +12,15 @@ const modele = (k: string) => traces.get(k)!.map((d) => points(d));
 
 describe("tracés", () => {
   it("lit tous les tracés du dépôt, dans le cadre", () => {
+    // Une seule comparaison à la fin : un « expect » par point prenait plusieurs secondes.
+    const fautes: string[] = [];
     for (const [k, t] of traces) for (const d of t) {
       const p = points(d);
-      expect(p.length, k).toBeGreaterThan(1);
-      for (const [x, y] of p) expect(x > -12 && x < 121 && y > -12 && y < 121, `${k} ${x} ${y}`).toBe(true);
+      if (p.length < 2) fautes.push(`${k} : tracé vide`);
+      for (const [x, y] of p) if (!(x > -12 && x < 121 && y > -12 && y < 121)) fautes.push(`${k} ${x} ${y}`);
     }
+    expect(traces.size).toBeGreaterThan(1500);
+    expect(fautes).toEqual([]);
   });
   it("répartit les points à distance égale", () => {
     const r = reparti([[0, 0], [10, 0], [10, 30]], 5);
