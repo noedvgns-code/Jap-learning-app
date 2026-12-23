@@ -145,7 +145,7 @@ export const Speaker = z.strictObject({ name: text, voice: z.strictObject({ styl
 
 /** Objets à toucher dans un décor : centre et rayon, en pixels du décor. */
 const spot = z.tuple([z.number(), z.number(), z.number()]);
-export const Place = z.strictObject({ objects: z.array(z.strictObject({ w: wordId, portrait: spot, paysage: spot })) });
+export const Place = z.strictObject({ /** Sous un toit : pas de feuilles qui tombent. */ interieur: z.literal(true).optional(), objects: z.array(z.strictObject({ w: wordId, portrait: spot, paysage: spot })) });
 
 export type Speaker = z.infer<typeof Speaker>;
 export type Place = z.infer<typeof Place>;

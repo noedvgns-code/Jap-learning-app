@@ -1,10 +1,10 @@
-/** Caractères japonais que l'app affiche. Sert à réduire la police, et au test qui vérifie qu'il n'en manque aucun. */
+/** Caractères japonais (et chiffres) que l'app affiche. Sert à réduire la police, et au test qui vérifie qu'il n'en manque aucun. */
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ROOT = join(import.meta.dirname, "..");
 const read = (f: string) => readFileSync(join(ROOT, f), "utf8");
-const JAPONAIS = /[\u3000-\u30ff\u3400-\u9fff\uf900-\ufaff\uff00-\uffef々〆]/gu;
+const JAPONAIS = /[\u3000-\u30ff\u3400-\u9fff\uf900-\ufaff\uff00-\uffef々〆0-9]/gu;
 
 export function caracteres(): Set<string> {
   const lessons = readdirSync(join(ROOT, "content/lessons")).filter((f) => f.endsWith(".json"));

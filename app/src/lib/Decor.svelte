@@ -1,16 +1,16 @@
 <script lang="ts">
-  import { decor, PLANS } from "./contenu.ts";
+  import { decor, lieux, PLANS } from "./contenu.ts";
   import { lumiere } from "./lumiere.svelte.ts";
 
   /** `anime` : feuilles ou pluie. Coupé sur les petites images d'en-tête. */
   let { lieu, place = "50% 50%", anime = true }: { lieu: string; place?: string; anime?: boolean } = $props();
 
   let toile = $state<HTMLCanvasElement>();
-  /** Pluie la nuit, quelques feuilles le jour. Rien si l'utilisateur préfère moins de mouvement. */
+  /** Pluie la nuit, quelques feuilles le jour, rien sous un toit ni si l'utilisateur préfère moins de mouvement. */
   $effect(() => {
     const c = toile, g = c?.getContext("2d"), pluie = lieu === "tokyo-nuit";
     const calme = matchMedia("(prefers-reduced-motion: reduce)");
-    if (!c || !g || !anime || calme.matches) return;
+    if (!c || !g || !anime || lieux[lieu]?.interieur || calme.matches) return;
     let w = 0, h = 0, id = 0, avant = 0;
     const taille = () => { w = c.width = c.clientWidth; h = c.height = c.clientHeight; };
     const ro = new ResizeObserver(taille);

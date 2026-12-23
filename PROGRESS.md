@@ -10,7 +10,7 @@
 - **Dictée** (« Écouter ») : phrases des scènes déjà ouvertes, écart montré kana par kana, cause nommée (voyelle longue, っ, ん, particule). Puis répétition à voix haute : on s'enregistre et on compare à l'oreille, rien n'est gardé.
 - **Moteur en place** : choix, réponse écrite, remise en ordre, compréhension orale, jeu de rôle, écriture au doigt, révisions FSRS, export et import.
 - **Moteur à faire** : tests de module et de niveau, test de placement, dictionnaire complet, histoires i+1, jeux de rôle à embranchements, séances kana, sons proches, synchronisation.
-- **Décors** : 8 lieux dessinés sur 21 (sanctuaire, tokyo-nuit, rue-de-quartier, toit, marche-aux-poissons, salle-de-classe, konbini, shotengai), 4 plans, moins de 400 Ko par format.
+- **Décors** : 10 lieux dessinés sur 21 (sanctuaire, tokyo-nuit, rue-de-quartier, toit, marche-aux-poissons, salle-de-classe, konbini, shotengai, quai-de-gare, train), 4 plans, moins de 400 Ko par format.
 - **Audio** : 344 fichiers VOICEVOX Nemo, lecture contrôlée. Une question monte, un écho retombe (`content/accents.json`, « retombe »). **Aucun humain n'a vérifié l'intonation.**
 - **Tests** : unitaires (`npm test`, `npm run test:pipeline`), parcours simulés sur téléphone et iPad, où chaque leçon est jouée en entier (`npm run build`, puis `npm run parcours`).
 - **Site** : `.github/workflows/pages.yml` publie depuis `main`.
