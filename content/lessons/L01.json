@@ -93,7 +93,7 @@
      "t": "。"
     }
    ],
-   "fr": "Ravi de faire ta connaissance.",
+   "fr": "Ravi de faire votre connaissance.",
    "register": "poli",
    "origin": {
     "type": "tatoeba",
@@ -124,7 +124,7 @@
      "t": "。"
     }
    ],
-   "fr": "Moi de même, ravie.",
+   "fr": "Tout le plaisir est pour moi.",
    "register": "poli",
    "origin": {
     "type": "tatoeba",
@@ -163,18 +163,18 @@
   {
    "grammar": "desu",
    "body": "Pour dire qui tu es, pose un nom et ajoute です. C'est une façon polie de présenter quelque chose : « je suis… », « c'est… ». Rien dans la phrase ne dit « je » : la situation suffit.",
-   "trap": "En français, impossible d'oublier « je ». En japonais, répéter 私は à chaque phrase sonne lourd. Dis-le seulement si on risque de ne pas comprendre de qui tu parles.",
+   "trap": "En français, impossible d'oublier « je ». En japonais, un mot pour « je » à chaque phrase sonne lourd. Il existe, mais on le garde pour lever un doute ou pour insister : « moi, … ».",
    "register": "Entre amis proches, です disparaît le plus souvent. Avec quelqu'un que tu rencontres, garde-le."
   },
   {
    "grammar": "san",
-   "body": "さん s'ajoute au nom de la personne à qui tu parles, ou dont tu parles.",
+   "body": "さん s'ajoute au nom de la personne à qui tu parles, et le plus souvent aussi de celle dont tu parles.",
    "trap": "Jamais après ton propre nom.",
-   "register": "C'est le choix sûr avec presque tout le monde."
+   "register": "C'est le choix sûr avec presque tout le monde. Une exception à connaître tout de suite : un professeur s'appelle 先生 (せんせい), pas さん."
   },
   {
    "grammar": "hajimemashite",
-   "body": "はじめまして se dit une seule fois, à la première rencontre. よろしくお願いします clôt la présentation : tu demandes à l'autre de bien t'accueillir.",
+   "body": "はじめまして se dit une seule fois, à la première rencontre. よろしくお願いします clôt la présentation : tu demandes à l'autre de bien t'accueillir. Tu réentendras cette formule ailleurs, surtout quand on demande un service.",
    "trap": "Aucune des deux formules ne se traduit mot à mot. Apprends-les entières, avec leur moment.",
    "register": "Les deux sont polies."
   }
@@ -197,7 +197,7 @@
     {
      "text": "レオます。",
      "correct": false,
-     "why": "ます s'attache à un verbe. レオ est un nom, il lui faut です."
+     "why": "ます termine un verbe. レオ est un nom : ici, c'est です qui convient."
     }
    ]
   }
