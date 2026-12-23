@@ -33,7 +33,7 @@
 
   // svelte-ignore state_referenced_locally
   if (ex.listen && phrase) joue(`phrase:${phrase.id}`);
-  $effect(() => { if (champ) { wanakana.bind(champ); return () => { if (champ) wanakana.unbind(champ); }; } });
+  $effect(() => { const c = champ; if (c) { wanakana.bind(c); return () => wanakana.unbind(c); } });
   $effect(() => { if (verdict || abandon || vide) retour?.scrollIntoView({ block: "nearest" }); });
   $effect(() => { if (termine) retour?.focus({ preventScroll: true }); });
   function montreReponse() {

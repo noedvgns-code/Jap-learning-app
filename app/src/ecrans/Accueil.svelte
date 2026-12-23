@@ -61,6 +61,7 @@
       {/if}
 
       <nav aria-label="Outils">
+        <button onclick={() => va("ecoute")}><Icone nom="son" /> Écouter</button>
         <button onclick={() => va("ecriture")}><Icone nom="crayon" /> Écrire</button>
         <button onclick={() => va("mots")}><Icone nom="liste" /> Mes mots</button>
         <button onclick={() => va("reglages")}><Icone nom="reglages" /> Réglages</button>
@@ -103,7 +104,7 @@
   .lecon .bouton { width: 100%; }
   .tour { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 14px 0; margin-top: 12px; border-top: 2px dotted var(--trait); }
   .tour h2 { font-size: 1.2rem; }
-  nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 8px 0 30px; }
+  nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin: 8px 0 30px; }
   nav button { min-height: 66px; display: grid; justify-items: center; align-content: center; gap: 2px; color: var(--mot); font-weight: 500; border-radius: 14px 18px 15px 20px; background: var(--papier-2); }
   article { padding: 12px 0; } article + article { border-top: 2px dotted var(--trait); }
   h3 { font: inherit; }

@@ -37,7 +37,7 @@
      "t": "。"
     }
    ],
-   "fr": "Léo, quel âge avez-vous ?",
+   "fr": "Léo, tu as quel âge ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -75,7 +75,7 @@
      "t": "？"
     }
    ],
-   "fr": "Vingt ans. Et vous, Yuki ?",
+   "fr": "Vingt ans. Et toi, Yuki ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -142,7 +142,7 @@
      "t": "。"
     }
    ],
-   "fr": "Vous êtes en quelle année ?",
+   "fr": "Tu es en quelle année ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -198,8 +198,8 @@
      "t": "？"
     }
    ],
-   "fr": "Vous avez des frères et sœurs ?",
-   "register": "poli",
+   "fr": "Tu as des frères et sœurs ?",
+   "register": "neutre",
    "origin": {
     "type": "generated"
    },
@@ -267,7 +267,7 @@
      "t": "。"
     }
    ],
-   "fr": "Quel âge a votre petit frère ?",
+   "fr": "Quel âge a ton petit frère ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -314,16 +314,8 @@
    "review": "pending"
   },
   {
-   "id": "l06-watashimo",
+   "id": "l06-ninensei",
    "seg": [
-    {
-     "t": "私",
-     "r": "わたし",
-     "w": "1311110"
-    },
-    {
-     "t": "も"
-    },
     {
      "t": "二年生",
      "r": "にねんせい"
@@ -335,7 +327,7 @@
      "t": "。"
     }
    ],
-   "fr": "Moi aussi, je suis en deuxième année.",
+   "fr": "Je suis en deuxième année.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -343,8 +335,7 @@
    "shows": [
     "sai-nensei"
    ],
-   "review": "pending",
-   "speaker": "leo"
+   "review": "pending"
   },
   {
    "id": "l06-senpai",
@@ -368,7 +359,7 @@
      "t": "。"
     }
    ],
-   "fr": "Mon aîné à l'université est en quatrième année.",
+   "fr": "Un ancien est en quatrième année.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -457,7 +448,7 @@
      "t": "？"
     }
    ],
-   "fr": "Quel âge a votre grand frère ?",
+   "fr": "Quel âge a ton grand frère ?",
    "register": "poli",
    "origin": {
     "type": "tatoeba",
@@ -616,12 +607,12 @@
    "sentence": "l06-juukyuusai"
   },
   {
-   "speaker": "leo",
+   "speaker": "yuki",
    "sentence": "l06-nannensei"
   },
   {
-   "speaker": "yuki",
-   "sentence": "l06-daigaku"
+   "speaker": "leo",
+   "sentence": "l06-ninensei"
   },
   {
    "speaker": "yuki",
@@ -644,14 +635,14 @@
   {
    "grammar": "sai-nensei",
    "title": "L'âge et l'année d'études : {歳|さい} et {年生|ねんせい}",
-   "body": "Pour l'âge, on ajoute {歳|さい} au nombre : {四歳|よんさい}, {九歳|きゅうさい}, {12歳|じゅうにさい}. Devant {歳|さい}, quelques nombres changent de son : {一歳|いっさい}, {八歳|はっさい}, {十歳|じゅっさい}. Vingt ans a un mot à part : {二十歳|はたち}. Pour l'année d'études, on ajoute {年生|ねんせい} : {一年生|いちねんせい}, {二年生|にねんせい}, {三年生|さんねんせい}, {四年生|よねんせい}. Le niveau peut se placer devant : {大学|だいがく}{二年生|にねんせい}, « en deuxième année d'université ». On demande {何歳|なんさい} ou {何年生|なんねんせい}.",
+   "body": "Pour l'âge, on ajoute {歳|さい} au nombre : {四歳|よんさい}, {九歳|きゅうさい}, {12歳|じゅうにさい}. Devant {歳|さい}, quelques nombres changent de son : {一歳|いっさい}, {八歳|はっさい}, {十歳|じゅっさい}. Vingt ans a un mot à part : {二十歳|はたち}. Pour l'année d'études, on ajoute {年生|ねんせい} : {一年生|いちねんせい}, {二年生|にねんせい}, {三年生|さんねんせい}, {四年生|よねんせい}. Entre étudiants, {二年生|にねんせい}です suffit. À quelqu'un d'extérieur, on précise le niveau devant : {大学|だいがく}{2年生|にねんせい}です, « en deuxième année d'université ». On demande {何歳|なんさい} ou {何年生|なんねんせい}. Souvent, on abrège la question en s'arrêtant à は : ゆきさんは？, « et toi, Yuki ? », ou 兄弟は？, « et des frères et sœurs ? ». Le reste est sous-entendu.",
    "trap": "{四年生|よねんせい} se dit avec « yo », alors que {四歳|よんさい} garde « yon ». Et {歳|さい} compte les années de vie, {年生|ねんせい} l'année d'études : {二年生|にねんせい} veut dire « en deuxième année », pas « âgé de deux ans ».",
    "register": "{何歳|なんさい}ですか convient entre étudiants. おいくつですか est plus poli : choisis-le avec une personne plus âgée, si la question se pose.",
    "examples": [
     "l06-nansai",
     "l06-daigaku",
     "l06-senpai",
-    "l06-watashimo",
+    "l06-ninensei",
     "l06-kyusai",
     "l06-oniisan"
    ],
@@ -664,7 +655,7 @@
    "grammar": "to-et",
    "title": "« Et » entre deux noms : と",
    "body": "と relie des noms : 弟と妹, « un petit frère et une petite sœur ». Il annonce une liste complète : on ne sous-entend rien d'autre. Pour trois éléments, on répète と : 両親と弟と妹. Le groupe se comporte ensuite comme un seul nom, et la particule vient après : レオさんとゆきさんは…",
-   "trap": "と ne relie que des noms. Il ne joint pas deux phrases, ni deux choses qu'on dit de la même personne : « je suis étudiant et français » ne se construit pas avec と. Fais deux phrases : 学生です。フランス{人|じん}です。",
+   "trap": "と, au sens de « et », ne relie que des noms. Il ne joint pas deux phrases, ni deux choses qu'on dit de la même personne : « je suis étudiant et français » ne se construit pas avec と. Fais deux phrases : 学生です。フランス{人|じん}です。",
    "register": "と ne change pas avec la politesse. Les mots de famille, eux, changent. Les tiens : 弟, 妹. Ceux de la personne à qui tu parles : 弟さん, 妹さん, お兄さん, お姉さん. Pour tes parents et tes aînés, face à quelqu'un d'extérieur, il y a d'autres mots ({父|ちち}, {母|はは}, {兄|あに}, {姉|あね}) que tu verras plus tard.",
    "examples": [
     "l06-otouto-imouto",
@@ -699,7 +690,7 @@
   "steps": [
    {
     "upto": 2,
-    "text": "Annonce le sujet : 家族, ta famille, puis は."
+    "text": "Annonce de quoi tu parles : 家族, ta famille, puis は."
    },
    {
     "upto": 3,
@@ -736,7 +727,7 @@
   {
    "exercise": "l06-r2",
    "speaker": "leo",
-   "sentence": "l06-daigaku"
+   "sentence": "l06-ninensei"
   },
   {
    "speaker": "yuki",
@@ -772,7 +763,7 @@
     {
      "text": "ゆきさんは何歳さんですか。",
      "correct": false,
-     "why": "さん suit un nom de personne, jamais un âge."
+     "why": "さん suit un nom ou un mot qui désigne une personne, jamais un âge."
     }
    ]
   },
@@ -841,7 +832,7 @@
     {
      "text": "お姉さん",
      "correct": false,
-     "why": "C'est une grande sœur, et ce mot désigne avec respect celle de quelqu'un d'autre."
+     "why": "C'est une grande sœur, et ce mot désigne d'ordinaire celle de quelqu'un d'autre."
     }
    ]
   },
@@ -923,7 +914,7 @@
    "part": "B",
    "type": "order",
    "instruction": "Dis que Léo et Yuki sont dans la même classe.",
-   "because": "と réunit les deux noms, は vient après le groupe, et 同じ se place devant クラス.",
+   "because": "と réunit les deux noms, は vient après le groupe, et 同じ se place devant クラス. On peut aussi dire « A は B と同じ… » : と veut alors dire « que », comme dans « le même que B ».",
    "sentence": "l06-kurasu",
    "pieces": [
     "クラス",
@@ -983,7 +974,7 @@
       "同じ",
       "です"
      ],
-     "why": "同じ se met devant le nom : 同じクラス, « la même classe »."
+     "why": "Ici, sans が, 同じ se met devant le nom : 同じクラス, « la même classe »."
     }
    ]
   },
@@ -1070,8 +1061,7 @@
     "私は二十才です",
     "私は20才です",
     "わたしは二十歳です",
-    "僕は二十歳です",
-    "今年で二十歳です"
+    "僕は二十歳です"
    ],
    "mistakes": [
     {
@@ -1084,11 +1074,15 @@
     },
     {
      "text": "二十歳さんです",
-     "why": "さん suit un nom de personne, jamais un âge."
+     "why": "さん suit un nom ou un mot qui désigne une personne, jamais un âge."
     },
     {
      "text": "はつかです",
-     "why": "はつか désigne le 20 du mois, pas un âge."
+     "why": "はつか, c'est le 20 du mois, ou vingt jours : ce n'est pas un âge."
+    },
+    {
+     "text": "にじゅうさいです",
+     "why": "Pour vingt ans, on dit はたち. En comptant avec {歳|さい}, ce serait にじゅっさい."
     }
    ]
   },
@@ -1143,12 +1137,12 @@
    "id": "l06-r2",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Yuki te demande en quelle année tu es. Tu es en deuxième année à l'université.",
-   "because": "Le niveau, 大学, puis le nombre suivi de {年生|ねんせい}.",
-   "sentence": "l06-daigaku",
+   "instruction": "Yuki te demande en quelle année tu es. Tu es en deuxième année.",
+   "because": "Le nombre suivi de {年生|ねんせい}. Entre étudiants, inutile de préciser 大学.",
+   "sentence": "l06-ninensei",
    "options": [
     {
-     "text": "大学2年生です。",
+     "text": "二年生です。",
      "correct": true
     },
     {

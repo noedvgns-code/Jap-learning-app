@@ -17,5 +17,10 @@ def test_les_phrases_qui_retombent_existent():
     assert set(json.loads((ROOT / "content/accents.json").read_text("utf-8"))["retombe"]) <= ids
 
 
+def test_dewa():
+    assert audio.attendu([{"t": "学生", "r": "がくせい"}, {"t": "ではありません"}]) == "ガクセエデワアリマセン"
+    assert audio.attendu([{"t": "では"}]) == "デワ"
+
+
 def test_ce_qui_s_entend():
     assert audio.attendu([{"t": "私", "r": "わたし"}, {"t": "は"}, {"t": "先生", "r": "せんせい"}]) == "ワタシワセンセエ"

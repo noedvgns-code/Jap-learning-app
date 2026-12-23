@@ -154,7 +154,7 @@
    "review": "pending"
   },
   {
-   "id": "l02-eigo",
+   "id": "l02-kotoba",
    "seg": [
     {
      "t": "言葉",
@@ -177,20 +177,9 @@
     },
     {
      "t": "。"
-    },
-    {
-     "t": "英語",
-     "r": "えいご",
-     "w": "1174420"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "？"
     }
    ],
-   "fr": "Votre langue, c'est le français ? Et l'anglais ?",
+   "fr": "Votre langue, c'est le français ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -202,12 +191,19 @@
    "review": "pending"
   },
   {
-   "id": "l02-sukoshi",
+   "id": "l02-hai-furansugo",
    "seg": [
     {
-     "t": "少し",
-     "r": "すこし",
-     "w": "1348870"
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "フランス語",
+     "r": "ふらんすご",
+     "w": "1111590"
     },
     {
      "t": "です"
@@ -216,12 +212,15 @@
      "t": "。"
     }
    ],
-   "fr": "Juste un peu.",
+   "fr": "Oui, c'est le français.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
-   "shows": [],
+   "shows": [
+    "jin-go",
+    "desu"
+   ],
    "review": "pending"
   },
   {
@@ -533,27 +532,20 @@
      "w": "1464530"
     },
     {
-     "t": "は"
-    },
-    {
-     "t": "少し",
-     "r": "すこし",
-     "w": "1348870"
-    },
-    {
      "t": "です"
     },
     {
      "t": "。"
     }
    ],
-   "fr": "Le japonais, juste un peu.",
+   "fr": "C'est du japonais.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [
-    "jin-go"
+    "jin-go",
+    "desu"
    ],
    "review": "pending",
    "speaker": "leo"
@@ -611,11 +603,11 @@
   },
   {
    "speaker": "sato",
-   "sentence": "l02-eigo"
+   "sentence": "l02-kotoba"
   },
   {
    "speaker": "leo",
-   "sentence": "l02-sukoshi"
+   "sentence": "l02-hai-furansugo"
   },
   {
    "speaker": "sato",
@@ -654,7 +646,8 @@
     "l02-america",
     "l02-furansujin",
     "l02-nihonjin",
-    "l02-eigo",
+    "l02-kotoba",
+    "l02-hai-furansugo",
     "l02-nihongo"
    ],
    "refs": [
@@ -664,14 +657,14 @@
   {
    "grammar": "ka-question",
    "title": "Poser une question : か",
-   "body": "Ajoute か à la fin d'une phrase polie, et elle devient une question : 日本人です, puis 日本人ですか. L'ordre des mots ne change pas. Le mot qui demande reste à la place de la réponse : 出身はどこですか, puis 出身はリヨンです. Dans la question, la voix monte d'ordinaire à la fin. Une question peut aussi s'abréger en 〜は？, « Et… ? » : dans 英語は？, « Et l'anglais ? », le reste est sous-entendu.",
+   "body": "Ajoute か à la fin d'une phrase polie, et elle devient une question : 日本人です, puis 日本人ですか. L'ordre des mots ne change pas. Le mot qui demande reste à la place de la réponse : 出身はどこですか, puis 出身はリヨンです. Dans la question, la voix monte d'ordinaire à la fin.",
    "trap": "Pas d'inversion, pas de « est-ce que » au début : tout se joue à la fin. À l'écrit, une question peut se terminer par « 。 », car か suffit à la signaler ; « ？ » se rencontre aussi.",
    "register": "ですか est la forme polie. Entre proches, か disparaît souvent et l'intonation suffit ; tu le verras plus tard. Reprendre un mot suivi de ですか montre que tu as entendu. Quand フランスですか accuse réception, « Ah, de France. », la voix descend ; si elle monte, tu demandes confirmation.",
    "examples": [
     "l02-paris",
     "l02-shusshin",
     "l02-nihonjin",
-    "l02-eigo"
+    "l02-kotoba"
    ],
    "refs": [
     "https://www.tofugu.com/japanese-grammar/particle-ka/",
@@ -1161,23 +1154,23 @@
    "id": "l02-r3",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Elle en vient à l'anglais. Tu ne connais que quelques mots. Réponds-lui.",
-   "because": "少しです : « juste un peu ». Inutile de répéter « l'anglais ».",
-   "sentence": "l02-sukoshi",
+   "instruction": "Elle veut savoir si ta langue est bien le français. C'est le cas. Réponds-lui.",
+   "because": "はい confirme, puis フランス語です nomme la langue.",
+   "sentence": "l02-hai-furansugo",
    "options": [
     {
-     "text": "少しですか。",
+     "text": "はい、フランス人です。",
      "correct": false,
-     "why": "Avec か, tu poserais la question au lieu d'y répondre."
+     "why": "Tu donnes ta nationalité. Elle demande quelle est ta langue : フランス語."
     },
     {
-     "text": "少しです。",
+     "text": "はい、フランス語です。",
      "correct": true
     },
     {
-     "text": "いいえ、アメリカ人です。",
+     "text": "フランスから来ました。",
      "correct": false,
-     "why": "Elle parle de la langue, pas de ta nationalité."
+     "why": "Cela dit d'où tu viens. Sa question porte sur la langue."
     }
    ]
   }
@@ -1203,12 +1196,12 @@
   },
   {
    "speaker": "sato",
-   "sentence": "l02-eigo"
+   "sentence": "l02-kotoba"
   },
   {
    "exercise": "l02-r3",
    "speaker": "leo",
-   "sentence": "l02-sukoshi"
+   "sentence": "l02-hai-furansugo"
   }
  ]
 }

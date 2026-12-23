@@ -99,20 +99,15 @@
      "t": "です"
     },
     {
-     "t": "よ"
-    },
-    {
      "t": "。"
     }
    ],
-   "fr": "Il est très connu, tu sais.",
+   "fr": "Il est très connu.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
-   "shows": [
-    "yo"
-   ],
+   "shows": [],
    "review": "pending"
   },
   {
@@ -249,7 +244,7 @@
      "t": "。"
     }
    ],
-   "fr": "Aucun problème, je les adore.",
+   "fr": "Oui, je les adore.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -362,19 +357,15 @@
      "t": "です"
     },
     {
-     "t": "よ"
-    },
-    {
      "t": "。"
     }
    ],
-   "fr": "La personne là-bas, c'est un professeur de l'université, tu sais.",
+   "fr": "La personne là-bas, c'est un professeur de l'université.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [
-    "yo",
     "no-noms"
    ],
    "review": "pending"
@@ -526,6 +517,14 @@
      "w": "1372980"
     },
     {
+     "t": "の"
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "w": "1387990"
+    },
+    {
      "t": "です"
     },
     {
@@ -535,14 +534,15 @@
      "t": "。"
     }
    ],
-   "fr": "Je vois. Les maths, évidemment.",
+   "fr": "Je vois. C'est un professeur de maths.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [
     "ne",
-    "desu"
+    "desu",
+    "no-noms"
    ],
    "review": "pending"
   },
@@ -665,8 +665,8 @@
   {
    "grammar": "sou-desu-ka",
    "title": "Réagir : そうですか et そうですね",
-   "body": "そう veut dire « ainsi, comme ça ». そうですか accueille une information que tu ne connaissais pas. Dite avec la voix qui descend, elle signifie « ah, d'accord », « je vois » : malgré か, tu n'attends pas de réponse. そうですね marque l'accord, « oui, c'est vrai » : tu avais de quoi en juger toi-même. Allongé et retombant, そうですねえ sert aussi à prendre le temps de réfléchir, comme « voyons... ». La voix de l'application est synthétique : ne prends pas son intonation pour modèle sur ce point.",
-   "trap": "Le « Ah bon ? » français monte à la fin. Si tu fais monter そうですか, tu mets en doute ce qu'on vient de te dire, comme « vraiment ? vous êtes sûr ? ». Laisse la voix descendre. Autre piège : répondre そうですね à une nouvelle que tu ignorais revient à la confirmer, alors que tu n'en sais rien.",
+   "body": "そう veut dire « ainsi, comme ça ». そうですか accueille une information que tu ne connaissais pas. Dite avec la voix qui descend, elle signifie « ah, d'accord », « je vois » : malgré か, tu n'attends pas de réponse. Seul, bref et très descendant, そうですか peut toutefois sonner froid : précédé de へえ ou de ああ, il montre que ça t'intéresse. そうですね marque l'accord, « oui, c'est vrai » : tu avais de quoi en juger toi-même. Allongé et retombant, そうですねえ sert aussi à prendre le temps de réfléchir, comme « voyons... ». La voix de l'application est synthétique : ne prends pas son intonation pour modèle sur ce point.",
+   "trap": "Le « Ah bon ? » français monte à la fin. Si tu fais monter そうですか, il devient une vraie question, « ah oui ? vraiment ? » : surprise, demande de confirmation ou doute, selon le ton. Pour prendre simplement note, laisse la voix descendre. Autre piège : répondre そうですね à une nouvelle que tu ignorais revient à la confirmer, alors que tu n'en sais rien.",
    "register": "Les deux sont polis. Entre proches, on entend そっか ou そうだね ; reconnais-les, sans les employer avec un professeur ou un inconnu.",
    "examples": [
     "l05-soudesuka",
@@ -683,7 +683,7 @@
    "grammar": "ne",
    "title": "Partager : ね",
    "body": "ね se pose à la fin de la phrase, après です : 同じですね. Il présente ce que tu dis comme quelque chose que l'autre sait ou voit aussi, et appelle son accord, un peu comme « hein » ou « n'est-ce pas ». Il sert aussi à vérifier ce que tu as compris. La voix monte souvent un peu, mais ce n'est pas obligatoire. On répond volontiers そうですね.",
-   "trap": "Avec よ, tu apprends quelque chose à l'autre ; avec ね, tu le partages avec lui. Si tu mets ね sur une nouvelle que l'autre ne peut pas connaître, tu peux avoir l'air de dire que tout le monde le sait.",
+   "trap": "Avec よ, tu apprends quelque chose à l'autre ; avec ね, tu le partages avec lui. Si tu mets ね sur une nouvelle que l'autre ne peut pas connaître, tu fais comme si l'autre le savait déjà.",
    "register": "ですね convient très bien à une conversation polie. Il rend la phrase plus proche, moins sèche.",
    "examples": [
     "l05-onaji",
@@ -703,7 +703,6 @@
    "register": "ですよ reste poli, mais avec un supérieur ou quelqu'un que tu connais peu, emploie よ avec retenue.",
    "examples": [
     "l05-neko-sensei",
-    "l05-yuumei",
     "l05-hontou",
     "l05-daijoubu-yo",
     "l05-kaban"
@@ -716,7 +715,7 @@
  ],
  "guided": {
   "sentence": "l05-neko-sensei",
-  "intro": "Tu montres un chat à un ami et tu lui apprends à qui il est. La phrase se construit morceau par morceau.",
+  "intro": "Tu montres un chat à un camarade et tu lui apprends à qui il est. La phrase se construit morceau par morceau.",
   "steps": [
    {
     "upto": 2,
@@ -736,7 +735,7 @@
    },
    {
     "upto": 8,
-    "text": "Ajoute よ : ton ami ne le savait pas, tu le lui apprends."
+    "text": "Ajoute よ : ton camarade ne le savait pas, tu le lui apprends."
    }
   ]
  },
@@ -768,8 +767,8 @@
    "id": "l05-e2",
    "part": "A",
    "type": "choice",
-   "instruction": "Ton ami ne connaît pas ce chat. Apprends-lui qu'il est célèbre : 有名です＿。",
-   "because": "よ signale une information nouvelle pour ton ami.",
+   "instruction": "Un camarade ne connaît pas ce chat. Apprends-lui qu'il est célèbre : 有名です＿。",
+   "because": "よ signale une information nouvelle pour ton camarade.",
    "options": [
     {
      "text": "よ",
@@ -778,7 +777,7 @@
     {
      "text": "ね",
      "correct": false,
-     "why": "ね suppose que ton ami le sait déjà ou le constate avec toi. Ici, il ne connaît pas ce chat."
+     "why": "ね suppose que ton camarade le sait déjà ou le constate avec toi. Ici, il ne connaît pas ce chat."
     },
     {
      "text": "か",
@@ -820,7 +819,7 @@
     {
      "text": "La voix monte nettement à la fin.",
      "correct": false,
-     "why": "Monter exprime le doute : « vraiment ? vous êtes sûr ? »."
+     "why": "En montant, そうですか devient une vraie question : « ah oui ? vraiment ? »."
     },
     {
      "text": "La voix descend à la fin.",
@@ -829,7 +828,7 @@
     {
      "text": "Peu importe : le sens ne change pas.",
      "correct": false,
-     "why": "Le ton change le sens : en montant, tu mets en doute ; en descendant, tu prends note."
+     "why": "Le ton change le sens : en montant, tu poses une question ; en descendant, tu prends note."
     }
    ]
   },
@@ -837,7 +836,7 @@
    "id": "l05-e5",
    "part": "A",
    "type": "order",
-   "instruction": "Ton ami ne le sait pas : « Ce chat, là-bas, c'est celui du professeur. » Dis-le-lui.",
+   "instruction": "Un camarade ne le sait pas : « Ce chat, là-bas, c'est celui du professeur. » Dis-le-lui.",
    "because": "あの猫は, puis à qui il est, です, et よ pour informer.",
    "sentence": "l05-neko-sensei",
    "pieces": [
@@ -884,7 +883,7 @@
    "part": "B",
    "type": "choice",
    "instruction": "Écoute Yuki. Que t'apprend-elle ?",
-   "because": "とても有名ですよ : « il est très connu, tu sais ».",
+   "because": "有名 veut dire « célèbre, connu » : とても有名です, « il est très connu ».",
    "sentence": "l05-yuumei",
    "listen": true,
    "options": [
@@ -900,7 +899,7 @@
     {
      "text": "Qu'elle ne le connaît pas.",
      "correct": false,
-     "why": "Au contraire : elle termine par よ, elle te renseigne."
+     "why": "有名 veut dire « célèbre » : elle dit qu'il est connu, pas qu'elle ignore qui il est."
     }
    ]
   },
@@ -967,7 +966,13 @@
     "ああ、そうなんですか",
     "そうなんですね",
     "ああ、そうなんですね",
-    "なるほど、そうですか"
+    "なるほど、そうですか",
+    "あ、そうなんですか",
+    "へえ、そうなんですね",
+    "なるほど、そうなんですね",
+    "へぇ、そうですか",
+    "へぇ、そうなんですか",
+    "へぇ、そうなんですね"
    ],
    "mistakes": [
     {
@@ -980,7 +985,7 @@
     },
     {
      "text": "そうか",
-     "why": "Sans です, c'est familier, et la voix peut le faire sonner comme un doute."
+     "why": "C'est familier, et on se le dit souvent à soi-même. L'énoncé demande une réponse polie."
     }
    ]
   },
@@ -1012,7 +1017,23 @@
     "はい、ねこはだいすきです",
     "ええ、ねこはだいすきです",
     "はい、大丈夫です。大好きです",
-    "ええ、大丈夫です。大好きです"
+    "ええ、大丈夫です。大好きです",
+    "猫が大好きです",
+    "ねこがだいすきです",
+    "私は猫が大好きです",
+    "わたしはねこがだいすきです",
+    "はい、猫が大好きです",
+    "はい、ねこがだいすきです",
+    "はい、私は猫が大好きです",
+    "はい、わたしはねこがだいすきです",
+    "ええ、猫が大好きです",
+    "ええ、ねこがだいすきです",
+    "ええ、私は猫が大好きです",
+    "ええ、わたしはねこがだいすきです",
+    "大丈夫です。大好きです",
+    "だいじょうぶです。だいすきです",
+    "ええ、猫、大好きです",
+    "ええ、ねこ、だいすきです"
    ],
    "mistakes": [
     {
@@ -1029,7 +1050,7 @@
    "id": "l05-e11",
    "part": "B",
    "type": "order",
-   "instruction": "Ton ami l'ignore : « Sa spécialité, ce sont les maths. » Dis-le-lui.",
+   "instruction": "Vous venez de parler du professeur. Un camarade ignore sa matière : « Sa spécialité, ce sont les maths. » Dis-le-lui.",
    "because": "専門は, puis la matière, です, et よ.",
    "sentence": "l05-senmon",
    "pieces": [
@@ -1057,7 +1078,7 @@
       "です",
       "よ"
      ],
-     "why": "Cette phrase part des maths : « les maths, c'est une spécialité ». Ici, on parle de la spécialité de la personne."
+     "why": "Cette phrase part des maths : « les maths, c'est sa spécialité ». Ici, on part de la spécialité."
     },
     {
      "order": [
@@ -1075,8 +1096,8 @@
    "id": "l05-e12",
    "part": "B",
    "type": "order",
-   "instruction": "Apprends à ton ami comment s'appelle le chat du professeur.",
-   "because": "De qui on parle, は, le nom du chat, です, よ.",
+   "instruction": "Apprends à un camarade comment s'appelle le chat du professeur : « Le nom du chat du professeur, c'est Zéro. »",
+   "because": "先生の猫の名前, puis は, puis le nom lui-même, です, よ.",
    "sentence": "l05-zero",
    "pieces": [
     "ゼロ",
@@ -1103,7 +1124,7 @@
       "です",
       "よ"
      ],
-     "why": "Cette phrase part de Zéro, comme si ton ami le connaissait déjà. Ici, on parle du nom du chat."
+     "why": "Cette phrase dit « Zéro, c'est le nom du chat du professeur » : elle part de Zéro, comme si ton camarade le connaissait déjà. Ici, on part du nom du chat."
     },
     {
      "order": [
@@ -1122,7 +1143,7 @@
    "part": "jeu",
    "type": "choice",
    "instruction": "Yuki te montre un professeur de l'université. Tu ne le savais pas. Réagis.",
-   "because": "Une nouvelle pour toi : そうですか.",
+   "because": "Une nouvelle pour toi : そうですか. Côté registre, pour désigner un professeur, あの{方|かた} est plus respectueux que あの人 ; tu l'apprendras plus tard.",
    "sentence": "l05-soudesuka",
    "options": [
     {
@@ -1170,20 +1191,20 @@
    "part": "jeu",
    "type": "choice",
    "instruction": "Le nom du chat, Zéro, te fait penser à la spécialité de son maître. Montre que tu fais le lien.",
-   "because": "なるほど, « je vois », puis 数学ですね : vous partagez la remarque.",
+   "because": "なるほど, « je vois », puis 数学の先生ですね : tu fais le lien, et Yuki le sait comme toi.",
    "sentence": "l05-naruhodo",
    "options": [
     {
-     "text": "なるほど。数学ですね。",
+     "text": "なるほど。数学の先生ですね。",
      "correct": true
     },
     {
-     "text": "なるほど。医学ですね。",
+     "text": "なるほど。医学の先生ですね。",
      "correct": false,
      "why": "医学, c'est la médecine. Sa spécialité, ce sont les maths."
     },
     {
-     "text": "いいえ、数学です。",
+     "text": "いいえ、数学の先生です。",
      "correct": false,
      "why": "いいえ contredirait Yuki, qui ne s'est pas trompée."
     }

@@ -72,6 +72,7 @@ const ERRORS: [string, string, Edit][] = [
   ["réplique jouée différente de la bonne réponse", "E05", (l) => { l.roleplay[1]!.sentence = "s-atta"; }],
   ["fichier audio absent du disque", "A01", (_, i) => { i.hasFile = () => false; }],
   ["audio qui prononce autre chose", "A02", (_, i) => { i.audio[2]!.reading = "つらいりょうりがすきです。"; }],
+  ["même phrase dite par deux personnages", "A04", (l) => { l.dialogue.push({ sentence: l.dialogue[0]!.sentence, speaker: l.dialogue.find((x) => x.speaker !== l.dialogue[0]!.speaker)!.speaker }); }],
   ["dialogue vers une phrase inexistante", "I01", (l) => { l.dialogue[0]!.sentence = "s-inconnue"; }],
   ["exercice vers une phrase inexistante", "I01", (l) => { exercise(l, "choice").sentence = "s-inconnue"; }],
   ["décor inexistant", "I01", (l) => { l.place = "lune"; }],

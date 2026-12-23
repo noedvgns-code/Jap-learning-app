@@ -1,9 +1,12 @@
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { expect, test as base, type Page } from "@playwright/test";
 import type { Lesson } from "../../schema/content.ts";
 import { points } from "../../app/src/lib/traits.ts";
 
-const lecon = JSON.parse(readFileSync("content/lessons/L01.json", "utf8")) as Lesson;
+const lit = <T,>(f: string) => JSON.parse(readFileSync(f, "utf8")) as T;
+const lecon = lit<Lesson>("content/lessons/L01.json");
+/** Les leçons en ligne, ou toutes si l'app a été construite avec BROUILLONS=1. */
+const suivantes = (process.env.BROUILLONS ? readdirSync("content/lessons").map((f) => f.slice(0, 3)) : lit<string[]>("content/published.json")).filter((id) => id !== "L01").map((id) => lit<Lesson>(`content/lessons/${id}.json`));
 const traces = new Map(JSON.parse(readFileSync("data/strokes.json", "utf8")) as [string, string[]][]);
 
 /** Toute erreur du navigateur fait échouer le parcours. */
@@ -30,8 +33,8 @@ async function touche(p: Page, selecteur: string, texte: string) {
   }, { message: `introuvable : ${texte}` }).toBeGreaterThanOrEqual(0);
   await tous.nth(i).click();
 }
-async function resous(p: Page, id: string) {
-  const ex = lecon.exercises.find((e) => e.id === id)!;
+async function resous(p: Page, id: string, l = lecon) {
+  const ex = l.exercises.find((e) => e.id === id)!;
   if (ex.type === "choice") await touche(p, ".option", ex.options.find((o) => o.correct)!.text);
   else if (ex.type === "order") { for (const m of ex.accepted[0]!) await touche(p, ".reserve .morceau", m); await bouton(p, "Vérifier").click(); }
   else { await p.getByLabel("Ta réponse en japonais").fill(ex.accepted[0]!); await bouton(p, "Vérifier").click(); }
@@ -101,6 +104,70 @@ test("la leçon entière, de la scène au bilan, puis les révisions", async ({ 
   await expect(page.getByText(lecon.able)).toBeVisible();
 });
 
+for (const l of suivantes) test(`${l.id} se joue en entier : chaque exercice accepte sa réponse, chaque mauvais choix est expliqué`, async ({ page }) => {
+  await page.goto(`#/lecon/${l.id}/scene`);
+  for (let i = 1; i < l.dialogue.length; i++) await bouton(page, "Suite").click();
+  await bouton(page, "Le récap").click();
+  expect(await dehors(page)).toEqual([]);
+  await page.goto(`#/lecon/${l.id}/guide`);
+  await bouton(page, "Commencer").click();
+  for (let i = 1; i < l.guided.steps.length; i++) await bouton(page, "Morceau suivant").click();
+  await bouton(page, "À toi maintenant").click();
+  for (const partie of ["A", "B"] as const) {
+    const exos = l.exercises.filter((x) => x.part === partie);
+    for (const e of exos) {
+      const faux = e.type === "choice" ? e.options.find((o) => !o.correct)! : null;
+      if (faux) { await touche(page, ".option", faux.text); await expect(page.locator(".retour")).toContainText("Non."); }
+      expect(await dehors(page)).toEqual([]);
+      await resous(page, e.id, l);
+    }
+    // Les questions ratées exprès reviennent une fois.
+    for (const e of exos.filter((x) => x.type === "choice")) await resous(page, e.id, l);
+    if (partie === "A") await bouton(page, "Écoute et production").click();
+  }
+  await page.goto(`#/lecon/${l.id}/jeu`);
+  await bouton(page, "Commencer").click();
+  for (const t of l.roleplay) if ("exercise" in t) await resous(page, t.exercise, l); else await bouton(page, "Suite").click();
+  await bouton(page, "Le bilan").click();
+  await expect(page.locator(".bilan")).toContainText("Les formes de la leçon");
+  expect(await dehors(page)).toEqual([]);
+});
+
+test("un double appui sur « suite » n'enjambe pas une étape", async ({ page }) => {
+  await page.goto("#/lecon/L01/recap");
+  // Deux touchers dans la même image, avant que l'enregistrement du premier soit fini.
+  await page.locator(".pied .suite").evaluate((b: HTMLButtonElement) => { b.click(); location.hash = "#/lecon/L01/ecoute"; });
+  await page.waitForTimeout(400);
+  expect(page.url()).toContain("#/lecon/L01/ecoute");
+  await page.goto("#/lecon/L01/recap");
+  await page.locator(".pied .suite").evaluate((b: HTMLButtonElement) => { b.click(); b.click(); });
+  await expect(bouton(page, "Commencer")).toBeVisible();
+  expect(page.url()).toContain("#/lecon/L01/guide");
+});
+
+test("dictée : la cause de l'erreur est nommée, la séance va au bout", async ({ page }) => {
+  await page.goto("#/ecoute");
+  await expect(page.getByText("Ouvre d'abord une leçon")).toBeVisible();
+  await page.goto("#/lecon/L01/scene");
+  for (let i = 1; i < lecon.dialogue.length; i++) await bouton(page, "Suite").click();
+  await bouton(page, "Le récap").click();
+  await page.goto("#/ecoute");
+  await bouton(page, "Commencer").click();
+  const champ = page.getByLabel("Ce que tu entends");
+  await champ.fill("あ");
+  await bouton(page, "Vérifier").click();
+  await expect(page.locator(".retour .ecart").first()).toBeVisible();
+  await bouton(page, "Phrase suivante").click();
+  for (let i = 2; i <= 8; i++) {
+    await expect(page.getByText(`Phrase ${i} sur 8`)).toBeVisible();
+    await champ.fill("あ");
+    await bouton(page, "Vérifier").click();
+    await bouton(page, i < 8 ? "Phrase suivante" : "Terminer").click();
+  }
+  await expect(page.getByText("0 sur 8 sans écart")).toBeVisible();
+  expect(await dehors(page)).toEqual([]);
+});
+
 test("une erreur est expliquée, une réponse inconnue n'est pas déclarée fausse", async ({ page }) => {
   await page.goto("#/lecon/L01/entrainement");
   await touche(page, ".option", "レオさんです。");
@@ -124,7 +191,7 @@ test("une erreur est expliquée, une réponse inconnue n'est pas déclarée faus
 
 test("la table des kana s'ouvre partout, avec les 46 signes et leur son", async ({ page }) => {
   const larges = page.viewportSize()!.width >= 760;
-  for (const h of ["", "lecon/L01/scene", "lecon/L01/recap", "lecon/L01/entrainement", "lecon/L01/ecriture", "lecon/L01/jeu", "revisions", "ecriture"]) {
+  for (const h of ["", "lecon/L01/scene", "lecon/L01/recap", "lecon/L01/entrainement", "lecon/L01/ecriture", "lecon/L01/jeu", "revisions", "ecriture", "ecoute"]) {
     await page.goto(`#/${h}`);
     await bouton(page, "Table des kana").click();
     await expect(page.locator("dialog .grille button:visible")).toHaveCount(larges ? 92 : 46);

@@ -19,9 +19,10 @@ KANJI_RE = re.compile(r"[㐀-鿿々]")
 
 
 def choose(ident: str, kanji: list[str], kana: list[str]) -> tuple[list[str], list[str]]:
-    """content/forms.json met en tête l'écriture et la lecture à montrer, parmi celles du dictionnaire seulement."""
+    """content/forms.json met en tête l'écriture et la lecture à montrer, parmi celles du dictionnaire
+    seulement. Un troisième élément « kana » : le mot se montre en kana."""
     out = []
-    for forms_, want in zip((kanji, kana), FORMS.get(ident, (None, None))):
+    for forms_, want in zip((kanji, kana), FORMS.get(ident, (None, None))[:2]):
         if want and want not in forms_:
             raise SystemExit(f"content/forms.json : {want} n'est pas une forme de {ident} ({'、'.join(forms_)})")
         out.append([want, *(f for f in forms_ if f != want)] if want else forms_)
@@ -46,7 +47,7 @@ def word(entry: dict, level: str | None) -> dict:
         "kanji": kanji,
         "kana": kana,
         "pos": sorted({p for s in entry["sense"] for p in s["partOfSpeech"]}),
-        "usually_kana": "uk" in entry["sense"][0]["misc"],
+        "usually_kana": "uk" in entry["sense"][0]["misc"] or "kana" in FORMS.get(entry["id"], ()),
         "fr": fr,
         "fr_source": source if fr else None,
         "en": ["; ".join(g["text"] for g in s["gloss"]) for s in entry["sense"]],

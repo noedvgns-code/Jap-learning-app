@@ -20,14 +20,15 @@
   $effect(() => { void etape; return arrete; });
 
   async function apres() {
-    if (!etat.etapes.has(`${lecon.id}/${etape}`)) await etat.note({ k: "etape", lecon: lecon.id, etape });
+    // Pendant l'enregistrement, la page peut changer (double appui, bouton Retour) : on retient d'où l'on part.
+    const ici = etape, s = ETAPES[n + 1];
+    if (!etat.etapes.has(`${lecon.id}/${ici}`)) await etat.note({ k: "etape", lecon: lecon.id, etape: ici });
     // Les mots entrent dans les révisions à la fin de la première séance.
-    if (etape === "entrainement" && !etat.journal.some((e) => e.k === "apprend" && e.lecon === lecon.id)) {
+    if (ici === "entrainement" && !etat.journal.some((e) => e.k === "apprend" && e.lecon === lecon.id)) {
       await etat.note({ k: "apprend", lecon: lecon.id });
       navigator.storage?.persist?.().catch(() => {});
     }
-    const s = ETAPES[n + 1];
-    va(s ? `lecon/${lecon.id}/${s.id}` : "");
+    if (etape === ici) va(s ? `lecon/${lecon.id}/${s.id}` : "");
   }
   const suite = $derived(ETAPES[n + 1]?.titre ?? "Accueil");
 </script>

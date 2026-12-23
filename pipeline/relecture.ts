@@ -22,7 +22,7 @@ const jp = (s: string) => { const x = phrase(s); return `${textOf(x.seg)}  [lu :
 const melange = <T>(a: T[]) => a.map((x, i) => [((i + 1) * 7919) % 101, x] as const).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 mkdirSync(dossier, { recursive: true });
 
-const mots = p.plan.words.map((w) => p.fiches[w]!).map((f) => `${f.kanji[0] ?? "-"} ${f.kana[0]} : ${f.fr.join(" ; ")}`);
+const mots = p.plan.words.map((w) => p.fiches[w]!).map((f) => `${f.usually_kana || !f.kanji.length ? f.kana[0] : `${f.kanji[0]}（${f.kana[0]}）`} : ${f.fr.join(" ; ")}`);
 writeFileSync(join(dossier, `${id}-aveugle.md`), [
   `# ${id} · ${l.title}, exercices sans corrigé`, `But : ${l.goal}`, "", "## Dialogue déjà étudié par l'élève", ...l.dialogue.map((d) => `${qui(d.speaker)} : ${textOf(phrase(d.sentence).seg)}`), "", "## Exercices",
   ...l.exercises.flatMap((e) => [

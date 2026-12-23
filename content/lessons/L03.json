@@ -1009,7 +1009,7 @@
    "id": "l03-e9",
    "part": "B",
    "type": "order",
-   "instruction": "Reconstitue la phrase de Ken : il n'est pas étudiant.",
+   "instruction": "Reconstitue la phrase de Ken, dans l'ordre de base : il n'est pas étudiant.",
    "because": "De qui il parle (私は), le nom (学生), puis la négation à la fin.",
    "sentence": "l03-gakusei-ja",
    "pieces": [

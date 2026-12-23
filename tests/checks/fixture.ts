@@ -32,7 +32,7 @@ export function validLesson(): Lesson {
         seg: [{ t: "マリー", name: true }, { t: "さん" }, { t: "が" }, { t: "来ました", r: "きました", w: "1547720" }, { t: "。" }],
       },
     ],
-    dialogue: [{ speaker: "yuki", sentence: "s-gakusei" }, { speaker: "leo", sentence: "s-atta" }],
+    dialogue: [{ speaker: "leo", sentence: "s-gakusei" }, { speaker: "yuki", sentence: "s-atta" }],
     explanations: [{ grammar: "desu", title: "Titre", body: "Corps.", trap: "Piège.", register: "Registre.", examples: ["s-gakusei"], refs: ["https://example.org/"] }],
     guided: { sentence: "s-gakusei", intro: "Intro.", steps: [{ upto: 2, text: "Thème." }, { upto: 4, text: "Fin." }] },
     roleplay: [{ speaker: "yuki", sentence: "s-atta" }, { exercise: "e-jeu", speaker: "leo", sentence: "s-gakusei" }],

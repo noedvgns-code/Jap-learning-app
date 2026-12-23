@@ -48,11 +48,11 @@ def sons(s: str) -> str:
 
 
 def attendu(segments: list[dict]) -> str:
-    """Lecture à entendre : は et へ, seuls dans leur segment, sont des particules ; こんにちは finit par « wa »."""
+    """Lecture à entendre : は et へ, seuls dans leur segment, sont des particules ; こんにちは finit par « wa », comme le では de ではありません."""
     out = ""
     for s in segments:
         r = s.get("r") or s["t"]
-        out += {"は": "ワ", "へ": "エ", "では": "デワ"}.get(r) or re.sub("^(こんにち|こんばん)は$", r"\1わ", r)
+        out += {"は": "ワ", "へ": "エ"}.get(r) or re.sub("^(こんにち|こんばん)は$|^(で)は(?=$|あり)", lambda m: (m[1] or m[2]) + "わ", r)
     return sons(out)
 
 
@@ -75,14 +75,14 @@ def demandes() -> list[dict]:
         for s in lesson["sentences"]:
             v = speakers[who.get(s["id"]) or s.get("speaker") or PAR_DEFAUT]["voice"]
             text = "".join(names.get(x["t"], x["t"]) if x.get("name") else x["t"] for x in s["seg"])
-            out.append({"id": f"phrase:{s['id']}", "text": text, "monte": text.endswith("か。") and f"phrase:{s['id']}" not in retombe, "reading": lecture(s["seg"]), "sound": attendu(s["seg"]), "voice": v})
+            out.append({"id": f"phrase:{s['id']}", "text": text, "autres": [text.replace(x["t"], x["r"]) for x in s["seg"] if x.get("r") and not x.get("name")], "monte": text.endswith("か。") and f"phrase:{s['id']}" not in retombe, "reading": lecture(s["seg"]), "sound": attendu(s["seg"]), "voice": v})
         ids += programme[lesson["id"]]["words"]
     for f in sorted((ROOT / "content/places").glob("*.json")):
         ids += [o["w"] for o in json.loads(f.read_text("utf-8"))["objects"]]
     for i in dict.fromkeys(ids):
         w = words[i]
         text = w["kana"][0] if w["usually_kana"] or not w["kanji"] else w["kanji"][0]
-        out.append({"id": f"mot:{i}", "text": text, "reading": w["kana"][0], "sound": attendu([{"t": w["kana"][0]}]), "voice": voice})
+        out.append({"id": f"mot:{i}", "text": text, "reading": w["kana"][0], "sound": attendu([{"t": w["kana"][0]}]), "autres": [w["kana"][0]], "voice": voice})
     for k in GOJUON:
         out.append({"id": f"kana:{k}", "text": k, "reading": k, "sound": sons(k), "kana": sons(k) + "'", "voice": voice})
     return out
@@ -103,12 +103,12 @@ def moteur():
 
 
 def requete(synth, d: dict, kana: str | None, style: int):
-    """Un mot que le moteur lit autrement (二十歳, « nijussai ») est redit d'après sa lecture ; le contrôle reste le même."""
+    """Un mot que le moteur lit autrement (二十歳, « nijussai ») lui est redonné en kana ; le contrôle qui suit reste le même."""
     if kana:
         return synth.create_audio_query_from_kana(kana, style)
     q = synth.create_audio_query(d["text"], style)
-    if d["id"].startswith("mot:") and sons(q.kana) != d["sound"]:
-        q = synth.create_audio_query(d["reading"], style)
+    if sons(q.kana) != d["sound"]:
+        q = next((r for t in d.get("autres", []) if sons((r := synth.create_audio_query(t, style)).kana) == d["sound"]), q)
     return q
 
 

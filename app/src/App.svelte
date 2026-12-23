@@ -1,6 +1,7 @@
 <script lang="ts">
   import bord from "../../decors/interface/bord.webp";
   import Accueil from "./ecrans/Accueil.svelte";
+  import Ecoute from "./ecrans/Ecoute.svelte";
   import EcritureLibre from "./ecrans/EcritureLibre.svelte";
   import Lecon from "./ecrans/Lecon.svelte";
   import Mots from "./ecrans/Mots.svelte";
@@ -20,7 +21,7 @@
   const demande = $derived(ecran === "lecon" ? lecons.find((l) => l.id === a)?.id : undefined);
   const lecon = $derived(demande ? paquet(demande)?.lecon : undefined);
   /** Les autres pages piochent dans toutes les leçons. */
-  const attend = $derived(demande ? !lecon : ["revisions", "ecriture", "mots", "reglages"].includes(ecran ?? "") && !pret());
+  const attend = $derived(demande ? !lecon : ["revisions", "ecriture", "ecoute", "mots", "reglages"].includes(ecran ?? "") && !pret());
   const cherche = () => (demande ? charge(demande) : chargeTout()).catch(() => {});
   $effect(() => { if (attend) cherche(); });
   const etape = $derived<Etape>(ETAPES.find((e) => e.id === b)?.id ?? "scene");
@@ -45,6 +46,7 @@
   {:else if lecon}{#key lecon.id}<Lecon {lecon} {etape} />{/key}
   {:else if ecran === "revisions"}<Revisions />
   {:else if ecran === "ecriture"}<EcritureLibre signe={a} />
+  {:else if ecran === "ecoute"}<Ecoute />
   {:else if ecran === "mots"}<Mots />
   {:else if ecran === "reglages"}<Reglages />
   {:else}<Accueil />{/if}
