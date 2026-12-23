@@ -6,7 +6,9 @@
   import Mots from "./ecrans/Mots.svelte";
   import Reglages from "./ecrans/Reglages.svelte";
   import Revisions from "./ecrans/Revisions.svelte";
+  import { charge, chargeTout, panne, paquet, pret } from "./lib/chargement.svelte.ts";
   import { fiches, lecons, phrases } from "./lib/contenu.ts";
+  import Barre from "./lib/Barre.svelte";
   import { etat, ui } from "./lib/etat.svelte.ts";
   import FicheMot from "./lib/FicheMot.svelte";
   import FichePhrase from "./lib/FichePhrase.svelte";
@@ -15,7 +17,12 @@
   import TableKana from "./lib/TableKana.svelte";
 
   const [ecran, a, b] = $derived(route.morceaux);
-  const lecon = $derived(ecran === "lecon" ? lecons.find((l) => l.id === a) : undefined);
+  const demande = $derived(ecran === "lecon" ? lecons.find((l) => l.id === a)?.id : undefined);
+  const lecon = $derived(demande ? paquet(demande)?.lecon : undefined);
+  /** Les autres pages piochent dans toutes les leçons. */
+  const attend = $derived(demande ? !lecon : ["revisions", "ecriture", "mots", "reglages"].includes(ecran ?? "") && !pret());
+  const cherche = () => (demande ? charge(demande) : chargeTout()).catch(() => {});
+  $effect(() => { if (attend) cherche(); });
   const etape = $derived<Etape>(ETAPES.find((e) => e.id === b)?.id ?? "scene");
   // Nouvelle page : le clavier et le lecteur d'écran repartent de son contenu, pas du haut de la barre.
   let premiere = true;
@@ -34,7 +41,8 @@
 
 <div class="app" style:--bord={`url(${bord})`}>
   {#if etat.sansMemoire}<p class="alerte" role="alert">Ce navigateur ne garde pas tes progrès. Quitte la navigation privée ou libère de la place.</p>{/if}
-  {#if lecon}{#key lecon.id}<Lecon {lecon} {etape} />{/key}
+  {#if attend}<Barre titre="Japonais" /><main class="attente"><p role="status">{panne.oui ? "La suite n'a pas pu être chargée. Vérifie ta connexion." : "Chargement…"}</p>{#if panne.oui}<button class="bouton" onclick={cherche}>Réessayer</button>{/if}</main>
+  {:else if lecon}{#key lecon.id}<Lecon {lecon} {etape} />{/key}
   {:else if ecran === "revisions"}<Revisions />
   {:else if ecran === "ecriture"}<EcritureLibre signe={a} />
   {:else if ecran === "mots"}<Mots />
@@ -49,5 +57,6 @@
 <style>
   .app { height: 100dvh; display: flex; flex-direction: column; background: var(--papier); }
   .app > :global(main) { outline: none; flex: 1; min-height: 0; position: relative; }
+  .attente { display: grid; align-content: center; justify-items: center; gap: 14px; padding: 24px; text-align: center; }
   .alerte { padding: 8px 16px; background: var(--faux-fond); color: var(--faux); }
 </style>

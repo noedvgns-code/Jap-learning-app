@@ -1,6 +1,6 @@
 /** État de l'app : journal et réglages, gardés dans le navigateur. Rien ne quitte l'appareil. */
 import { openDB, type IDBPDatabase } from "idb";
-import { fiches, kanji, lecons, plans } from "./contenu.ts";
+import { aEcrire, connus, lecons } from "./contenu.ts";
 import { fusionne, Sauvegarde, type Evenement } from "./journal.ts";
 import { aFaire, carte, rejoue } from "./revisions.ts";
 import { State } from "ts-fsrs";
@@ -29,12 +29,12 @@ class Etat {
     const out = new Set<string>();
     for (const e of this.journal) {
       if (e.k === "apprend") for (const b of basesDe(e.lecon)) out.add(b);
-      else if (e.k === "ajoute" && fiches[e.mot]) out.add(`mot:${e.mot}`);
+      else if (e.k === "ajoute" && connus.has(e.mot)) out.add(`mot:${e.mot}`);
       else if (e.k === "retire") out.delete(e.cible);
     }
     return out;
   });
-  aRevoir = $derived([...this.appris].flatMap((b) => (b.startsWith("kanji:") ? [carte(b, "lire"), ...(kanji[b.slice(6)]?.ecrire ? [carte(b, "ecrire")] : [])] : [carte(b, "lire"), carte(b, "dire")])));
+  aRevoir = $derived([...this.appris].flatMap((b) => (b.startsWith("kanji:") ? [carte(b, "lire"), ...(aEcrire.includes(b.slice(6)) ? [carte(b, "ecrire")] : [])] : [carte(b, "lire"), carte(b, "dire")])));
   etapes = $derived(new Set(this.journal.flatMap((e) => (e.k === "etape" ? [`${e.lecon}/${e.etape}`] : []))));
   signalements = $derived.by(() => {
     const ote = new Set(this.journal.flatMap((e) => (e.k === "retire" ? [e.cible] : [])));
@@ -86,14 +86,8 @@ class Etat {
 }
 type Sauvegarde = { app: "japonais"; version: 1; journal: Evenement[] };
 
-/** Ce qu'une leçon apporte aux révisions : d'abord les mots entendus dans la scène, puis les autres. */
-export function basesDe(id: string): string[] {
-  const l = lecons.find((x) => x.id === id), p = plans.find((x) => x.id === id);
-  if (!l || !p) return [];
-  const dits = l.dialogue.flatMap((d) => l.sentences.find((s) => s.id === d.sentence)!.seg.flatMap((g) => g.w ?? []));
-  const mots = [...new Set([...dits.filter((w) => p.words.includes(w)), ...p.words])];
-  return [...mots.slice(0, 5).map((w) => `mot:${w}`), ...p.grammar.map((g) => `gram:${g}`), ...mots.slice(5).map((w) => `mot:${w}`), ...p.kanji.map((k) => `kanji:${k}`)];
-}
+/** Ce qu'une leçon apporte aux révisions, dans l'ordre fixé à la construction. */
+export const basesDe = (id: string): string[] => lecons.find((x) => x.id === id)?.bases ?? [];
 
 export const etat = new Etat();
 

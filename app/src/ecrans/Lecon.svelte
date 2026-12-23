@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Lesson } from "../../../schema/content.ts";
   import Barre from "../lib/Barre.svelte";
-  import { plans } from "../lib/contenu.ts";
+  import { planDe } from "../lib/contenu.ts";
   import { etat } from "../lib/etat.svelte.ts";
   import { garde } from "../lib/horsligne.svelte.ts";
   import { ETAPES, va, type Etape } from "../lib/route.svelte.ts";
@@ -40,7 +40,7 @@
     {:else if etape === "guide"}<Guide {lecon} {apres} />
     {:else if etape === "entrainement"}<Exercices {lecon} partie="A" {apres} {suite} />
     {:else if etape === "ecoute"}<Exercices {lecon} partie="B" {apres} {suite} />
-    {:else if etape === "ecriture"}<Ecriture {lecon} signes={plans.find((p) => p.id === lecon.id)!.kanji} {apres} {suite} />
+    {:else if etape === "ecriture"}<Ecriture {lecon} signes={planDe(lecon.id).kanji} {apres} {suite} />
     {:else if etape === "jeu"}<Jeu {lecon} {apres} />
     {:else}<Bilan {lecon} {apres} />{/if}
   {/key}

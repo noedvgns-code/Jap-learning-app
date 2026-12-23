@@ -1,0 +1,1200 @@
+{
+ "id": "L06",
+ "title": "Quel âge, quelle année ?",
+ "place": "salle-de-classe",
+ "goal": "Dire ton âge, parler de ta famille et comprendre les questions sur l'une et l'autre.",
+ "able": "Tu sais demander et dire un âge, et nommer les personnes de ta famille.",
+ "sentences": [
+  {
+   "id": "l06-nansai",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "w": "2846738"
+    },
+    {
+     "t": "歳",
+     "r": "さい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo, quel âge avez-vous ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "sai-nensei"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l06-hatachi",
+   "seg": [
+    {
+     "t": "二十歳",
+     "r": "はたち",
+     "w": "1600790"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "ゆき",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "fr": "Vingt ans. Et vous, Yuki ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l06-juukyuusai",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "19",
+     "r": "じゅうきゅう"
+    },
+    {
+     "t": "歳",
+     "r": "さい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Moi, j'ai dix-neuf ans.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "sai-nensei",
+    "nombres-100"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l06-kyoudai",
+   "seg": [
+    {
+     "t": "兄弟",
+     "r": "きょうだい",
+     "w": "1249960"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "fr": "Vous avez des frères et sœurs ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l06-otouto-imouto",
+   "seg": [
+    {
+     "t": "弟",
+     "r": "おとうと",
+     "w": "1581930"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "妹",
+     "r": "いもうと",
+     "w": "1524590"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Un petit frère et une petite sœur.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "to-et"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l06-otoutosan",
+   "seg": [
+    {
+     "t": "弟",
+     "r": "おとうと",
+     "w": "1581930"
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "w": "2846738"
+    },
+    {
+     "t": "歳",
+     "r": "さい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Quel âge a votre frère ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "sai-nensei"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l06-koukousei",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "弟",
+     "r": "おとうと",
+     "w": "1581930"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "高校生",
+     "r": "こうこうせい",
+     "w": "1283510"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Moi, mon petit frère est lycéen.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "162991",
+    "author": "small_snow"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l06-soudesuka",
+   "seg": [
+    {
+     "t": "そう",
+     "w": "2137720"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ah, d'accord.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l06-kyusai",
+   "seg": [
+    {
+     "t": "弟",
+     "r": "おとうと",
+     "w": "1581930"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "九",
+     "r": "きゅう",
+     "w": "1578150"
+    },
+    {
+     "t": "歳",
+     "r": "さい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Mon petit frère a neuf ans.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "sai-nensei",
+    "nombres-100"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l06-juurokusai",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "16",
+     "r": "じゅうろく"
+    },
+    {
+     "t": "歳",
+     "r": "さい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "J'ai seize ans.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "156013",
+    "author": "tommy_san"
+   },
+   "shows": [
+    "sai-nensei",
+    "nombres-100"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l06-yonsai",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "妹",
+     "r": "いもうと",
+     "w": "1524590"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "四",
+     "r": "よん",
+     "w": "1579470"
+    },
+    {
+     "t": "歳",
+     "r": "さい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ma petite sœur a quatre ans.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "10979890",
+    "author": "small_snow"
+   },
+   "shows": [
+    "sai-nensei",
+    "nombres-100"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l06-oniisan",
+   "seg": [
+    {
+     "t": "お兄さん",
+     "r": "おにいさん",
+     "w": "1001830"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "w": "2846738"
+    },
+    {
+     "t": "歳",
+     "r": "さい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "fr": "Quel âge a votre grand frère ?",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "11140874",
+    "author": "small_snow"
+   },
+   "shows": [
+    "sai-nensei"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l06-kurasu",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "ゆき",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "同じ",
+     "r": "おなじ",
+     "w": "1451750"
+    },
+    {
+     "t": "クラス",
+     "w": "1044070"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo et Yuki sont dans la même classe.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending",
+   "speaker": "tanaka"
+  },
+  {
+   "id": "l06-kazoku",
+   "seg": [
+    {
+     "t": "家族",
+     "r": "かぞく",
+     "w": "1192150"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "両親",
+     "r": "りょうしん",
+     "w": "1602710"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "弟",
+     "r": "おとうと",
+     "w": "1581930"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "妹",
+     "r": "いもうと",
+     "w": "1524590"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Dans ma famille, il y a mes parents, mon petit frère et ma petite sœur.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "to-et"
+   ],
+   "review": "pending",
+   "speaker": "leo"
+  },
+  {
+   "id": "l06-rainen",
+   "seg": [
+    {
+     "t": "来年",
+     "r": "らいねん",
+     "w": "1548220"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "二十歳",
+     "r": "はたち",
+     "w": "1600790"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "L'année prochaine, j'aurai vingt ans.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending",
+   "speaker": "yuki"
+  },
+  {
+   "id": "l06-kodomo",
+   "seg": [
+    {
+     "t": "子供",
+     "r": "こども",
+     "w": "1307850"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "二人",
+     "r": "ふたり",
+     "w": "1582670"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "J'ai deux enfants.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending",
+   "speaker": "tanaka"
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": "yuki",
+   "sentence": "l06-nansai"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l06-hatachi"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l06-juukyuusai"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l06-kyoudai"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l06-otouto-imouto"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l06-otoutosan"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l06-kyusai"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l06-koukousei"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l06-soudesuka"
+  }
+ ],
+ "explanations": [
+  {
+   "grammar": "sai-nensei",
+   "title": "L'âge et l'année d'études : {歳|さい} et {年生|ねんせい}",
+   "body": "Pour l'âge, on ajoute {歳|さい} au nombre : {四歳|よんさい}, {九歳|きゅうさい}, {12歳|じゅうにさい}. Devant {歳|さい}, quelques nombres changent de son : {一歳|いっさい}, {八歳|はっさい}, {十歳|じゅっさい}. Vingt ans a un mot à part : {二十歳|はたち}. Pour l'année d'études, on ajoute {年生|ねんせい} : {一年生|いちねんせい}, {二年生|にねんせい}, {三年生|さんねんせい}, {四年生|よねんせい}. On demande {何歳|なんさい} ou {何年生|なんねんせい}.",
+   "trap": "{四年生|よねんせい} se dit avec « yo », alors que {四歳|よんさい} garde « yon ». Et {歳|さい} compte les années de vie, {年生|ねんせい} l'année d'études : {二年生|にねんせい} veut dire « en deuxième année », pas « âgé de deux ans ».",
+   "register": "{何歳|なんさい}ですか convient entre étudiants. おいくつですか est plus poli : choisis-le avec une personne plus âgée, si la question se pose.",
+   "examples": [
+    "l06-nansai",
+    "l06-kyusai",
+    "l06-yonsai",
+    "l06-oniisan"
+   ],
+   "refs": [
+    "https://imabi.org/counters-with-sino-japanese-numbers-i/",
+    "https://imabi.org/counters-iii-time-part-i-%e6%97%a5-%e9%80%b1%e9%96%93-%e6%9c%88-%e5%b9%b4-etc/"
+   ]
+  },
+  {
+   "grammar": "to-et",
+   "title": "« Et » entre deux noms : と",
+   "body": "と relie des noms : 弟と妹, « un petit frère et une petite sœur ». Il annonce une liste complète : on ne sous-entend rien d'autre. Pour trois éléments, on répète と : 両親と弟と妹. Le groupe se comporte ensuite comme un seul nom, et la particule vient après : レオさんとゆきさんは…",
+   "trap": "と ne relie que des noms. Il ne joint pas deux phrases, ni deux choses qu'on dit de la même personne : « je suis étudiant et français » ne se construit pas avec と. Fais deux phrases : 学生です。フランス{人|じん}です。",
+   "register": "と ne change pas avec la politesse. Les mots de famille, eux, changent. Les tiens : 弟, 妹. Ceux de la personne à qui tu parles : 弟さん, 妹さん, お兄さん, お姉さん. Pour tes parents et tes aînés, face à quelqu'un d'extérieur, il y a d'autres mots ({父|ちち}, {母|はは}, {兄|あに}, {姉|あね}) que tu verras plus tard.",
+   "examples": [
+    "l06-otouto-imouto",
+    "l06-kazoku"
+   ],
+   "refs": [
+    "https://imabi.org/the-particle-%e3%81%a8-i/",
+    "https://www.tofugu.com/japanese-grammar/particle-to/",
+    "https://imabi.org/family/"
+   ]
+  },
+  {
+   "grammar": "nombres-100",
+   "title": "Compter jusqu'à cent",
+   "body": "Avec les nombres de un à dix, tu fabriques tous les autres jusqu'à 99. Après dix, on ajoute : {十二|じゅうに}, c'est « dix, deux ». Pour les dizaines, le chiffre passe devant : {二十|にじゅう}, c'est « deux dix ». On combine les deux : {45|よんじゅうご}, « quatre dix cinq ». Cent se dit {百|ひゃく}.",
+   "trap": "L'ordre change le nombre : {十二|じゅうに} vaut 12, {二十|にじゅう} vaut 20. Aucune bizarrerie à la française : {70|ななじゅう} est « sept dix », {80|はちじゅう} « huit dix ». Pour 4, 7 et 9, retiens よん, なな et きゅう, les lectures les plus courantes ; certains mots en prennent une autre, comme {四年生|よねんせい}.",
+   "register": "Les nombres ne changent pas avec la politesse. Tu les verras souvent écrits en chiffres, comme dans {19歳|じゅうきゅうさい}.",
+   "examples": [
+    "l06-juukyuusai",
+    "l06-juurokusai"
+   ],
+   "refs": [
+    "https://imabi.org/sino-japanese-numbers-2/"
+   ]
+  }
+ ],
+ "guided": {
+  "sentence": "l06-kazoku",
+  "intro": "On te demande qui il y a dans ta famille. Réponds : tes parents, ton petit frère et ta petite sœur.",
+  "steps": [
+   {
+    "upto": 2,
+    "text": "Annonce le sujet : 家族, ta famille, puis は."
+   },
+   {
+    "upto": 3,
+    "text": "Commence la liste par 両親, les deux parents en un seul mot."
+   },
+   {
+    "upto": 5,
+    "text": "Ajoute と, « et », puis 弟. C'est ton frère : pas de さん."
+   },
+   {
+    "upto": 7,
+    "text": "Répète と devant le dernier élément, 妹."
+   },
+   {
+    "upto": 8,
+    "text": "です ferme la phrase poliment."
+   }
+  ]
+ },
+ "roleplay": [
+  {
+   "speaker": "yuki",
+   "sentence": "l06-kyoudai"
+  },
+  {
+   "exercise": "l06-r1",
+   "speaker": "leo",
+   "sentence": "l06-otouto-imouto"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l06-otoutosan"
+  },
+  {
+   "exercise": "l06-r2",
+   "speaker": "leo",
+   "sentence": "l06-kyusai"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l06-nansai"
+  },
+  {
+   "exercise": "l06-r3",
+   "speaker": "leo",
+   "sentence": "l06-hatachi"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l06-juukyuusai"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l06-e1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Demande poliment son âge à Yuki.",
+   "because": "何歳 demande le nombre d'années, et ですか en fait une question polie.",
+   "options": [
+    {
+     "text": "ゆきさんは何ですか。",
+     "correct": false,
+     "why": "何 seul veut dire « quoi » : tu demandes ce qu'est Yuki."
+    },
+    {
+     "text": "ゆきさんは何歳ですか。",
+     "correct": true
+    },
+    {
+     "text": "ゆきさんは何歳さんですか。",
+     "correct": false,
+     "why": "さん suit un nom de personne, jamais un âge."
+    }
+   ]
+  },
+  {
+   "id": "l06-e2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Comment dit-on « vingt ans », pour l'âge ?",
+   "because": "はたち est le mot courant pour l'âge de vingt ans.",
+   "options": [
+    {
+     "text": "じゅうにさいです。",
+     "correct": false,
+     "why": "じゅうに, c'est « dix, deux » : douze ans."
+    },
+    {
+     "text": "はつかです。",
+     "correct": false,
+     "why": "はつか désigne le 20 du mois, ou une durée de vingt jours."
+    },
+    {
+     "text": "はたちです。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l06-e3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Comment dis-tu « un petit frère et une petite sœur » ?",
+   "because": "と se place entre les deux noms.",
+   "options": [
+    {
+     "text": "弟と妹",
+     "correct": true
+    },
+    {
+     "text": "弟の妹",
+     "correct": false,
+     "why": "の relie autrement : « la petite sœur de mon petit frère »."
+    },
+    {
+     "text": "弟も妹",
+     "correct": false,
+     "why": "も veut dire « aussi ». Entre deux noms, pour dire « et », c'est と."
+    }
+   ]
+  },
+  {
+   "id": "l06-e4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu parles à ton professeur de ta propre petite sœur. Quel mot emploies-tu ?",
+   "because": "Pour les membres de ta famille plus jeunes que toi, le mot sans さん : 妹.",
+   "options": [
+    {
+     "text": "妹さん",
+     "correct": false,
+     "why": "さん marque le respect : on le met à la sœur des autres, pas à la sienne."
+    },
+    {
+     "text": "妹",
+     "correct": true
+    },
+    {
+     "text": "お姉さん",
+     "correct": false,
+     "why": "C'est une grande sœur, et ce mot désigne avec respect celle de quelqu'un d'autre."
+    }
+   ]
+  },
+  {
+   "id": "l06-e5",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Comment se dit le nombre 45 ?",
+   "because": "Quatre dizaines, puis cinq : よん, じゅう, ご.",
+   "options": [
+    {
+     "text": "ごじゅうよん",
+     "correct": false,
+     "why": "C'est « cinq dix quatre » : 54."
+    },
+    {
+     "text": "よんじゅうご",
+     "correct": true
+    },
+    {
+     "text": "よんごじゅう",
+     "correct": false,
+     "why": "じゅう suit le chiffre des dizaines, ici よん. Les unités viennent après."
+    }
+   ]
+  },
+  {
+   "id": "l06-e6",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Léo. Quel âge a son petit frère ?",
+   "because": "きゅうさい : neuf ans.",
+   "sentence": "l06-kyusai",
+   "listen": true,
+   "options": [
+    {
+     "text": "Dix-neuf ans.",
+     "correct": false,
+     "why": "Dix-neuf se dit じゅうきゅう : tu aurais entendu じゅう devant."
+    },
+    {
+     "text": "Quatre ans.",
+     "correct": false,
+     "why": "Quatre ans se dit よんさい."
+    },
+    {
+     "text": "Neuf ans.",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l06-e7",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Yuki. Quel âge a-t-elle ?",
+   "because": "じゅうきゅうさい : dix et neuf.",
+   "sentence": "l06-juukyuusai",
+   "listen": true,
+   "options": [
+    {
+     "text": "Neuf ans.",
+     "correct": false,
+     "why": "Tu as entendu じゅう avant きゅう : c'est dix de plus."
+    },
+    {
+     "text": "Dix-neuf ans.",
+     "correct": true
+    },
+    {
+     "text": "Quatre-vingt-dix ans.",
+     "correct": false,
+     "why": "Quatre-vingt-dix se dit きゅうじゅう : le neuf vient avant le dix."
+    }
+   ]
+  },
+  {
+   "id": "l06-e8",
+   "part": "B",
+   "type": "order",
+   "instruction": "Dis que Léo et Yuki sont dans la même classe.",
+   "because": "と réunit les deux noms, は vient après le groupe, et 同じ se place devant クラス.",
+   "sentence": "l06-kurasu",
+   "pieces": [
+    "クラス",
+    "レオさん",
+    "は",
+    "同じ",
+    "と",
+    "ゆきさん",
+    "です"
+   ],
+   "accepted": [
+    [
+     "レオさん",
+     "と",
+     "ゆきさん",
+     "は",
+     "同じ",
+     "クラス",
+     "です"
+    ],
+    [
+     "ゆきさん",
+     "と",
+     "レオさん",
+     "は",
+     "同じ",
+     "クラス",
+     "です"
+    ],
+    [
+     "レオさん",
+     "は",
+     "ゆきさん",
+     "と",
+     "同じ",
+     "クラス",
+     "です"
+    ],
+    [
+     "ゆきさん",
+     "は",
+     "レオさん",
+     "と",
+     "同じ",
+     "クラス",
+     "です"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "レオさん",
+      "と",
+      "ゆきさん",
+      "は",
+      "クラス",
+      "同じ",
+      "です"
+     ],
+     "why": "同じ se met devant le nom : 同じクラス, « la même classe »."
+    }
+   ]
+  },
+  {
+   "id": "l06-e9",
+   "part": "B",
+   "type": "order",
+   "instruction": "Demande à quelqu'un l'âge de son petit frère.",
+   "because": "De qui tu parles (弟さんは), puis la question (何歳ですか).",
+   "sentence": "l06-otoutosan",
+   "pieces": [
+    "何歳",
+    "は",
+    "ですか",
+    "弟さん"
+   ],
+   "accepted": [
+    [
+     "弟さん",
+     "は",
+     "何歳",
+     "ですか"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "何歳",
+      "は",
+      "弟さん",
+      "ですか"
+     ],
+     "why": "は suit ce dont on parle, le frère. Le mot interrogatif 何歳 vient ensuite."
+    }
+   ]
+  },
+  {
+   "id": "l06-e10",
+   "part": "B",
+   "type": "input",
+   "instruction": "Écoute et écris ce que tu entends.",
+   "because": "私の妹は四歳です : « ma petite sœur a quatre ans ». 四歳 se dit よんさい.",
+   "sentence": "l06-yonsai",
+   "listen": true,
+   "accepted": [
+    "私の妹は四歳です",
+    "わたしのいもうとはよんさいです",
+    "私の妹は4歳です",
+    "私のいもうとは四歳です",
+    "わたしの妹は四歳です",
+    "私の妹はよんさいです",
+    "私の妹は四才です",
+    "私の妹は4才です"
+   ],
+   "mistakes": [
+    {
+     "text": "わたしのいもうとはしさいです",
+     "why": "Devant {歳|さい}, quatre se dit よん."
+    },
+    {
+     "text": "私の弟は四歳です",
+     "why": "Tu as écrit « petit frère ». Écoute encore : いもうと, la petite sœur."
+    }
+   ]
+  },
+  {
+   "id": "l06-e11",
+   "part": "B",
+   "type": "input",
+   "instruction": "Tu as vingt ans. Yuki te demande : 何歳ですか。 Réponds poliment, en japonais.",
+   "because": "二十歳です, lu はたちです. Inutile de répéter « je ».",
+   "accepted": [
+    "二十歳です",
+    "はたちです",
+    "20歳です",
+    "二十才です",
+    "20才です",
+    "にじゅっさいです",
+    "にじっさいです",
+    "私は二十歳です",
+    "わたしははたちです",
+    "私ははたちです",
+    "私は20歳です",
+    "私は二十才です",
+    "私は20才です",
+    "わたしは二十歳です",
+    "僕は二十歳です",
+    "今年で二十歳です"
+   ],
+   "mistakes": [
+    {
+     "text": "二十歳",
+     "why": "Un âge tout seul est un peu sec ici : ajoute です."
+    },
+    {
+     "text": "はたち",
+     "why": "Un âge tout seul est un peu sec ici : ajoute です."
+    },
+    {
+     "text": "二十歳さんです",
+     "why": "さん suit un nom de personne, jamais un âge."
+    },
+    {
+     "text": "はつかです",
+     "why": "はつか désigne le 20 du mois, pas un âge."
+    }
+   ]
+  },
+  {
+   "id": "l06-e12",
+   "part": "B",
+   "type": "choice",
+   "instruction": "M. Tanaka veut dire qu'il a deux enfants. Que dit-il ?",
+   "because": "二人 compte des personnes : « deux ».",
+   "options": [
+    {
+     "text": "子供は二歳です。",
+     "correct": false,
+     "why": "二歳 est un âge : « l'enfant a deux ans »."
+    },
+    {
+     "text": "子供は二人です。",
+     "correct": true
+    },
+    {
+     "text": "子供は二です。",
+     "correct": false,
+     "why": "Un chiffre seul ne compte pas des personnes : il faut 二人."
+    }
+   ]
+  },
+  {
+   "id": "l06-r1",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Yuki te demande si tu as des frères et sœurs. Tu as un petit frère et une petite sœur.",
+   "because": "Les tiens, sans さん, reliés par と.",
+   "sentence": "l06-otouto-imouto",
+   "options": [
+    {
+     "text": "弟さんと妹さんです。",
+     "correct": false,
+     "why": "さん ne s'ajoute pas aux membres de ta propre famille quand tu en parles à quelqu'un d'autre."
+    },
+    {
+     "text": "お兄さんとお姉さんです。",
+     "correct": false,
+     "why": "Ce sont un grand frère et une grande sœur, et ces mots désignent d'ordinaire ceux des autres."
+    },
+    {
+     "text": "弟と妹です。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l06-r2",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Yuki demande l'âge de ton petit frère. Il a neuf ans.",
+   "because": "弟 sans さん, puis le nombre et {歳|さい}.",
+   "sentence": "l06-kyusai",
+   "options": [
+    {
+     "text": "弟は九歳です。",
+     "correct": true
+    },
+    {
+     "text": "弟さんは九歳です。",
+     "correct": false,
+     "why": "C'est ton frère : pas de さん."
+    },
+    {
+     "text": "弟は四歳です。",
+     "correct": false,
+     "why": "四歳, c'est quatre ans."
+    }
+   ]
+  },
+  {
+   "id": "l06-r3",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Yuki te demande ton âge. Tu as vingt ans. Réponds, puis retourne-lui la question.",
+   "because": "二十歳です, puis le nom de Yuki suivi de は : la question va de soi.",
+   "sentence": "l06-hatachi",
+   "options": [
+    {
+     "text": "二人です。ゆきさんは？",
+     "correct": false,
+     "why": "二人 veut dire « deux personnes », pas un âge."
+    },
+    {
+     "text": "二十歳です。ゆきさんは？",
+     "correct": true
+    },
+    {
+     "text": "二十歳です。レオさんは？",
+     "correct": false,
+     "why": "レオ, c'est toi. La question doit viser Yuki."
+    }
+   ]
+  }
+ ]
+}

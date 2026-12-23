@@ -1,10 +1,12 @@
-import { readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { svelte } from "@sveltejs/vite-plugin-svelte";
 import { defineConfig, type Plugin } from "vite";
 import { generateSW } from "workbox-build";
 import { z } from "zod";
-import { Lesson, Place, Speaker } from "./schema/content.ts";
+import type { Paquet, Sommaire } from "./schema/paquet.ts";
+import { Lesson, Place, ProgrammeLesson, Speaker } from "./schema/content.ts";
+import { annote, lexiqueDe, surTextes } from "./schema/lectures.ts";
 
 const ici = import.meta.dirname;
 const lis = <T>(f: string) => JSON.parse(readFileSync(join(ici, f), "utf8")) as T;
@@ -14,38 +16,83 @@ const typo = (s: string) => s.replace(/« /g, "«\u00a0").replace(/ »/g, "\u00a
 const typoTout = <T>(v: T): T => JSON.parse(JSON.stringify(v), (_, x: unknown) => (typeof x === "string" ? typo(x) : x)) as T;
 
 /**
- * Rassemble le contenu des leçons publiées, et rien d'autre.
- * BROUILLONS=1 montre aussi les leçons pas encore relues, pour les essais seulement.
+ * Rassemble le contenu des leçons publiées, et rien d'autre : un sommaire léger, lu à l'ouverture,
+ * et un paquet complet par leçon. BROUILLONS=1 montre aussi les leçons pas encore relues, pour les essais.
  */
-export function assemble(brouillons: boolean) {
-  interface Mot { id: string; kanji: string[]; kana: string[]; usually_kana: boolean; fr: string[]; fr_source: string | null; level: string | null }
+export function assemble(brouillons: boolean): { sommaire: Sommaire; paquets: Record<string, Paquet> } {
+  interface Mot { id: string; kanji: string[]; kana: string[]; usually_kana: boolean; fr: string[]; fr_source: "jmdict" | "generated" | null; level: string | null }
   const publiees = lis<string[]>("content/published.json");
   const lecons = readdirSync(join(ici, "content/lessons")).sort().filter((f) => brouillons || publiees.includes(f.replace(".json", ""))).map((f) => typoTout(Lesson.parse(lis(`content/lessons/${f}`))));
-  const programme = lis<{ id: string; title: string; words: string[]; kanji: string[]; grammar: string[] }[]>("content/programme.json");
-  const plans = programme.filter((p) => lecons.some((l) => l.id === p.id)).map(({ id, title, words, kanji, grammar }) => ({ id, title, words, kanji, grammar }));
-  const lieux = Object.fromEntries([...new Set(lecons.map((l) => l.place))].map((l) => [l, Place.parse(lis(`content/places/${l}.json`))]));
-  const utiles = new Set([...plans.flatMap((p) => p.words), ...lecons.flatMap((l) => l.sentences.flatMap((s) => s.seg.flatMap((g) => g.w ?? []))), ...Object.values(lieux).flatMap((l) => l.objects.map((o) => o.w))]);
+  const programme = z.array(ProgrammeLesson).parse(lis("content/programme.json"));
+  const mots = new Map(lis<Mot[]>("data/words.json").map((m) => [m.id, m]));
+  const kanjidic = new Map(lis<{ k: string; on: string[]; kun: string[]; fr: string[] }[]>("data/kanji.json").map((x) => [x.k, x]));
+  const strokes = lis<[string, string[]][]>("data/strokes.json"), tous = new Map(strokes);
+  const son = new Map(lis<{ id: string; file: string }[]>("content/audio.json").map((a) => [a.id, a.file]));
+  const sons = (ids: string[]) => Object.fromEntries(ids.flatMap((i) => (son.has(i) ? [[i, son.get(i)!]] : [])));
+  const aEcrire = new Set(readFileSync(join(ici, "content/kanji-to-write.txt"), "utf8").replace(/\s/g, ""));
   // Notes communes, puis celles de chaque leçon : deux rédacteurs n'écrivent jamais dans le même fichier.
   const notes: Record<string, string> = Object.assign({}, lis("content/word-notes.json"), ...readdirSync(join(ici, "content/notes")).sort().map((f) => lis(`content/notes/${f}`)));
-  const mots = lis<Mot[]>("data/words.json").filter((m) => utiles.has(m.id));
-  const fiches = Object.fromEntries(mots.map(({ id, kanji, kana, usually_kana, fr, fr_source, level }) => [id, { id, kanji, kana, usually_kana, fr: fr.map(typo), fr_source, level, ...(notes[id] && { note: typo(notes[id]) }) }]));
-  const enseignes = new Set(plans.flatMap((p) => p.kanji));
-  const caracteres = new Set([...enseignes, ...mots.flatMap((m) => [...(m.kanji[0] ?? "")])]);
-  const aEcrire = new Set(readFileSync(join(ici, "content/kanji-to-write.txt"), "utf8").replace(/\s/g, ""));
-  const kanji = Object.fromEntries(lis<{ k: string; on: string[]; kun: string[]; fr: string[] }[]>("data/kanji.json").filter((x) => caracteres.has(x.k)).map(({ k, on, kun, fr }) => [k, { k, on, kun, fr, ecrire: enseignes.has(k) && aEcrire.has(k) }]));
-  const traces = Object.fromEntries(lis<[string, string[]][]>("data/strokes.json").filter(([c]) => enseignes.has(c) || /^[ぁ-ゖァ-ヶ]$/.test(c)));
-  const lexique = [...new Map([...lecons.flatMap((l) => l.sentences.flatMap((s) => s.seg.flatMap((g): [string, string][] => (g.r ? [[g.t, g.r]] : [])))), ...mots.flatMap((m): [string, string][] => (m.kanji[0] && !m.usually_kana ? [[m.kanji[0], m.kana[0]!]] : []))].reverse())];
-  const audio = Object.fromEntries(lis<{ id: string; file: string }[]>("content/audio.json").map((a) => [a.id, a.file]));
-  return { lecons, plans, prevues: programme.length, fiches, kanji, traces, audio, personnages: z.record(z.string(), Speaker).parse(lis("content/speakers.json")), lieux, lexique };
+  const lieux = Object.fromEntries([...new Set(lecons.map((l) => l.place))].map((l) => [l, Place.parse(brouillons && !existsSync(join(ici, `content/places/${l}.json`)) ? { objects: [] } : lis(`content/places/${l}.json`))]));
+  const rang = new Map(programme.map((p, i) => [p.id, i]));
+
+  const paquets: Record<string, Paquet> = {}, apercus: Sommaire["lecons"] = [], connus = new Set<string>();
+  for (const l of lecons) {
+    const i = rang.get(l.id)!, plan = programme[i]!, vus = programme.slice(0, i + 1);
+    const utiles = [...new Set([...plan.words, ...l.sentences.flatMap((s) => s.seg.flatMap((g) => g.w ?? [])), ...lieux[l.place]!.objects.map((o) => o.w)])];
+    const lexique = lexiqueDe(lecons.filter((x) => rang.get(x.id)! <= i), [...vus].reverse().flatMap((p) => p.words.map((w) => mots.get(w)!)));
+    const enseignes = new Set(vus.flatMap((p) => p.kanji));
+    const fiches = Object.fromEntries(utiles.map((id) => {
+      const { kanji, kana, usually_kana, fr, fr_source, level } = mots.get(id)!;
+      return [id, { id, kanji, kana, usually_kana, fr: fr.map(typo), fr_source, level, ...(notes[id] && { note: annote(typo(notes[id]), lexique) }) }];
+    }));
+    const signes = new Set([...plan.kanji, ...Object.values(fiches).flatMap((f) => [...(f.kanji[0] ?? "")])]);
+    const lettres = JSON.stringify([l.exercises, l.sentences, plan.words.map((w) => mots.get(w)!.kanji)]);
+    paquets[l.id] = {
+      lecon: surTextes(l, (t) => annote(t, lexique)),
+      plan: { id: l.id, words: plan.words, kanji: plan.kanji, grammar: plan.grammar },
+      fiches,
+      kanji: Object.fromEntries([...signes].flatMap((k) => { const x = kanjidic.get(k); return x ? [[k, { ...x, ecrire: enseignes.has(k) && aEcrire.has(k) }]] : []; })),
+      traces: Object.fromEntries([...signes].filter((k) => enseignes.has(k)).map((k) => [k, tous.get(k)!])),
+      audio: sons([...l.sentences.map((s) => `phrase:${s.id}`), ...utiles.map((w) => `mot:${w}`)]),
+      lexique: lexique.filter(([e]) => lettres.includes(e)),
+    };
+    // D'abord les mots entendus dans la scène, puis les autres.
+    const dits = l.dialogue.flatMap((d) => l.sentences.find((s) => s.id === d.sentence)!.seg.flatMap((g) => g.w ?? []));
+    const ordre = [...new Set([...dits.filter((w) => plan.words.includes(w)), ...plan.words])];
+    const bases = [...ordre.slice(0, 5).map((w) => `mot:${w}`), ...plan.grammar.map((g) => `gram:${g}`), ...ordre.slice(5).map((w) => `mot:${w}`), ...plan.kanji.map((k) => `kanji:${k}`)];
+    apercus.push({ id: l.id, module: plan.module, title: l.title, place: l.place, goal: l.goal, able: l.able, bases });
+    for (const w of utiles) connus.add(w);
+  }
+  const modules = readFileSync(join(ici, "content/programme.txt"), "utf8").split("\n").filter((x) => /^#M\d/.test(x)).map((x) => { const [id = "", titre = "", but = ""] = x.slice(1).split("|"); return { id, titre: typo(titre), but: typo(but), prevues: programme.filter((p) => p.module === id).length }; });
+  const kana = strokes.filter(([c]) => /^[ぁ-ゖァ-ヶ]$/.test(c));
+  return {
+    sommaire: {
+      lecons: apercus, modules, lieux,
+      ajoutables: [...connus].filter((w) => !apercus.some((a) => a.bases.includes(`mot:${w}`))),
+      aEcrire: [...aEcrire].filter((k) => apercus.some((a) => a.bases.includes(`kanji:${k}`))).join(""),
+      traces: Object.fromEntries(kana), audio: sons([...son.keys()].filter((k) => k.startsWith("kana:"))),
+      personnages: z.record(z.string(), Speaker).parse(lis("content/speakers.json")),
+    },
+    paquets,
+  };
 }
 
+/** Le sommaire entre dans l'app ; chaque paquet est un fichier à part, demandé quand la leçon s'ouvre. */
 function contenu(): Plugin {
   const nom = "virtual:contenu", id = `\0${nom}`;
+  let construit = false;
   return {
     name: "contenu",
+    configResolved(c) { construit = c.command === "build"; },
     resolveId: (s) => (s === nom ? id : undefined),
     load(s) {
-      if (s === id) return `export default JSON.parse(${JSON.stringify(JSON.stringify(assemble(process.env["BROUILLONS"] === "1")))})`;
+      if (s !== id) return;
+      const { sommaire, paquets } = assemble(process.env["BROUILLONS"] === "1");
+      const urls = Object.entries(paquets).map(([n, p]) => {
+        const source = JSON.stringify(p);
+        return `${JSON.stringify(n)}: ${construit ? `import.meta.ROLLUP_FILE_URL_${this.emitFile({ type: "asset", name: `lecon-${n}.json`, source })}` : JSON.stringify(`data:application/json;base64,${Buffer.from(source).toString("base64")}`)}`;
+      });
+      return `export const sommaire = JSON.parse(${JSON.stringify(JSON.stringify(sommaire))});\nexport const urls = {${urls.join(", ")}};`;
     },
   };
 }
@@ -67,7 +114,7 @@ const travailleur: Plugin = {
       const leconsEn = { handler: "CacheFirst" as const, options: { cacheName: "lecons" } };
       const { warnings } = await generateSW({
         globDirectory: join(ici, "dist"),
-        globPatterns: ["**/*.{html,js,css,woff2,webmanifest,png}", `assets/{${readdirSync(join(ici, "decors/interface")).map((f) => f.replace(".webp", "")).join(",")}}-*.webp`],
+        globPatterns: ["**/*.{html,js,css,woff2,webmanifest,png,json}", "assets/vignette-*.webp", `assets/{${readdirSync(join(ici, "decors/interface")).map((f) => f.replace(".webp", "")).join(",")}}-*.webp`],
         swDest: join(ici, "dist/sw.js"),
         inlineWorkboxRuntime: true,
         sourcemap: false,

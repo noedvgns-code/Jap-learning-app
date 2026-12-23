@@ -13,11 +13,12 @@
     "test:pipeline": ".venv/bin/pytest -q tests/pipeline",
     "dev": "vite",
     "build": "vite build",
-    "decors": "tsx decors/rendu.ts",
+    "decors": "tsx decors/rendu.ts && tsx decors/vignettes.ts",
     "police": "tsx pipeline/police.ts",
     "audio": ".venv/bin/python pipeline/audio.py",
     "parcours": "playwright test --trace off",
-    "cherche": "tsx pipeline/cherche.ts"
+    "cherche": "tsx pipeline/cherche.ts",
+    "relecture": "tsx pipeline/relecture.ts"
   },
   "dependencies": {
     "@fontsource/alegreya-sans": "^5.3.1",

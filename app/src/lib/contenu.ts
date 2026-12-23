@@ -1,32 +1,40 @@
-/** Contenu validé au moment de la construction. Rien n'est relu ni corrigé ici. */
-import type { Lesson, Place, Sentence, Speaker } from "../../../schema/content.ts";
-import contenu from "virtual:contenu";
+/**
+ * Contenu validé au moment de la construction. Rien n'est relu ni corrigé ici.
+ * Le sommaire est là dès l'ouverture. Les paquets des leçons s'ajoutent à la demande : voir chargement.svelte.ts.
+ */
+import type { Lesson, Sentence } from "../../../schema/content.ts";
+import type { Fiche, Kanji, Paquet } from "../../../schema/paquet.ts";
+import { sommaire } from "virtual:contenu";
 
-export interface Fiche { id: string; kanji: string[]; kana: string[]; usually_kana: boolean; fr: string[]; fr_source: "jmdict" | "generated" | null; level: string | null; note?: string }
-export interface Kanji { k: string; fr: string[]; on: string[]; kun: string[]; ecrire: boolean }
-export interface Plan { id: string; title: string; words: string[]; kanji: string[]; grammar: string[] }
-export interface Contenu {
-  lecons: Lesson[];
-  plans: Plan[];
-  prevues: number;
-  fiches: Record<string, Fiche>;
-  kanji: Record<string, Kanji>;
-  traces: Record<string, string[]>;
-  audio: Record<string, string>;
-  personnages: Record<string, Speaker>;
-  lieux: Record<string, Place>;
-  lexique: [string, string][];
+export type { Apercu, Fiche, Kanji, Paquet, Plan, Sommaire } from "../../../schema/paquet.ts";
+
+export const { lecons, modules, lieux, personnages, aEcrire } = sommaire;
+export const connus = new Set([...sommaire.ajoutables, ...lecons.flatMap((l) => l.bases.flatMap((b) => (b.startsWith("mot:") ? [b.slice(4)] : [])))]);
+
+export const paquets = new Map<string, Paquet>();
+export const fiches: Record<string, Fiche> = {};
+export const kanji: Record<string, Kanji> = {};
+export const traces: Record<string, string[]> = { ...sommaire.traces };
+export const audio: Record<string, string> = { ...sommaire.audio };
+export const phrases = new Map<string, Sentence>();
+/** Points de grammaire, avec la leçon qui les explique. */
+export const points = new Map<string, Lesson["explanations"][number] & { lecon: Lesson }>();
+
+export function ajoute(p: Paquet) {
+  paquets.set(p.lecon.id, p);
+  Object.assign(fiches, p.fiches);
+  for (const [k, v] of Object.entries(p.kanji)) kanji[k] = { ...v, ecrire: v.ecrire || !!kanji[k]?.ecrire };
+  Object.assign(traces, p.traces);
+  Object.assign(audio, p.audio);
+  for (const s of p.lecon.sentences) phrases.set(s.id, s);
+  for (const e of p.lecon.explanations) points.set(e.grammar, { ...e, lecon: p.lecon });
 }
+export const planDe = (id: string) => paquets.get(id)!.plan;
 
-export const { lecons, plans, prevues, fiches, kanji, traces, audio, personnages, lieux, lexique } = contenu;
-
-export const phrases = new Map<string, Sentence>(lecons.flatMap((l) => l.sentences.map((s) => [s.id, s] as const)));
 export const texteDe = (s: Sentence) => s.seg.map((x) => x.t).join("");
 export const ecrit = (f: Fiche) => (f.usually_kana || !f.kanji.length ? f.kana[0]! : f.kanji[0]!);
 export const estKanji = (c: string) => /[\u4e00-\u9fff]/.test(c);
 
-/** Points de grammaire, avec la leçon qui les explique. */
-export const points = new Map(lecons.flatMap((l) => l.explanations.map((e) => [e.grammar, { ...e, lecon: l }] as const)));
 export const exemplesDe = (mot: string) => [...phrases.values()].filter((s) => s.seg.some((x) => x.w === mot));
 
 const portraits = import.meta.glob<string>("../../../decors/interface/*.webp", { eager: true, query: "?url", import: "default" });
@@ -34,3 +42,5 @@ export const portrait = (nom: string) => portraits[`../../../decors/interface/${
 const decors = import.meta.glob<string>("../../../decors/*/rendu/*.webp", { eager: true, query: "?url", import: "default" });
 export const PLANS = ["ciel", "lointain", "sujet", "avant"] as const;
 export const decor = (lieu: string, format: "portrait" | "paysage", plan: string) => decors[`../../../decors/${lieu}/rendu/${format}-${plan}.webp`]!;
+const vignettes = import.meta.glob<string>("../../../decors/*/rendu/vignette.webp", { eager: true, query: "?url", import: "default" });
+export const vignette = (lieu: string) => vignettes[`../../../decors/${lieu}/rendu/vignette.webp`]!;

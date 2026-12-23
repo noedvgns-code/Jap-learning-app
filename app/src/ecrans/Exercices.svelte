@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Lesson } from "../../../schema/content.ts";
-  import { plans } from "../lib/contenu.ts";
+  import { paquets, planDe } from "../lib/contenu.ts";
   import Exercice from "../lib/Exercice.svelte";
   import Feuille from "../lib/Feuille.svelte";
 
@@ -20,13 +20,13 @@
     n++;
     feuille?.scrollTo(0, 0);
   }
-  const plan = $derived(plans.find((p) => p.id === lecon.id)!);
+  const plan = $derived(planDe(lecon.id));
 </script>
 
 <Feuille lieu={lecon.place} haut={18} bind:defile={feuille}>
   {#if ex}
     <p class="discret compte">{n < tous.length ? `Question ${n + 1} sur ${tous.length}` : "On reprend celle-ci"}</p>
-    {#key n}<Exercice {ex} {fini} />{/key}
+    {#key n}<Exercice {ex} lexique={paquets.get(lecon.id)!.lexique} {fini} />{/key}
   {:else}
     <div class="texte fin">
       <h2>{justes} sur {tous.length} du premier coup</h2>

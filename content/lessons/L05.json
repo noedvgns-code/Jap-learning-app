@@ -1,0 +1,1222 @@
+{
+ "id": "L05",
+ "title": "Ah bon ?",
+ "place": "rue-de-quartier",
+ "goal": "Montrer que tu écoutes et que ce qu'on te raconte t'intéresse.",
+ "able": "Tu sais réagir à ce qu'on te raconte, marquer ton accord, et choisir entre ね et よ.",
+ "sentences": [
+  {
+   "id": "l05-neko-sensei",
+   "seg": [
+    {
+     "t": "あの",
+     "w": "1000420"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "w": "1387990"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ce chat, là-bas, c'est celui du professeur, tu sais.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "yo",
+    "no-noms"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l05-soudesuka",
+   "seg": [
+    {
+     "t": "そう",
+     "w": "2137720"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ah, d'accord.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "5955917",
+    "author": "tatoebane"
+   },
+   "shows": [
+    "sou-desu-ka"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l05-yuumei",
+   "seg": [
+    {
+     "t": "とても",
+     "w": "1008630"
+    },
+    {
+     "t": "有名",
+     "r": "ゆうめい",
+     "w": "1541620"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il est très connu, tu sais.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "yo"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l05-hee",
+   "seg": [
+    {
+     "t": "へえ",
+     "w": "2019590"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "本当",
+     "r": "ほんとう",
+     "w": "1523060"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ah oui ? C'est vrai ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ka-question"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l05-hontou",
+   "seg": [
+    {
+     "t": "本当",
+     "r": "ほんとう",
+     "w": "1523060"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, je t'assure.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "81564",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "yo"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l05-neko-daijoubu",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "大丈夫",
+     "r": "だいじょうぶ",
+     "w": "1414150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo, les chats, ça ne te pose pas de problème ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "san",
+    "ka-question"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l05-daisuki",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "大好き",
+     "r": "だいすき",
+     "w": "1413660"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Aucun problème, je les adore.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l05-onaji",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "同じ",
+     "r": "おなじ",
+     "w": "1451750"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Moi aussi. On est pareils, alors.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ne",
+    "mo"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l05-soudesune",
+   "seg": [
+    {
+     "t": "そう",
+     "w": "2137720"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, c'est vrai.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "10906687",
+    "author": "small_snow"
+   },
+   "shows": [
+    "sou-desu-ka",
+    "ne"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l05-hito",
+   "seg": [
+    {
+     "t": "あの",
+     "w": "1000420"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "w": "1580640"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "w": "1413240"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "w": "1387990"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "La personne là-bas, c'est un professeur de l'université, tu sais.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "yo",
+    "no-noms"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l05-senmon",
+   "seg": [
+    {
+     "t": "専門",
+     "r": "せんもん",
+     "w": "1389880"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "数学",
+     "r": "すうがく",
+     "w": "1372980"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Sa spécialité, ce sont les maths.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "yo",
+    "desu"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l05-suugaku",
+   "seg": [
+    {
+     "t": "へえ",
+     "w": "2019590"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "数学",
+     "r": "すうがく",
+     "w": "1372980"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ah oui ? Les maths ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ka-question",
+    "desu"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l05-zero",
+   "seg": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "w": "1387990"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "名前",
+     "r": "なまえ",
+     "w": "1531710"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "「"
+    },
+    {
+     "t": "ゼロ",
+     "w": "2839962"
+    },
+    {
+     "t": "」"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Le chat du professeur s'appelle Zéro, figure-toi.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "yo",
+    "no-noms"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l05-naruhodo",
+   "seg": [
+    {
+     "t": "なるほど",
+     "w": "1375820"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "数学",
+     "r": "すうがく",
+     "w": "1372980"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je vois. Les maths, évidemment.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ne",
+    "desu"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l05-daijoubu-yo",
+   "seg": [
+    {
+     "t": "大丈夫",
+     "r": "だいじょうぶ",
+     "w": "1414150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ne t'inquiète pas, ça va.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "137492",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "yo"
+   ],
+   "review": "pending",
+   "speaker": "leo"
+  },
+  {
+   "id": "l05-kaban",
+   "seg": [
+    {
+     "t": "それ",
+     "w": "1006970"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "かばん",
+     "w": "1208910"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Hé, ça, c'est mon sac.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "yo",
+    "kore-sore-are",
+    "no-noms"
+   ],
+   "review": "pending",
+   "speaker": "yuki"
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": "yuki",
+   "sentence": "l05-neko-sensei"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l05-soudesuka"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l05-yuumei"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l05-hee"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l05-hontou"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l05-neko-daijoubu"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l05-daisuki"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l05-onaji"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l05-soudesune"
+  }
+ ],
+ "explanations": [
+  {
+   "grammar": "sou-desu-ka",
+   "title": "Réagir : そうですか et そうですね",
+   "body": "そう veut dire « ainsi, comme ça ». そうですか accueille une information que tu ne connaissais pas. Dite avec la voix qui descend, elle signifie « ah, d'accord », « je vois » : malgré か, tu n'attends pas de réponse. そうですね marque l'accord, « oui, c'est vrai » : tu avais de quoi en juger toi-même. Allongé et retombant, そうですねえ sert aussi à prendre le temps de réfléchir, comme « voyons... ». La voix de l'application est synthétique : ne prends pas son intonation pour modèle sur ce point.",
+   "trap": "Le « Ah bon ? » français monte à la fin. Si tu fais monter そうですか, tu mets en doute ce qu'on vient de te dire, comme « vraiment ? vous êtes sûr ? ». Laisse la voix descendre. Autre piège : répondre そうですね à une nouvelle que tu ignorais revient à la confirmer, alors que tu n'en sais rien.",
+   "register": "Les deux sont polis. Entre proches, on entend そっか ou そうだね ; reconnais-les, sans les employer avec un professeur ou un inconnu.",
+   "examples": [
+    "l05-soudesuka",
+    "l05-soudesune"
+   ],
+   "refs": [
+    "https://imabi.org/aizuchi/",
+    "https://imabi.org/%e8%aa%9e%e5%b0%be-i-%e3%82%88-%e3%81%ad/",
+    "https://www.tofugu.com/japanese-grammar/particle-ka/",
+    "https://www.tofugu.com/japanese/aizuchi-japanese-listening/"
+   ]
+  },
+  {
+   "grammar": "ne",
+   "title": "Partager : ね",
+   "body": "ね se pose à la fin de la phrase, après です : 同じですね. Il présente ce que tu dis comme quelque chose que l'autre sait ou voit aussi, et appelle son accord, un peu comme « hein » ou « n'est-ce pas ». Il sert aussi à vérifier ce que tu as compris. La voix monte souvent un peu, mais ce n'est pas obligatoire. On répond volontiers そうですね.",
+   "trap": "Avec よ, tu apprends quelque chose à l'autre ; avec ね, tu le partages avec lui. Si tu mets ね sur une nouvelle que l'autre ne peut pas connaître, tu peux avoir l'air de dire que tout le monde le sait.",
+   "register": "ですね convient très bien à une conversation polie. Il rend la phrase plus proche, moins sèche.",
+   "examples": [
+    "l05-onaji",
+    "l05-soudesune",
+    "l05-naruhodo"
+   ],
+   "refs": [
+    "https://www.tofugu.com/japanese-grammar/particle-ne/",
+    "https://imabi.org/%e8%aa%9e%e5%b0%be-i-%e3%82%88-%e3%81%ad/"
+   ]
+  },
+  {
+   "grammar": "yo",
+   "title": "Informer : よ",
+   "body": "よ se pose aussi à la fin, après です. Il signale que tu apportes à l'autre quelque chose qu'il ne sait sans doute pas : あの猫は先生の猫ですよ. On l'emploie pour renseigner, prévenir, rassurer ou corriger. En français, c'est proche de « tu sais » ou « je t'assure » ; souvent, on ne le traduit pas.",
+   "trap": "よ n'est pas un point d'exclamation à mettre partout. Trop fréquent, ou sur une chose que l'autre sait déjà, il donne l'impression de faire la leçon. Le ton compte aussi : très descendant, il peut sonner comme un reproche.",
+   "register": "ですよ reste poli, mais avec un supérieur ou quelqu'un que tu connais peu, emploie よ avec retenue.",
+   "examples": [
+    "l05-neko-sensei",
+    "l05-yuumei",
+    "l05-hontou",
+    "l05-daijoubu-yo",
+    "l05-kaban"
+   ],
+   "refs": [
+    "https://www.tofugu.com/japanese-grammar/particle-yo/",
+    "https://imabi.org/%e8%aa%9e%e5%b0%be-i-%e3%82%88-%e3%81%ad/"
+   ]
+  }
+ ],
+ "guided": {
+  "sentence": "l05-neko-sensei",
+  "intro": "Tu montres un chat à un ami et tu lui apprends à qui il est. La phrase se construit morceau par morceau.",
+  "steps": [
+   {
+    "upto": 2,
+    "text": "Désigne d'abord le chat : あの devant un nom montre ce qui est loin de vous deux."
+   },
+   {
+    "upto": 3,
+    "text": "は, lu « wa », annonce que la suite parle de ce chat."
+   },
+   {
+    "upto": 6,
+    "text": "Dis à qui il est : le professeur, の, puis le chat. L'ordre est l'inverse du français « le chat du professeur »."
+   },
+   {
+    "upto": 7,
+    "text": "です ferme la phrase poliment."
+   },
+   {
+    "upto": 8,
+    "text": "Ajoute よ : ton ami ne le savait pas, tu le lui apprends."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "l05-e1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Yuki t'apprend que ce chat est celui du professeur. Tu l'ignorais. Montre que tu as bien reçu l'information.",
+   "because": "そうですか accueille une nouvelle : « ah, d'accord ».",
+   "options": [
+    {
+     "text": "そうですね。",
+     "correct": false,
+     "why": "Tu confirmerais, comme si tu le savais déjà. Or tu viens de l'apprendre."
+    },
+    {
+     "text": "そうですか。",
+     "correct": true
+    },
+    {
+     "text": "そうですよ。",
+     "correct": false,
+     "why": "Avec よ, c'est toi qui l'apprendrais à Yuki."
+    }
+   ]
+  },
+  {
+   "id": "l05-e2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Ton ami ne connaît pas ce chat. Apprends-lui qu'il est célèbre : 有名です＿。",
+   "because": "よ signale une information nouvelle pour ton ami.",
+   "options": [
+    {
+     "text": "よ",
+     "correct": true
+    },
+    {
+     "text": "ね",
+     "correct": false,
+     "why": "ね suppose que ton ami le sait déjà ou le constate avec toi. Ici, il ne connaît pas ce chat."
+    },
+    {
+     "text": "か",
+     "correct": false,
+     "why": "か en ferait une question : tu demanderais au lieu d'informer."
+    }
+   ]
+  },
+  {
+   "id": "l05-e3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Vous venez tous les deux de découvrir que vous adorez les chats. Tu le relèves avec « c'est pareil, hein » : 同じです＿。",
+   "because": "ね partage un constat que vous faites à deux.",
+   "options": [
+    {
+     "text": "か",
+     "correct": false,
+     "why": "か demanderait si c'est pareil. Or vous le savez tous les deux."
+    },
+    {
+     "text": "よ",
+     "correct": false,
+     "why": "よ apprendrait à l'autre ce qu'il vient lui-même de constater, avec un ton insistant."
+    },
+    {
+     "text": "ね",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l05-e4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Comment prononcer そうですか pour dire « ah, d'accord, je vois » ?",
+   "because": "La voix qui descend montre que tu prends note.",
+   "options": [
+    {
+     "text": "La voix monte nettement à la fin.",
+     "correct": false,
+     "why": "Monter exprime le doute : « vraiment ? vous êtes sûr ? »."
+    },
+    {
+     "text": "La voix descend à la fin.",
+     "correct": true
+    },
+    {
+     "text": "Peu importe : le sens ne change pas.",
+     "correct": false,
+     "why": "Le ton change le sens : en montant, tu mets en doute ; en descendant, tu prends note."
+    }
+   ]
+  },
+  {
+   "id": "l05-e5",
+   "part": "A",
+   "type": "order",
+   "instruction": "Ton ami ne le sait pas : « Ce chat, là-bas, c'est celui du professeur. » Dis-le-lui.",
+   "because": "あの猫は, puis à qui il est, です, et よ pour informer.",
+   "sentence": "l05-neko-sensei",
+   "pieces": [
+    "です",
+    "あの猫",
+    "よ",
+    "は",
+    "先生の猫"
+   ],
+   "accepted": [
+    [
+     "あの猫",
+     "は",
+     "先生の猫",
+     "です",
+     "よ"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "先生の猫",
+      "は",
+      "あの猫",
+      "です",
+      "よ"
+     ],
+     "why": "Cette phrase dit l'inverse : « le chat du professeur, c'est celui-là ». Ici, on part du chat que vous voyez."
+    },
+    {
+     "order": [
+      "あの猫",
+      "は",
+      "先生の猫",
+      "よ",
+      "です"
+     ],
+     "why": "よ vient tout à la fin, après です."
+    }
+   ]
+  },
+  {
+   "id": "l05-e6",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Yuki. Que t'apprend-elle ?",
+   "because": "とても有名ですよ : « il est très connu, tu sais ».",
+   "sentence": "l05-yuumei",
+   "listen": true,
+   "options": [
+    {
+     "text": "Qu'elle adore ce chat.",
+     "correct": false,
+     "why": "Tu aurais entendu 大好き."
+    },
+    {
+     "text": "Qu'il est très connu.",
+     "correct": true
+    },
+    {
+     "text": "Qu'elle ne le connaît pas.",
+     "correct": false,
+     "why": "Au contraire : elle termine par よ, elle te renseigne."
+    }
+   ]
+  },
+  {
+   "id": "l05-e7",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Yuki. Que veut-elle savoir ?",
+   "because": "猫は大丈夫ですか : elle vérifie que les chats ne te posent pas de problème.",
+   "sentence": "l05-neko-daijoubu",
+   "listen": true,
+   "options": [
+    {
+     "text": "Si tu as un chat.",
+     "correct": false,
+     "why": "Elle ne parle pas de chat à toi : on entend 大丈夫, « ça va »."
+    },
+    {
+     "text": "Si les chats ne te posent pas de problème.",
+     "correct": true
+    },
+    {
+     "text": "Si ce chat est célèbre.",
+     "correct": false,
+     "why": "Tu aurais entendu 有名."
+    }
+   ]
+  },
+  {
+   "id": "l05-e8",
+   "part": "B",
+   "type": "input",
+   "instruction": "Écoute et écris ce que tu entends.",
+   "because": "私もです, « moi aussi », puis 同じですね, « c'est pareil, hein ».",
+   "sentence": "l05-onaji",
+   "listen": true,
+   "accepted": [
+    "私もです。同じですね",
+    "わたしもです。おなじですね",
+    "私もです。おなじですね",
+    "わたしもです。同じですね"
+   ],
+   "mistakes": [
+    {
+     "text": "私もです。同じですよ",
+     "why": "La dernière syllabe est ね, pas よ : Yuki partage un constat."
+    }
+   ]
+  },
+  {
+   "id": "l05-e9",
+   "part": "B",
+   "type": "input",
+   "instruction": "Yuki te raconte une chose que tu ignorais. Réponds poliment « ah, d'accord », avec そう.",
+   "because": "そうですか, la voix descendante. そうなんですか se dit aussi.",
+   "accepted": [
+    "そうですか",
+    "そうなんですか",
+    "そうでしたか",
+    "へえ、そうですか",
+    "へえ、そうなんですか",
+    "あ、そうですか",
+    "ああ、そうですか",
+    "ああ、そうなんですか",
+    "そうなんですね",
+    "ああ、そうなんですね",
+    "なるほど、そうですか"
+   ],
+   "mistakes": [
+    {
+     "text": "そうですね",
+     "why": "Tu confirmerais ce que tu viens seulement d'apprendre."
+    },
+    {
+     "text": "そうですよ",
+     "why": "よ voudrait dire que c'est toi qui informes Yuki."
+    },
+    {
+     "text": "そうか",
+     "why": "Sans です, c'est familier, et la voix peut le faire sonner comme un doute."
+    }
+   ]
+  },
+  {
+   "id": "l05-e10",
+   "part": "B",
+   "type": "input",
+   "instruction": "On te demande si les chats ne te posent pas de problème. Réponds poliment que tu les adores.",
+   "because": "大好きです, « j'adore ». Inutile de répéter « les chats ».",
+   "accepted": [
+    "大好きです",
+    "だいすきです",
+    "はい、大好きです",
+    "はい、だいすきです",
+    "ええ、大好きです",
+    "ええ、だいすきです",
+    "大好きですよ",
+    "だいすきですよ",
+    "はい、大好きですよ",
+    "はい、だいすきですよ",
+    "ええ、大好きですよ",
+    "ええ、だいすきですよ",
+    "猫は大好きです",
+    "はい、猫は大好きです",
+    "ええ、猫は大好きです",
+    "猫、大好きです",
+    "はい、猫、大好きです",
+    "ねこはだいすきです",
+    "はい、ねこはだいすきです",
+    "ええ、ねこはだいすきです",
+    "はい、大丈夫です。大好きです",
+    "ええ、大丈夫です。大好きです"
+   ],
+   "mistakes": [
+    {
+     "text": "はい、大好き",
+     "why": "Sans です, la phrase devient familière. Garde un seul registre."
+    },
+    {
+     "text": "はい、大丈夫です",
+     "why": "Cela dit seulement que ça va, pas que tu les adores."
+    }
+   ]
+  },
+  {
+   "id": "l05-e11",
+   "part": "B",
+   "type": "order",
+   "instruction": "Ton ami l'ignore : « Sa spécialité, ce sont les maths. » Dis-le-lui.",
+   "because": "専門は, puis la matière, です, et よ.",
+   "sentence": "l05-senmon",
+   "pieces": [
+    "数学",
+    "よ",
+    "専門",
+    "です",
+    "は"
+   ],
+   "accepted": [
+    [
+     "専門",
+     "は",
+     "数学",
+     "です",
+     "よ"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "数学",
+      "は",
+      "専門",
+      "です",
+      "よ"
+     ],
+     "why": "Cette phrase part des maths : « les maths, c'est une spécialité ». Ici, on parle de la spécialité de la personne."
+    },
+    {
+     "order": [
+      "専門",
+      "は",
+      "数学",
+      "よ",
+      "です"
+     ],
+     "why": "よ vient après です, à la toute fin."
+    }
+   ]
+  },
+  {
+   "id": "l05-e12",
+   "part": "B",
+   "type": "order",
+   "instruction": "Apprends à ton ami comment s'appelle le chat du professeur.",
+   "because": "De qui on parle, は, le nom du chat, です, よ.",
+   "sentence": "l05-zero",
+   "pieces": [
+    "ゼロ",
+    "は",
+    "先生の猫の名前",
+    "よ",
+    "です"
+   ],
+   "accepted": [
+    [
+     "先生の猫の名前",
+     "は",
+     "ゼロ",
+     "です",
+     "よ"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "ゼロ",
+      "は",
+      "先生の猫の名前",
+      "です",
+      "よ"
+     ],
+     "why": "Cette phrase part de Zéro, comme si ton ami le connaissait déjà. Ici, on parle du nom du chat."
+    },
+    {
+     "order": [
+      "先生の猫の名前",
+      "は",
+      "ゼロ",
+      "よ",
+      "です"
+     ],
+     "why": "よ ne précède pas です : il ferme la phrase."
+    }
+   ]
+  },
+  {
+   "id": "l05-r1",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Yuki te montre un professeur de l'université. Tu ne le savais pas. Réagis.",
+   "because": "Une nouvelle pour toi : そうですか.",
+   "sentence": "l05-soudesuka",
+   "options": [
+    {
+     "text": "そうですよ。",
+     "correct": false,
+     "why": "Tu aurais l'air de le lui apprendre."
+    },
+    {
+     "text": "そうですか。",
+     "correct": true
+    },
+    {
+     "text": "そうですね。",
+     "correct": false,
+     "why": "Tu confirmerais une chose que tu ignorais."
+    }
+   ]
+  },
+  {
+   "id": "l05-r2",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Elle t'apprend sa spécialité. Montre que ça t'intéresse.",
+   "because": "へえ marque l'intérêt, et reprendre 数学 avec ですか montre que tu as écouté.",
+   "sentence": "l05-suugaku",
+   "options": [
+    {
+     "text": "へえ、数学ですよ。",
+     "correct": false,
+     "why": "Avec よ, tu lui annoncerais ce qu'elle vient de te dire."
+    },
+    {
+     "text": "うん、数学ですね。",
+     "correct": false,
+     "why": "うん est un « oui » familier, et ね fait comme si tu le savais déjà."
+    },
+    {
+     "text": "へえ、数学ですか。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l05-r3",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Le nom du chat, Zéro, te fait penser à la spécialité de son maître. Montre que tu fais le lien.",
+   "because": "なるほど, « je vois », puis 数学ですね : vous partagez la remarque.",
+   "sentence": "l05-naruhodo",
+   "options": [
+    {
+     "text": "なるほど。数学ですね。",
+     "correct": true
+    },
+    {
+     "text": "なるほど。医学ですね。",
+     "correct": false,
+     "why": "医学, c'est la médecine. Sa spécialité, ce sont les maths."
+    },
+    {
+     "text": "いいえ、数学です。",
+     "correct": false,
+     "why": "いいえ contredirait Yuki, qui ne s'est pas trompée."
+    }
+   ]
+  }
+ ],
+ "roleplay": [
+  {
+   "speaker": "yuki",
+   "sentence": "l05-hito"
+  },
+  {
+   "exercise": "l05-r1",
+   "speaker": "leo",
+   "sentence": "l05-soudesuka"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l05-senmon"
+  },
+  {
+   "exercise": "l05-r2",
+   "speaker": "leo",
+   "sentence": "l05-suugaku"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l05-zero"
+  },
+  {
+   "exercise": "l05-r3",
+   "speaker": "leo",
+   "sentence": "l05-naruhodo"
+  }
+ ]
+}

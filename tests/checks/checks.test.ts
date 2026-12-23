@@ -10,6 +10,12 @@ const sentence = (l: Lesson, id: string) => l.sentences.find((s) => s.id === id)
 const seg = (l: Lesson, id: string, i: number) => sentence(l, id).seg[i]!;
 const exercise = <T extends string>(l: Lesson, type: T) => l.exercises.find((e) => e.type === type) as Extract<Lesson["exercises"][number], { type: T }>;
 
+/** Ce qui est juste et ne doit pas être refusé. */
+const FINE: [string, Edit][] = [
+  ["mot figé qui contient une conjugaison pas encore vue", (l, i) => { i.grammar = i.grammar.map((g) => (g.id === "mashita-masen" ? { ...g, lesson: "L40" } : g)); i.programme.find((p) => p.id === "L01")!.words.push("1295060"); sentence(l, "s-kita").seg = [{ t: "すみません", w: "1295060" }, { t: "。" }]; i.audio.find((a) => a.id === "phrase:s-kita")!.reading = "すみません"; }],
+  ["lecture écrite par l'auteur dans un texte", (l) => { l.explanations[0]!.body = "L'adjectif {辛い|からい}."; }],
+];
+
 /** [ce qui est faux, code attendu, erreur introduite] */
 const ERRORS: [string, string, Edit][] = [
   ["champ obligatoire absent", "S01", (l) => { delete (l as Partial<Lesson>).goal; }],
@@ -23,6 +29,9 @@ const ERRORS: [string, string, Edit][] = [
   ["homographe sans exception motivée", "F01", (_, i) => { i.exceptions.pop(); }],
   ["mauvaise lecture d'un homographe", "M02", (l) => { seg(l, "s-karai", 0).r = "つらい"; }],
   ["kanji sans lecture", "F02", (l) => { delete seg(l, "s-gakusei", 0).r; }],
+  ["kanji cité dans un texte, sans lecture connue", "F04", (l) => { l.explanations[0]!.body = "On dit 先生."; }],
+  ["lecture affichée dans un texte et démentie par l'analyse", "F04", (l) => { l.explanations[0]!.body = "L'adjectif 辛い."; }],
+  ["note de mot sans lecture", "F04", (_, i) => { i.notes["L39"] = { "1206900": "Vient de 先生." }; }],
   ["découpage au milieu d'un mot", "F03", (l) => { sentence(l, "s-gakusei").seg.splice(2, 1, { t: "学", r: "がく", w: "1206900" }, { t: "生", r: "せい" }); }],
   ["mot enseigné plus tard", "V01", (l) => { sentence(l, "s-gakusei").seg.splice(2, 1, { t: "食べ物", r: "たべもの", w: "1358340" }); }],
   ["mot sans fiche", "V02", (l) => { delete seg(l, "s-gakusei", 2).w; }],
@@ -74,7 +83,7 @@ const build = (edit: Edit) => {
   edit(input.lessons[0] as Lesson, input);
   return input;
 };
-const inputs = [() => {}, ...ERRORS.map((e) => e[2])].map(build);
+const inputs = [() => {}, ...ERRORS.map((e) => e[2]), ...FINE.map((e) => e[1])].map(build);
 let codes: string[][];
 
 beforeAll(() => {
@@ -99,6 +108,8 @@ beforeAll(() => {
 }, 60_000);
 
 it("une leçon juste passe sans aucun problème", () => expect(codes[0]).toEqual([]));
+
+it.each(FINE.map(([label], i) => [label, ERRORS.length + 1 + i] as const))("%s : accepté", (_, i) => expect(codes[i]).toEqual([]));
 
 describe("chaque erreur volontaire est attrapée", () => {
   it.each(ERRORS.map(([label, code], i) => [label, code, i + 1] as const))("%s → %s", (_, code, i) => {

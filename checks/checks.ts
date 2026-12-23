@@ -4,6 +4,7 @@
  */
 import { EVERYWHERE, Lesson, type Exercise, type Segment } from "../schema/content.ts";
 import { hasKanji, matchesWord, normalize, readingOf, textOf, toHiragana } from "./japanese.ts";
+import { annote, lexiqueDe, parties, surTextes } from "../schema/lectures.ts";
 import type { Analyse, Input, Issue, Token } from "./types.ts";
 
 /** Réponses souvent justes toutes les deux : l'énoncé doit dire ce qui tranche. */
@@ -35,8 +36,9 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
   const rank = new Map(input.programme.map((l, i) => [l.id, i]));
   const grammar = new Map(input.grammar.map((g) => [g.id, g]));
   const wordLesson = new Map(input.programme.flatMap((l) => l.words.map((w) => [w, l.id] as const)));
+  const cited = lessons.flatMap((l) => citations(l, lessons, input));
   const analysis = analyse({
-    sentences: lessons.flatMap((l) => l.sentences.map((s) => ({ id: s.id, text: textOf(s.seg) }))),
+    sentences: [...lessons.flatMap((l) => l.sentences.map((s) => ({ id: s.id, text: textOf(s.seg) }))), ...cited.map((c, i) => ({ id: `cite:${i}`, text: c.text }))],
     words: [...new Set([
       ...lessons.flatMap((l) => l.sentences.flatMap((s) => s.seg.flatMap((g) => g.w ?? []))),
       ...input.programme.filter((p) => input.published.includes(p.id)).flatMap((p) => p.words),
@@ -44,6 +46,19 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
   });
   const usedExceptions = new Set<number>();
   const audio = new Map(input.audio.map((a) => [a.id, a]));
+
+  // Lectures posées sur le japonais cité dans les textes : 人 se lit ひと seul, じん après un pays.
+  for (const [i, c] of cited.entries()) {
+    const { tokens } = analysis.sentences[`cite:${i}`]!;
+    for (const m of c.marks) {
+      if (!m.r) { add("F04", c.at, `kanji sans lecture dans un texte : ${m.t}`); continue; }
+      const inside = tokens.filter((t) => t.begin >= m.begin && t.end <= m.begin + m.t.length);
+      const whole = inside.reduce((n, t) => n + t.surface.length, 0) === m.t.length, read = inside.map((t) => t.reading).join("");
+      if (whole && normalize(read) === normalize(m.r)) continue;
+      const k = input.exceptions.findIndex((x) => x.sentence === EVERYWHERE && x.segment === m.t && x.written === m.r);
+      if (k < 0) add("F04", c.at, `« ${c.text} » : ${m.t} affiché ${m.r}, analyse ${whole ? read : "coupée autrement"}. Écrire {${m.t}|lecture} après vérification`);
+    }
+  }
 
   for (const lesson of lessons) {
     const here = rank.get(lesson.id);
@@ -76,14 +91,16 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
 
       // Grammaire : une forme encore inconnue n'est tolérée que dans un ensemble déjà appris (お願いします).
       const learned = a.grammar.filter((h) => isKnown(grammar.get(h.id)?.lesson));
+      const whole = wholeWords(s.seg);
       for (const h of a.grammar) {
         const lessonOf = grammar.get(h.id)?.lesson;
+        // すみません est un mot appris d'un bloc, pas une conjugaison à expliquer.
+        if (h.tokens.every((x) => whole.has(x)) && new Set(h.tokens.map((x) => whole.get(x))).size === 1) continue;
         if (isKnown(lessonOf) || learned.some((k) => h.tokens.every((x) => k.tokens.includes(x)))) continue;
         add("G01", at, `grammaire pas encore vue : ${grammar.get(h.id)?.title ?? h.id} (${lessonOf})`);
       }
       // Un mot grammatical qu'aucune forme connue n'explique (らしい, ばかり…) ne passe jamais en silence.
       const explained = new Set(a.grammar.flatMap((h) => h.tokens));
-      const whole = wholeWords(s.seg);
       for (const t of a.tokens) {
         if (!/^(助詞|助動詞|接尾辞|接頭辞)/.test(t.pos) || explained.has(t.begin) || whole.has(t.begin)) continue;
         if (input.particles.some((p) => p.surface === t.surface && t.pos.startsWith(p.pos) && isKnown(p.lesson))) continue;
@@ -105,13 +122,13 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
       }
     }
 
-    /** Positions couvertes par un mot écrit tel quel dans JMdict : le も de もう一度 n'est pas une particule. */
+    /** Positions couvertes par un mot écrit tel quel dans JMdict, avec le rang du morceau : le も de もう一度 n'est pas une particule. */
     function wholeWords(segs: Segment[]) {
-      const out = new Set<number>();
+      const out = new Map<number, number>();
       let pos = 0;
-      for (const seg of segs) {
+      for (const [k, seg] of segs.entries()) {
         const whole = seg.name || (seg.w && analysis.words[seg.w]?.pairs.some(([w]) => w === seg.t));
-        for (let i = 0; i < seg.t.length; i++) if (whole) out.add(pos + i);
+        for (let i = 0; i < seg.t.length; i++) if (whole) out.set(pos + i, k);
         pos += seg.t.length;
       }
       return out;
@@ -202,6 +219,36 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
     if (!lessons.some((l) => l.id === id)) add("I01", id, "leçon publiée introuvable ou invalide");
   }
   return issues;
+}
+
+interface Citation { at: string; text: string; marks: { t: string; r?: string; begin: number }[] }
+
+/** Suites de japonais citées dans les textes d'une leçon, avec la lecture que l'app affichera. Celles que l'auteur a écrites lui-même ne sont pas comparées. */
+function citations(lesson: Lesson, lessons: Lesson[], input: Input): Citation[] {
+  const rank = new Map(input.programme.map((l, i) => [l.id, i])), here = rank.get(lesson.id);
+  if (here === undefined) return [];
+  const words = input.programme.slice(0, here + 1).reverse().flatMap((p) => p.words.flatMap((w) => input.mots.get(w) ?? []));
+  const lexique = lexiqueDe(lessons.filter((l) => (rank.get(l.id) ?? Infinity) <= here), words);
+  const out: Citation[] = [], seen = new Set<string>();
+  const cite = (raw: string, ou: string) => {
+    let run: Citation | null = null;
+    const own = parties(raw).filter(([, r]) => r).map(([t]) => t);
+    const push = (t: string, r?: string) => {
+      run ??= { at: `${lesson.id}/${ou}`, text: "", marks: [] };
+      if (hasKanji(t) && !(r && own.includes(t))) run.marks.push({ t, ...(r && { r }), begin: run.text.length });
+      run.text += t;
+    };
+    const flush = () => { if (run?.marks.length && !seen.has(run.text)) { seen.add(run.text); out.push(run); } run = null; };
+    for (const [t, r] of parties(annote(raw, lexique))) {
+      if (r) push(t, r);
+      else for (const [i, x] of t.split(/([\u3005\u3041-\u30ff\u3400-\u9fff。、？！]+)/u).entries()) { if (!x) continue; if (i % 2) push(x); else flush(); }
+    }
+    flush();
+    return raw;
+  };
+  surTextes(lesson, cite);
+  for (const [w, n] of Object.entries(input.notes[lesson.id] ?? {})) cite(n, `note ${w}`);
+  return out;
 }
 
 /** Chaque réplique à trouver renvoie à un exercice « jeu » dont la bonne réponse est bien la phrase dite ensuite. */

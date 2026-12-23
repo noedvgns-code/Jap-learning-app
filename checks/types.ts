@@ -40,6 +40,9 @@ export interface Input {
   audio: AudioEntry[];
   /** Phrases de natifs importées : identifiant → [auteur, texte]. */
   tatoeba: Map<string, [string, string]>;
+  /** Écritures et lectures des mots du programme, et notes affichées dans leurs fiches, par leçon. */
+  mots: Map<string, { kanji: string[]; kana: string[]; usually_kana: boolean }>;
+  notes: Record<string, Record<string, string>>;
   /** Vrai si le fichier audio existe. */
   hasFile: (path: string) => boolean;
   /** Leçons publiées dans l'app. */

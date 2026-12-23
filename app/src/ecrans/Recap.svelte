@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Lesson } from "../../../schema/content.ts";
-  import { ecrit, fiches, personnages, phrases, plans } from "../lib/contenu.ts";
+  import { ecrit, fiches, personnages, phrases, planDe } from "../lib/contenu.ts";
   import Ecouter from "../lib/Ecouter.svelte";
   import { ui } from "../lib/etat.svelte.ts";
   import Feuille from "../lib/Feuille.svelte";
@@ -13,7 +13,7 @@
   let page = $state(0);
   let feuille = $state<HTMLElement>();
   const tourne = (n: number) => { page = n; feuille?.scrollTo(0, 0); };
-  const mots = $derived(plans.find((p) => p.id === lecon.id)!.words.map((w) => fiches[w]!));
+  const mots = $derived(planDe(lecon.id).words.map((w) => fiches[w]!));
   const site = (u: string) => new URL(u).hostname.replace("www.", "");
 </script>
 

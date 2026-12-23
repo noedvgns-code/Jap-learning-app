@@ -2,10 +2,11 @@
   /** Page d'album : l'image du lieu, puis une feuille de papier. À côté l'une de l'autre sur grand écran. */
   import type { Snippet } from "svelte";
   import Decor from "./Decor.svelte";
-  let { lieu, haut = 30, children, pied, defile = $bindable() }: { lieu: string; haut?: number; children: Snippet; pied?: Snippet; defile?: HTMLElement | undefined } = $props();
+  /** `glisse` : sur téléphone, la feuille monte par-dessus l'image quand on fait défiler. Pour les pages longues. */
+  let { lieu, haut = 30, glisse = false, children, pied, defile = $bindable() }: { lieu: string; haut?: number; glisse?: boolean; children: Snippet; pied?: Snippet; defile?: HTMLElement | undefined } = $props();
 </script>
 
-<div class={["album", { etroite: haut < 24 }]} style:--haut={`${haut}%`}>
+<div class={["album", { etroite: haut < 24, glisse }]} style:--haut={`${haut}%`}>
   <div class="image"><Decor {lieu} place="50% 27%" anime={haut > 24} /></div>
   <section class="feuille bord">
     <div class="defile" bind:this={defile}><div class="contenu">{@render children()}</div></div>
@@ -28,6 +29,13 @@
     .feuille { margin: 34px 26px 26px 0; }
     .defile { padding: 12px 34px 24px; } .pied { padding: 12px 34px 24px; }
   }
+  @media (max-width: 899px), (max-aspect-ratio: 1/1) {
+    .album.glisse { display: block; overflow-y: auto; overscroll-behavior: contain; }
+    .glisse .image { position: sticky; top: 0; height: calc(var(--haut) + 4px); }
+    .glisse .feuille { display: block; min-height: calc(100% - var(--haut)); z-index: 1; }
+    .glisse .defile { overflow: visible; padding-bottom: calc(30px + env(safe-area-inset-bottom)); }
+  }
+  @media (max-width: 899px) and (max-height: 520px) { .album.glisse .image { height: 0; } }
   /* Petits écrans : la place va au travail, pas à l'image. */
   @media (max-height: 700px) and (max-width: 899px) { .album.etroite { grid-template-rows: 0 minmax(0, 1fr); } .etroite .bord::before { display: none; } }
   @media (max-height: 520px) {

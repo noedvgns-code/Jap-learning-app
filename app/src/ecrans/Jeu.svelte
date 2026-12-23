@@ -1,7 +1,7 @@
 <script lang="ts">
   import { tick } from "svelte";
   import type { Lesson } from "../../../schema/content.ts";
-  import { personnages, phrases } from "../lib/contenu.ts";
+  import { paquets, personnages, phrases } from "../lib/contenu.ts";
   import Ecouter from "../lib/Ecouter.svelte";
   import Exercice from "../lib/Exercice.svelte";
   import Phrase from "../lib/Phrase.svelte";
@@ -32,9 +32,9 @@
   {#snippet bas()}
     <div class="panneau" tabindex="-1" bind:this={panneau}>
       {#if n < 0}<p>Tu joues {personnages[role]!.name}. On te parle, tu choisis ta réponse.</p><button class="bouton" onclick={() => va(0)}>Commencer</button>
-      {:else if ex}{#key ex.id}<Exercice {ex} fini={() => va(n + 1)} />{/key}
+      {:else if ex}{#key ex.id}<Exercice {ex} lexique={paquets.get(lecon.id)!.lexique} fini={() => va(n + 1)} />{/key}
       {:else if t}<button class="bouton" onclick={() => va(n + 1)}>Suite</button>
-      {:else}<h2>Présentation réussie</h2><p>Tu viens de tenir une première rencontre du début à la fin.</p><button class="bouton" onclick={apres}>Le bilan</button><button class="lien" onclick={() => va(0)}>Rejouer</button>{/if}
+      {:else}<h2>Scène jouée jusqu'au bout</h2><p>Tu as tenu ton rôle du début à la fin. Rejoue-la à voix haute pour prendre de l'aisance.</p><button class="bouton" onclick={apres}>Le bilan</button><button class="lien" onclick={() => va(0)}>Rejouer</button>{/if}
     </div>
   {/snippet}
 </Plateau>

@@ -29,7 +29,11 @@ for (const nom of noms.filter((n) => n !== "interface")) {
       if (!apercu) writeFileSync(join(ICI, nom, "rendu", `${format}-${p}.webp`), img);
     }
     if (apercu) writeFileSync(join(apercu, `${nom}-${format}.png`), tout.toBuffer("image/png"));
-    console.log(`${nom} ${format} : ${Math.round(total / 1024)} Ko`);
+    // Un trou transparent se verrait comme une tache sombre dans l'app.
+    const px = g.getImageData(0, 0, w, h).data;
+    let trous = 0;
+    for (let i = 3; i < px.length; i += 4) if (px[i]! < 250) trous++;
+    console.log(`${nom} ${format} : ${Math.round(total / 1024)} Ko${trous > 50 ? `, ${trous} PIXELS TRANSPARENTS` : ""}`);
   }
 }
 

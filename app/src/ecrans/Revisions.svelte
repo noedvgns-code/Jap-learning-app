@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { ecrit, estKanji, exemplesDe, fiches, kanji, phrases, plans, points } from "../lib/contenu.ts";
+  import { ecrit, estKanji, exemplesDe, fiches, kanji, lecons, phrases, points } from "../lib/contenu.ts";
   import Barre from "../lib/Barre.svelte";
   import Ecouter from "../lib/Ecouter.svelte";
   import { etat, ui } from "../lib/etat.svelte.ts";
@@ -33,7 +33,7 @@
   });
   const d = $derived(id ? delais(etat.cartes.get(id), maintenant, etat.options) : null);
   /** Un kanji pas encore enseigné garde sa lecture : on révise le mot, pas la devinette. */
-  const enseignes = $derived(new Set(plans.filter((p) => etat.journal.some((e) => e.k === "apprend" && e.lecon === p.id)).flatMap((p) => p.kanji)));
+  const enseignes = $derived(new Set(lecons.filter((l) => etat.journal.some((e) => e.k === "apprend" && e.lecon === l.id)).flatMap((l) => l.bases.flatMap((b) => (b.startsWith("kanji:") ? [b.slice(6)] : [])))));
   const aide = $derived(fiche && [...ecrit(fiche)].some((c) => estKanji(c) && !enseignes.has(c)));
   const sonDe = $derived(type === "mot" ? `mot:${cle}` : phrase ? `phrase:${phrase.id}` : null);
 

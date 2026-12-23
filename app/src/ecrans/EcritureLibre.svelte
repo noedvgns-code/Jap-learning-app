@@ -1,12 +1,13 @@
 <script lang="ts">
   import AtelierSigne from "../lib/AtelierSigne.svelte";
   import Barre from "../lib/Barre.svelte";
-  import { plans, traces } from "../lib/contenu.ts";
+  import { lecons, traces } from "../lib/contenu.ts";
   import Icone from "../lib/Icone.svelte";
   import { HIRAGANA, KATAKANA } from "../lib/kana.ts";
   import { va } from "../lib/route.svelte.ts";
   let { signe }: { signe?: string | undefined } = $props();
   const valide = $derived(signe && traces[signe] ? signe : null);
+  const signes = lecons.flatMap((l) => l.bases.flatMap((b) => (b.startsWith("kanji:") ? [b.slice(6)] : [])));
   const groupes = [["Hiragana", HIRAGANA], ["Katakana", KATAKANA]] as const;
 </script>
 
@@ -19,7 +20,7 @@
   {:else}
     <p>Choisis un signe. L'app vérifie l'ordre, le sens et la place de chaque trait.</p>
     <h2>Kanji des leçons</h2>
-    <div class="grille">{#each plans.flatMap((p) => p.kanji) as k}<button class="ja" lang="ja" onclick={() => va(`ecriture/${k}`)}>{k}</button>{/each}</div>
+    <div class="grille">{#each signes as k}<button class="ja" lang="ja" onclick={() => va(`ecriture/${k}`)}>{k}</button>{/each}</div>
     {#each groupes as [nom, t]}
       <h2>{nom}</h2>
       <div class="grille">{#each t.flat() as [k]}{#if k}<button class="ja" lang="ja" onclick={() => va(`ecriture/${k}`)}>{k}</button>{:else}<span></span>{/if}{/each}</div>

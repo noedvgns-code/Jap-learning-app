@@ -1,0 +1,1284 @@
+{
+ "id": "L04",
+ "title": "C'est quoi, ça ?",
+ "place": "marche-aux-poissons",
+ "goal": "Demander ce qu'est une chose en la montrant, et dire à qui elle est.",
+ "able": "Tu sais demander ce qu'est une chose, la désigner selon sa place et dire à qui elle est.",
+ "sentences": [
+  {
+   "id": "l04-korewa",
+   "seg": [
+    {
+     "t": "こんにちは",
+     "w": "1289400"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "これ",
+     "w": "1628530"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "w": "2846738"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Bonjour. Ça, qu'est-ce que c'est ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kore-sore-are"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l04-soremo",
+   "seg": [
+    {
+     "t": "それ",
+     "w": "1006970"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "魚",
+     "r": "さかな",
+     "w": "1578010"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ça aussi, c'est du poisson.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kore-sore-are",
+    "mo"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l04-sorewa",
+   "seg": [
+    {
+     "t": "それ",
+     "w": "1006970"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "w": "2846738"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Et ça, ce que vous avez là, qu'est-ce que c'est ?",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "205604",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "kore-sore-are"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l04-sakana-hon",
+   "seg": [
+    {
+     "t": "これ",
+     "w": "1628530"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "魚",
+     "r": "さかな",
+     "w": "1578010"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "本",
+     "r": "ほん",
+     "w": "1522150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "C'est un livre sur les poissons.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kore-sore-are",
+    "no-noms"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l04-ano-kaban",
+   "seg": [
+    {
+     "t": "あの",
+     "w": "1000420"
+    },
+    {
+     "t": "かばん",
+     "w": "1208910"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "かばん",
+     "w": "1208910"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Le sac là-bas, c'est le tien, Léo ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kono-sono-ano"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l04-kaban-kore",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "かばん",
+     "w": "1208910"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "これ",
+     "w": "1628530"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non. Mon sac, c'est celui-ci.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kore-sore-are"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l04-are-kaban",
+   "seg": [
+    {
+     "t": "あれ",
+     "w": "1000580"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "かばん",
+     "w": "1208910"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Celui de là-bas, c'est le mien.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kore-sore-are"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l04-sono-kasa",
+   "seg": [
+    {
+     "t": "森",
+     "r": "もり",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "その",
+     "w": "1006830"
+    },
+    {
+     "t": "傘",
+     "r": "かさ",
+     "w": "1301940"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "傘",
+     "r": "かさ",
+     "w": "1301940"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Madame Mori, le parapluie que vous avez là, c'est le mien.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kono-sono-ano"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l04-douzo",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "どうぞ",
+     "w": "1189130"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Tenez, le voilà.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l04-arewa",
+   "seg": [
+    {
+     "t": "あれ",
+     "w": "1000580"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "w": "2846738"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Et là-bas, qu'est-ce que c'est ?",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "229723",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "kore-sore-are"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l04-aremo",
+   "seg": [
+    {
+     "t": "あれ",
+     "w": "1000580"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "魚",
+     "r": "さかな",
+     "w": "1578010"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Là-bas aussi, c'est du poisson.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kore-sore-are",
+    "mo"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l04-kagi",
+   "seg": [
+    {
+     "t": "これ",
+     "w": "1628530"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "鍵",
+     "r": "かぎ",
+     "w": "1260490"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo, c'est ta clé ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kore-sore-are"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l04-kagi-iie",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "それ",
+     "w": "1006970"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "鍵",
+     "r": "かぎ",
+     "w": "1260490"
+    },
+    {
+     "t": "じゃないです"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non, ce n'est pas ma clé.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kore-sore-are",
+    "ja-nai-desu"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l04-dore",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "傘",
+     "r": "かさ",
+     "w": "1301940"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どれ",
+     "w": "1009290"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo, ton parapluie, c'est lequel ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l04-kasa-kore",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "傘",
+     "r": "かさ",
+     "w": "1301940"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "これ",
+     "w": "1628530"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Mon parapluie, c'est celui-ci.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kore-sore-are"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l04-kono-hon",
+   "seg": [
+    {
+     "t": "この",
+     "w": "1582920"
+    },
+    {
+     "t": "本",
+     "r": "ほん",
+     "w": "1522150"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "物",
+     "r": "もの",
+     "w": "1502390"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ce livre est à moi.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "219610",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "kono-sono-ano"
+   ],
+   "review": "pending",
+   "speaker": "mori"
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": "leo",
+   "sentence": "l04-korewa"
+  },
+  {
+   "speaker": "mori",
+   "sentence": "l04-soremo"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l04-sorewa"
+  },
+  {
+   "speaker": "mori",
+   "sentence": "l04-sakana-hon"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l04-ano-kaban"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l04-kaban-kore"
+  },
+  {
+   "speaker": "mori",
+   "sentence": "l04-are-kaban"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l04-sono-kasa"
+  },
+  {
+   "speaker": "mori",
+   "sentence": "l04-douzo"
+  }
+ ],
+ "explanations": [
+  {
+   "grammar": "kore-sore-are",
+   "title": "Montrer une chose : これ・それ・あれ",
+   "body": "Ces trois mots remplacent le nom d'une chose que l'on montre. これ : elle est près de celui qui parle. それ : elle est près de celui qui écoute. あれ : elle est loin des deux. Le mot change donc avec la personne qui parle. Au début du dialogue, Léo dit これ pour ce qui est posé devant lui, et Mme Mori, de l'autre côté de l'étal, répond それ. Ensuite elle tient un livre : Léo dit それ, elle dit これ. La question « qu'est-ce que c'est ? » se forme avec 何, qui se lit なん devant です. Pour demander « lequel ? » parmi trois choses ou plus, on dit どれ. La règle est simplifiée : quand vous êtes côte à côte, seule compte la distance entre la chose et vous deux, et それ peut alors désigner une chose à mi-distance.",
+   "trap": "« Ça » convient partout en français. En japonais, regarde d'abord où est la chose et qui parle. Ne reprends pas mécaniquement le mot de la question : si l'on te demande それは何ですか à propos de ce que tu tiens, ta réponse commence par これ.",
+   "register": "これ, それ et あれ passent avec tout le monde : c'est la fin de la phrase qui fait le ton. これは何ですか est poli ; entre amis, on entend これ何？ Un vendeur peut aussi dire こちら, que tu connais déjà, pour désigner un objet avec plus de politesse. Pour présenter une personne, garde こちら : これ sert d'ordinaire pour les choses.",
+   "examples": [
+    "l04-korewa",
+    "l04-soremo",
+    "l04-sorewa",
+    "l04-are-kaban",
+    "l04-kaban-kore"
+   ],
+   "refs": [
+    "https://imabi.org/kosoado-i-this-that/",
+    "https://www.tofugu.com/japanese-grammar/kosoado/",
+    "https://www.tofugu.com/japanese-grammar/kore-sore-are-dore/"
+   ]
+  },
+  {
+   "grammar": "kono-sono-ano",
+   "title": "Devant un nom : この・その・あの",
+   "body": "Le partage est le même qu'avec これ・それ・あれ, mais ces mots-ci se placent devant un nom et ne s'emploient pas seuls. この本 : le livre près de moi. その傘 : le parapluie près de toi, par exemple celui que tu tiens. あのかばん : le sac là-bas, loin de nous deux. La question correspondante est どの, elle aussi devant un nom : どの傘ですか, « quel parapluie ? », parmi trois ou plus. Pour dire « c'est à moi », tu peux répéter le nom, comme 私の傘です, ou dire 私の物です, mot à mot « c'est ma chose ». Les Japonais disent aussi, plus court, 私のです.",
+   "trap": "Le français dit « ce » et n'ajoute « -ci » ou « -là » que s'il le faut. En japonais, le choix de la distance est obligatoire. Et ne mélange pas les deux séries : « ce livre » se dit この本, pas これ本. これ remplace le nom, この l'accompagne.",
+   "register": "Le ton vient du reste de la phrase, pas de この. Pour parler de quelqu'un, この{人|ひと} et あの{人|ひと} sont courants. Pour présenter une personne qui est là, こちら est plus poli.",
+   "examples": [
+    "l04-ano-kaban",
+    "l04-sono-kasa",
+    "l04-kono-hon"
+   ],
+   "refs": [
+    "https://imabi.org/kosoado-i-this-that/",
+    "https://www.tofugu.com/japanese-grammar/kosoado/",
+    "https://www.tofugu.com/japanese-grammar/kono-sono-ano-dono/"
+   ]
+  }
+ ],
+ "guided": {
+  "sentence": "l04-ano-kaban",
+  "intro": "Un sac est resté au fond du magasin, loin de Yuki et de Léo. Yuki demande à Léo si c'est le sien. On construit sa question morceau par morceau.",
+  "steps": [
+   {
+    "upto": 2,
+    "text": "Le sac est loin des deux : あの, placé juste devant le nom かばん."
+   },
+   {
+    "upto": 3,
+    "text": "Ajoute は, lu « wa » : la suite parle de ce sac."
+   },
+   {
+    "upto": 7,
+    "text": "Dis à qui Yuki pense qu'il est : レオさんのかばん, « le sac de Léo ». Elle parle à Léo : là où nous dirions « ton », elle emploie son nom suivi de さん."
+   },
+   {
+    "upto": 9,
+    "text": "Termine par です puis か. La question est polie et complète."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "l04-e1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu as dans la main une chose que tu ne connais pas. Mme Mori est en face de toi, de l'autre côté de l'étal. Que lui demandes-tu ?",
+   "because": "La chose est près de toi, qui parles : これ.",
+   "options": [
+    {
+     "text": "それは何ですか。",
+     "correct": false,
+     "why": "それ désigne ce qui est près de la personne à qui tu parles. Ici, la chose est dans ta main."
+    },
+    {
+     "text": "これは何ですか。",
+     "correct": true
+    },
+    {
+     "text": "あれは何ですか。",
+     "correct": false,
+     "why": "あれ est pour ce qui est loin de vous deux. Ici, tu tiens la chose."
+    }
+   ]
+  },
+  {
+   "id": "l04-e2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Mme Mori est en face de toi, de l'autre côté de l'étal. Elle tient une chose que tu ne connais pas. Que lui demandes-tu ?",
+   "because": "La chose est près d'elle, à qui tu parles : それ.",
+   "options": [
+    {
+     "text": "それは何ですか。",
+     "correct": true
+    },
+    {
+     "text": "これは何ですか。",
+     "correct": false,
+     "why": "これ est pour ce qui est près de toi. Ici, c'est elle qui tient la chose."
+    },
+    {
+     "text": "そのは何ですか。",
+     "correct": false,
+     "why": "その ne s'emploie pas seul : il lui faut un nom derrière."
+    }
+   ]
+  },
+  {
+   "id": "l04-e3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Un parapluie est posé tout au fond du magasin, loin de toi et de Yuki. Complète la question « Le parapluie là-bas, c'est le tien ? » : ＿傘はゆきさんの傘ですか。",
+   "because": "Loin des deux, devant un nom : あの.",
+   "options": [
+    {
+     "text": "あれ",
+     "correct": false,
+     "why": "あれ remplace un nom, il ne se place pas devant 傘."
+    },
+    {
+     "text": "この",
+     "correct": false,
+     "why": "この傘 serait un parapluie près de toi. Celui-ci est au fond du magasin."
+    },
+    {
+     "text": "あの",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l04-e4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu tiens ton propre parapluie et tu le montres à Yuki. Comment dis-tu « Ce parapluie-ci est à moi » ?",
+   "because": "Le parapluie est près de toi et le nom 傘 suit : この傘.",
+   "options": [
+    {
+     "text": "その傘は私の傘です。",
+     "correct": false,
+     "why": "その傘 serait un parapluie du côté de Yuki. C'est toi qui le tiens."
+    },
+    {
+     "text": "この傘は私の傘です。",
+     "correct": true
+    },
+    {
+     "text": "これ傘は私の傘です。",
+     "correct": false,
+     "why": "これ ne se place pas devant un nom. Devant 傘, il faut この."
+    }
+   ]
+  },
+  {
+   "id": "l04-e5",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Trois parapluies sont posés près de la porte. Tu veux que Yuki te dise lequel est le sien. Que lui demandes-tu ?",
+   "because": "どれ demande « lequel » parmi trois choses ou plus, et s'emploie seul.",
+   "options": [
+    {
+     "text": "ゆきさんの傘はどのですか。",
+     "correct": false,
+     "why": "どの ne s'emploie pas seul : on dit どの傘, ou どれ sans nom."
+    },
+    {
+     "text": "ゆきさんの傘は何ですか。",
+     "correct": false,
+     "why": "何 demande ce qu'est une chose, pas laquelle. Tu sais déjà que ce sont des parapluies."
+    },
+    {
+     "text": "ゆきさんの傘はどれですか。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l04-e6",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Mme Mori te parle, en face de toi, de l'autre côté de l'étal. Écoute : où est ce dont elle parle ?",
+   "because": "あれ : la chose est loin d'elle et loin de toi.",
+   "options": [
+    {
+     "text": "Dans sa main",
+     "correct": false,
+     "why": "Pour ce qu'elle tient, elle dirait これ."
+    },
+    {
+     "text": "Dans ta main",
+     "correct": false,
+     "why": "Pour ce que tu tiens, elle dirait それ."
+    },
+    {
+     "text": "Loin de vous deux",
+     "correct": true
+    }
+   ],
+   "sentence": "l04-aremo",
+   "listen": true
+  },
+  {
+   "id": "l04-e7",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Mme Mori montre ce qu'elle tient. Écoute : qu'est-ce que c'est ?",
+   "because": "魚の本 : un livre sur les poissons. Le nom principal vient après の.",
+   "options": [
+    {
+     "text": "Un livre sur les poissons",
+     "correct": true
+    },
+    {
+     "text": "Un poisson",
+     "correct": false,
+     "why": "Tu as bien entendu 魚, mais の本 suit : la chose est un livre."
+    },
+    {
+     "text": "Son sac",
+     "correct": false,
+     "why": "Pour son sac, tu aurais entendu 私のかばん."
+    }
+   ],
+   "sentence": "l04-sakana-hon",
+   "listen": true
+  },
+  {
+   "id": "l04-e8",
+   "part": "B",
+   "type": "input",
+   "instruction": "Écoute et écris la question de Léo.",
+   "sentence": "l04-sorewa",
+   "listen": true,
+   "because": "それは何ですか : Léo parle d'une chose qui est du côté de la personne à qui il s'adresse.",
+   "accepted": [
+    "それは何ですか",
+    "それはなんですか"
+   ],
+   "mistakes": [
+    {
+     "text": "これは何ですか",
+     "why": "La question commence par それ, pas par これ."
+    },
+    {
+     "text": "これはなんですか",
+     "why": "La question commence par それ, pas par これ."
+    },
+    {
+     "text": "それわなんですか",
+     "why": "Tu as bien entendu, mais la particule qui se dit « wa » s'écrit は."
+    }
+   ]
+  },
+  {
+   "id": "l04-e9",
+   "part": "B",
+   "type": "input",
+   "instruction": "Tu montres à Mme Mori une chose tout au fond du magasin, loin de vous deux. Demande-lui poliment ce que c'est.",
+   "because": "あれ pour ce qui est loin des deux, puis は何ですか.",
+   "accepted": [
+    "あれは何ですか",
+    "あれはなんですか",
+    "すみません、あれは何ですか",
+    "すみません、あれはなんですか",
+    "あれは何でしょうか",
+    "あれはなんでしょうか",
+    "すみません、あれは何でしょうか",
+    "すみません、あれはなんでしょうか",
+    "あれは何と言いますか",
+    "あれは何といいますか",
+    "あれはなんといいますか",
+    "すみません、あれは何といいますか",
+    "あちらは何ですか",
+    "あちらはなんですか",
+    "すみません、あちらは何ですか",
+    "すみません、あちらはなんですか",
+    "あれ、何ですか",
+    "あれ、なんですか",
+    "こんにちは、あれは何ですか",
+    "こんにちは、あれはなんですか",
+    "あの、あれは何ですか",
+    "あの、あれはなんですか",
+    "森さん、あれは何ですか",
+    "森さん、あれはなんですか"
+   ],
+   "mistakes": [
+    {
+     "text": "これは何ですか",
+     "why": "これ désigne ce qui est près de toi. La chose est au fond du magasin."
+    },
+    {
+     "text": "これはなんですか",
+     "why": "これ désigne ce qui est près de toi. La chose est au fond du magasin."
+    },
+    {
+     "text": "それは何ですか",
+     "why": "それ désigne d'abord ce qui est près de la personne à qui tu parles. La chose est loin d'elle aussi."
+    },
+    {
+     "text": "それはなんですか",
+     "why": "それ désigne d'abord ce qui est près de la personne à qui tu parles. La chose est loin d'elle aussi."
+    },
+    {
+     "text": "あのは何ですか",
+     "why": "あの ne s'emploie pas seul : sans nom derrière, il faut あれ."
+    },
+    {
+     "text": "あのはなんですか",
+     "why": "あの ne s'emploie pas seul : sans nom derrière, il faut あれ."
+    },
+    {
+     "text": "あれはなにですか",
+     "why": "Devant です, 何 se lit d'ordinaire なん : なんですか."
+    },
+    {
+     "text": "あれは何",
+     "why": "La question se comprend, mais elle est familière. Avec Mme Mori, garde ですか."
+    },
+    {
+     "text": "あれはなに",
+     "why": "La question se comprend, mais elle est familière. Avec Mme Mori, garde ですか."
+    }
+   ]
+  },
+  {
+   "id": "l04-e10",
+   "part": "B",
+   "type": "order",
+   "sentence": "l04-ano-kaban",
+   "instruction": "Un sac est posé au fond du magasin, loin de Yuki et de Léo. Yuki demande à Léo si c'est le sien. Reconstruis sa question.",
+   "because": "あの se place devant かばん, は annonce de quoi on parle, puis レオさんのかばん et ですか.",
+   "pieces": [
+    "かばん",
+    "の",
+    "あの",
+    "ですか",
+    "は",
+    "レオさん",
+    "かばん"
+   ],
+   "accepted": [
+    [
+     "あの",
+     "かばん",
+     "は",
+     "レオさん",
+     "の",
+     "かばん",
+     "ですか"
+    ],
+    [
+     "レオさん",
+     "の",
+     "かばん",
+     "は",
+     "あの",
+     "かばん",
+     "ですか"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "かばん",
+      "あの",
+      "は",
+      "レオさん",
+      "の",
+      "かばん",
+      "ですか"
+     ],
+     "why": "あの se place devant le nom, jamais après."
+    },
+    {
+     "order": [
+      "あの",
+      "は",
+      "かばん",
+      "レオさん",
+      "の",
+      "かばん",
+      "ですか"
+     ],
+     "why": "あの ne peut pas être séparé de son nom : は vient après かばん."
+    }
+   ]
+  },
+  {
+   "id": "l04-e11",
+   "part": "B",
+   "type": "order",
+   "sentence": "l04-sono-kasa",
+   "instruction": "Tu es Yuki. Mme Mori tient un parapluie : c'est le tien. Appelle-la par son nom, puis dis-le-lui.",
+   "because": "森さん l'appelle. その傘 désigne le parapluie qu'elle tient, puis は, 私の傘 et です.",
+   "pieces": [
+    "傘",
+    "は",
+    "その",
+    "森さん",
+    "です",
+    "私の",
+    "傘"
+   ],
+   "accepted": [
+    [
+     "森さん",
+     "その",
+     "傘",
+     "は",
+     "私の",
+     "傘",
+     "です"
+    ],
+    [
+     "森さん",
+     "私の",
+     "傘",
+     "は",
+     "その",
+     "傘",
+     "です"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "森さん",
+      "傘",
+      "その",
+      "は",
+      "私の",
+      "傘",
+      "です"
+     ],
+     "why": "その se place devant le nom, jamais après."
+    },
+    {
+     "order": [
+      "森さん",
+      "その",
+      "傘",
+      "は",
+      "傘",
+      "私の",
+      "です"
+     ],
+     "why": "Le possesseur et の viennent avant la chose possédée : 私の傘."
+    }
+   ]
+  },
+  {
+   "id": "l04-e12",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Yuki, en face de toi, tient un sac. Tu veux savoir si c'est le sien. Que lui demandes-tu ?",
+   "because": "Le sac est près d'elle, à qui tu parles : それ.",
+   "options": [
+    {
+     "text": "これはゆきさんのかばんですか。",
+     "correct": false,
+     "why": "これ désigne ce qui est près de toi. C'est Yuki qui tient le sac."
+    },
+    {
+     "text": "それはゆきさんのかばんですか。",
+     "correct": true
+    },
+    {
+     "text": "それはかばんのゆきさんですか。",
+     "correct": false,
+     "why": "L'ordre est inversé : cela voudrait dire « est-ce la Yuki du sac ? »."
+    }
+   ]
+  },
+  {
+   "id": "l04-r1",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Quelque chose, au fond du magasin, loin de toi et de Mme Mori, t'intrigue. Demande-lui ce que c'est.",
+   "because": "Loin des deux, sans nom derrière : あれ.",
+   "options": [
+    {
+     "text": "これは何ですか。",
+     "correct": false,
+     "why": "これ est pour ce qui est près de toi."
+    },
+    {
+     "text": "あれは何ですか。",
+     "correct": true
+    },
+    {
+     "text": "あのは何ですか。",
+     "correct": false,
+     "why": "あの doit être suivi d'un nom. Seul, on dit あれ."
+    }
+   ],
+   "sentence": "l04-arewa"
+  },
+  {
+   "id": "l04-r2",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Yuki, en face de toi, tient une clé et te demande si c'est la tienne. Ce n'est pas la tienne : réponds.",
+   "because": "Tu dis non, puis それ pour la clé qu'elle tient.",
+   "options": [
+    {
+     "text": "いいえ。これは私の鍵じゃないです。",
+     "correct": false,
+     "why": "これ désigne ce qui est près de toi. La clé est dans la main de Yuki."
+    },
+    {
+     "text": "はい。それは私の鍵じゃないです。",
+     "correct": false,
+     "why": "はい confirme. Pour nier, commence par いいえ."
+    },
+    {
+     "text": "いいえ。それは私の鍵じゃないです。",
+     "correct": true
+    }
+   ],
+   "sentence": "l04-kagi-iie"
+  },
+  {
+   "id": "l04-r3",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Yuki te demande lequel est ton parapluie. Tu prends le tien en main et tu le lui montres.",
+   "because": "Tu le tiens : これ.",
+   "options": [
+    {
+     "text": "私の傘はこれです。",
+     "correct": true
+    },
+    {
+     "text": "私の傘はあれです。",
+     "correct": false,
+     "why": "あれ est pour un objet loin de vous deux. Tu as ton parapluie en main."
+    },
+    {
+     "text": "私の傘はこのです。",
+     "correct": false,
+     "why": "この ne s'emploie pas seul : sans nom derrière, il faut これ."
+    }
+   ],
+   "sentence": "l04-kasa-kore"
+  }
+ ],
+ "roleplay": [
+  {
+   "exercise": "l04-r1",
+   "speaker": "leo",
+   "sentence": "l04-arewa"
+  },
+  {
+   "speaker": "mori",
+   "sentence": "l04-aremo"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l04-kagi"
+  },
+  {
+   "exercise": "l04-r2",
+   "speaker": "leo",
+   "sentence": "l04-kagi-iie"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l04-dore"
+  },
+  {
+   "exercise": "l04-r3",
+   "speaker": "leo",
+   "sentence": "l04-kasa-kore"
+  }
+ ]
+}

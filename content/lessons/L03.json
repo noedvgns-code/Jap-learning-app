@@ -1,0 +1,1233 @@
+{
+ "id": "L03",
+ "title": "Étudiant ou employé ?",
+ "place": "toit",
+ "goal": "Dire ce que tu fais et corriger poliment quelqu'un qui se trompe sur toi.",
+ "able": "Tu sais dire ce que tu fais, corriger une supposition et retourner la question.",
+ "sentences": [
+  {
+   "id": "l03-ken-eigo",
+   "seg": [
+    {
+     "t": "こんにちは",
+     "w": "1289400"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "英語",
+     "r": "えいご",
+     "w": "1174420"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "w": "1387990"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Bonjour. Vous êtes professeur d'anglais, Léo ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "no-noms"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l03-leo-sensei",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "w": "1387990"
+    },
+    {
+     "t": "じゃないです"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "大学生",
+     "r": "だいがくせい",
+     "w": "1413260"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non, je ne suis pas professeur. Je suis étudiant à l'université.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ja-nai-desu"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l03-ken-ryugakusei",
+   "seg": [
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "留学生",
+     "r": "りゅうがくせい",
+     "w": "1552750"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Alors, vous êtes étudiant étranger ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l03-leo-senmon",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "留学生",
+     "r": "りゅうがくせい",
+     "w": "1552750"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "専門",
+     "r": "せんもん",
+     "w": "1389880"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "数学",
+     "r": "すうがく",
+     "w": "1372980"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, je suis étudiant étranger. Ma spécialité, ce sont les maths.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l03-leo-kensan",
+   "seg": [
+    {
+     "t": "ケン",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "学生",
+     "r": "がくせい",
+     "w": "1206900"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Et vous, Ken, vous êtes étudiant aussi ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l03-ken-kaishain",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "学生",
+     "r": "がくせい",
+     "w": "1206900"
+    },
+    {
+     "t": "じゃないです"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "会社員",
+     "r": "かいしゃいん",
+     "w": "1198560"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non, je ne suis pas étudiant. Je suis employé de bureau.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ja-nai-desu"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l03-leo-kaisha",
+   "seg": [
+    {
+     "t": "どこ",
+     "w": "1577140"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "会社",
+     "r": "かいしゃ",
+     "w": "1198550"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Vous travaillez dans quelle entreprise ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "no-noms"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l03-ken-france",
+   "seg": [
+    {
+     "t": "フランス",
+     "w": "1652680"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "会社",
+     "r": "かいしゃ",
+     "w": "1198550"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Une entreprise française.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "no-noms"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l03-watashimo",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "学生",
+     "r": "がくせい",
+     "w": "1206900"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Moi aussi, je suis étudiant.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "9530179",
+    "author": "small_snow"
+   },
+   "shows": [
+    "mo"
+   ],
+   "review": "pending",
+   "speaker": "leo"
+  },
+  {
+   "id": "l03-doko-gakusei",
+   "seg": [
+    {
+     "t": "どこ",
+     "w": "1577140"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "学生",
+     "r": "がくせい",
+     "w": "1206900"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Vous êtes étudiant où ?",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "200909",
+    "author": "small_snow"
+   },
+   "shows": [
+    "no-noms"
+   ],
+   "review": "pending",
+   "speaker": "ken"
+  },
+  {
+   "id": "l03-watashi-kaishain",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "会社員",
+     "r": "かいしゃいん",
+     "w": "1198560"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je suis employé de bureau.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "157955",
+    "author": "tommy_san"
+   },
+   "shows": [],
+   "review": "pending",
+   "speaker": "ken"
+  },
+  {
+   "id": "l03-gakusei-ja",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "学生",
+     "r": "がくせい",
+     "w": "1206900"
+    },
+    {
+     "t": "じゃありません"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je ne suis pas étudiant.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "9958554",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "ja-nai-desu"
+   ],
+   "review": "pending",
+   "speaker": "ken"
+  },
+  {
+   "id": "l03-senmon",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "専門",
+     "r": "せんもん",
+     "w": "1389880"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "数学",
+     "r": "すうがく",
+     "w": "1372980"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ma spécialité, ce sont les maths.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "no-noms"
+   ],
+   "review": "pending",
+   "speaker": "leo"
+  },
+  {
+   "id": "l03-tomodachi-mo",
+   "seg": [
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "w": "1413240"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "友達",
+     "r": "ともだち",
+     "w": "1540170"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "留学生",
+     "r": "りゅうがくせい",
+     "w": "1552750"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Mon ami de l'université est lui aussi étudiant étranger.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mo",
+    "no-noms"
+   ],
+   "review": "pending",
+   "speaker": "leo"
+  },
+  {
+   "id": "l03-senpai",
+   "seg": [
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "w": "1413240"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "先輩",
+     "r": "せんぱい",
+     "w": "1388410"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "公務員",
+     "r": "こうむいん",
+     "w": "1274820"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Un ancien de mon université est fonctionnaire.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "no-noms"
+   ],
+   "review": "pending",
+   "speaker": "ken"
+  },
+  {
+   "id": "l03-baito",
+   "seg": [
+    {
+     "t": "ゆき",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "アルバイト",
+     "w": "1019420"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "店員",
+     "r": "てんいん",
+     "w": "1440670"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Yuki est vendeuse ; c'est son petit boulot.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "no-noms"
+   ],
+   "review": "pending",
+   "speaker": "leo"
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": "ken",
+   "sentence": "l03-ken-eigo"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l03-leo-sensei"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l03-ken-ryugakusei"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l03-leo-senmon"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l03-leo-kensan"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l03-ken-kaishain"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l03-leo-kaisha"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l03-ken-france"
+  }
+ ],
+ "explanations": [
+  {
+   "grammar": "ja-nai-desu",
+   "title": "Dire que ce n'est pas ça : じゃないです et ではありません",
+   "body": "Garde le nom et remplace です par じゃないです : 先生です devient 先生じゃないです, « je ne suis pas professeur ». ではありません dit la même chose ; dans ce groupe, は se lit « wa ». じゃ est la forme raccourcie de では, d'où une variante : じゃありません. Pour corriger quelqu'un, nie d'abord, puis donne la bonne information : いいえ、先生じゃないです。大学生です。",
+   "trap": "Le français entoure le verbe : « je ne suis pas étudiant ». En japonais, tout vient après le nom : 学生じゃないです, et です ne reste pas devant la négation. Quand on te demande 先生ですか et que c'est faux, réponds いいえ : はい voudrait dire que c'est vrai.",
+   "register": "Les trois sont polies. じゃないです est courant à l'oral. じゃありません est un cran plus poli. ではありません est le plus soigné, et c'est lui qu'on rencontre à l'écrit. じゃない tout court est familier : ne l'emploie pas avec un voisin que tu connais peu.",
+   "examples": [
+    "l03-leo-sensei",
+    "l03-ken-kaishain",
+    "l03-gakusei-ja"
+   ],
+   "refs": [
+    "https://imabi.org/copular-sentences-ii%e3%80%80%e3%82%b3%e3%83%94%e3%83%a5%e3%83%a9%e6%96%87%ef%bc%88%e4%b8%81%e5%af%a7%e4%bd%93%ef%bc%89/"
+   ]
+  },
+  {
+   "grammar": "mo",
+   "title": "Dire « aussi » : も",
+   "body": "も se place juste après la personne ou la chose qui s'ajoute, et prend la place de は. Quelqu'un dit 学生です ; tu l'es aussi : 私も学生です. Dans une question, c'est pareil : ケンさんも学生ですか demande si Ken l'est aussi. Dans une phrase négative, も se traduit par « non plus » : 私も学生じゃないです, « moi non plus, je ne suis pas étudiant ».",
+   "trap": "En français, « aussi » se promène : « je suis aussi étudiant » peut vouloir dire « moi comme toi » ou « en plus d'autre chose ». En japonais, も colle au mot qui s'ajoute : 私も veut dire « moi comme quelqu'un d'autre ». Et ne garde pas は à côté : も le remplace.",
+   "register": "も ne change rien à la politesse : c'est la fin de la phrase qui la porte.",
+   "examples": [
+    "l03-watashimo",
+    "l03-tomodachi-mo"
+   ],
+   "refs": [
+    "https://imabi.org/the-particle-mo-%e3%82%82-i-also-too/",
+    "https://www.tofugu.com/japanese-grammar/particle-mo/"
+   ]
+  },
+  {
+   "grammar": "no-noms",
+   "title": "Relier deux noms : の",
+   "body": "Dans « A の B », le nom principal est B, et A précise de quel B il s'agit : 英語の先生, « professeur d'anglais » ; 大学の先輩, « un ancien de l'université » ; 私の専門, « ma spécialité ». どこの会社 demande de quelle entreprise, ou d'où. の peut aussi réunir deux façons de désigner la même personne : 友達のゆきさん, « Yuki, mon amie ».",
+   "trap": "L'ordre est souvent l'inverse du français. « Professeur d'anglais » donne 英語の先生, avec l'anglais d'abord. 先生の英語 voudrait dire « l'anglais du professeur ».",
+   "register": "の s'emploie dans tous les registres.",
+   "examples": [
+    "l03-senmon",
+    "l03-senpai",
+    "l03-doko-gakusei"
+   ],
+   "refs": [
+    "https://imabi.org/the-case-particle-%e3%81%ae-i/"
+   ]
+  }
+ ],
+ "guided": {
+  "sentence": "l03-senmon",
+  "intro": "On te demande ce que tu étudies. Réponds que ta spécialité, ce sont les maths, en construisant la phrase morceau par morceau.",
+  "steps": [
+   {
+    "upto": 2,
+    "text": "Commence par dire à qui est la spécialité : 私, puis の. Ensemble, ils font « mon », « ma »."
+   },
+   {
+    "upto": 3,
+    "text": "Ajoute 専門, la spécialité. Le nom principal vient après の."
+   },
+   {
+    "upto": 4,
+    "text": "は, lu « wa » : voilà de quoi tu parles, « ma spécialité »."
+   },
+   {
+    "upto": 7,
+    "text": "Donne la matière, puis です pour finir poliment : 数学です."
+   }
+  ]
+ },
+ "roleplay": [
+  {
+   "speaker": "ken",
+   "sentence": "l03-ken-eigo"
+  },
+  {
+   "exercise": "l03-r1",
+   "speaker": "leo",
+   "sentence": "l03-leo-sensei"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l03-ken-ryugakusei"
+  },
+  {
+   "exercise": "l03-r2",
+   "speaker": "leo",
+   "sentence": "l03-leo-senmon"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l03-watashi-kaishain"
+  },
+  {
+   "exercise": "l03-r3",
+   "speaker": "leo",
+   "sentence": "l03-leo-kaisha"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l03-ken-france"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l03-e1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Ken te demande si tu es professeur. Ce n'est pas le cas. Que réponds-tu ?",
+   "because": "いいえ, puis le nom, puis じゃないです : la négation se met après le nom.",
+   "options": [
+    {
+     "text": "いいえ、先生です。",
+     "correct": false,
+     "why": "Tu commences par « non », puis tu affirmes que tu es professeur. Les deux se contredisent."
+    },
+    {
+     "text": "いいえ、先生じゃないです。",
+     "correct": true
+    },
+    {
+     "text": "いいえ、じゃないです先生。",
+     "correct": false,
+     "why": "La négation ne précède pas le nom comme « ne pas » en français : 先生 vient d'abord."
+    }
+   ]
+  },
+  {
+   "id": "l03-e2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Comment dit-on « professeur d'anglais » ?",
+   "because": "Le nom principal, 先生, vient en dernier. 英語 précise de quel professeur il s'agit.",
+   "options": [
+    {
+     "text": "英語の先生",
+     "correct": true
+    },
+    {
+     "text": "先生の英語",
+     "correct": false,
+     "why": "Dans ce sens, le nom principal est 英語 : « l'anglais du professeur »."
+    },
+    {
+     "text": "英語も先生",
+     "correct": false,
+     "why": "も veut dire « aussi ». Il ne relie pas les deux noms : il dit que l'anglais, lui aussi, est professeur."
+    }
+   ]
+  },
+  {
+   "id": "l03-e3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Yuki dit : 学生です。 Toi aussi, tu es étudiant. Que dis-tu ?",
+   "because": "も se place après 私, la personne qui s'ajoute, et remplace は.",
+   "options": [
+    {
+     "text": "私の学生です。",
+     "correct": false,
+     "why": "の relie deux noms : cela veut dire « c'est mon étudiant »."
+    },
+    {
+     "text": "私も学生じゃないです。",
+     "correct": false,
+     "why": "C'est « moi non plus, je ne suis pas étudiant ». Or tu l'es."
+    },
+    {
+     "text": "私も学生です。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l03-e4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Ken veut dire qu'il est employé de bureau. Que dit-il ?",
+   "because": "会社員 désigne la personne qui travaille dans une entreprise, 会社 l'entreprise elle-même.",
+   "options": [
+    {
+     "text": "会社です。",
+     "correct": false,
+     "why": "会社, c'est l'entreprise. La phrase dirait « c'est une entreprise »."
+    },
+    {
+     "text": "会社員です。",
+     "correct": true
+    },
+    {
+     "text": "社長です。",
+     "correct": false,
+     "why": "社長 est la personne qui dirige l'entreprise : c'est un autre métier."
+    }
+   ]
+  },
+  {
+   "id": "l03-e5",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Comment dis-tu « ma spécialité, ce sont les maths » ?",
+   "because": "De qui est la spécialité (私の), de quoi tu parles (専門は), puis ce que tu en dis (数学です).",
+   "options": [
+    {
+     "text": "私の専門は数学です。",
+     "correct": true
+    },
+    {
+     "text": "数学の専門は私です。",
+     "correct": false,
+     "why": "Ici, on parle de « la spécialité des maths » et on dit que c'est toi. Le sens est renversé."
+    },
+    {
+     "text": "私は専門の数学です。",
+     "correct": false,
+     "why": "La phrase dit que toi, tu es les maths. Pour parler de ta spécialité, mets 私の専門 devant は."
+    }
+   ]
+  },
+  {
+   "id": "l03-e6",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Ken. Que dit-il de lui ?",
+   "because": "学生じゃないです : il n'est pas étudiant. Puis 会社員です : il est employé de bureau.",
+   "sentence": "l03-ken-kaishain",
+   "listen": true,
+   "options": [
+    {
+     "text": "Il est étudiant.",
+     "correct": false,
+     "why": "Il dit le contraire : じゃないです nie le mot qui précède."
+    },
+    {
+     "text": "Il est employé de bureau.",
+     "correct": true
+    },
+    {
+     "text": "Il dirige une entreprise.",
+     "correct": false,
+     "why": "Pour cela, tu aurais entendu 社長."
+    }
+   ]
+  },
+  {
+   "id": "l03-e7",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Ken. Qui est fonctionnaire ?",
+   "because": "大学の先輩 : quelqu'un de son université, arrivé avant lui. C'est de cette personne qu'il dit 公務員です.",
+   "sentence": "l03-senpai",
+   "listen": true,
+   "options": [
+    {
+     "text": "Ken lui-même.",
+     "correct": false,
+     "why": "La phrase commence par de qui il parle, 大学の先輩, et ce n'est pas lui."
+    },
+    {
+     "text": "Un de ses professeurs d'université.",
+     "correct": false,
+     "why": "Un professeur se dit 先生. Tu as entendu 先輩, un aîné."
+    },
+    {
+     "text": "Un ancien de son université.",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l03-e8",
+   "part": "B",
+   "type": "order",
+   "instruction": "Dis que ton ami de l'université est, lui aussi, étudiant étranger.",
+   "because": "大学の précise de quel ami il s'agit, も suit ce groupe, et 留学生です ferme.",
+   "sentence": "l03-tomodachi-mo",
+   "pieces": [
+    "友達",
+    "も",
+    "留学生です",
+    "大学",
+    "の"
+   ],
+   "accepted": [
+    [
+     "大学",
+     "の",
+     "友達",
+     "も",
+     "留学生です"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "友達",
+      "の",
+      "大学",
+      "も",
+      "留学生です"
+     ],
+     "why": "L'ordre des noms est inversé : tu parles alors de l'université de ton ami."
+    },
+    {
+     "order": [
+      "大学",
+      "も",
+      "友達",
+      "の",
+      "留学生です"
+     ],
+     "why": "も et の sont à l'envers : の relie 大学 à 友達, et も suit le groupe entier."
+    },
+    {
+     "order": [
+      "友達",
+      "も",
+      "大学",
+      "の",
+      "留学生です"
+     ],
+     "why": "La phrase se dit, mais 大学の porte alors sur 留学生. Pour parler d'un ami de l'université, mets 大学の devant 友達."
+    }
+   ]
+  },
+  {
+   "id": "l03-e9",
+   "part": "B",
+   "type": "order",
+   "instruction": "Reconstitue la phrase de Ken : il n'est pas étudiant.",
+   "because": "De qui il parle (私は), le nom (学生), puis la négation à la fin.",
+   "sentence": "l03-gakusei-ja",
+   "pieces": [
+    "じゃありません",
+    "は",
+    "学生",
+    "私"
+   ],
+   "accepted": [
+    [
+     "私",
+     "は",
+     "学生",
+     "じゃありません"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "私",
+      "は",
+      "じゃありません",
+      "学生"
+     ],
+     "why": "La négation suit le nom qu'elle nie : 学生 vient d'abord."
+    },
+    {
+     "order": [
+      "学生",
+      "は",
+      "私",
+      "じゃありません"
+     ],
+     "why": "Cela veut dire « l'étudiant, ce n'est pas moi ». Ici, on parle de Ken : 私 vient en premier."
+    }
+   ]
+  },
+  {
+   "id": "l03-e10",
+   "part": "B",
+   "type": "input",
+   "instruction": "Écoute et écris ce que tu entends.",
+   "because": "私も学生です : « moi aussi, je suis étudiant ». も s'entend à la place de は.",
+   "sentence": "l03-watashimo",
+   "listen": true,
+   "accepted": [
+    "私も学生です",
+    "わたしもがくせいです",
+    "私もがくせいです",
+    "わたしも学生です"
+   ],
+   "mistakes": [
+    {
+     "text": "私は学生です",
+     "why": "Écoute la particule après 私 : c'est も, « aussi », et non は."
+    },
+    {
+     "text": "わたしはがくせいです",
+     "why": "Écoute la particule après わたし : c'est も, « aussi », et non は."
+    }
+   ]
+  },
+  {
+   "id": "l03-e11",
+   "part": "B",
+   "type": "input",
+   "instruction": "Ken te prend pour un professeur. Réponds poliment, en japonais : « je ne suis pas professeur ».",
+   "because": "先生じゃないです ou 先生ではありません. Le plus naturel est de commencer par いいえ.",
+   "accepted": [
+    "先生じゃないです",
+    "先生ではありません",
+    "先生じゃありません",
+    "先生ではないです",
+    "私は先生じゃないです",
+    "私は先生ではありません",
+    "私は先生じゃありません",
+    "私は先生ではないです",
+    "いいえ、先生じゃないです",
+    "いいえ、先生ではありません",
+    "いいえ、先生じゃありません",
+    "いいえ、先生ではないです",
+    "いいえ、私は先生じゃないです",
+    "いいえ、私は先生ではありません",
+    "いいえ、私は先生じゃありません",
+    "いいえ、私は先生ではないです",
+    "せんせいじゃないです",
+    "いいえ、せんせいじゃないです",
+    "わたしはせんせいじゃないです",
+    "いいえ、わたしはせんせいじゃないです",
+    "せんせいではありません",
+    "いいえ、せんせいではありません",
+    "せんせいじゃありません",
+    "いいえ、せんせいじゃありません",
+    "いえ、先生じゃないです",
+    "いえ、先生ではありません",
+    "いいえ、先生じゃないんです",
+    "先生じゃないんです",
+    "いいえ、先生じゃないです。大学生です",
+    "いいえ、先生じゃないです。学生です",
+    "いいえ、先生ではありません。大学生です",
+    "いいえ、先生ではありません。学生です",
+    "いいえ、私は先生じゃないです。大学生です",
+    "いいえ、教師じゃないです",
+    "いいえ、英語の先生じゃないです",
+    "英語の先生じゃないです",
+    "いいえ、僕は先生じゃないです",
+    "いいえ、違います"
+   ],
+   "mistakes": [
+    {
+     "text": "いいえ、先生です",
+     "why": "Tu dis « non » puis tu affirmes que tu es professeur."
+    },
+    {
+     "text": "先生じゃないですか",
+     "why": "Avec か, ce n'est plus une correction : tu poses une question."
+    },
+    {
+     "text": "はい、先生じゃないです",
+     "why": "はい veut dire « oui, c'est ça ». Pour corriger Ken, commence par いいえ."
+    },
+    {
+     "text": "いいえ、先生じゃない",
+     "why": "La phrase se dit entre proches. Avec un voisin, garde です."
+    }
+   ]
+  },
+  {
+   "id": "l03-e12",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Ken dit qu'il est employé de bureau. Demande-lui dans quelle entreprise.",
+   "because": "どこの会社ですか : どこの demande de quelle entreprise il s'agit.",
+   "options": [
+    {
+     "text": "会社のどこですか。",
+     "correct": false,
+     "why": "Les noms sont à l'envers : tu demandes quel endroit de l'entreprise."
+    },
+    {
+     "text": "会社の人ですか。",
+     "correct": false,
+     "why": "Cela demande si Ken fait partie de l'entreprise, pas de quelle entreprise il s'agit."
+    },
+    {
+     "text": "どこの会社ですか。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l03-r1",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Ken te prend pour un professeur d'anglais. Corrige-le : tu es étudiant à l'université.",
+   "because": "いいえ, la négation après 先生, puis ce que tu es vraiment.",
+   "sentence": "l03-leo-sensei",
+   "options": [
+    {
+     "text": "はい、先生じゃないです。大学生です。",
+     "correct": false,
+     "why": "はい confirme ce que Ken a dit, puis tu dis le contraire. Commence par いいえ."
+    },
+    {
+     "text": "いいえ、大学生じゃないです。先生です。",
+     "correct": false,
+     "why": "Tu nies ce que tu es et tu affirmes ce que tu n'es pas."
+    },
+    {
+     "text": "いいえ、先生じゃないです。大学生です。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l03-r2",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Ken demande si tu es étudiant étranger. Confirme, et dis que ta spécialité est les maths.",
+   "because": "はい pour confirmer, puis 専門は数学です.",
+   "sentence": "l03-leo-senmon",
+   "options": [
+    {
+     "text": "はい、留学生です。専門は数学です。",
+     "correct": true
+    },
+    {
+     "text": "いいえ、留学生です。専門は数学です。",
+     "correct": false,
+     "why": "いいえ dit « non », puis tu confirmes : les deux se contredisent."
+    },
+    {
+     "text": "はい、留学生です。専門は数学じゃないです。",
+     "correct": false,
+     "why": "La dernière partie dit que les maths ne sont pas ta spécialité."
+    }
+   ]
+  },
+  {
+   "id": "l03-r3",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Ken vient de dire qu'il est employé de bureau. Demande-lui dans quelle entreprise.",
+   "because": "どこの会社ですか porte sur l'entreprise.",
+   "sentence": "l03-leo-kaisha",
+   "options": [
+    {
+     "text": "どこの学生ですか。",
+     "correct": false,
+     "why": "Ken n'est pas étudiant : il vient de dire qu'il travaille."
+    },
+    {
+     "text": "会社員ですか。",
+     "correct": false,
+     "why": "Il vient de le dire. Tu veux savoir dans quelle entreprise."
+    },
+    {
+     "text": "どこの会社ですか。",
+     "correct": true
+    }
+   ]
+  }
+ ]
+}

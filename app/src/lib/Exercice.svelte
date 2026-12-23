@@ -2,16 +2,16 @@
   import { onMount } from "svelte";
   import * as wanakana from "wanakana";
   import type { Exercise } from "../../../schema/content.ts";
-  import { lexique, phrases } from "./contenu.ts";
+  import { phrases } from "./contenu.ts";
   import Ecouter from "./Ecouter.svelte";
   import { etat, ui } from "./etat.svelte.ts";
   import Icone from "./Icone.svelte";
   import Phrase from "./Phrase.svelte";
-  import { juge, jugeOrdre, type Jugement } from "./reponses.ts";
+  import { juge, jugeOrdre, type Jugement, type Lexique } from "./reponses.ts";
   import { joue, son } from "./son.svelte.ts";
   import Texte from "./Texte.svelte";
 
-  let { ex, fini, suite = "Suite" }: { ex: Exercise; fini: (juste: boolean) => void; suite?: string } = $props();
+  let { ex, lexique, fini, suite = "Suite" }: { ex: Exercise; lexique: Lexique; fini: (juste: boolean) => void; suite?: string } = $props();
   // Un exercice garde son état tant qu'il est affiché : le parent le recrée avec {#key}.
   // svelte-ignore state_referenced_locally
   const options = ex.type === "choice" ? [...ex.options].sort(() => Math.random() - 0.5) : [];

@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Lesson } from "../../../schema/content.ts";
-  import { ecrit, fiches, plans } from "../lib/contenu.ts";
+  import { ecrit, fiches, planDe } from "../lib/contenu.ts";
   import { etat, ui } from "../lib/etat.svelte.ts";
   import Feuille from "../lib/Feuille.svelte";
   import Icone from "../lib/Icone.svelte";
@@ -8,7 +8,7 @@
   import Texte from "../lib/Texte.svelte";
 
   let { lecon, apres }: { lecon: Lesson; apres: () => void } = $props();
-  const plan = $derived(plans.find((p) => p.id === lecon.id)!);
+  const plan = $derived(planDe(lecon.id));
   const restes = $derived(ETAPES.filter((e) => e.id !== "bilan" && !etat.etapes.has(`${lecon.id}/${e.id}`)));
   const inscrite = $derived(etat.journal.some((e) => e.k === "apprend" && e.lecon === lecon.id));
   const aFaire = $derived.by(() => { const f = etat.file(Date.now()); return f.dues.length + f.nouvelles.length; });

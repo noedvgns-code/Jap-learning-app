@@ -71,6 +71,8 @@ export function validInput(): Input {
       { id: "mot:1473740", file: "m.mp3", reading: "かう", voice: "a" },
     ],
     tatoeba: new Map([["4702", ["mookeee", "何かしてみましょう。"]]]),
+    mots: new Map([["1206900", { kanji: ["学生"], kana: ["がくせい"], usually_kana: false }]]),
+    notes: { L39: {} },
     hasFile: () => true,
     published: ["L39"],
     speakers: ["yuki", "leo"],

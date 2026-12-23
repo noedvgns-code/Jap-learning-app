@@ -35,6 +35,8 @@ export function loadContent(): Input {
     exceptions: z.array(ReadingException).parse(readOr("content/reading-exceptions.json", [])),
     audio: z.array(AudioEntry).parse(readOr("content/audio.json", [])),
     tatoeba: loadTatoeba(),
+    mots: new Map((read("data/words.json") as { id: string; kanji: string[]; kana: string[]; usually_kana: boolean }[]).map((m) => [m.id, m])),
+    notes: Object.fromEntries(readdirSync(join(ROOT, "content/notes")).map((f) => [f.replace(".json", ""), z.record(z.string(), z.string()).parse(read(`content/notes/${f}`))])),
     hasFile: (p) => existsSync(join(ROOT, "public/audio", p)),
     published: z.array(z.string()).parse(readOr("content/published.json", [])),
     speakers: Object.keys(z.record(z.string(), Speaker).parse(read("content/speakers.json"))),
