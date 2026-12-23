@@ -19,5 +19,26 @@
    "style": 10002,
    "label": "VOICEVOX Nemo, voix masculine 3"
   }
+ },
+ "sato": {
+  "name": "Mme Satō",
+  "voice": {
+   "style": 10008,
+   "label": "VOICEVOX Nemo, voix féminine 5"
+  }
+ },
+ "ken": {
+  "name": "Ken",
+  "voice": {
+   "style": 10000,
+   "label": "VOICEVOX Nemo, voix masculine 2"
+  }
+ },
+ "mori": {
+  "name": "Mme Mori",
+  "voice": {
+   "style": 10003,
+   "label": "VOICEVOX Nemo, voix féminine 4"
+  }
  }
 }

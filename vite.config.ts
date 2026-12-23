@@ -25,7 +25,8 @@ export function assemble(brouillons: boolean) {
   const plans = programme.filter((p) => lecons.some((l) => l.id === p.id)).map(({ id, title, words, kanji, grammar }) => ({ id, title, words, kanji, grammar }));
   const lieux = Object.fromEntries([...new Set(lecons.map((l) => l.place))].map((l) => [l, Place.parse(lis(`content/places/${l}.json`))]));
   const utiles = new Set([...plans.flatMap((p) => p.words), ...lecons.flatMap((l) => l.sentences.flatMap((s) => s.seg.flatMap((g) => g.w ?? []))), ...Object.values(lieux).flatMap((l) => l.objects.map((o) => o.w))]);
-  const notes = lis<Record<string, string>>("content/word-notes.json");
+  // Notes communes, puis celles de chaque leçon : deux rédacteurs n'écrivent jamais dans le même fichier.
+  const notes: Record<string, string> = Object.assign({}, lis("content/word-notes.json"), ...readdirSync(join(ici, "content/notes")).sort().map((f) => lis(`content/notes/${f}`)));
   const mots = lis<Mot[]>("data/words.json").filter((m) => utiles.has(m.id));
   const fiches = Object.fromEntries(mots.map(({ id, kanji, kana, usually_kana, fr, fr_source, level }) => [id, { id, kanji, kana, usually_kana, fr: fr.map(typo), fr_source, level, ...(notes[id] && { note: typo(notes[id]) }) }]));
   const enseignes = new Set(plans.flatMap((p) => p.kanji));
@@ -66,7 +67,7 @@ const travailleur: Plugin = {
       const leconsEn = { handler: "CacheFirst" as const, options: { cacheName: "lecons" } };
       const { warnings } = await generateSW({
         globDirectory: join(ici, "dist"),
-        globPatterns: ["**/*.{html,js,css,woff2,webmanifest,png}", "assets/{yuki,leo,tanaka,bord}-*.webp"],
+        globPatterns: ["**/*.{html,js,css,woff2,webmanifest,png}", `assets/{${readdirSync(join(ici, "decors/interface")).map((f) => f.replace(".webp", "")).join(",")}}-*.webp`],
         swDest: join(ici, "dist/sw.js"),
         inlineWorkboxRuntime: true,
         sourcemap: false,

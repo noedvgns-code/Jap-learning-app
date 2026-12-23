@@ -14,6 +14,7 @@ export function caracteres(): Set<string> {
   const texte = [
     ...lessons.map((f) => read(`content/lessons/${f}`)),
     read("content/word-notes.json"),
+    ...readdirSync(join(ROOT, "content/notes")).map((f) => read(`content/notes/${f}`)),
     JSON.stringify((JSON.parse(read("data/words.json")) as { id: string }[]).filter((w) => words.has(w.id))),
     JSON.stringify(plan),
     ...Array.from({ length: 0x30ff - 0x3041 }, (_, i) => String.fromCharCode(0x3041 + i)),

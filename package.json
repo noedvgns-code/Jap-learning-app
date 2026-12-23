@@ -16,7 +16,8 @@
     "decors": "tsx decors/rendu.ts",
     "police": "tsx pipeline/police.ts",
     "audio": ".venv/bin/python pipeline/audio.py",
-    "parcours": "playwright test --trace off"
+    "parcours": "playwright test --trace off",
+    "cherche": "tsx pipeline/cherche.ts"
   },
   "dependencies": {
     "@fontsource/alegreya-sans": "^5.3.1",
