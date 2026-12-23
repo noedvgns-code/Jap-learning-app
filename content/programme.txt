@@ -21,7 +21,7 @@ Mon week-end|toit d'immeuble|Enchaîner plusieurs activités dans un récit cour
 Pourquoi ?|salon de thé|Expliquer un choix et demander une raison.|〜から (cause) ; どうして ; あまり・全然 + négation|言 話 聞 読 書
 Café ou thé ?|salon de thé|Comparer et choisir.|A は B より ; 〜のほうが ; いちばん|茶 肉 魚 野 菜
 #M4|Manger et demander|commander, demander un service, comprendre un refus poli
-À l'izakaya|ruelle d'izakaya|Commander pour deux, avec les quantités.|compteurs 〜つ・〜人・〜本 ; quantité placée avant le verbe|料 理 味 飯 品
+À l'izakaya|ruelle d'izakaya|Commander pour deux, avec les quantités.|compteurs 〜つ・〜人・〜本 ; quantité placée avant le verbe ; や・など (liste ouverte)|料 理 味 飯 品
 Pouvez-vous… ?|yatai|Demander un service et remercier.|〜てください ; すみません・ありがとうございます (nuances) ; もう一度|手 口 目 耳 足
 Je peux ?|temple de montagne|Demander une permission, comprendre une interdiction.|〜てもいいですか ; 〜てはいけません|入 立 待 持 使
 Où habites-tu ?|rue de quartier|Dire où je vis et ce que je suis en train de faire.|〜ている (action en cours) ; 〜ている (état) ; まだ・もう|住 所 家 知 仕
@@ -30,19 +30,19 @@ Sans porc, s'il vous plaît|ruelle d'izakaya|Signaler ce que je ne mange pas, ch
 #M5|Parler entre amis|comprendre et utiliser le registre familier sans me tromper de personne
 Entre nous|toit d'immeuble|Un collègue de mon âge propose de se parler familièrement.|forme du dictionnaire ; forme en ない ; particules omises à l'oral|男 女 子 母 父
 T'as fait quoi ?|toit d'immeuble|Raconter sa soirée à un ami.|forme en た ; なかった ; だ・じゃない (familier)|兄 弟 姉 妹 親
-Tu as déjà essayé ?|sentō|Parler de ses expériences au Japon.|〜たことがある ; 〜たり〜たりする|北 東 西 南 京
+Tu as déjà essayé ?|sentō|Parler de ses expériences au Japon.|〜たことがある ; 〜たり〜たりする ; adverbes en 〜く et 〜に|北 東 西 南 京
 Je trouve que…|librairie de Jinbōchō|Donner son opinion avec mesure.|〜と思う ; 〜と言う ; でしょう・だろう|心 意 考 新 古
 En fait, c'est que…|salle de classe|Expliquer une situation, adoucir une demande.|〜んです・〜の ; けど (pour adoucir) ; よね|体 病 院 医 薬
 L'art de l'écoute|ruelle d'izakaya|Suivre un long récit avec les bonnes réactions.|相槌 : うん・へえ・なるほど ; それで (relancer) ; passer du poli au familier|声 顔 頭 物 事
 #M6|Se déplacer et se débrouiller|résoudre un problème concret par la parole
 Tout droit, puis à gauche|grande avenue de Tokyo la nuit|Demander son chemin et le répéter pour vérifier.|〜と (conséquence automatique) ; を (parcours) ; 〜て、〜て (étapes)|外 町 村 地 図
-Le dernier train|quai de gare de campagne|Comprendre une annonce et un changement de quai.|〜とき ; まで et までに|乗 転 運 発 着
+Le dernier train|quai de gare de campagne|Comprendre une annonce et un changement de quai.|〜とき ; まで et までに ; くらい・ぐらい (environ)|乗 転 運 発 着
 J'ai perdu mon sac|intérieur de train|Décrire un objet perdu au guichet.|〜てしまう ; 〜かもしれない ; なにか・どこか・だれか|黒 白 青 赤 銀
 Il faut que…|réception d'hôtel|Comprendre une obligation, dire qu'on doit partir.|〜なければなりません・なきゃ ; 〜なくてもいい ; 〜てから|急 走 帰 送 早
 À la pharmacie|shōtengai|Décrire un symptôme, comprendre un conseil.|〜は〜が (thème et sujet) ; 〜たほうがいい ; 〜ないほうがいい|元 重 切 力 悪
 Réserver par téléphone|chambre de ryokan|Réserver une table ou une chambre, épeler son nom.|〜たいんですが ; 〜ていただけませんか ; dates et compteurs 〜名・〜泊|予 約 番 号 席
 #M7|Les autres et moi|parler des gens, demander et rendre service
-C'est qui, là-bas ?|festival d'été|Désigner et décrire quelqu'un dans la foule.|phrase qui précise un nom ; décrire une tenue (着ている・かぶっている)|服 洋 長 短 低
+C'est qui, là-bas ?|festival d'été|Désigner et décrire quelqu'un dans la foule.|phrase qui précise un nom ; décrire une tenue (着ている・かぶっている) ; 〜のが・〜のは (phrase changée en nom)|服 洋 長 短 低
 Un petit cadeau|salon de thé|Offrir, recevoir et remercier.|あげる・くれる・もらう ; 〜てあげる・〜てくれる・〜てもらう|花 犬 木 金 貸
 Tu sais cuisiner ?|chambre de ryokan|Dire ce qu'on sait ou peut faire.|forme potentielle ; 〜ことができる ; 上手・下手・得意|歌 写 真 英 漢
 Tu progresses !|salle de classe|Parler de ses progrès et de ses habitudes.|〜くなる・〜になる ; 〜ようになる ; 〜ようにする|字 教 習 勉 強
@@ -63,7 +63,7 @@ Trop, c'est trop|toit d'immeuble|Se plaindre un peu, avec tact.|〜すぎる ; �
 Pour quoi faire ?|grande avenue de Tokyo la nuit|Expliquer un but et un usage.|〜ために ; 〜のに (usage) ; 〜ように (but)|工 広 場 館 校
 Au travail|salle de classe|Comprendre une consigne et demander une précision.|〜なさい・ordre (à reconnaître) ; 〜と伝えてください ; 〜かた・〜でしょうか (demande polie)|社 員 業 働 研
 #M10|Raconter et bien se tenir|raconter une histoire et m'adapter à mon interlocuteur
-On m'a volé mon parapluie|grande avenue de Tokyo la nuit|Raconter ce qui m'est arrivé.|forme passive ; passif de désagrément|死 族 方 民 者
+On m'a volé mon parapluie|grande avenue de Tokyo la nuit|Raconter ce qui m'est arrivé.|forme passive ; passif de désagrément ; 〜らしい (il paraît que)|死 族 方 民 者
 Il m'a fait goûter|festival d'été|Raconter ce qu'on m'a fait ou laissé faire.|forme causative ; 〜させてください|最 初 当 部 堂
 Au téléphone, plus poli|réception d'hôtel|Reconnaître le langage honorifique qu'on m'adresse.|尊敬語 (verbes fréquents) ; お〜になる|以 起 引 合 去
 Je me permets de…|salon de thé|Parler de soi avec modestie.|謙譲語 (verbes fréquents) ; お〜する|田 文 説 建 門

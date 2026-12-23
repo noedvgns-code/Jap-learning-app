@@ -1,4 +1,4 @@
-import type { AudioEntry, GrammarPoint, ProgrammeLesson, ReadingException } from "../schema/content.ts";
+import type { AudioEntry, GrammarPoint, Particle, ProgrammeLesson, ReadingException } from "../schema/content.ts";
 
 export interface Issue {
   code: string;
@@ -35,6 +35,7 @@ export interface Input {
   lessons: unknown[];
   programme: ProgrammeLesson[];
   grammar: GrammarPoint[];
+  particles: Particle[];
   exceptions: ReadingException[];
   audio: AudioEntry[];
   /** Phrases de natifs importées : identifiant → [auteur, texte]. */

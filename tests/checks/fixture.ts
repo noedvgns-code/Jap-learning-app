@@ -1,7 +1,7 @@
 /** Mini-programme et leçon valides, réservés aux tests. Ce n'est pas du contenu de l'app. */
 import type { Lesson } from "../../schema/content.ts";
 import type { Input } from "../../checks/types.ts";
-import { loadGrammar } from "../../checks/load.ts";
+import { loadGrammar, loadParticles } from "../../checks/load.ts";
 import { readingOf } from "../../checks/japanese.ts";
 
 const plan = (id: string, words: string[], grammar: string[] = [], kanji: string[] = []) => ({
@@ -57,6 +57,7 @@ export function validInput(): Input {
       ...Array.from({ length: 20 }, (_, i) => plan(`L${i + 41}`, [])),
     ],
     grammar: loadGrammar(),
+    particles: loadParticles(),
     exceptions: [
       { sentence: "*", segment: "私", written: "わたし", sudachi: "わたくし", reason: "Lecture courante, admise par JMdict pour 私." },
       { sentence: "s-karai", segment: "辛い", written: "からい", sudachi: "つらい", reason: "Avec un plat, 辛い signifie « épicé » et se lit からい." },

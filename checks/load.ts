@@ -4,7 +4,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { gunzipSync } from "node:zlib";
 import { z } from "zod";
-import { AudioEntry, GrammarPoint, ProgrammeLesson, ReadingException } from "../schema/content.ts";
+import { AudioEntry, GrammarPoint, Particle, ProgrammeLesson, ReadingException } from "../schema/content.ts";
 import type { Analyse, Analysis, Input } from "./types.ts";
 
 export const ROOT = join(import.meta.dirname, "..");
@@ -12,6 +12,8 @@ const read = (path: string): unknown => JSON.parse(readFileSync(join(ROOT, path)
 const readOr = (path: string, fallback: unknown) => (existsSync(join(ROOT, path)) ? read(path) : fallback);
 
 export const loadGrammar = () => z.array(GrammarPoint).parse(read("content/grammar.json"));
+
+export const loadParticles = () => z.array(Particle).parse(read("content/particles.json"));
 
 function loadTatoeba() {
   const rows = gunzipSync(readFileSync(join(ROOT, "data/natives.tsv.gz"))).toString("utf8").trimEnd().split("\n");
@@ -29,6 +31,7 @@ export function loadContent(): Input {
     lessons: files.map((f) => read(`content/lessons/${f}`)),
     programme: z.array(ProgrammeLesson).parse(read("content/programme.json")),
     grammar: loadGrammar(),
+    particles: loadParticles(),
     exceptions: z.array(ReadingException).parse(readOr("content/reading-exceptions.json", [])),
     audio: z.array(AudioEntry).parse(readOr("content/audio.json", [])),
     tatoeba: loadTatoeba(),

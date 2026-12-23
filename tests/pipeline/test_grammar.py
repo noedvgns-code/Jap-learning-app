@@ -74,6 +74,18 @@ def test_ignore_les_faux_amis(text, gid):
 
 def test_identifiants_uniques_et_detecteur_ou_raison():
     points = json.loads(grammar.GRAMMAR.read_text("utf-8"))
-    assert len({p["id"] for p in points}) == len(points) == 162
+    assert len({p["id"] for p in points}) == len(points) == 167
     for p in points:
         assert bool(p["detect"]) != bool(p.get("why_no_detector")), p["id"]
+
+
+def test_deux_phrases_de_natifs_par_forme():
+    import gzip
+    with gzip.open(grammar.ROOT / "data" / "natives.tsv.gz", "rt", encoding="utf-8") as f:
+        natives = {r[0]: r[2] for r in (line.split("\t") for line in f)}
+    for p in json.loads(grammar.GRAMMAR.read_text("utf-8")):
+        if not p["detect"]:
+            continue
+        assert len(set(p["examples"])) >= 2, p["id"]
+        for i in p["examples"]:
+            assert p["id"] in found(natives[i]), (p["id"], natives[i])

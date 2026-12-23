@@ -3,11 +3,15 @@
 Entrée  : {"sentences": [{"id", "text"}], "words": [id JMdict]}
 Sortie  : {"sentences": {id: {"tokens", "grammar"}}, "words": {id: {"pairs", "gloss"}}}
 """
+import hashlib
 import json
+import os
 import sys
+from pathlib import Path
 
 import grammar
 import sources_io as src
+from fetch import CACHE, load_sources
 
 # Mots grammaticaux : couverts par les points de grammaire, pas par le vocabulaire.
 FUNCTION = ("助詞", "助動詞", "補助記号", "空白", "記号", "接頭辞", "接尾辞・名詞的", "接尾辞・形状詞的")
@@ -27,9 +31,25 @@ def pairs(entry: dict) -> list[list[str]]:
     return [[w, hiragana(r)] for w, r in out]
 
 
+def word_index() -> dict:
+    """Couples et premier sens de chaque mot. Gardé en cache, car JMdict entier est long à relire.
+
+    Le nom du fichier porte l'empreinte de JMdict et celle de ce script : jamais périmé.
+    """
+    code = hashlib.sha256(Path(__file__).read_bytes() + Path(src.__file__).read_bytes()).hexdigest()[:8]
+    path = CACHE / f"index-{load_sources()['jmdict_en']['sha256'][:12]}-{code}.json"
+    if path.exists():
+        return json.loads(path.read_text("utf-8"))
+    index = {i: {"pairs": pairs(e), "gloss": e["sense"][0]["gloss"][0]["text"]} for i, e in src.jmdict().items()}
+    tmp = path.with_suffix(f".{os.getpid()}.tmp")
+    tmp.write_text(json.dumps(index, ensure_ascii=False), "utf-8")
+    tmp.replace(path)
+    return index
+
+
 def main() -> None:
     data = json.load(sys.stdin)
-    tokenize, compiled, jm = grammar.make_tokenizer(), grammar.load(), src.jmdict()
+    tokenize, compiled, index = grammar.make_tokenizer(), grammar.load(), word_index()
     sentences = {}
     for s in data["sentences"]:
         toks = tokenize(s["text"])
@@ -44,10 +64,7 @@ def main() -> None:
             ],
             "grammar": grammar.detect(toks, compiled),
         }
-    words = {
-        i: {"pairs": pairs(jm[i]), "gloss": jm[i]["sense"][0]["gloss"][0]["text"]}
-        for i in data["words"] if i in jm
-    }
+    words = {i: index[i] for i in data["words"] if i in index}
     json.dump({"sentences": sentences, "words": words}, sys.stdout, ensure_ascii=False)
 
 

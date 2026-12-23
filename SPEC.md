@@ -168,11 +168,11 @@ Direction : l'album au crayon gras décrit dans `PROMPT.md`. L'image d'exemple n
 
 ## 8. Programme
 
-Volumes prévus : **60 leçons V1, 162 points de grammaire, 300 kanji, 1 653 mots**, plus 9 séances de kana. V2 : 36 leçons de N3, 144 points de grammaire, et 86 leçons en 28 séries.
+Volumes prévus : **60 leçons V1, 167 points de grammaire, 300 kanji, 1 653 mots**, plus 9 séances de kana. V2 : 36 leçons de N3, 144 points de grammaire, et 86 leçons en 28 séries.
 
 - **Kanji de la V1** : les 284 des anciens niveaux 4 et 3 du JLPT selon KANJIDIC2, plus 16 choisis pour leur utilité (番 号 予 約 階 付 押 閉 最 初 内 当 変 席 温 部). Chacun est affecté à une seule leçon, vérifié par script. Les 100 à écrire de mémoire sont dans `content/kanji-to-write.txt`.
 - **Mots** : 1 653, soit les listes N5 et N4 (moins 19 mots disparus ou remplacés, comme le télégramme) et environ 380 mots de conversation et de vie pratique. Répartis par thème, 16 à 35 par leçon, dans `content/words-by-lesson.txt`.
-- **Grammaire** : 155 des 162 points ont un détecteur, essayé sur 115 061 phrases de natifs : toutes ces formes y sont attestées. Les 7 autres (réactions, registre, vocabulaire) ne se repèrent pas à une forme. Les explications restent à écrire et à relire.
+- **Grammaire** : 160 des 167 points ont un détecteur, essayé sur 115 061 phrases de natifs : toutes ces formes y sont attestées. Les 7 autres (réactions, registre, vocabulaire) ne se repèrent pas à une forme. Les explications restent à écrire et à relire.
 - Un test de placement permet de sauter les kana et les modules déjà acquis.
 
 ### Kana
@@ -267,7 +267,7 @@ Lecture : **titre** (lieu), situation, grammaire, kanji.
 À la fin, je sais commander, demander un service, comprendre un refus poli.
 
 - **L19 · À l'izakaya** (ruelle d'izakaya). Commander pour deux, avec les quantités.
-  - Grammaire : compteurs 〜つ・〜人・〜本 ; quantité placée avant le verbe
+  - Grammaire : compteurs 〜つ・〜人・〜本 ; quantité placée avant le verbe ; や・など (liste ouverte)
   - Kanji : 料 理 味 飯 品
 - **L20 · Pouvez-vous… ?** (yatai). Demander un service et remercier.
   - Grammaire : 〜てください ; すみません・ありがとうございます (nuances) ; もう一度
@@ -296,7 +296,7 @@ Lecture : **titre** (lieu), situation, grammaire, kanji.
   - Grammaire : forme en た ; なかった ; だ・じゃない (familier)
   - Kanji : 兄 弟 姉 妹 親
 - **L27 · Tu as déjà essayé ?** (sentō). Parler de ses expériences au Japon.
-  - Grammaire : 〜たことがある ; 〜たり〜たりする
+  - Grammaire : 〜たことがある ; 〜たり〜たりする ; adverbes en 〜く et 〜に
   - Kanji : 北 東 西 南 京
 - **L28 · Je trouve que…** (librairie de Jinbōchō). Donner son opinion avec mesure.
   - Grammaire : 〜と思う ; 〜と言う ; でしょう・だろう
@@ -316,7 +316,7 @@ Lecture : **titre** (lieu), situation, grammaire, kanji.
   - Grammaire : 〜と (conséquence automatique) ; を (parcours) ; 〜て、〜て (étapes)
   - Kanji : 外 町 村 地 図
 - **L32 · Le dernier train** (quai de gare de campagne). Comprendre une annonce et un changement de quai.
-  - Grammaire : 〜とき ; まで et までに
+  - Grammaire : 〜とき ; まで et までに ; くらい・ぐらい (environ)
   - Kanji : 乗 転 運 発 着
 - **L33 · J'ai perdu mon sac** (intérieur de train). Décrire un objet perdu au guichet.
   - Grammaire : 〜てしまう ; 〜かもしれない ; なにか・どこか・だれか
@@ -336,7 +336,7 @@ Lecture : **titre** (lieu), situation, grammaire, kanji.
 À la fin, je sais parler des gens, demander et rendre service.
 
 - **L37 · C'est qui, là-bas ?** (festival d'été). Désigner et décrire quelqu'un dans la foule.
-  - Grammaire : phrase qui précise un nom ; décrire une tenue (着ている・かぶっている)
+  - Grammaire : phrase qui précise un nom ; décrire une tenue (着ている・かぶっている) ; 〜のが・〜のは (phrase changée en nom)
   - Kanji : 服 洋 長 短 低
 - **L38 · Un petit cadeau** (salon de thé). Offrir, recevoir et remercier.
   - Grammaire : あげる・くれる・もらう ; 〜てあげる・〜てくれる・〜てもらう
@@ -405,7 +405,7 @@ Lecture : **titre** (lieu), situation, grammaire, kanji.
 À la fin, je sais raconter une histoire et m'adapter à mon interlocuteur.
 
 - **L55 · On m'a volé mon parapluie** (grande avenue de Tokyo la nuit). Raconter ce qui m'est arrivé.
-  - Grammaire : forme passive ; passif de désagrément
+  - Grammaire : forme passive ; passif de désagrément ; 〜らしい (il paraît que)
   - Kanji : 死 族 方 民 者
 - **L56 · Il m'a fait goûter** (festival d'été). Raconter ce qu'on m'a fait ou laissé faire.
   - Grammaire : forme causative ; 〜させてください

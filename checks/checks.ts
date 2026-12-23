@@ -78,6 +78,14 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
         if (isKnown(lessonOf) || learned.some((k) => h.tokens.every((x) => k.tokens.includes(x)))) continue;
         add("G01", at, `grammaire pas encore vue : ${grammar.get(h.id)?.title ?? h.id} (${lessonOf})`);
       }
+      // Un mot grammatical qu'aucune forme connue n'explique (らしい, ばかり…) ne passe jamais en silence.
+      const explained = new Set(a.grammar.flatMap((h) => h.tokens));
+      const whole = wholeWords(s.seg);
+      for (const t of a.tokens) {
+        if (!/^(助詞|助動詞|接尾辞|接頭辞)/.test(t.pos) || explained.has(t.begin) || whole.has(t.begin)) continue;
+        if (input.particles.some((p) => p.surface === t.surface && t.pos.startsWith(p.pos) && isKnown(p.lesson))) continue;
+        add("G04", at, `mot grammatical non identifié : ${t.surface} (${t.pos})`);
+      }
       for (const g of s.shows) {
         const point = grammar.get(g);
         if (!point) add("I01", at, `point de grammaire inconnu : ${g}`);
@@ -92,6 +100,18 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
           add("A02", at, `audio lu « ${file.reading} », texte lu « ${readingOf(s.seg)} »`);
         }
       }
+    }
+
+    /** Positions couvertes par un mot écrit tel quel dans JMdict : le も de もう一度 n'est pas une particule. */
+    function wholeWords(segs: Segment[]) {
+      const out = new Set<number>();
+      let pos = 0;
+      for (const seg of segs) {
+        const whole = seg.name || (seg.w && analysis.words[seg.w]?.pairs.some(([w]) => w === seg.t));
+        for (let i = 0; i < seg.t.length; i++) if (whole) out.add(pos + i);
+        pos += seg.t.length;
+      }
+      return out;
     }
 
     function checkSegment(seg: Segment, begin: number, end: number, tokens: Token[], at: string) {

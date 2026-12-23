@@ -28,6 +28,7 @@ const ERRORS: [string, string, Edit][] = [
   ["mot sans fiche", "V02", (l) => { delete seg(l, "s-gakusei", 2).w; }],
   ["grammaire enseignée plus tard", "G01", (l) => { sentence(l, "s-atta").seg.splice(4, 1, { t: "会わされた", r: "あわされた", w: "1198180" }); }],
   ["phrase qui n'illustre pas le point annoncé", "G02", (l) => { sentence(l, "s-gakusei").shows = ["tari-tari"]; }],
+  ["mot grammatical qu'aucune leçon n'explique", "G04", (l) => { sentence(l, "s-gakusei").seg.splice(3, 1, { t: "ばかり" }, { t: "です" }); }],
   ["point annoncé jamais expliqué", "G03", (l) => { l.explanations = []; }],
   ["choix sans bonne réponse", "E01", (l) => { exercise(l, "choice").options[0]!.correct = false; }],
   ["choix sans mauvaise réponse", "E01", (l) => { exercise(l, "choice").options[1]!.correct = true; }],

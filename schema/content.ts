@@ -75,7 +75,12 @@ export const GrammarPoint = z.strictObject({
   lesson: lessonId,
   detect: z.array(text),
   why_no_detector: text.optional(),
+  /** Phrases de natifs (Tatoeba) qui attestent la forme. Pas encore traduites ni relues pour l'app. */
+  examples: z.array(z.string().regex(/^\d+$/)).optional(),
 });
+
+/** Leçon à partir de laquelle un mot grammatical est connu dans son usage de base. */
+export const Particle = z.strictObject({ surface: text, pos: text, lesson: lessonId });
 
 export const ProgrammeLesson = z.strictObject({
   id: lessonId,
@@ -107,6 +112,7 @@ export type Sentence = z.infer<typeof Sentence>;
 export type Exercise = z.infer<typeof Exercise>;
 export type Lesson = z.infer<typeof Lesson>;
 export type GrammarPoint = z.infer<typeof GrammarPoint>;
+export type Particle = z.infer<typeof Particle>;
 export type ProgrammeLesson = z.infer<typeof ProgrammeLesson>;
 export type ReadingException = z.infer<typeof ReadingException>;
 export type AudioEntry = z.infer<typeof AudioEntry>;
