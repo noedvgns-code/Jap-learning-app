@@ -278,6 +278,7 @@ test("chercher un mot : français, lettres latines, mots rares, puis sans connex
   expect(await dehors(page)).toEqual([]);
   // Un mot déjà vu dans une leçon ouvre sa fiche.
   await champ.fill("torii");
+  await expect(premier).toContainText("鳥居");
   await premier.getByRole("button").click();
   await expect(page.getByRole("dialog")).toContainText("torii, portique d'un sanctuaire");
   await bouton(page, "Fermer").click();
