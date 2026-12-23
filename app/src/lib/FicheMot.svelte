@@ -49,7 +49,7 @@
   .sens { font-size: 1.25rem; font-weight: 500; }
   .signes li { display: grid; grid-template-columns: 2.2em 1fr auto; align-items: center; gap: 8px; }
   .signes .ja { font-size: 1.5rem; }
-  .exemples li { display: grid; grid-template-columns: 1fr auto; align-items: center; padding: 6px 0; border-top: 2px dotted var(--trait); }
+  .exemples li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding: 6px 0; border-top: 2px dotted var(--trait); }
   .jp { font-size: 1.15rem; line-height: 1.9; }
   .source { font-size: 0.95rem; }
 </style>

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { onMount } from "svelte";
   import * as wanakana from "wanakana";
   import type { Exercise } from "../../../schema/content.ts";
   import { lexique, phrases } from "./contenu.ts";
@@ -23,13 +24,23 @@
   let abandon = $state(false);
   let premier = $state<boolean | null>(null);
   let retour = $state<HTMLElement>();
+  let consigne: HTMLElement;
+  let vide = $state(false);
+  // La question précédente a disparu avec le focus : on le reprend ici.
+  onMount(() => { if (document.activeElement === document.body) consigne.focus({ preventScroll: true }); });
   const reussi = $derived(verdict?.etat === "juste");
   const termine = $derived(reussi || abandon);
 
   // svelte-ignore state_referenced_locally
   if (ex.listen && phrase) joue(`phrase:${phrase.id}`);
   $effect(() => { if (champ) { wanakana.bind(champ); return () => { if (champ) wanakana.unbind(champ); }; } });
-  $effect(() => { if (verdict || abandon) retour?.scrollIntoView({ block: "nearest" }); });
+  $effect(() => { if (verdict || abandon || vide) retour?.scrollIntoView({ block: "nearest" }); });
+  $effect(() => { if (termine) retour?.focus({ preventScroll: true }); });
+  function montreReponse() {
+    if (premier === null) { premier = false; etat.note({ k: "exercice", exercice: ex.id, juste: false }); }
+    vide = false;
+    abandon = true;
+  }
 
   let signale = $state(false);
   async function signaler() {
@@ -37,7 +48,7 @@
     signale = true;
   }
   function rend(v: Jugement) {
-    signale = false;
+    signale = vide = false;
     verdict = v;
     if (premier === null) { premier = v.etat === "juste"; etat.note({ k: "exercice", exercice: ex.id, juste: premier }); }
     if (v.etat === "juste" && phrase) joue(`phrase:${phrase.id}`);
@@ -46,7 +57,7 @@
 </script>
 
 <div class="exercice">
-  <p class="consigne"><Texte t={ex.instruction} /></p>
+  <p class="consigne" tabindex="-1" bind:this={consigne}><Texte t={ex.instruction} /></p>
   {#if ex.listen && phrase}
     <div class="ecoute"><button class="bouton second" aria-pressed={son.en === `phrase:${phrase.id}`} onclick={() => joue(`phrase:${phrase.id}`)}><Icone nom="son" /> Écouter</button><button class="bouton second" onclick={() => joue(`phrase:${phrase.id}`, true)}><Icone nom="lent" taille={26} /> Lentement</button></div>
     {#if son.muet}<p class="non">Le son n'a pas pu être chargé. Vérifie ta connexion.</p>{/if}
@@ -59,7 +70,8 @@
       {/each}
     </ul>
   {:else if ex.type === "order"}
-    <div class={["ligne", { vide: !pose.length }]} aria-label="Ta phrase">
+    <p class="discret aide">Touche les mots dans l'ordre. Touche un mot posé pour le retirer.</p>
+    <div class="ligne" aria-label="Ta phrase">
       {#each pose as i}<button class="morceau" disabled={termine} onclick={() => { pose = pose.filter((x) => x !== i); verdict = null; }}><Texte t={ex.pieces[i]!} /></button>{/each}
     </div>
     <div class="reserve">
@@ -67,20 +79,22 @@
     </div>
     {#if !termine}<button class="bouton" disabled={pose.length < ex.pieces.length} onclick={() => rend(jugeOrdre(pose.map((i) => ex.pieces[i]!), ex))}>Vérifier</button>{/if}
   {:else}
-    <form onsubmit={(e) => { e.preventDefault(); if (champ!.value.trim() && !termine) rend(juge(champ!.value, ex, lexique)); }}>
-      <input bind:this={champ} class="ja" lang="ja" aria-label="Ta réponse en japonais" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" readonly={termine} oninput={() => { if (!termine) verdict = null; }} />
+    <form onsubmit={(e) => { e.preventDefault(); if (termine) return; if (champ!.value.trim()) rend(juge(champ!.value, ex, lexique)); else { verdict = null; vide = true; } }}>
+      <input bind:this={champ} class="ja" lang="ja" aria-label="Ta réponse en japonais" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" readonly={termine} oninput={() => { if (!termine) { verdict = null; vide = false; } }} />
       <p class="discret aide">Écris en lettres latines, elles deviennent des kana. Ou utilise un clavier japonais.</p>
       {#if !termine}<button class="bouton">Vérifier</button>{/if}
     </form>
   {/if}
 
-  <div class="retour" bind:this={retour} aria-live="polite">
+  {#if !termine && ex.type !== "choice"}<button class="lien voir" onclick={montreReponse}>Voir la réponse</button>{/if}
+
+  <div class="retour" tabindex="-1" bind:this={retour} aria-live="polite">
     {#if verdict?.etat === "faux" && !abandon}<p><strong class="non">Non.</strong> <Texte t={verdict.pourquoi} /></p>{/if}
     {#if verdict?.etat === "inconnu" && !abandon}
       <p>{#if ex.type === "order"}Ce n'est pas l'ordre attendu, et je n'ai pas d'explication toute prête pour celui-ci. Essaie encore, ou regarde la réponse.{:else}Je ne sais pas juger cette réponse. Elle est peut-être juste, mais elle n'est pas dans ma liste.{/if}</p>
       {#if ex.type === "input"}{#if signale}<p class="oui" role="status">Gardée dans les réglages, pour la montrer à un natif.</p>{:else}<button class="lien" onclick={signaler}>Signaler ma réponse</button>{/if}{/if}
     {/if}
-    {#if verdict && !termine && ex.type !== "choice"}<button class="lien" onclick={() => (abandon = true)}>Voir la réponse</button>{/if}
+    {#if vide}<p>Écris d'abord ta réponse, ou demande à la voir.</p>{/if}
     {#if termine}
       {#if reussi}<p><strong class="oui">Oui.</strong> <Texte t={ex.because} /></p>
       {:else}<p class="attendu"><Texte t={attendu} /></p><p><Texte t={ex.because} /></p>{/if}
@@ -109,8 +123,10 @@
   form { display: grid; gap: 10px; } form .ja { font-size: 1.35rem; }
   .aide { font-size: 1rem; line-height: 1.35; }
   .bouton:disabled { opacity: 0.45; }
-  .retour { display: grid; gap: 10px; scroll-margin-bottom: 20px; }
+  .consigne, .retour { outline: none; }
+  .voir { justify-self: start; }
+  .retour { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; scroll-margin-bottom: 20px; }
   .attendu { font-size: 1.4rem; line-height: 1.8; }
-  .phrase { display: grid; grid-template-columns: 1fr auto auto; align-items: center; padding: 4px 0 4px 14px; border-left: 4px solid var(--trait); }
+  .phrase { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; padding: 4px 0 4px 14px; border-left: 4px solid var(--trait); }
   .jp { font-size: 1.3rem; line-height: 1.9; }
 </style>

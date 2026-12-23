@@ -22,7 +22,7 @@
 <style>
   main { overflow-y: auto; padding: 12px 22px calc(24px + env(safe-area-inset-bottom)); }
   ul, p { max-width: 620px; margin: auto; }
-  li { display: grid; grid-template-columns: 1fr auto; align-items: center; border-bottom: 2px dotted var(--trait); }
+  li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; border-bottom: 2px dotted var(--trait); }
   li button:first-child { display: flex; flex-wrap: wrap; column-gap: 10px; align-items: baseline; padding: 10px 0; }
   .ja { font-size: 1.3rem; } small.ja { font-size: 1rem; color: var(--encre-2); }
   .sens, .ou { flex: 1 0 100%; line-height: 1.3; } .ou { font-size: 1rem; }

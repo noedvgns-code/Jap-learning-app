@@ -108,6 +108,6 @@
   fieldset p { margin-top: 6px; }
   section { display: grid; gap: 10px; } h2 { margin: 0; }
   .boutons { display: flex; gap: 10px; } .boutons > * { flex: 1; position: relative; } .boutons input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
-  li { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: center; padding: 6px 0; }
-  .credits li { grid-template-columns: 1fr; gap: 0; }
+  li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 6px 0; }
+  .credits li { grid-template-columns: minmax(0, 1fr); gap: 0; }
 </style>

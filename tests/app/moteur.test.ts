@@ -116,6 +116,16 @@ describe("révisions", () => {
     const j = [revue("mot:1:lire", 4, t0)];
     expect(aFaire(cartes, rejoue(j, o), j, t0 + J, o).nouvelles[0]).toBe("mot:1:dire");
   });
+  it("annonce les nouveautés de demain, pas seulement les cartes déjà vues", () => {
+    const deux = { ...o, parJour: 2 }, j = [revue("mot:1:lire", 4, t0), revue("mot:2:lire", 4, t0)];
+    const f = aFaire(cartes, rejoue(j, deux), j, t0 + 60e3, deux);
+    expect([f.dues, f.nouvelles]).toEqual([[], []]);
+    expect(f.prochaine! - t0).toBeLessThanOrEqual(J);
+    expect(aFaire(cartes, rejoue(j, deux), j, f.prochaine!, deux).nouvelles.length).toBeGreaterThan(0);
+    // Tout est vu : seule compte la prochaine échéance.
+    const vues = cartes.filter((c) => c.endsWith(":lire")), k = vues.map((c) => revue(c, 4, t0));
+    expect(aFaire(vues, rejoue(k, o), k, t0 + 60e3, o).prochaine! - t0).toBeGreaterThan(J);
+  });
   it("une carte ratée revient dans la séance, une carte sue s'éloigne", () => {
     const j = [revue("mot:1:lire", 1, t0), revue("mot:2:lire", 4, t0)], f = aFaire(cartes, rejoue(j, o), j, t0 + 60e3, o);
     expect(f.dues).toEqual(["mot:1:lire"]);

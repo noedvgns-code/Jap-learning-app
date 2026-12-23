@@ -1,8 +1,9 @@
 <script lang="ts">
   import type { Snippet } from "svelte";
+  import { fenetreOuverte } from "./route.svelte.ts";
   let { titre, ferme, large = false, children }: { titre: string; ferme: () => void; large?: boolean; children: Snippet } = $props();
   let boite: HTMLDialogElement;
-  $effect(() => { boite.showModal(); });
+  $effect(() => { boite.showModal(); return fenetreOuverte(boite); });
 </script>
 
 <!-- Toucher à côté ferme, comme la touche Échap. -->

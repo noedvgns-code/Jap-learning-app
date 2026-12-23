@@ -14,5 +14,8 @@ export default defineConfig({
   projects: [
     { name: "telephone", use: { ...devices["iPhone 14"], browserName: "chromium", viewport: { width: 390, height: 844 } } },
     { name: "ipad", use: { ...devices["iPad Pro 11 landscape"], browserName: "chromium" } },
+    // Les petites tailles ne rejouent que les tests d'affichage.
+    { name: "petit", grep: /@affichage/, use: { browserName: "chromium", viewport: { width: 360, height: 640 }, hasTouch: true, isMobile: true } },
+    { name: "couche", grep: /@affichage/, use: { browserName: "chromium", viewport: { width: 844, height: 390 }, hasTouch: true, isMobile: true } },
   ],
 });

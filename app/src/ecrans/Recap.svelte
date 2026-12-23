@@ -56,7 +56,7 @@
   .onglets { display: flex; gap: 6px; margin: 8px 0 10px; }
   .onglets button { flex: 1; min-height: 44px; text-align: center; font-weight: 700; color: var(--encre-2); border-radius: 13px 16px 12px 17px; }
   .onglets button[aria-pressed="true"] { background: var(--papier-2); color: var(--encre); }
-  ol li { display: grid; grid-template-columns: 1fr auto; column-gap: 8px; align-items: center; padding: 8px 0; }
+  ol li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 8px; align-items: center; padding: 8px 0; }
   li + li { border-top: 2px dotted var(--trait); }
   .qui { grid-column: 1 / -1; font-weight: 700; color: var(--accent); }
   .outils { display: flex; margin-right: -10px; }
@@ -65,9 +65,9 @@
   article { display: grid; gap: 12px; margin-bottom: 34px; }
   h3 { font-size: 1.45rem; line-height: 1.5; }
   .exemples { border-left: 4px solid var(--trait); padding-left: 14px; }
-  .exemples li { display: grid; grid-template-columns: 1fr auto; align-items: center; padding: 4px 0; }
+  .exemples li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding: 4px 0; }
   .sources { font-size: 0.98rem; }
-  .mots li { display: grid; grid-template-columns: 1fr auto; align-items: center; }
+  .mots li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
   .mots button:first-child { display: flex; flex-wrap: wrap; column-gap: 10px; align-items: baseline; padding: 9px 0; min-height: 52px; }
   .mots .ja { font-size: 1.25rem; } .mots small.ja { font-size: 1rem; color: var(--encre-2); }
   .sens { flex: 1 0 100%; line-height: 1.3; }

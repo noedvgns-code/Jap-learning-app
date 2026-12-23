@@ -10,7 +10,7 @@
 - **Audio** : 91 fichiers VOICEVOX Nemo, lecture imposée et contrôlée. **Aucun humain n'a vérifié l'intonation.**
 - **Hors ligne** : service worker ; la leçon s'ouvre sans réseau, images et voix comprises.
 - **Décors** : sanctuaire de jour et Tokyo la nuit, dessinés en code (`npm run decors`), 4 plans, portrait et paysage, 261 à 286 Ko chacun. Seul le sanctuaire sert dans la leçon 1.
-- **Tests** : unitaires (`npm test`), parcours sur téléphone et iPad simulés (`npm run build`, puis `npm run parcours`). Pas d'essai sur de vrais appareils.
+- **Tests** : unitaires (`npm test`), parcours sur téléphone (droit, petit, couché) et iPad simulés (`npm run build`, puis `npm run parcours`). Pas d'essai sur de vrais appareils.
 - **Site** : `.github/workflows/pages.yml` publie depuis `main`.
 
 Pour travailler sur une leçon non publiée : `BROUILLONS=1 npm run build`. Après un changement de texte : `npm run police`, sinon un test échoue.

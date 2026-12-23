@@ -14,7 +14,7 @@
   const va = (k: number) => { n = k; if (k === g.steps.length - 1) joue(`phrase:${p.id}`); };
 </script>
 
-<Plateau lieu={lecon.place} presents={["leo"]} parle="leo" bulle={n < 0 ? undefined : bulle}>
+<Plateau cote lieu={lecon.place} presents={["leo"]} parle="leo" bulle={n < 0 ? undefined : bulle}>
   {#snippet bas()}
     <div class="panneau" aria-live="polite">
       <p><Texte t={n < 0 ? g.intro : g.steps[n]!.text} /></p>
@@ -34,6 +34,7 @@
 <style>
   .panneau { display: grid; gap: 14px; padding: 10px 22px calc(14px + env(safe-area-inset-bottom)); width: 100%; max-width: 680px; margin: auto; font-size: 1.15rem; }
   .panneau > p { min-height: 5.5em; }
+  @media (max-height: 520px) { .panneau > p { min-height: 0; } }
   .nav { display: flex; gap: 10px; } .suite { flex: 1; }
   .tete { display: flex; flex-wrap: wrap; align-items: center; }
   .jp { flex: 1; font-size: 1.6rem; line-height: 1.95; }

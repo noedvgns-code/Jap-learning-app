@@ -172,6 +172,7 @@ test("signaler une phrase, exporter, puis importer sur un autre appareil sans ri
   await bouton(autre, "Explorer le décor").click();
   await bouton(autre, "Objet : 鳥居").click();
   await bouton(autre, "Ajouter à mes mots").click();
+  await bouton(autre, "Fermer").click();
   await autre.goto(page.url());
   await autre.locator('input[type="file"]').setInputFiles(chemin);
   await expect(autre.getByText("2 entrées ajoutées. Rien n'a été effacé.")).toBeVisible();
@@ -198,8 +199,8 @@ test("sans connexion, la leçon s'ouvre avec ses images et ses voix", async ({ p
   expect(lu).toBeGreaterThan(1000);
 });
 
-test("rien ne déborde, la nuit comme le jour, et les boutons restent assez grands", async ({ page }) => {
-  for (const heure of ["12:00", "22:00"]) {
+for (const heure of ["12:00", "22:00"]) {
+  test(`rien ne déborde à ${heure} et les boutons restent assez grands @affichage`, async ({ page }) => {
     await page.clock.setFixedTime(new Date(`2027-01-05T${heure}:00+01:00`));
     await page.goto("");
     await page.reload();
@@ -212,10 +213,10 @@ test("rien ne déborde, la nuit comme le jour, et les boutons restent assez gran
       const petits = await page.evaluate(() => [...document.querySelectorAll<HTMLElement>("button:not(.mot)")].filter((b) => b.offsetParent && (b.offsetHeight < 40 || b.offsetWidth < 40)).map((b) => b.textContent!.trim() || b.ariaLabel));
       expect(petits, h).toEqual([]);
     }
-  }
-});
+  });
+}
 
-test("scène, exemple guidé et jeu de rôle : la bulle et les réponses restent entières à chaque réplique", async ({ page }) => {
+test("scène, exemple guidé et jeu de rôle : la bulle et les réponses restent entières à chaque réplique @affichage", async ({ page }) => {
   const sain = async (ou: string) => { await page.waitForTimeout(260); expect(await dehors(page), ou).toEqual([]); expect(await bulleCoupee(page), ou).toBe(false); };
   await page.goto("#/lecon/L01/scene");
   for (let i = 0; i < lecon.dialogue.length; i++) {
@@ -237,4 +238,53 @@ test("scène, exemple guidé et jeu de rôle : la bulle et les réponses restent
     await sain(`jeu ${t.exercise}, erreur`);
     await resous(page, t.exercise);
   }
+});
+
+test("écriture : la zone et le message restent visibles sans défiler @affichage", async ({ page }) => {
+  for (const h of ["lecon/L01/ecriture", "ecriture/名"]) {
+    await page.goto(`#/${h}`);
+    const zone = page.getByRole("img", { name: /^Zone pour écrire/ }), b = (await zone.boundingBox())!;
+    expect(b.width, h).toBeGreaterThanOrEqual(190);
+    // Un gribouillis au milieu : l'app doit dire pourquoi elle refuse.
+    await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2); await page.mouse.down(); await page.mouse.move(b.x + b.width / 2 + 25, b.y + b.height / 2 + 20, { steps: 4 }); await page.mouse.up();
+    await expect(page.locator(".tracer .non")).toBeVisible();
+    const caches = await page.evaluate(() => ["svg[role=img]", ".tracer .non"].filter((s) => {
+      const e = document.querySelector(s)!, r = e.getBoundingClientRect();
+      return ![r.top + 3, r.bottom - 3].every((y) => e.contains(document.elementFromPoint(r.left + r.width / 2, y)));
+    }));
+    expect(caches, h).toEqual([]);
+  }
+});
+
+test("Retour ferme la fenêtre ouverte et laisse la page en place", async ({ page }) => {
+  await page.goto("");
+  await page.goto("#/lecon/L01/recap");
+  await bouton(page, "Table des kana").click();
+  await page.goBack();
+  await expect(page.locator("dialog")).toHaveCount(0);
+  await expect(page).toHaveURL(/recap$/);
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Le récap");
+  await page.goBack();
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Japonais");
+});
+
+test("champ vide : l'app le dit, et la réponse peut être demandée", async ({ page }) => {
+  await page.goto("#/lecon/L01/ecoute");
+  for (const id of ["l01-e6", "l01-e7", "l01-e8"]) await resous(page, id);
+  await bouton(page, "Vérifier").click();
+  await expect(page.locator(".retour")).toContainText("Écris d'abord ta réponse");
+  await bouton(page, "Voir la réponse").click();
+  await expect(bouton(page, "Suite")).toBeVisible();
+});
+
+test("au clavier, le focus suit la correction, la question et l'étape", async ({ page }) => {
+  const ou = () => page.evaluate(() => { const a = document.activeElement!; return a.matches("main") ? "main" : (["consigne", "retour"].find((c) => a.classList.contains(c)) ?? a.tagName); });
+  await page.goto("");
+  await bouton(page, "Entrer dans la scène").click();
+  await expect.poll(ou).toBe("main");
+  await page.goto("#/lecon/L01/entrainement");
+  await touche(page, ".option", "レオです。");
+  await expect.poll(ou).toBe("retour");
+  await bouton(page, "Suite").click();
+  await expect.poll(ou).toBe("consigne");
 });

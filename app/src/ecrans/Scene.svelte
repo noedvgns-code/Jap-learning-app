@@ -76,5 +76,6 @@
   h2 { font-size: 1.35rem; } p + h2 { margin-top: 8px; }
   .objet { position: absolute; transform: translate(-50%, -50%); border-radius: 50%; border: 3px solid #fffdf6; box-shadow: 0 0 0 3px #2b2a4a, inset 0 0 0 2px #2b2a4a; }
   .objet:active { background: rgb(255 253 246 / 0.35); }
-  @media (min-width: 700px) { .jp { font-size: 1.9rem; } }
+  @media (min-width: 700px) and (min-height: 521px) { .jp { font-size: 1.9rem; } }
+  @media (max-height: 520px) { .jp { font-size: 1.3rem; line-height: 1.8; } .nav { padding-block: 4px calc(6px + env(safe-area-inset-bottom)); } }
 </style>

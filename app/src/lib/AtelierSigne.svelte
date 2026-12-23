@@ -15,9 +15,9 @@
 </script>
 
 <div class="atelier">
-  {#if k}
+  {#if k}<div class="entete">
     <p class="sens">{k.fr.slice(0, 3).join(", ")}</p>
-    {#if mots.length}<p class="mots">{#each mots as m}<button class="ja" lang="ja" onclick={() => (ui.mot = m.id)}><ruby>{ecrit(m)}<rt>{m.kana[0]}</rt></ruby></button>{/each}</p>{/if}
+    {#if mots.length}<p class="mots">{#each mots as m}<button class="ja" lang="ja" onclick={() => (ui.mot = m.id)}><ruby>{ecrit(m)}<rt>{m.kana[0]}</rt></ruby></button>{/each}</p>{/if}</div>
   {:else if son}<div class="son"><Ecouter id={`kana:${son}`} quoi="ce kana" /></div>{/if}
   <div class="mode" role="group" aria-label="Façon de s'entraîner">
     <button aria-pressed={modele} onclick={() => { modele = true; resultat = null; }}>Avec le modèle</button>
@@ -35,6 +35,17 @@
 
 <style>
   .atelier { display: grid; justify-items: center; gap: 6px; }
+  .entete { display: grid; justify-items: center; gap: 6px; }
+  @media (max-height: 700px) { .atelier { gap: 2px; } .entete { display: flex; align-items: center; gap: 20px; } .mode { margin-bottom: 0; } }
+  /* Téléphone couché : la zone à gauche, tout le reste à droite. */
+  @media (max-height: 520px) {
+    .atelier { grid-template-columns: auto minmax(0, 17em); justify-content: center; column-gap: 26px; align-content: start; }
+    .atelier > * { grid-column: 2; }
+    .atelier :global(.tracer) { display: contents; }
+    .atelier :global(.tracer > *) { grid-column: 2; }
+    .atelier :global(.tracer > svg) { grid-area: 1 / 1 / span 6 / 2; width: 58dvh; }
+    .resultat { min-height: 0; }
+  }
   .sens { font-size: 1.2rem; font-weight: 500; }
   .mots { display: flex; gap: 22px; } .mots .ja { font-size: 1.35rem; min-width: 44px; min-height: 44px; text-align: center; }
   .mode { display: flex; gap: 6px; margin-bottom: 8px; }

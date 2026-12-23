@@ -4,11 +4,11 @@
   import { personnages, portrait } from "./contenu.ts";
   import Decor from "./Decor.svelte";
 
-  let { lieu, presents, parle = null, bulle, bas, dessus, cle = 0 }: { lieu: string; presents: string[]; parle?: string | null; bulle?: Snippet | undefined; bas: Snippet; dessus?: Snippet; cle?: unknown } = $props();
+  let { lieu, presents, parle = null, bulle, bas, dessus, cle = 0, cote = false }: { lieu: string; presents: string[]; parle?: string | null; bulle?: Snippet | undefined; bas: Snippet; dessus?: Snippet; cle?: unknown; /** Téléphone couché : panneau à droite plutôt qu'en bas. */ cote?: boolean } = $props();
   const x = $derived(((Math.max(0, presents.indexOf(parle ?? "")) + 0.5) / Math.max(1, presents.length)) * 100);
 </script>
 
-<div class="scene">
+<div class={["scene", { cote }]}>
   <Decor {lieu} />
   <div class="jeu">
     {#if dessus}{@render dessus()}{/if}
@@ -40,5 +40,14 @@
     .gens { --h: min(44dvh, 42vw); padding: 0 12%; } .gens.trois { --h: min(40dvh, 34vw); }
     .bulle { width: min(80%, 760px); margin: 0 auto 28px; padding: 14px 28px 20px; }
   }
-  @media (max-height: 520px) { .gens { --h: 34dvh !important; } }
+  /* Téléphone couché : la bulle à côté des personnages, ou le panneau à côté de la scène. */
+  @media (max-height: 520px) and (orientation: landscape) {
+    .scene:not(.cote) .jeu { flex-direction: row-reverse; justify-content: flex-start; align-items: flex-end; }
+    .scene:not(.cote) .gens { flex: 0 0 44%; height: min(100%, 52dvh); padding: 0 1%; }
+    .scene:not(.cote) .bulle { flex: 1; width: auto; align-self: center; margin: 0 16px 0 10px; }
+    .scene:not(.cote) .bulle::after { left: -24px; bottom: 34px; transform: rotate(90deg); }
+    .cote { grid-template: minmax(0, 1fr) / minmax(0, 1fr) minmax(0, 1fr); }
+    .cote .bas { max-height: none; align-content: center; } .cote .bas::before { display: none; }
+    .cote .bulle { width: auto; margin: 0 12px 24px; padding: 8px 18px 10px; }
+  }
 </style>

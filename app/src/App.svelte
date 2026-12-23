@@ -17,6 +17,14 @@
   const [ecran, a, b] = $derived(route.morceaux);
   const lecon = $derived(ecran === "lecon" ? lecons.find((l) => l.id === a) : undefined);
   const etape = $derived<Etape>(ETAPES.find((e) => e.id === b)?.id ?? "scene");
+  // Nouvelle page : le clavier et le lecteur d'écran repartent de son contenu, pas du haut de la barre.
+  let premiere = true;
+  $effect(() => {
+    void route.morceaux;
+    if (premiere) { premiere = false; return; }
+    const m = document.querySelector("main");
+    if (m) { m.tabIndex = -1; m.focus({ preventScroll: true }); }
+  });
   const nuit = $derived(lumiere.moment === "nuit");
   $effect(() => {
     document.documentElement.classList.toggle("nuit", nuit);
@@ -40,6 +48,6 @@
 
 <style>
   .app { height: 100dvh; display: flex; flex-direction: column; background: var(--papier); }
-  .app > :global(main) { flex: 1; min-height: 0; position: relative; }
+  .app > :global(main) { outline: none; flex: 1; min-height: 0; position: relative; }
   .alerte { padding: 8px 16px; background: var(--faux-fond); color: var(--faux); }
 </style>

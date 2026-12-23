@@ -29,6 +29,8 @@ export const jour = (t: number) => {
   return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
 };
 
+const demain = (t: number) => { const d = new Date(t - 4 * 3600e3); return new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1, 4).getTime(); };
+
 export interface File { dues: string[]; nouvelles: string[]; prochaine: number | null }
 
 /**
@@ -49,8 +51,11 @@ export function aFaire(cartes: readonly string[], etats: ReadonlyMap<string, Car
   const connues = cartes.filter((c) => etats.has(c)), du = (c: string) => etats.get(c)!.due.getTime();
   // Une carte en cours d'apprentissage revient dans la même séance : on l'avance de 20 minutes au plus.
   const dues = connues.filter((c) => du(c) <= maintenant + (etats.get(c)!.state === State.Review ? 0 : 20 * 60e3)).sort((a, b) => du(a) - du(b));
-  const nouvelles = cartes.filter((c) => !etats.has(c) && permise(c)).slice(0, Math.max(0, o.parJour - aujourdHui.size));
-  const plusTard = connues.map(du).filter((t) => t > maintenant).sort((a, b) => a - b);
+  const inedites = cartes.filter((c) => !etats.has(c) && permise(c)), nouvelles = inedites.slice(0, Math.max(0, o.parJour - aujourdHui.size));
+  const plusTard = connues.map(du).filter((t) => t > maintenant);
+  // Des cartes jamais vues attendent leur tour : elles arrivent au prochain changement de jour.
+  if (o.parJour > 0 && inedites.length > nouvelles.length) plusTard.push(demain(maintenant));
+  plusTard.sort((a, b) => a - b);
   return { dues, nouvelles, prochaine: plusTard[0] ?? null };
 }
 

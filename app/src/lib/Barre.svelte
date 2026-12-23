@@ -7,11 +7,12 @@
   let { titre, lecon, etape }: { titre: string; lecon?: string; etape?: Etape } = $props();
   let plan = $state(false);
   const n = $derived(ETAPES.findIndex((e) => e.id === etape));
+  $effect(() => { document.title = titre === "Japonais" ? titre : `${titre}, Japonais`; });
 </script>
 
 <header class="barre">
   <button class="rond" onclick={() => va("")} aria-label="Accueil"><Icone nom="maison" /></button>
-  {#if etape}<button class="titre" onclick={() => (plan = true)} aria-haspopup="dialog"><span>{titre}</span><small>{n + 1} sur {ETAPES.length}</small></button>
+  {#if etape}<h1><button class="titre" onclick={() => (plan = true)} aria-haspopup="dialog"><span>{titre}</span><small>{n + 1} sur {ETAPES.length}</small></button></h1>
   {:else}<h1 class="titre">{titre}</h1>{/if}
   <button class="kana" onclick={() => (ui.kana = true)} aria-haspopup="dialog" aria-label="Table des kana"><span class="ja" lang="ja">あア</span></button>
 </header>
@@ -32,6 +33,7 @@
 
 <style>
   .barre { position: relative; z-index: 3; display: flex; align-items: center; gap: 6px; padding: calc(4px + env(safe-area-inset-top)) 10px 4px; background: var(--papier); }
+  h1 { flex: 1; min-width: 0; font: inherit; } h1 .titre { width: 100%; }
   .titre { flex: 1; min-width: 0; min-height: 44px; display: flex; align-items: baseline; gap: 10px; font-weight: 700; font-size: 1.15rem; line-height: 44px; }
   .titre span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   small { font-size: 0.95rem; font-weight: 400; color: var(--encre-2); white-space: nowrap; }

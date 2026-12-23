@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tick } from "svelte";
   import type { Lesson } from "../../../schema/content.ts";
   import { personnages, phrases } from "../lib/contenu.ts";
   import Ecouter from "../lib/Ecouter.svelte";
@@ -17,16 +18,19 @@
   const ex = $derived(t && "exercise" in t ? lecon.exercises.find((e) => e.id === t.exercise)! : null);
   const role = $derived(tours.find((x) => "exercise" in x)!.speaker);
   const presents = $derived([...new Set(n < 0 ? [role] : [entendu?.speaker ?? role, role])]);
+  let panneau = $state<HTMLElement>();
   function va(k: number) {
     n = k; traduit = false;
+    // Le bouton touché disparaît : sans cela, le clavier repartirait du haut de la page.
+    tick().then(() => { if (document.activeElement === document.body) panneau?.focus({ preventScroll: true }); });
     const s = tours[k];
     if (s && !("exercise" in s)) joue(`phrase:${s.sentence}`);
   }
 </script>
 
-<Plateau lieu={lecon.place} {presents} parle={entendu?.speaker ?? null} cle={entendu?.sentence} bulle={p ? bulle : undefined}>
+<Plateau cote lieu={lecon.place} {presents} parle={entendu?.speaker ?? null} cle={entendu?.sentence} bulle={p ? bulle : undefined}>
   {#snippet bas()}
-    <div class="panneau">
+    <div class="panneau" tabindex="-1" bind:this={panneau}>
       {#if n < 0}<p>Tu joues {personnages[role]!.name}. On te parle, tu choisis ta réponse.</p><button class="bouton" onclick={() => va(0)}>Commencer</button>
       {:else if ex}{#key ex.id}<Exercice {ex} fini={() => va(n + 1)} />{/key}
       {:else if t}<button class="bouton" onclick={() => va(n + 1)}>Suite</button>
@@ -44,7 +48,8 @@
 {/snippet}
 
 <style>
-  .panneau { min-height: 0; max-height: 50dvh; overflow-y: auto; display: grid; gap: 12px; padding: 10px 20px calc(14px + env(safe-area-inset-bottom)); width: 100%; max-width: 680px; margin: auto; }
+  .panneau { min-height: 0; max-height: 50dvh; overflow-y: auto; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 10px 20px calc(14px + env(safe-area-inset-bottom)); width: 100%; max-width: 680px; margin: auto; }
+  @media (max-height: 520px) and (orientation: landscape) { .panneau { max-height: 100%; } }
   h2 { font-size: 1.5rem; }
   .tete { display: flex; align-items: center; } .qui { flex: 1; font-weight: 700; color: var(--accent); }
   .jp { font-size: 1.4rem; line-height: 1.95; } .fr { min-height: 44px; padding-top: 8px; }

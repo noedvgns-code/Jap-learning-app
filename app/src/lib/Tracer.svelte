@@ -58,6 +58,8 @@
 </script>
 
 <div class="tracer">
+  <!-- Au-dessus de la zone : la main ne cache pas le message. -->
+  <p class="etat" aria-live="polite">{#if message}<span class="non">{message}</span>{:else if faits < chemins.length}<span class="discret">Trace le {rang(faits)} trait sur {chemins.length}.</span>{/if}</p>
   <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
   <svg bind:this={svg} viewBox={`0 0 ${COTE} ${COTE}`} role="img" aria-label={`Zone pour écrire ${signe}, ${chemins.length} traits`} onpointerdown={pose} onpointermove={bouge} onpointerup={leve} onpointercancel={() => (dessin = [])}>
     <path class="grille" d="M54.5 3v103M3 54.5h103" />
@@ -67,7 +69,6 @@
     {#if montre >= 0}{#key montre}<path class="montre" d={chemins[montre]} pathLength="1" /><circle class="depart" cx={modeles[montre]![0]![0]} cy={modeles[montre]![0]![1]} r="3.4" />{/key}{/if}
     {#if dessin.length}<polyline class="dessin" points={ligne(dessin)} />{/if}
   </svg>
-  <p class="etat" aria-live="polite">{#if message}<span class="non">{message}</span>{:else if faits < chemins.length}<span class="discret">Trace le {rang(faits)} trait sur {chemins.length}.</span>{/if}</p>
   <div class="outils">
     <button class="lien" onclick={() => demontre()}>Montre-moi</button>
     <button class="lien" onclick={recommence}>Recommencer</button>
@@ -79,12 +80,18 @@
   svg { width: min(100%, 46dvh, 420px); aspect-ratio: 1; touch-action: none; cursor: crosshair; background: var(--papier); border: 2px solid var(--trait); border-radius: 18px 22px 17px 24px; user-select: none; -webkit-user-select: none; }
   path, polyline { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 5; }
   .grille { stroke: var(--trait); stroke-width: 1; stroke-dasharray: 3 4; }
-  .modele { stroke: var(--trait); }
+  .modele { stroke: var(--modele); }
   .fait { stroke: var(--encre); }
   .dessin { stroke: var(--mot); stroke-width: 4.5; }
   .montre { stroke: var(--accent); stroke-dasharray: 1; animation: trace 0.7s ease-out both; }
   .depart { fill: var(--accent); }
   @keyframes trace { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
-  .etat { min-height: 3em; padding-top: 8px; text-align: center; }
+  .etat { min-height: 3em; display: grid; align-content: center; text-align: center; line-height: 1.35; }
   .outils { display: flex; gap: 26px; }
+  @media (max-height: 700px) { svg { width: min(100%, 35dvh, 420px); } .etat { min-height: 2.7em; } }
+  @media (max-height: 520px) {
+    .tracer { grid-template: 1fr auto / auto 15em; column-gap: 22px; }
+    svg { grid-area: 1 / 1 / 3 / 2; width: 52dvh; }
+    .etat { grid-area: 1 / 2; } .outils { grid-area: 2 / 2; justify-content: center; }
+  }
 </style>
