@@ -106,7 +106,7 @@
      "t": "。"
     }
    ],
-   "fr": "De France ? Vous êtes de Paris ?",
+   "fr": "Ah, de France. Vous êtes de Paris ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -157,6 +157,14 @@
    "id": "l02-eigo",
    "seg": [
     {
+     "t": "言葉",
+     "r": "ことば",
+     "w": "1264540"
+    },
+    {
+     "t": "は"
+    },
+    {
      "t": "フランス語",
      "r": "ふらんすご",
      "w": "1111590"
@@ -182,7 +190,7 @@
      "t": "？"
     }
    ],
-   "fr": "Vous parlez français, alors. Et l'anglais ?",
+   "fr": "Votre langue, c'est le français ? Et l'anglais ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -197,14 +205,6 @@
    "id": "l02-sukoshi",
    "seg": [
     {
-     "t": "英語",
-     "r": "えいご",
-     "w": "1174420"
-    },
-    {
-     "t": "は"
-    },
-    {
      "t": "少し",
      "r": "すこし",
      "w": "1348870"
@@ -216,7 +216,7 @@
      "t": "。"
     }
    ],
-   "fr": "L'anglais, juste un peu.",
+   "fr": "Juste un peu.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -227,6 +227,14 @@
   {
    "id": "l02-sato",
    "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "は"
+    },
     {
      "t": "佐藤",
      "r": "さとう",
@@ -251,7 +259,7 @@
      "t": "。"
     }
    ],
-   "fr": "Je m'appelle Satō. Ravie de faire votre connaissance.",
+   "fr": "Moi, je m'appelle Satō. Ravie de faire votre connaissance.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -539,7 +547,7 @@
      "t": "。"
     }
    ],
-   "fr": "En japonais, je n'en suis qu'à quelques mots.",
+   "fr": "Le japonais, juste un peu.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -623,7 +631,7 @@
    "grammar": "kara-kimashita",
    "title": "Dire d'où l'on vient : 〜から来ました",
    "body": "から se place juste après le lieu de départ : フランスから, « de France ». 来ました veut dire ici « je suis venu » : c'est le passé poli de 来る, « venir ». Pour l'instant, retiens 来ました d'un bloc ; le passé des verbes viendra plus tard. Pour poser la question, mets どこ, « où », à la place du pays, et ajoute か : どこから来ましたか.",
-   "trap": "En français, « de » vient avant : « de France ». En japonais, から vient après : フランスから. La lecture change aussi : le verbe 来る se lit くる, mais 来ました se lit きました. Enfin, on vient d'un pays ou d'une ville, pas d'une nationalité : après から, ne mets pas フランス人.",
+   "trap": "En français, « de » vient avant : « de France ». En japonais, から vient après : フランスから. La lecture change aussi : le kanji de « venir » se lit く dans {来|く}る, mais き dans {来|き}ました. Enfin, devant から, mets le pays, pas la personne : フランスから, pas フランス人から.",
    "register": "来ました convient à une conversation polie. Dans la question, tu entendras aussi どちら à la place de どこ : c'est plus poli. Pour l'origine, on dit aussi 出身は…です. 出身 désigne le lieu où l'on est né ou où l'on a grandi, pas forcément celui d'où l'on arrive.",
    "examples": [
     "l02-dokokara",
@@ -639,9 +647,9 @@
   {
    "grammar": "jin-go",
    "title": "La personne et la langue : 〜{人|じん} et 〜{語|ご}",
-   "body": "Après un nom de pays, {人|じん}, lu じん, désigne une personne de ce pays : フランス人, « un Français » ou « une Française ». {語|ご}, lu ご, désigne une langue : 日本語, « le japonais », フランス語, « le français ». Rien à accorder : le mot ne change ni au féminin ni au pluriel. Exception à retenir tout de suite : l'anglais se dit 英語, même quand on parle des Américains. La règle est simplifiée : quelques autres langues ont aussi un nom à part.",
+   "body": "Après un nom de pays, {人|じん}, lu じん, désigne une personne de ce pays : フランス人, « un Français » ou « une Française ». {語|ご}, lu ご, désigne une langue : 日本語, « le japonais », フランス語, « le français ». Rien à accorder : le mot ne change ni au féminin ni au pluriel. Exception à retenir tout de suite : « l'anglais » se dit 英語, et l'anglais des Américains se dit aussi 英語. La règle est simplifiée : quelques autres langues ont aussi un nom à part.",
    "trap": "Le français dit « français » pour la personne et pour la langue. En japonais, il faut choisir : フランス人 ou フランス語. Et la lecture dépend de la place : seul, {人|ひと} se lit ひと ; après un nom de pays, じん.",
-   "register": "フランス人です et フランスから来ました sont aussi polis l'un que l'autre. Le premier donne ta nationalité, le second ton point de départ.",
+   "register": "フランス人です convient très bien pour parler de toi, comme フランスから来ました. Demander アメリカ人ですか à un inconnu est en revanche direct : どこから来ましたか passe mieux. Tu peux pourtant l'entendre, comme dans le jeu de rôle.",
    "examples": [
     "l02-america",
     "l02-furansujin",
@@ -656,9 +664,9 @@
   {
    "grammar": "ka-question",
    "title": "Poser une question : か",
-   "body": "Ajoute か à la fin d'une phrase polie, et elle devient une question : 日本人です, puis 日本人ですか. L'ordre des mots ne change pas. Le mot qui demande reste à la place de la réponse : 出身はどこですか, puis 出身はリヨンです. Dans la question, la voix monte d'ordinaire à la fin.",
+   "body": "Ajoute か à la fin d'une phrase polie, et elle devient une question : 日本人です, puis 日本人ですか. L'ordre des mots ne change pas. Le mot qui demande reste à la place de la réponse : 出身はどこですか, puis 出身はリヨンです. Dans la question, la voix monte d'ordinaire à la fin. Une question peut aussi s'abréger en 〜は？, « Et… ? » : dans 英語は？, « Et l'anglais ? », le reste est sous-entendu.",
    "trap": "Pas d'inversion, pas de « est-ce que » au début : tout se joue à la fin. À l'écrit, une question peut se terminer par « 。 », car か suffit à la signaler ; « ？ » se rencontre aussi.",
-   "register": "ですか est la forme polie. Entre proches, か disparaît souvent et l'intonation suffit ; tu le verras plus tard. Reprendre un mot suivi de ですか, comme フランスですか, montre que tu as entendu : c'est une façon courante de réagir.",
+   "register": "ですか est la forme polie. Entre proches, か disparaît souvent et l'intonation suffit ; tu le verras plus tard. Reprendre un mot suivi de ですか montre que tu as entendu. Quand フランスですか accuse réception, « Ah, de France. », la voix descend ; si elle monte, tu demandes confirmation.",
    "examples": [
     "l02-paris",
     "l02-shusshin",
@@ -741,7 +749,7 @@
     {
      "text": "さん",
      "correct": false,
-     "why": "さん suit le nom d'une personne, jamais un pays, et jamais pour parler de soi."
+     "why": "さん s'ajoute au nom de quelqu'un d'autre, jamais pour parler de soi."
     }
    ]
   },
@@ -784,6 +792,15 @@
       "来ました"
      ],
      "why": "か ne se met pas au début comme « est-ce que ». Il termine la question."
+    },
+    {
+     "order": [
+      "どこ",
+      "か",
+      "から",
+      "来ました"
+     ],
+     "why": "どこか veut dire « quelque part » : tu obtiens « il est venu de quelque part », qui n'est pas une question."
     }
    ]
   },
@@ -902,7 +919,7 @@
     },
     {
      "text": "フランスからくました",
-     "why": "Le verbe est くる, mais devant ました la lecture devient き : きました."
+     "why": "Le kanji se lit く dans {来|く}る, mais き devant ました : きました."
     }
    ]
   },
@@ -932,7 +949,13 @@
     "フランスから参りました",
     "フランスからまいりました",
     "フランスから来たんです",
-    "フランスからきたんです"
+    "フランスからきたんです",
+    "フランスです",
+    "国はフランスです",
+    "くにはフランスです",
+    "私の国はフランスです",
+    "わたしの国はフランスです",
+    "わたしのくにはフランスです"
    ],
    "mistakes": [
     {
@@ -966,7 +989,12 @@
     "僕はフランスじんです",
     "ぼくはフランス人です",
     "ぼくはフランスじんです",
-    "私、フランス人です"
+    "私、フランス人です",
+    "国籍はフランスです",
+    "こくせきはフランスです",
+    "私の国籍はフランスです",
+    "わたしの国籍はフランスです",
+    "わたしのこくせきはフランスです"
    ],
    "mistakes": [
     {
@@ -1029,7 +1057,7 @@
    "id": "l02-e12",
    "part": "B",
    "type": "order",
-   "instruction": "Demande à quelqu'un de quel endroit il est originaire.",
+   "instruction": "Demande à quelqu'un de quel endroit il est originaire, dans l'ordre de base.",
    "because": "出身は, puis le mot qui demande, puis ですか.",
    "sentence": "l02-shusshin",
    "pieces": [
@@ -1068,6 +1096,16 @@
       "か"
      ],
      "why": "です se place après どこ, comme dans la réponse : リヨンです."
+    },
+    {
+     "order": [
+      "どこ",
+      "です",
+      "か",
+      "出身",
+      "は"
+     ],
+     "why": "どこですか、出身は se dit à l'oral, quand on précise après coup de quoi on parle. L'ordre de base est 出身はどこですか."
     }
    ]
   },
@@ -1124,16 +1162,16 @@
    "part": "jeu",
    "type": "choice",
    "instruction": "Elle en vient à l'anglais. Tu ne connais que quelques mots. Réponds-lui.",
-   "because": "英語は少しです : « l'anglais, juste un peu ».",
+   "because": "少しです : « juste un peu ». Inutile de répéter « l'anglais ».",
    "sentence": "l02-sukoshi",
    "options": [
     {
-     "text": "英語は少しですか。",
+     "text": "少しですか。",
      "correct": false,
      "why": "Avec か, tu poserais la question au lieu d'y répondre."
     },
     {
-     "text": "英語は少しです。",
+     "text": "少しです。",
      "correct": true
     },
     {

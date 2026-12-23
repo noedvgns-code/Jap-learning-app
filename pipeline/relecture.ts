@@ -7,13 +7,16 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { assemble } from "../vite.config.ts";
 import { textOf } from "../checks/japanese.ts";
+import { decoupe } from "../app/src/lib/furigana.ts";
 import { parties, sansMarques } from "../schema/lectures.ts";
 
 const [id = "", dossier = ""] = process.argv.slice(2);
 const { paquets, sommaire } = assemble(true), p = paquets[id];
 if (!p || !dossier) throw new Error("Usage : relecture.ts L02 dossier");
 const l = p.lecon, qui = (s: string) => sommaire.personnages[s]!.name;
-const lu = (t: string) => parties(t).map(([x, r]) => (r ? `${x}（${r}）` : x)).join("");
+const lu = (t: string) => parties(t).map(([x, r]) => (r ? sansRuby(x, r) : x)).join("");
+/** La lecture se pose sur les seuls kanji, comme dans l'app. */
+const sansRuby = (x: string, r: string) => { const [a, k, l, b] = decoupe(x, r); return `${a}${k}（${l}）${b}`; };
 const phrase = (s: string) => l.sentences.find((x) => x.id === s)!;
 const jp = (s: string) => { const x = phrase(s); return `${textOf(x.seg)}  [lu : ${x.seg.map((g) => g.r ?? g.t).join(" ")}]`; };
 const melange = <T>(a: T[]) => a.map((x, i) => [((i + 1) * 7919) % 101, x] as const).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
@@ -30,7 +33,7 @@ writeFileSync(join(dossier, `${id}-aveugle.md`), [
 ].join("\n"));
 
 writeFileSync(join(dossier, `${id}-relecture.md`), [
-  `# ${id} · ${l.title}`, `Lieu : ${l.place}. But : ${l.goal}. À la fin : ${l.able}`, "",
+  `# ${id} · ${l.title}`, `Lieu : ${l.place}. But : ${l.goal} À la fin : ${l.able}`, "",
   "## Dialogue", ...l.dialogue.map((d) => `${qui(d.speaker)} : ${jp(d.sentence)}\n    → ${phrase(d.sentence).fr}`), "",
   "## Toutes les phrases", ...l.sentences.map((s) => `${s.id} | ${s.register} | ${s.origin.type === "tatoeba" ? `Tatoeba ${s.origin.id}, ${s.origin.author}` : "écrite pour l'app"}\n    ${jp(s.id)}\n    → ${s.fr}`), "",
   "## Explications", ...l.explanations.flatMap((e) => [`### ${e.grammar} : ${lu(e.title)}`, lu(e.body), `Piège : ${lu(e.trap)}`, `Registre : ${lu(e.register)}`, `Exemples : ${e.examples.join(", ")}`, ""]),

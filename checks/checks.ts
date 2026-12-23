@@ -3,7 +3,7 @@
  * Chaque code a au moins une erreur volontaire dans tests/checks/.
  */
 import { EVERYWHERE, Lesson, type Exercise, type Segment } from "../schema/content.ts";
-import { hasKanji, matchesWord, normalize, readingOf, textOf, toHiragana } from "./japanese.ts";
+import { hasKanji, isNumber, matchesWord, normalize, numberReadings, readingOf, textOf, toHiragana } from "./japanese.ts";
 import { annote, lexiqueDe, parties, surTextes } from "../schema/lectures.ts";
 import type { Analyse, Input, Issue, Token } from "./types.ts";
 
@@ -15,7 +15,7 @@ const INTERCHANGEABLE = [
 
 /** Noms qui ne servent qu'à construire une forme (ことがある, つもり, ほうがいい…). */
 const FORMAL_NOUNS = new Set(["こと", "事", "もの", "つもり", "はず", "ほう", "方", "ため", "とき", "時", "前", "後", "あと", "間"]);
-const isFormal = (t: Token) => t.pos.includes("非自立可能") || t.pos.includes("助動詞語幹") || FORMAL_NOUNS.has(t.dict);
+const isFormal = (t: Token) => t.pos.includes("非自立可能") || t.pos.includes("助数詞可能") || t.pos.includes("助動詞語幹") || FORMAL_NOUNS.has(t.dict);
 
 export function runChecks(input: Input, analyse: Analyse): Issue[] {
   const issues: Issue[] = [];
@@ -97,6 +97,8 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
         // すみません est un mot appris d'un bloc, pas une conjugaison à expliquer.
         if (h.tokens.every((x) => whole.has(x)) && new Set(h.tokens.map((x) => whole.get(x))).size === 1) continue;
         if (isKnown(lessonOf) || learned.some((k) => h.tokens.every((x) => k.tokens.includes(x)))) continue;
+        // Le で de ではありません n'est pas le で de lieu : une forme connue plus longue l'explique déjà.
+        if (h.literal.length && learned.some((k) => k.literal.length > h.literal.length && h.literal.every((x) => k.literal.includes(x)))) continue;
         add("G01", at, `grammaire pas encore vue : ${grammar.get(h.id)?.title ?? h.id} (${lessonOf})`);
       }
       // Un mot grammatical qu'aucune forme connue n'explique (らしい, ばかり…) ne passe jamais en silence.
@@ -139,6 +141,7 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
       const inside = tokens.filter((t) => t.begin >= begin && t.end <= end);
       const aligned = inside.reduce((n, t) => n + t.surface.length, 0) === seg.t.length;
 
+      if (isNumber(seg.t) && !numberReadings(seg.t).includes(seg.r ?? "")) add("F05", at, `nombre ${seg.t} : lecture ${seg.r ?? "absente"}, attendu ${numberReadings(seg.t).join(" ou ")}`);
       if (hasKanji(seg.t) && !seg.r) add("F02", at, `kanji sans lecture : ${seg.t}`);
       if (!aligned) add("F03", at, `« ${seg.t} » coupe un mot en deux selon l'analyse`);
       else if (seg.r && hasKanji(seg.t)) {
@@ -165,7 +168,7 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
           analysis.sentences[sid]!.grammar.filter((h) => isKnown(grammar.get(h.id)?.lesson)).flatMap((h) => h.literal),
         );
         const orphan = inside.find(
-          (t) => t.content && !/^[0-9０-９]+$/.test(t.surface) && !(inForm.has(t.begin) && isFormal(t)),
+          (t) => t.content && !isNumber(t.surface) && !(inForm.has(t.begin) && isFormal(t)),
         );
         if (orphan) add("V02", at, `mot sans fiche : ${orphan.surface}`);
       }

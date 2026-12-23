@@ -10,9 +10,16 @@ const sentence = (l: Lesson, id: string) => l.sentences.find((s) => s.id === id)
 const seg = (l: Lesson, id: string, i: number) => sentence(l, id).seg[i]!;
 const exercise = <T extends string>(l: Lesson, type: T) => l.exercises.find((e) => e.type === type) as Extract<Lesson["exercises"][number], { type: T }>;
 
+/** Repousse un point de grammaire après la leçon testée. */
+const later = (i: Input, id: string) => { i.grammar = i.grammar.map((g) => (g.id === id ? { ...g, lesson: "L40" } : g)); };
+const set = (l: Lesson, i: Input, seg: Lesson["sentences"][number]["seg"]) => { sentence(l, "s-kita").seg = seg; i.audio.find((a) => a.id === "phrase:s-kita")!.reading = seg.map((g) => g.r ?? g.t).join(""); };
+
 /** Ce qui est juste et ne doit pas être refusé. */
 const FINE: [string, Edit][] = [
   ["mot figé qui contient une conjugaison pas encore vue", (l, i) => { i.grammar = i.grammar.map((g) => (g.id === "mashita-masen" ? { ...g, lesson: "L40" } : g)); i.programme.find((p) => p.id === "L01")!.words.push("1295060"); sentence(l, "s-kita").seg = [{ t: "すみません", w: "1295060" }, { t: "。" }]; i.audio.find((a) => a.id === "phrase:s-kita")!.reading = "すみません"; }],
+  ["ではありません n'est pas un で de lieu", (l, i) => { later(i, "de-lieu"); later(i, "mashita-masen"); set(l, i, [{ t: "学生", r: "がくせい", w: "1206900" }, { t: "ではありません" }, { t: "。" }]); }],
+  ["année d'études, avec la lecture よねんせい", (l, i) => { i.exceptions.push({ sentence: "*", segment: "四年生", written: "よねんせい", sudachi: "よんねんせい", reason: "Devant 年, quatre se lit よ." }); set(l, i, [{ t: "四年生", r: "よねんせい" }, { t: "です" }, { t: "。" }]); }],
+  ["âge en chiffres et en kanji", (l, i) => { set(l, i, [{ t: "19", r: "じゅうきゅう" }, { t: "歳", r: "さい" }, { t: "と" }, { t: "十六", r: "じゅうろく" }, { t: "歳", r: "さい" }, { t: "です" }, { t: "。" }]); }],
   ["lecture écrite par l'auteur dans un texte", (l) => { l.explanations[0]!.body = "L'adjectif {辛い|からい}."; }],
 ];
 
@@ -32,6 +39,9 @@ const ERRORS: [string, string, Edit][] = [
   ["kanji cité dans un texte, sans lecture connue", "F04", (l) => { l.explanations[0]!.body = "On dit 先生."; }],
   ["lecture affichée dans un texte et démentie par l'analyse", "F04", (l) => { l.explanations[0]!.body = "L'adjectif 辛い."; }],
   ["note de mot sans lecture", "F04", (_, i) => { i.notes["L39"] = { "1206900": "Vient de 先生." }; }],
+  ["âge en chiffres lu de travers", "F05", (l) => { sentence(l, "s-kita").seg = [{ t: "19", r: "じゅうに" }, { t: "歳", r: "さい" }, { t: "です" }, { t: "。" }]; }],
+  ["nombre sans lecture", "F05", (l) => { sentence(l, "s-kita").seg = [{ t: "19" }, { t: "歳", r: "さい" }, { t: "です" }, { t: "。" }]; }],
+  ["で de lieu avant sa leçon", "G01", (l, i) => { later(i, "de-lieu"); sentence(l, "s-gakusei").seg = [{ t: "学生", r: "がくせい", w: "1206900" }, { t: "で" }, { t: "。" }]; }],
   ["découpage au milieu d'un mot", "F03", (l) => { sentence(l, "s-gakusei").seg.splice(2, 1, { t: "学", r: "がく", w: "1206900" }, { t: "生", r: "せい" }); }],
   ["mot enseigné plus tard", "V01", (l) => { sentence(l, "s-gakusei").seg.splice(2, 1, { t: "食べ物", r: "たべもの", w: "1358340" }); }],
   ["mot sans fiche", "V02", (l) => { delete seg(l, "s-gakusei", 2).w; }],

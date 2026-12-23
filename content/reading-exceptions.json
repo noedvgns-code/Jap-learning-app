@@ -19,5 +19,12 @@
     "written": "あした",
     "sudachi": "あす",
     "reason": "Deux lectures du même mot ; あした est la plus courante à l'oral."
+  },
+  {
+    "sentence": "*",
+    "segment": "四年生",
+    "written": "よねんせい",
+    "sudachi": "よんねんせい",
+    "reason": "Devant 年, quatre se lit よ : JMdict donne よねんせい pour 四年生."
   }
 ]

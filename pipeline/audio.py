@@ -6,7 +6,8 @@ Préparation : fetch.py voix, puis pip install de la roue voicevox_core de .cach
 La lecture prononcée est comparée à la lecture écrite dans le contenu. Au moindre
 écart le script s'arrête : la bonne lecture s'écrit alors dans content/accents.json,
 en notation VOICEVOX. « noms » donne au moteur l'écriture en kanji d'un prénom, pour
-qu'il ne le confonde pas avec un mot courant (ゆき, « neige »). L'intonation est calculée par le logiciel : elle n'est pas une référence.
+qu'il ne le confonde pas avec un mot courant (ゆき, « neige »). Une phrase finie par か monte, sauf
+celles de « retombe », qui prennent acte d'une nouvelle (そうですか). L'intonation est calculée par le logiciel : elle n'est pas une référence.
 """
 import hashlib
 import json
@@ -37,6 +38,7 @@ VOYELLE = {c: v for v, row in {
 def sons(s: str) -> str:
     """Ce qui s'entend : せんせい et センセエ donnent la même chose, comme レオ et れお."""
     s = re.sub(r"[^ァ-ヴー]", "", katakana(s)).replace("ヲ", "オ").replace("ヂ", "ジ").replace("ヅ", "ズ")
+    s = s.replace("ヘェ", "ヘエ")
     out = ""
     for c in s:
         v = VOYELLE.get(out[-1]) if out else None
@@ -50,7 +52,7 @@ def attendu(segments: list[dict]) -> str:
     out = ""
     for s in segments:
         r = s.get("r") or s["t"]
-        out += {"は": "ワ", "へ": "エ"}.get(r) or re.sub("^(こんにち|こんばん)は$", r"\1わ", r)
+        out += {"は": "ワ", "へ": "エ", "では": "デワ"}.get(r) or re.sub("^(こんにち|こんばん)は$", r"\1わ", r)
     return sons(out)
 
 
@@ -63,7 +65,8 @@ def demandes() -> list[dict]:
     programme = {p["id"]: p for p in json.loads((ROOT / "content/programme.json").read_text("utf-8"))}
     words = {w["id"]: w for w in json.loads((ROOT / "data/words.json").read_text("utf-8"))}
     voice = speakers[PAR_DEFAUT]["voice"]
-    names = json.loads((ROOT / "content/accents.json").read_text("utf-8")).get("noms", {})
+    reglages = json.loads((ROOT / "content/accents.json").read_text("utf-8"))
+    names, retombe = reglages.get("noms", {}), set(reglages.get("retombe", []))
     out, ids = [], []
     for f in sorted((ROOT / "content/lessons").glob("*.json")):
         lesson = json.loads(f.read_text("utf-8"))
@@ -71,7 +74,8 @@ def demandes() -> list[dict]:
         who = {t["sentence"]: t["speaker"] for t in lesson["dialogue"] + lesson["roleplay"]}
         for s in lesson["sentences"]:
             v = speakers[who.get(s["id"]) or s.get("speaker") or PAR_DEFAUT]["voice"]
-            out.append({"id": f"phrase:{s['id']}", "text": "".join(names.get(x["t"], x["t"]) if x.get("name") else x["t"] for x in s["seg"]), "reading": lecture(s["seg"]), "sound": attendu(s["seg"]), "voice": v})
+            text = "".join(names.get(x["t"], x["t"]) if x.get("name") else x["t"] for x in s["seg"])
+            out.append({"id": f"phrase:{s['id']}", "text": text, "monte": text.endswith("か。") and f"phrase:{s['id']}" not in retombe, "reading": lecture(s["seg"]), "sound": attendu(s["seg"]), "voice": v})
         ids += programme[lesson["id"]]["words"]
     for f in sorted((ROOT / "content/places").glob("*.json")):
         ids += [o["w"] for o in json.loads(f.read_text("utf-8"))["objects"]]
@@ -98,35 +102,48 @@ def moteur():
     return synth
 
 
+def requete(synth, d: dict, kana: str | None, style: int):
+    """Un mot que le moteur lit autrement (二十歳, « nijussai ») est redit d'après sa lecture ; le contrôle reste le même."""
+    if kana:
+        return synth.create_audio_query_from_kana(kana, style)
+    q = synth.create_audio_query(d["text"], style)
+    if d["id"].startswith("mot:") and sons(q.kana) != d["sound"]:
+        q = synth.create_audio_query(d["reading"], style)
+    return q
+
+
 def main() -> None:
     accents = json.loads((ROOT / "content/accents.json").read_text("utf-8"))
     index = ROOT / "content/audio.json"
     OUT.mkdir(parents=True, exist_ok=True)
-    synth, entries, wrong, made = None, [], [], 0
+    synth, entries, wrong, todo = None, [], [], []
     for d in demandes():
         kana, style = accents.get(d["id"]) or d.get("kana"), d["voice"]["style"]
         # Le nom change avec tout ce qui change le son : le téléphone ne garde jamais une ancienne version.
-        key = hashlib.sha256(json.dumps([d["text"], d["sound"], kana, style, VITESSE]).encode()).hexdigest()[:10]
+        key = hashlib.sha256(json.dumps([d["text"], d["sound"], kana, style, VITESSE] + (["monte"] if d.get("monte") else [])).encode()).hexdigest()[:10]
         name = re.sub(r"[^a-z0-9-]", "", d["id"].split(":")[1]) or f"{ord(d['id'][-1]):x}"
         file = f"{d['id'][0]}-{name}.{key}.mp3"
         if "--tout" in sys.argv or not (OUT / file).exists():
             synth = synth or moteur()
-            q = synth.create_audio_query_from_kana(kana, style) if kana else synth.create_audio_query(d["text"], style)
+            q = requete(synth, d, kana, style)
             if sons(q.kana) != d["sound"]:
                 wrong.append(f"{d['id']} « {d['text']} » : VOICEVOX dit {q.kana}, attendu {d['sound']}")
                 continue
-            print(d["id"], d["text"], q.kana)
-            q.speed_scale = VITESSE
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "-", "-map_metadata", "-1", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "48k", str(OUT / file)], input=synth.synthesis(q, style), check=True)
-            made += 1
+            if d.get("monte"):
+                q = synth.create_audio_query_from_kana(q.kana + "？", style)
+            todo.append((d, q, style, file))
         entries.append({"id": d["id"], "file": file, "reading": d["reading"], "voice": d["voice"]["label"]})
     if wrong:
         raise SystemExit("Lectures à corriger dans content/accents.json :\n" + "\n".join(wrong))
+    for d, q, style, file in todo:
+        print(d["id"], d["text"], q.kana)
+        q.speed_scale = VITESSE
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "-", "-map_metadata", "-1", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "48k", str(OUT / file)], input=synth.synthesis(q, style), check=True)
     index.write_text("[\n" + ",\n".join(json.dumps(e, ensure_ascii=False) for e in entries) + "\n]\n", "utf-8")
     for old in OUT.glob("*.mp3"):  # versions remplacées : ce script est le seul à écrire ici
         if old.name not in {e["file"] for e in entries}:
             old.unlink()
-    print(f"{len(entries)} fichiers, {made} refaits, {sum(f.stat().st_size for f in OUT.glob('*.mp3')) // 1024} Ko")
+    print(f"{len(entries)} fichiers, {len(todo)} refaits, {sum(f.stat().st_size for f in OUT.glob('*.mp3')) // 1024} Ko")
 
 
 if __name__ == "__main__":

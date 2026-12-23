@@ -216,7 +216,9 @@
    "origin": {
     "type": "generated"
    },
-   "shows": [],
+   "shows": [
+    "mo"
+   ],
    "review": "pending"
   },
   {
@@ -235,7 +237,7 @@
      "w": "1206900"
     },
     {
-     "t": "じゃないです"
+     "t": "ではありません"
     },
     {
      "t": "。"
@@ -426,7 +428,7 @@
      "t": "。"
     }
    ],
-   "fr": "Je suis employé de bureau.",
+   "fr": "Moi, je suis employé de bureau.",
    "register": "poli",
    "origin": {
     "type": "tatoeba",
@@ -684,7 +686,7 @@
    "title": "Dire que ce n'est pas ça : じゃないです et ではありません",
    "body": "Garde le nom et remplace です par じゃないです : 先生です devient 先生じゃないです, « je ne suis pas professeur ». ではありません dit la même chose ; dans ce groupe, は se lit « wa ». じゃ est la forme raccourcie de では, d'où une variante : じゃありません. Pour corriger quelqu'un, nie d'abord, puis donne la bonne information : いいえ、先生じゃないです。大学生です。",
    "trap": "Le français entoure le verbe : « je ne suis pas étudiant ». En japonais, tout vient après le nom : 学生じゃないです, et です ne reste pas devant la négation. Quand on te demande 先生ですか et que c'est faux, réponds いいえ : はい voudrait dire que c'est vrai.",
-   "register": "Les trois sont polies. じゃないです est courant à l'oral. じゃありません est un cran plus poli. ではありません est le plus soigné, et c'est lui qu'on rencontre à l'écrit. じゃない tout court est familier : ne l'emploie pas avec un voisin que tu connais peu.",
+   "register": "Les trois sont polies. じゃないです est courant à l'oral. じゃありません est un cran plus poli. ではありません est le plus soigné, et c'est lui qu'on rencontre à l'écrit poli. じゃない tout court est familier : ne l'emploie pas avec un voisin que tu connais peu.",
    "examples": [
     "l03-leo-sensei",
     "l03-ken-kaishain",
@@ -702,6 +704,7 @@
    "register": "も ne change rien à la politesse : c'est la fin de la phrase qui la porte.",
    "examples": [
     "l03-watashimo",
+    "l03-leo-kensan",
     "l03-tomodachi-mo"
    ],
    "refs": [
@@ -712,7 +715,7 @@
   {
    "grammar": "no-noms",
    "title": "Relier deux noms : の",
-   "body": "Dans « A の B », le nom principal est B, et A précise de quel B il s'agit : 英語の先生, « professeur d'anglais » ; 大学の先輩, « un ancien de l'université » ; 私の専門, « ma spécialité ». どこの会社 demande de quelle entreprise, ou d'où. の peut aussi réunir deux façons de désigner la même personne : 友達のゆきさん, « Yuki, mon amie ».",
+   "body": "Dans « A の B », le nom principal est B, et A précise de quel B il s'agit : 英語の先生, « professeur d'anglais » ; 大学の先輩, « un ancien de l'université » ; 私の専門, « ma spécialité ». どこの会社 demande de quelle entreprise il s'agit, ou d'où elle vient. の peut aussi réunir deux façons de désigner la même personne : 友達のゆきさん, « Yuki, mon amie ».",
    "trap": "L'ordre est souvent l'inverse du français. « Professeur d'anglais » donne 英語の先生, avec l'anglais d'abord. 先生の英語 voudrait dire « l'anglais du professeur ».",
    "register": "の s'emploie dans tous les registres.",
    "examples": [
@@ -727,7 +730,7 @@
  ],
  "guided": {
   "sentence": "l03-senmon",
-  "intro": "On te demande ce que tu étudies. Réponds que ta spécialité, ce sont les maths, en construisant la phrase morceau par morceau.",
+  "intro": "Ken habite ton immeuble : vous vous croisez sur le toit, et il te demande ce que tu étudies. Réponds que ta spécialité, ce sont les maths, en construisant la phrase morceau par morceau.",
   "steps": [
    {
     "upto": 2,
@@ -892,7 +895,7 @@
     {
      "text": "私は専門の数学です。",
      "correct": false,
-     "why": "La phrase dit que toi, tu es les maths. Pour parler de ta spécialité, mets 私の専門 devant は."
+     "why": "Prise au mot, la phrase dit que toi, tu es les maths. Pour parler de ta spécialité, mets 私の専門 devant は."
     }
    ]
   },
@@ -901,14 +904,14 @@
    "part": "B",
    "type": "choice",
    "instruction": "Écoute Ken. Que dit-il de lui ?",
-   "because": "学生じゃないです : il n'est pas étudiant. Puis 会社員です : il est employé de bureau.",
+   "because": "学生ではありません : il n'est pas étudiant. Puis 会社員です : il est employé de bureau.",
    "sentence": "l03-ken-kaishain",
    "listen": true,
    "options": [
     {
      "text": "Il est étudiant.",
      "correct": false,
-     "why": "Il dit le contraire : じゃないです nie le mot qui précède."
+     "why": "Il dit le contraire : ではありません nie le mot qui précède."
     },
     {
      "text": "Il est employé de bureau.",
@@ -998,7 +1001,7 @@
       "の",
       "留学生です"
      ],
-     "why": "La phrase se dit, mais 大学の porte alors sur 留学生. Pour parler d'un ami de l'université, mets 大学の devant 友達."
+     "why": "La phrase se dit, mais ici 大学の précise 留学生, pas 友達. Pour parler d'un ami de l'université, mets 大学の devant 友達."
     }
    ]
   },
@@ -1113,7 +1116,13 @@
     "いいえ、英語の先生じゃないです",
     "英語の先生じゃないです",
     "いいえ、僕は先生じゃないです",
-    "いいえ、違います"
+    "いいえ、違います",
+    "いえ、先生じゃありません",
+    "いいえ、先生じゃありません。大学生です",
+    "いいえ、先生じゃないです。留学生です",
+    "いいえ、先生ではありません。留学生です",
+    "いいえ、英語の先生じゃありません",
+    "いいえ、英語の先生ではありません"
    ],
    "mistakes": [
     {
@@ -1122,7 +1131,11 @@
     },
     {
      "text": "先生じゃないですか",
-     "why": "Avec か, ce n'est plus une correction : tu poses une question."
+     "why": "À l'oral, cela s'entend plutôt « mais vous êtes bien professeur, non ? »."
+    },
+    {
+     "text": "先生じゃない",
+     "why": "Trop familier ici : avec Ken, garde です."
     },
     {
      "text": "はい、先生じゃないです",
@@ -1137,23 +1150,34 @@
   {
    "id": "l03-e12",
    "part": "B",
-   "type": "choice",
-   "instruction": "Ken dit qu'il est employé de bureau. Demande-lui dans quelle entreprise.",
-   "because": "どこの会社ですか : どこの demande de quelle entreprise il s'agit.",
-   "options": [
+   "type": "input",
+   "instruction": "Tu es étudiant. Demande à Ken, ton voisin, s'il est étudiant lui aussi.",
+   "because": "も remplace は après le nom de Ken, et か fait la question : ケンさんも学生ですか.",
+   "sentence": "l03-leo-kensan",
+   "accepted": [
+    "ケンさんも学生ですか",
+    "ケンさんもがくせいですか",
+    "ケンさんも学生さんですか",
+    "ケンさんもがくせいさんですか",
+    "ケンさんも大学生ですか",
+    "ケンさんもだいがくせいですか"
+   ],
+   "mistakes": [
     {
-     "text": "会社のどこですか。",
-     "correct": false,
-     "why": "Les noms sont à l'envers : tu demandes quel endroit de l'entreprise."
+     "text": "ケンさんは学生ですか",
+     "why": "La question est correcte, mais sans « lui aussi » : も prend la place de は."
     },
     {
-     "text": "会社の人ですか。",
-     "correct": false,
-     "why": "Cela demande si Ken fait partie de l'entreprise, pas de quelle entreprise il s'agit."
+     "text": "私も学生ですか",
+     "why": "Tu demandes si toi aussi tu es étudiant. La question doit porter sur Ken."
     },
     {
-     "text": "どこの会社ですか。",
-     "correct": true
+     "text": "ケンも学生ですか",
+     "why": "Il manque さん : vous n'êtes pas encore assez proches pour l'enlever."
+    },
+    {
+     "text": "あなたも学生ですか",
+     "why": "Tu connais son nom : dis ケンさん plutôt que あなた."
     }
    ]
   },
