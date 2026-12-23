@@ -153,7 +153,7 @@ test("dictée : la cause de l'erreur est nommée, la séance va au bout", async 
   // Sans hasard, la séance commence par la première phrase de la leçon.
   await page.addInitScript(() => { Math.random = () => 0; });
   await page.goto("#/ecoute");
-  await expect(page.getByText("Ouvre d'abord une leçon")).toBeVisible();
+  await expect(page.getByText("Va d'abord au bout d'une scène")).toBeVisible();
   await page.goto("#/lecon/L01/scene");
   for (let i = 1; i < lecon.dialogue.length; i++) await bouton(page, "Suite").click();
   await bouton(page, "Le récap").click();

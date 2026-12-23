@@ -46,7 +46,7 @@
 <Barre titre="Écouter" />
 <main>
   {#if !ouvertes.length}
-    <p>La dictée reprend les phrases des scènes que tu as déjà vues. Ouvre d'abord une leçon.</p>
+    <p>La dictée reprend les phrases des scènes que tu as déjà vues. Va d'abord au bout d'une scène.</p>
     <button class="bouton" onclick={() => va("")}>Choisir une leçon</button>
   {:else if !liste.length}
     <h2>Dictée</h2>
