@@ -225,7 +225,8 @@
    "shows": [
     "mashou"
    ],
-   "review": "pending"
+   "review": "pending",
+   "speaker": "yuki"
   },
   {
    "id": "l12-densha",
@@ -243,14 +244,6 @@
     },
     {
      "t": "。"
-    },
-    {
-     "t": "町",
-     "r": "まち",
-     "w": "1603990"
-    },
-    {
-     "t": "へ"
     },
     {
      "t": "電車",
@@ -272,7 +265,7 @@
      "t": "。"
     }
    ],
-   "fr": "Oui, avec plaisir. On va en ville en train ?",
+   "fr": "Oui, avec plaisir. On y va en train ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -285,13 +278,6 @@
   {
    "id": "l12-basu",
    "seg": [
-    {
-     "t": "いいえ",
-     "w": "1583250"
-    },
-    {
-     "t": "、"
-    },
     {
      "t": "バス",
      "w": "1098390"
@@ -308,10 +294,12 @@
      "t": "。"
     }
    ],
-   "fr": "Non, allons-y en bus.",
+   "fr": "Allons-y en bus.",
    "register": "poli",
    "origin": {
-    "type": "generated"
+    "type": "tatoeba",
+    "id": "829657",
+    "author": "arihato"
    },
    "shows": [
     "mashou",
@@ -384,8 +372,8 @@
      "t": "。"
     },
     {
-     "t": "10",
-     "r": "じゅう"
+     "t": "11",
+     "r": "じゅういち"
     },
     {
      "t": "時",
@@ -411,7 +399,7 @@
      "t": "。"
     }
    ],
-   "fr": "Il part de devant la gare. Retrouvons-nous à la gare à dix heures.",
+   "fr": "Il part de devant la gare. Retrouvons-nous à la gare à onze heures.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -703,6 +691,43 @@
     "mashou"
    ],
    "review": "pending"
+  },
+  {
+   "id": "l12-machi-de",
+   "seg": [
+    {
+     "t": "町",
+     "r": "まち",
+     "w": "1603990"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "食事",
+     "r": "しょくじ",
+     "w": "1358490"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "しましょう",
+     "w": "1157170"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Allons manger en ville.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashou"
+   ],
+   "review": "pending"
   }
  ],
  "dialogue": [
@@ -724,7 +749,7 @@
   },
   {
    "speaker": "yuki",
-   "sentence": "l12-machi"
+   "sentence": "l12-machi-de"
   },
   {
    "speaker": "leo",
@@ -779,7 +804,7 @@
   {
    "grammar": "de-moyen",
    "title": "Le moyen de transport : で",
-   "body": "で, placé après un véhicule, dit avec quoi on se déplace : 電車で行きます, « j'y vais en train ». C'est la même chose avec バス, タクシー, 自転車 (le vélo), 地下鉄 (le métro) ou 飛行機 (l'avion). Tu connais déjà で pour le lieu d'une action : 町で食事をします, « je mange en ville ». Le mot placé devant te dit de quel で il s'agit : un lieu, c'est là que l'action se passe ; un véhicule, c'est le moyen. La destination, elle, prend へ ou に : 町へ電車で行きます.",
+   "body": "で, placé après un véhicule, dit avec quoi on se déplace : 電車で行きます, « j'y vais en train ». C'est la même chose avec バス, タクシー, 自転車 (le vélo), 地下鉄 (le métro) ou 飛行機 (l'avion). Tu connais déjà で pour le lieu d'une action : 町で食事をします, « je mange en ville ». C'est le verbe qui te dit de quel で il s'agit : avec un verbe de déplacement comme 行きます, le véhicule est le moyen. Avec une autre action, il devient l'endroit : 電車で{寝|ね}ます, « je dors dans le train ». La destination, elle, prend へ ou に : 町へ電車で行きます.",
    "trap": "Avec {乗|の}ります, « monter », le véhicule n'est plus le moyen mais l'endroit où l'on monte : il prend に, バスに{乗|の}ります. Et pour dire simplement que tu marches, {歩|ある}きます suffit, sans で.",
    "register": "で ne change pas avec la politesse.",
    "examples": [
@@ -858,7 +883,7 @@
     {
      "text": "一緒に行きません。",
      "correct": false,
-     "why": "Sans か, c'est un constat : « je n'y vais pas avec vous »."
+     "why": "Sans か, c'est un constat : « je n'y vais pas avec toi »."
     },
     {
      "text": "一緒に行きませんか。",
@@ -867,7 +892,7 @@
     {
      "text": "一緒に行きましたか。",
      "correct": false,
-     "why": "ましたか porte sur le passé : « est-ce que vous y êtes allés ensemble ? »."
+     "why": "ましたか porte sur le passé : « vous y êtes allés ensemble ? »."
     }
    ]
   },
@@ -931,9 +956,9 @@
      "why": "Le sens est juste, mais c'est un refus tranché : « aujourd'hui, je n'irai pas »."
     },
     {
-     "text": "ええ、ぜひ。",
+     "text": "土曜日はちょっと……。",
      "correct": false,
-     "why": "Tu acceptes avec enthousiasme."
+     "why": "Tu dis que c'est samedi qui ne convient pas. L'invitation est pour aujourd'hui."
     },
     {
      "text": "今日はちょっと……。",
@@ -1057,7 +1082,7 @@
    "id": "l12-e9",
    "part": "B",
    "type": "order",
-   "instruction": "Propose d'aller à pied ensemble, avec ませんか. Commence par 一緒に.",
+   "instruction": "Propose de marcher ensemble, avec ませんか. Commence par 一緒に.",
    "because": "一緒に (ensemble), puis le verbe avec ませんか, qui ferme la phrase.",
    "pieces": [
     "か",
@@ -1135,7 +1160,15 @@
     "電車で町まで行きましょう",
     "でんしゃでまちへいきましょう",
     "じゃ、電車で行きましょう",
-    "じゃあ、電車で行きましょう"
+    "じゃあ、電車で行きましょう",
+    "電車に乗りましょう",
+    "でんしゃにのりましょう",
+    "一緒に電車で行きましょう",
+    "電車で一緒に行きましょう",
+    "いっしょにでんしゃでいきましょう",
+    "でんしゃでいっしょにいきましょう",
+    "電車で行きましょうか",
+    "でんしゃでいきましょうか"
    ],
    "mistakes": [
     {
@@ -1192,7 +1225,7 @@
     {
      "text": "ええ、ぜひ。いつ行きますか。",
      "correct": false,
-     "why": "いつ demande « quand ». Yuki l'a déjà dit, これから, et on te demande où."
+     "why": "いつ demande « quand ». Yuki l'a déjà dit, これから, et tu dois demander où."
     },
     {
      "text": "ええ、ぜひ。どこへ行きますか。",

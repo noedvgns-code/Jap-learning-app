@@ -272,8 +272,8 @@
 "1421970": "tard ; lent",
 "1307500": "commencer (quelque chose commence)",
 "1589600": "finir ; se terminer",
-"1586270": "s'ouvrir ; être libre",
-"1436560": "se fermer ; être fermé",
+"1586270": "s'ouvrir",
+"1436560": "se fermer",
 "1255890": "lundi",
 "1194290": "mardi",
 "1372190": "mercredi",
@@ -346,7 +346,7 @@
 "1403830": "tout près ; à côté",
 "1203250": "dehors ; l'extérieur",
 "1288810": "ici",
-"1006670": "là (près de toi, ou dont on vient de parler)",
+"1006670": "là (près de celui qui écoute, ou dont on vient de parler)",
 "1000320": "là-bas",
 "1296400": "il y a, se trouver (choses) ; avoir",
 "1577980": "il y a, se trouver (personnes, animaux) ; avoir (un proche)",
@@ -399,5 +399,10 @@
 "1604800": "se diriger vers ; faire face à",
 "1519170": "chapeau ; casquette",
 "1491120": "bouteille ; bocal",
-"1602800": "bateau"
+"1602800": "bateau",
+"1000930": "bienvenue (dit aux clients)",
+"1188770": "quelle heure",
+"1001720": "s'il vous plaît (pour demander ou accepter)",
+"1605410": "brochette de poulet grillé",
+"1315240": "temple (bouddhique)"
 }

@@ -7,11 +7,16 @@
   import { etat, ui } from "./etat.svelte.ts";
   import Icone from "./Icone.svelte";
   import Phrase from "./Phrase.svelte";
-  import { juge, jugeOrdre, type Jugement, type Lexique } from "./reponses.ts";
+  import { attendue, juge, jugeOrdre, type Jugement, type Lexique, type Rendu } from "./reponses.ts";
   import { joue, son } from "./son.svelte.ts";
   import Texte from "./Texte.svelte";
 
-  let { ex, lexique, fini, suite = "Suite" }: { ex: Exercise; lexique: Lexique; fini: (juste: boolean) => void; suite?: string } = $props();
+  let { ex, lexique, fini, suite = "Suite", examen = false }: {
+    ex: Exercise; lexique: Lexique; suite?: string;
+    fini: (juste: boolean, rendu: Rendu) => void;
+    /** Une seule réponse, et le corrigé attend la fin du test : une correction aiderait pour la question d'après. */
+    examen?: boolean;
+  } = $props();
   // Un exercice garde son état tant qu'il est affiché : le parent le recrée avec {#key}.
   // svelte-ignore state_referenced_locally
   const options = ex.type === "choice" ? [...ex.options].sort(() => Math.random() - 0.5) : [];
@@ -19,6 +24,7 @@
   const phrase = ex.sentence ? phrases.get(ex.sentence)! : null;
   let essais = $state<number[]>([]);
   let pose = $state<number[]>([]);
+  let choix = $state<number | null>(null);
   let champ = $state<HTMLInputElement>();
   let verdict = $state<Jugement | null>(null);
   let abandon = $state(false);
@@ -39,6 +45,7 @@
   function montreReponse() {
     if (premier === null) { premier = false; etat.note({ k: "exercice", exercice: ex.id, juste: false }); }
     vide = false;
+    if (examen) return fini(false, { texte: "", jugement: { etat: "inconnu" } });
     abandon = true;
   }
 
@@ -47,13 +54,14 @@
     await etat.note({ k: "signale", phrase: ex.id, texte: champ!.value, remarque: `Réponse à : ${ex.instruction}` });
     signale = true;
   }
-  function rend(v: Jugement) {
+  function rend(v: Jugement, texte = "") {
     signale = vide = false;
-    verdict = v;
     if (premier === null) { premier = v.etat === "juste"; etat.note({ k: "exercice", exercice: ex.id, juste: premier }); }
+    if (examen) return fini(premier, { texte, jugement: v });
+    verdict = v;
     if (v.etat === "juste" && phrase) joue(`phrase:${phrase.id}`);
   }
-  const attendu = $derived(ex.type === "input" ? ex.accepted[0]! : ex.type === "order" ? ex.accepted[0]!.join("") : ex.options.find((o) => o.correct)!.text);
+  const surOption = (i: number): Jugement => { const o = options[i]!; return o.correct ? { etat: "juste" } : { etat: "faux", pourquoi: o.why! }; };
 </script>
 
 <div class="exercice">
@@ -66,9 +74,11 @@
   {#if ex.type === "choice"}
     <ul class="options">
       {#each options as o, i}
-        <li><button class={["option", essais.includes(i) && (o.correct ? "juste" : "faux")]} disabled={termine || essais.includes(i)} onclick={() => { essais = [...essais, i]; rend(o.correct ? { etat: "juste" } : { etat: "faux", pourquoi: o.why! }); }}><Texte t={o.text} /></button></li>
+        {#if examen}<li><button class={["option", { choisie: choix === i }]} aria-pressed={choix === i} onclick={() => (choix = i)}><Texte t={o.text} /></button></li>
+        {:else}<li><button class={["option", essais.includes(i) && (o.correct ? "juste" : "faux")]} disabled={termine || essais.includes(i)} onclick={() => { essais = [...essais, i]; rend(surOption(i)); }}><Texte t={o.text} /></button></li>{/if}
       {/each}
     </ul>
+    {#if examen}<button class="bouton" disabled={choix === null} onclick={() => rend(surOption(choix!), options[choix!]!.text)}>Valider</button>{/if}
   {:else if ex.type === "order"}
     <p class="discret aide">Touche les mots dans l'ordre. Touche un mot posé pour le retirer.</p>
     <div class="ligne" aria-label="Ta phrase">
@@ -77,16 +87,16 @@
     <div class="reserve">
       {#each ex.pieces as m, i}<button class={["morceau", { pris: pose.includes(i) }]} disabled={pose.includes(i) || termine} onclick={() => { pose = [...pose, i]; verdict = null; }}><Texte t={m} /></button>{/each}
     </div>
-    {#if !termine}<button class="bouton" disabled={pose.length < ex.pieces.length} onclick={() => rend(jugeOrdre(pose.map((i) => ex.pieces[i]!), ex))}>Vérifier</button>{/if}
+    {#if !termine}<button class="bouton" disabled={pose.length < ex.pieces.length} onclick={() => { const o = pose.map((i) => ex.pieces[i]!); rend(jugeOrdre(o, ex), o.join("")); }}>{examen ? "Valider" : "Vérifier"}</button>{/if}
   {:else}
-    <form onsubmit={(e) => { e.preventDefault(); if (termine) return; if (champ!.value.trim()) rend(juge(champ!.value, ex, lexique)); else { verdict = null; vide = true; } }}>
+    <form onsubmit={(e) => { e.preventDefault(); if (termine) return; if (champ!.value.trim()) rend(juge(champ!.value, ex, lexique), champ!.value.trim()); else { verdict = null; vide = true; } }}>
       <input bind:this={champ} class="ja" lang="ja" aria-label="Ta réponse en japonais" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" readonly={termine} oninput={() => { if (!termine) { verdict = null; vide = false; } }} />
       <p class="discret aide">Écris en lettres latines, elles deviennent des kana. Ou utilise un clavier japonais.</p>
-      {#if !termine}<button class="bouton">Vérifier</button>{/if}
+      {#if !termine}<button class="bouton">{examen ? "Valider" : "Vérifier"}</button>{/if}
     </form>
   {/if}
 
-  {#if !termine && ex.type !== "choice"}<button class="lien voir" onclick={montreReponse}>Voir la réponse</button>{/if}
+  {#if examen}<button class="lien voir" onclick={montreReponse}>Je ne sais pas</button>{:else if !termine && ex.type !== "choice"}<button class="lien voir" onclick={montreReponse}>Voir la réponse</button>{/if}
 
   <div class="retour" tabindex="-1" bind:this={retour} aria-live="polite">
     {#if verdict?.etat === "faux" && !abandon}<p><strong class="non">Non.</strong> <Texte t={verdict.pourquoi} /></p>{/if}
@@ -94,12 +104,12 @@
       <p>{#if ex.type === "order"}Ce n'est pas l'ordre attendu, et je n'ai pas d'explication toute prête pour celui-ci. Essaie encore, ou regarde la réponse.{:else}Je ne sais pas juger cette réponse. Elle est peut-être juste, mais elle n'est pas dans ma liste.{/if}</p>
       {#if ex.type === "input"}{#if signale}<p class="oui" role="status">Gardée dans les réglages, pour la montrer à un natif.</p>{:else}<button class="lien" onclick={signaler}>Signaler ma réponse</button>{/if}{/if}
     {/if}
-    {#if vide}<p>Écris d'abord ta réponse, ou demande à la voir.</p>{/if}
+    {#if vide}<p>{examen ? "Écris d'abord ta réponse, ou passe avec « Je ne sais pas »." : "Écris d'abord ta réponse, ou demande à la voir."}</p>{/if}
     {#if termine}
       {#if reussi}<p><strong class="oui">Oui.</strong> <Texte t={ex.because} /></p>
-      {:else}<p class="attendu"><Texte t={attendu} /></p><p><Texte t={ex.because} /></p>{/if}
+      {:else}<p class="attendu"><Texte t={attendue(ex)} /></p><p><Texte t={ex.because} /></p>{/if}
       {#if phrase}<div class="phrase"><div><p class="jp"><Phrase {phrase} /></p><p class="discret">{phrase.fr}</p></div><Ecouter id={`phrase:${phrase.id}`} /><button class="rond" onclick={() => (ui.phrase = phrase.id)} aria-label="À propos de cette phrase"><Icone nom="drapeau" taille={22} /></button></div>{/if}
-      <button class="bouton" onclick={() => fini(premier === true)}>{suite}</button>
+      <button class="bouton" onclick={() => fini(premier === true, { texte: "", jugement: verdict ?? { etat: "inconnu" } })}>{suite}</button>
     {/if}
   </div>
 </div>
@@ -110,6 +120,7 @@
   .options { display: grid; gap: 9px; }
   .option { width: 100%; min-height: 54px; padding: 8px 18px; font-size: 1.2rem; line-height: 1.7; background: var(--papier-2); border-radius: 14px 18px 15px 20px / 17px 14px 19px 15px; }
   .option :global(.ja) { font-size: 1.12em; }
+  .choisie { outline: 3px solid var(--mot); outline-offset: -3px; }
   .option:disabled { cursor: default; }
   .option.juste { background: var(--juste-fond); color: var(--juste); }
   .option.faux { background: var(--faux-fond); color: var(--faux); }

@@ -1,41 +1,55 @@
-/** Recherche dans le dictionnaire : le fichier reste un seul texte, une entrée par ligne. */
-export interface Entree { id: string; ecrits: string[]; lus: string[]; anglais: boolean; sens: string }
+/** Recherche dans le dictionnaire : chaque fichier reste un seul texte, une entrée par ligne (voir pipeline/dictionnaire.py). */
+import { toHiragana } from "wanakana";
+import { enKatakana } from "./kana.ts";
 
-/** Sans accents ni majuscules, caractère pour caractère : les positions restent celles du texte d'origine. */
-const PLAT: Record<string, string> = Object.fromEntries("àâä:a,éèêë:e,îï:i,ôö:o,ùûü:u,ç:c".split(",").flatMap((x) => { const [de = "", vers = ""] = x.split(":"); return [...de].map((c) => [c, vers]); }));
-export const aplati = (t: string) => t.toLowerCase().replace(/[àâäéèêëîïôöùûüç]/g, (c) => PLAT[c]!);
+export interface Entree { id: string; ecrits: string[]; lus: string[]; enKana: boolean; anglais: boolean; sens: string }
 
-const lit = (l: string): Entree => {
-  const [id = "", k = "", r = "", langue, sens = ""] = l.split("\t");
-  return { id, ecrits: k ? k.split("・") : [], lus: r.split("・"), anglais: langue === "e", sens };
-};
-const sur = (q: string) => q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const ACCENTS = ["aàâä", "eéèêë", "iîï", "oôö", "uùûü", "cç"];
+const PLAT = new Map(ACCENTS.flatMap((g) => [...g].map((c) => [c, g[0]!] as const)));
+/** Chaque lettre accepte ses accents : le texte n'a pas besoin d'être copié sans eux. */
+const motif = (q: string) => [...q].map((c) => {
+  const g = ACCENTS.find((x) => x[0] === PLAT.get(c));
+  return g ? `[${g}]` : c.replace(/[.*+?^${}()|[\]\\]/, "\\$&");
+}).join("");
+
+function lit(l: string): Entree {
+  const [id = "", k = "", r = "", repere = "", sens = ""] = l.split("\t");
+  return { id, ecrits: k ? k.split("・") : [], lus: r.split("・").slice(0, Number(repere.replace(/\D/g, ""))), enKana: repere.includes("k"), anglais: repere.startsWith("e"), sens };
+}
+const japonais = (q: string) => /[\u3040-\u30ff\u3400-\u9fff]/.test(q);
+
+/** Ce qu'on a tapé, et ce que ça donnerait en kana : « neko » cherche aussi ねこ et ネコ. */
+export function demandes(tape: string): string[] {
+  const q = tape.trim().toLowerCase().replace(/’/g, "'");
+  const h = toHiragana(q, { passRomaji: false });
+  return [...new Set([q, ...(/^[ぁ-ゖー]+$/.test(h) ? [h, enKatakana(h)] : [])])].filter(Boolean);
+}
 
 /**
- * Du plus proche au plus lointain, sans doublon. `demandes` : la même question sous plusieurs formes (« neko », ねこ).
- * Les textes sont parcourus dans l'ordre : les mots courants d'abord.
+ * Du plus proche au plus lointain, sans doublon. Le français passe avant l'anglais : « chat » est aussi un mot anglais.
+ * Les textes sont parcourus dans l'ordre, les mots courants d'abord.
  */
-export function cherche(textes: readonly { brut: string; plat: string }[], demandes: readonly string[], max = 60): Entree[] {
+export function cherche(textes: readonly string[], qs: readonly string[], max = 60): Entree[] {
   const out = new Map<string, Entree>();
-  const passe = (motif: (q: string) => string, japonais: boolean) => {
-    for (const { brut, plat } of textes) for (const q of demandes) {
-      if (!q || /[\u3040-\u30ff\u3400-\u9fff]/.test(q) !== japonais) continue;
-      for (const m of plat.matchAll(new RegExp(motif(sur(aplati(q))), "g"))) {
+  const passe = (sur: "ja" | "f" | "e", forme: (q: string) => string) => {
+    for (const texte of textes) for (const q of qs) {
+      if (japonais(q) !== (sur === "ja")) continue;
+      for (const m of texte.matchAll(new RegExp(forme(motif(q)), "gi"))) {
         if (out.size >= max) return;
-        const debut = plat.lastIndexOf("\n", m.index) + 1, fin = plat.indexOf("\n", m.index + 1);
-        const e = lit(brut.slice(debut, fin < 0 ? undefined : fin));
-        if (!out.has(e.id)) out.set(e.id, e);
+        const debut = texte.lastIndexOf("\n", m.index) + 1, fin = texte.indexOf("\n", m.index + 1);
+        const e = lit(texte.slice(debut, fin < 0 ? undefined : fin));
+        if (!out.has(e.id) && (sur === "ja" || e.anglais === (sur === "e"))) out.set(e.id, e);
       }
     }
   };
-  // Japonais : le mot exact, puis ceux qui commencent ainsi, puis ceux qui le contiennent.
-  passe((q) => `[\\t・]${q}(?=[\\t・])`, true);
-  passe((q) => `[\\t・]${q}`, true);
-  passe((q) => `(?<=[^\\t・\\n])${q}`, true);
-  // Français d'abord : « chat » est aussi un mot anglais. Le sens entier, puis le mot dans un sens, puis un début de mot.
-  passe((q) => `(?<=\\tf\\t(?:[^\\n]*[;/,] )?)${q}(?= ?[;,/(\\n]|$)`, false);
-  passe((q) => `(?:\\t[fe]\\t|[;,/] )(?:to )?${q}(?= ?[;,/(\\n]|$)`, false);
-  passe((q) => `(?<=[ '(\\t])${q}(?=[ ;,/)\\n]|$)`, false);
-  if (demandes.some((q) => q.length > 2)) passe((q) => `(?<=[ '(\\t])${q}`, false);
+  const entier = (q: string) => `(?<=\\d\\t|[;,/)] )(?:to )?${q}(?= ?[;,/(\\n]|$)`, mot = (q: string) => `(?<=[ '(\\t])${q}(?=[ ;,/)\\n]|$)`;
+  passe("f", entier);
+  passe("ja", (q) => `(?<=[\\t・])${q}(?=[\\t・])`);
+  passe("f", mot);
+  passe("ja", (q) => `(?<=[\\t・])${q}`);
+  if (japonais(qs[0] ?? "")) passe("ja", (q) => `(?<=[^\\t・\\n])${q}`);
+  passe("e", entier);
+  passe("e", mot);
+  if ((qs[0]?.length ?? 0) > 2) for (const l of ["f", "e"] as const) passe(l, (q) => `(?<=[ '(\\t])${q}`);
   return [...out.values()];
 }

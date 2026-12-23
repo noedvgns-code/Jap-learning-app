@@ -9,6 +9,9 @@
   import Icone from "../lib/Icone.svelte";
   import { resultatDe } from "../lib/resultats.ts";
   import { va } from "../lib/route.svelte.ts";
+  import Ecouter from "../lib/Ecouter.svelte";
+  import { attendue, type Rendu } from "../lib/reponses.ts";
+  import Texte from "../lib/Texte.svelte";
   import { arrete, prepare } from "../lib/son.svelte.ts";
 
   let { id }: { id: string } = $props();
@@ -25,10 +28,22 @@
   const sues = $derived((resultat?.parLecon ?? []).filter((r) => r.justes === r.total && !inscrite(r.lecon)).map((r) => r.lecon));
 
   $effect(() => { gardeTest(id).catch(() => {}); prepare(test.sentences.map((s) => `phrase:${s.id}`)); return arrete; });
-  async function suivante() {
-    if (n === test.questions.length - 1) await etat.note({ k: "etape", lecon: id, etape: "test" });
+  /** Réponses de cet essai, pour le corrigé de la fin. */
+  let rendus = $state<Rendu[]>([]);
+  const aRevoir = $derived(test.questions.flatMap((x, i) => { const r = rendus[i]; return r && r.jugement.etat !== "juste" ? [{ i, ex: x.exercise, r }] : []; }));
+  const clos = () => etat.note({ k: "etape", lecon: id, etape: "test" });
+  function commence() { rendus = []; n = 0; defile?.scrollTo(0, 0); }
+  async function suivante(_: boolean, r: Rendu) {
+    rendus[n] = r;
+    if (n === test.questions.length - 1) await clos();
     n++;
     defile?.scrollTo(0, 0);
+  }
+  /** L'app ne connaît pas toutes les bonnes réponses : l'élève compare et tranche. */
+  async function avaitJuste(i: number, exercice: string) {
+    rendus[i] = { ...rendus[i]!, jugement: { etat: "juste" } };
+    await etat.note({ k: "exercice", exercice, juste: true });
+    await clos();
   }
   async function inscrit() { for (const l of [...sues]) await etat.note({ k: "apprend", lecon: l }); }
 </script>
@@ -38,11 +53,11 @@
   <Feuille lieu={test.place} haut={q ? 18 : 30} bind:defile>
     {#if q}
       <p class="discret compte">Question {n + 1} sur {test.questions.length}</p>
-      {#key n}<Exercice ex={q.exercise} {lexique} fini={suivante} />{/key}
+      {#key n}<Exercice ex={q.exercise} {lexique} fini={suivante} examen />{/key}
     {:else if n < 0}
       <div class="texte pile">
         <h2>{module.titre}</h2>
-        <p>{test.questions.length} questions sur des phrases que tu n'as jamais vues. À la fin, tu sauras quelles leçons revoir.</p>
+        <p>{test.questions.length} questions, une seule réponse à chacune. Le corrigé vient à la fin, avec les leçons à revoir.</p>
         <p>Tu connais déjà un peu de japonais ? Commence par là : tu pourras sauter les leçons que tu maîtrises.</p>
         {#if resultat}<p class="discret">Dernier résultat : {resultat.justes} sur {resultat.total}.</p>{/if}
       </div>
@@ -55,10 +70,26 @@
           {/each}
         </ul>
         {#if sues.length}<p>{sues.length > 1 ? `Tu maîtrises ${sues.length} leçons que tu n'as pas suivies.` : "Tu maîtrises une leçon que tu n'as pas suivie."} Leurs mots peuvent rejoindre tes révisions, sans refaire le parcours.</p><button class="bouton second" onclick={inscrit}>Ajouter ces mots à mes révisions</button>{/if}
+        {#if aRevoir.length}
+          <h3>Le corrigé</h3>
+          <ol>
+            {#each aRevoir as { i, ex, r } (ex.id)}
+              <li class="faute">
+                <p class="discret">Question {i + 1}</p>
+                <p><Texte t={ex.instruction} /></p>
+                {#if r.texte}<p><span class="discret">Ta réponse :</span> <Texte t={r.texte} /></p>{/if}
+                {#if r.jugement.etat === "faux"}<p><Texte t={r.jugement.pourquoi} /></p>{/if}
+                <div class="bonne"><p class="attendu"><Texte t={attendue(ex)} /></p>{#if ex.sentence}<Ecouter id={`phrase:${ex.sentence}`} />{/if}</div>
+                <p><Texte t={ex.because} /></p>
+                {#if r.texte && r.jugement.etat === "inconnu"}<p class="discret">Ta réponse n'est pas dans ma liste. Elle est peut-être juste quand même : compare.</p><button class="lien" onclick={() => avaitJuste(i, ex.id)}>J'avais juste</button>{/if}
+              </li>
+            {/each}
+          </ol>
+        {/if}
       </div>
     {/if}
     {#snippet pied()}
-      {#if n < 0}<button class="bouton suite" onclick={suivante}>{resultat ? "Refaire le test" : "Commencer"}</button>
+      {#if n < 0}<button class="bouton suite" onclick={commence}>{resultat ? "Refaire le test" : "Commencer"}</button>
       {:else if !q}<button class="bouton suite" onclick={() => va("")}>Accueil</button>{/if}
     {/snippet}
   </Feuille>
@@ -68,8 +99,12 @@
   .compte { margin-bottom: 6px; }
   .pile { display: grid; gap: 12px; justify-items: start; }
   h2 { font-size: 1.7rem; line-height: 1.2; }
-  ul { width: 100%; } li { display: flex; align-items: center; gap: 10px; min-height: 56px; } li + li { border-top: 2px dotted var(--trait); }
-  .oui { color: var(--juste); } .non { color: var(--encre-2); } li > span:first-child { display: grid; }
+  h3 { font-size: 1.3rem; margin-top: 14px; }
+  ol { width: 100%; } .faute { display: grid; gap: 6px; padding: 16px 0; } .faute + .faute { border-top: 2px dotted var(--trait); }
+  .bonne { display: flex; align-items: center; justify-content: space-between; padding-left: 14px; border-left: 4px solid var(--juste); } .attendu { font-size: 1.3rem; line-height: 1.8; }
+  .faute .lien { justify-self: start; }
+  ul { width: 100%; } ul li { display: flex; align-items: center; gap: 10px; min-height: 56px; } ul li + li { border-top: 2px dotted var(--trait); }
+  .oui { color: var(--juste); } .non { color: var(--encre-2); } ul li > span:first-child { display: grid; }
   .nom { flex: 1; font-weight: 700; line-height: 1.2; } small { display: block; font-size: 1rem; font-weight: 400; color: var(--encre-2); }
   .cache { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 </style>

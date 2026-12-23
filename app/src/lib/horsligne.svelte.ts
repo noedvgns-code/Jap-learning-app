@@ -16,21 +16,33 @@ function fichiers(id: string): string[] {
 /** L'app est installée : sans cela, une leçon gardée ne s'ouvrirait pas hors ligne. */
 const installee = async () => { if (import.meta.env.PROD) await navigator.serviceWorker?.ready; };
 
+/** Fichier par fichier : un refus passager du serveur ne fait pas perdre toute la leçon. */
+async function telecharge(urls: string[]) {
+  const c = await caches.open(CACHE), file = [...urls];
+  const un = async (u: string) => {
+    for (let essai = 1; !(await c.match(u)); essai++) {
+      try { return await c.add(u); } catch (e) {
+        if (essai === 3 || !navigator.onLine) throw e;
+        await new Promise((r) => setTimeout(r, essai * 1500));
+      }
+    }
+  };
+  const suite = async () => { for (let u = file.shift(); u; u = file.shift()) await un(u); };
+  await Promise.all(Array.from({ length: 6 }, suite));
+}
+
 const fichiersTest = (id: string) => Object.keys(paquetsTests.get(id)!.audio).flatMap((s) => urlSon(s) ?? []);
 /** Les voix d'un test : son décor vient d'une leçon et se garde avec elle. */
 export async function gardeTest(id: string) {
   if (!("caches" in globalThis)) return;
-  const c = await caches.open(CACHE);
-  await Promise.all(fichiersTest(id).map(async (u) => { if (!(await c.match(u))) await c.add(u); }));
+  await telecharge(fichiersTest(id));
 }
 
 export async function garde(id: string) {
   if (!("caches" in globalThis) || horsLigne[id] === "encours") return;
   horsLigne[id] = "encours";
   try {
-    const c = await caches.open(CACHE), urls = fichiers(id);
-    const manque = (await Promise.all(urls.map(async (u) => ((await c.match(u)) ? null : u)))).filter((u) => u !== null);
-    await Promise.all([c.addAll(manque), installee()]);
+    await Promise.all([telecharge(fichiers(id)), installee()]);
     horsLigne[id] = "oui";
   } catch {
     horsLigne[id] = "non";

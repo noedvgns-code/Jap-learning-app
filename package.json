@@ -13,6 +13,7 @@
     "test:pipeline": ".venv/bin/pytest -q tests/pipeline",
     "dev": "vite",
     "build": "vite build",
+    "dictionnaire": ".venv/bin/python pipeline/dictionnaire.py",
     "decors": "tsx decors/rendu.ts && tsx decors/vignettes.ts",
     "police": "tsx pipeline/police.ts",
     "audio": ".venv/bin/python pipeline/audio.py",

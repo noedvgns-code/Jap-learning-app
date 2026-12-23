@@ -140,11 +140,25 @@ for (const id of testsDeModule) test(`test du module ${id} : tout se répond, un
   await page.goto("");
   await page.getByRole("button", { name: /^Test du module/ }).click();
   await bouton(page, "Commencer").click();
-  // La première question est ratée : une mauvaise option, ou la réponse demandée.
-  const ex = rate!.exercise;
-  if (ex.type === "choice") { await touche(page, ".option", ex.options.find((o) => !o.correct)!.text); await repond(page, ex); }
-  else { await bouton(page, "Voir la réponse").click(); await bouton(page, "Suite").click(); }
-  for (const q of bonnes) await repond(page, q.exercise);
+  // Une question ratée exprès, une saisie que l'app ne connaît pas, le reste juste. Rien n'est corrigé en route.
+  const ex = rate!.exercise, faux = ex.type === "choice" ? ex.options.find((o) => !o.correct)! : null;
+  const libre = bonnes.find((q) => q.exercise.type === "input")!;
+  for (const [i, q] of t.questions.entries()) {
+    const e = q.exercise;
+    await expect(page.getByText(`Question ${i + 1} sur ${t.questions.length}`)).toBeVisible();
+    if (e.type === "choice") await touche(page, ".option", q === rate ? faux!.text : e.options.find((o) => o.correct)!.text);
+    else if (e.type === "order") for (const m of e.accepted[0]!) await touche(page, ".reserve .morceau", m);
+    else await page.getByLabel("Ta réponse en japonais").fill(q === libre ? "ねこ" : e.accepted[0]!);
+    await expect(page.locator(".retour")).toBeEmpty();
+    expect(await dehors(page)).toEqual([]);
+    await bouton(page, "Valider").click();
+  }
+  await expect(page.getByRole("heading", { name: `${bonnes.length - 1} sur ${t.questions.length}` })).toBeVisible();
+  await expect(page.locator(".faute")).toHaveCount(2);
+  expect(await dehors(page)).toEqual([]);
+  // La réponse inconnue de l'app : c'est l'élève qui compare et tranche.
+  await bouton(page, "J'avais juste").click();
+  await expect(page.locator(".faute")).toHaveCount(1);
   await expect(page.getByRole("heading", { name: `${bonnes.length} sur ${t.questions.length}` })).toBeVisible();
   // Rien n'a été suivi : les leçons réussies peuvent rejoindre les révisions d'un coup.
   await bouton(page, "Ajouter ces mots à mes révisions").click();

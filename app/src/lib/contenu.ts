@@ -8,7 +8,7 @@ import { sommaire } from "virtual:contenu";
 
 export type { Apercu, Fiche, Kanji, Paquet, PaquetTest, Plan, Sommaire } from "../../../schema/paquet.ts";
 
-export const { lecons, modules, tests, lieux, personnages, aEcrire } = sommaire;
+export const { dico, lecons, modules, tests, lieux, personnages, aEcrire } = sommaire;
 export const connus = new Set([...sommaire.ajoutables, ...lecons.flatMap((l) => l.bases.flatMap((b) => (b.startsWith("mot:") ? [b.slice(4)] : [])))]);
 
 export const paquets = new Map<string, Paquet>();

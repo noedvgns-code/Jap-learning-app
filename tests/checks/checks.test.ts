@@ -38,6 +38,7 @@ const ERRORS: [string, string, Edit][] = [
   ["kanji sans lecture", "F02", (l) => { delete seg(l, "s-gakusei", 0).r; }],
   ["kanji cité dans un texte, sans lecture connue", "F04", (l) => { l.explanations[0]!.body = "On dit 先生."; }],
   ["lecture affichée dans un texte et démentie par l'analyse", "F04", (l) => { l.explanations[0]!.body = "L'adjectif 辛い."; }],
+  ["何 lu なん devant une particule, dans un texte", "F06", (l) => { l.explanations[0]!.body = "{何|なん}を."; l.explanations[0]!.trap = "何が."; l.sentences[0]!.seg[0] = { t: "何", r: "なん", w: "1311110" }; }],
   ["note de mot sans lecture", "F04", (_, i) => { i.notes["L39"] = { "1206900": "Vient de 先生." }; }],
   ["âge en chiffres lu de travers", "F05", (l) => { sentence(l, "s-kita").seg = [{ t: "19", r: "じゅうに" }, { t: "歳", r: "さい" }, { t: "です" }, { t: "。" }]; }],
   ["nombre sans lecture", "F05", (l) => { sentence(l, "s-kita").seg = [{ t: "19" }, { t: "歳", r: "さい" }, { t: "です" }, { t: "。" }]; }],

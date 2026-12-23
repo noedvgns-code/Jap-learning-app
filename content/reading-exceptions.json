@@ -89,5 +89,19 @@
     "written": "くじ",
     "sudachi": "きゅうじ",
     "reason": "Heure à lecture fixe : JMdict 2845349 donne くじ."
+  },
+  {
+    "sentence": "l10-kinou-nani",
+    "segment": "何",
+    "written": "なに",
+    "sudachi": "なん",
+    "reason": "Devant を, 何 se lit なに : なにをしますか. なん s'emploie devant です et les compteurs."
+  },
+  {
+    "sentence": "l10-ashita-nani",
+    "segment": "何",
+    "written": "なに",
+    "sudachi": "なん",
+    "reason": "Devant を, 何 se lit なに : なにをしますか. なん s'emploie devant です et les compteurs."
   }
 ]

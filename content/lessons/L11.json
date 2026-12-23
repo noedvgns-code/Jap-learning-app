@@ -225,9 +225,9 @@
      "t": "の"
     },
     {
-     "t": "外",
-     "r": "そと",
-     "w": "1203250"
+     "t": "前",
+     "r": "まえ",
+     "w": "1392580"
     },
     {
      "t": "に"
@@ -251,13 +251,14 @@
      "t": "。"
     }
    ],
-   "fr": "À gauche. Vous verrez, il y a un chat dehors, près de la boutique.",
+   "fr": "À gauche. Vous verrez, il y a un chat devant la boutique.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [
-    "arimasu-imasu"
+    "arimasu-imasu",
+    "positions"
    ],
    "review": "pending"
   },
@@ -377,6 +378,13 @@
    "id": "l11-otearai",
    "seg": [
     {
+     "t": "わかりました",
+     "w": "1606560"
+    },
+    {
+     "t": "。"
+    },
+    {
      "t": "すみません",
      "w": "1295060"
     },
@@ -405,7 +413,7 @@
      "t": "。"
     }
    ],
-   "fr": "Excusez-moi, où sont les toilettes ?",
+   "fr": "D'accord, j'ai compris. Excusez-moi, où sont les toilettes ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -457,7 +465,8 @@
    "shows": [
     "positions"
    ],
-   "review": "pending"
+   "review": "pending",
+   "speaker": "mori"
   },
   {
    "id": "l11-depaato",
@@ -704,6 +713,50 @@
    ],
    "review": "pending",
    "speaker": "leo"
+  },
+  {
+   "id": "l11-otearai-kaidan",
+   "seg": [
+    {
+     "t": "お手洗い",
+     "r": "おてあらい",
+     "w": "1002100"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "階段",
+     "r": "かいだん",
+     "w": "1203090"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "後ろ",
+     "r": "うしろ",
+     "w": "1269410"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Les toilettes sont derrière l'escalier.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "positions"
+   ],
+   "review": "pending"
   }
  ],
  "dialogue": [
@@ -781,7 +834,7 @@
  ],
  "guided": {
   "sentence": "l11-kagi",
-  "intro": "Un ami cherche sa clé, et tu la vois. Dis-lui qu'il y a une clé sur le bureau.",
+  "intro": "Tu remarques une clé oubliée sur un bureau. Signale-le : il y a une clé sur le bureau.",
   "steps": [
    {
     "upto": 1,
@@ -826,7 +879,7 @@
   },
   {
    "speaker": "mori",
-   "sentence": "l11-kaidan"
+   "sentence": "l11-otearai-kaidan"
   },
   {
    "exercise": "l11-r3",
@@ -909,7 +962,7 @@
    "part": "A",
    "type": "choice",
    "instruction": "Complète 「トイレは階段の後ろ＿あります。」, pour dire où sont les toilettes.",
-   "because": "Avec あります, l'endroit prend に.",
+   "because": "Pour dire où une chose se trouve, l'endroit prend に devant あります.",
    "context": "La phrase dit où se trouvent les toilettes, pas où se passe une action.",
    "options": [
     {
@@ -936,9 +989,9 @@
    "because": "すみません pour attirer l'attention, puis la chose cherchée, は, et どこですか.",
    "options": [
     {
-     "text": "すみません、エレベーターは何ですか。",
+     "text": "すみません、エレベーターは{何|なん}ですか。",
      "correct": false,
-     "why": "何 veut dire « quoi » : tu demandes ce qu'est un ascenseur."
+     "why": "{何|なん} veut dire « quoi » : tu demandes ce qu'est un ascenseur."
     },
     {
      "text": "すみません、階段はどこですか。",
@@ -981,23 +1034,23 @@
    "part": "B",
    "type": "choice",
    "instruction": "Écoute Mme Mori. Où est le chat ?",
-   "because": "店の外 : à l'extérieur de la boutique.",
+   "because": "{店|みせ}の{前|まえ} : devant la boutique.",
    "sentence": "l11-neko-mise",
    "listen": true,
    "options": [
     {
-     "text": "Dehors, près de la boutique.",
+     "text": "Devant la boutique.",
      "correct": true
     },
     {
      "text": "À l'intérieur de la boutique.",
      "correct": false,
-     "why": "« À l'intérieur » se dit 中 ; tu as entendu そと."
+     "why": "« À l'intérieur » se dit なか. Tu as entendu まえ."
     },
     {
      "text": "Derrière la boutique.",
      "correct": false,
-     "why": "« Derrière » se dit 後ろ ; tu as entendu そと."
+     "why": "« Derrière » se dit うしろ. Tu as entendu まえ."
     }
    ]
   },
@@ -1005,7 +1058,7 @@
    "id": "l11-e8",
    "part": "B",
    "type": "order",
-   "instruction": "Dis qu'il y a un chat sous la chaise. Dans l'ordre de base, le lieu vient en premier.",
+   "instruction": "Dis qu'il y a un chat sous la chaise. Commence par le lieu.",
    "because": "椅子の下に (où), puis 猫が (quoi), puis います.",
    "sentence": "l11-isu",
    "pieces": [
@@ -1025,15 +1078,6 @@
      "に",
      "猫",
      "が",
-     "います"
-    ],
-    [
-     "猫",
-     "が",
-     "椅子",
-     "の",
-     "下",
-     "に",
      "います"
     ]
    ],
@@ -1061,6 +1105,18 @@
       "います"
      ],
      "why": "Ici, c'est la chaise qui est sous le chat, et une chaise ne prend pas います."
+    },
+    {
+     "order": [
+      "猫",
+      "が",
+      "椅子",
+      "の",
+      "下",
+      "に",
+      "います"
+     ],
+     "why": "La phrase est correcte, mais elle insiste autrement. On te demandait de commencer par le lieu."
     }
    ]
   },
@@ -1140,7 +1196,7 @@
    "id": "l11-e11",
    "part": "B",
    "type": "input",
-   "instruction": "Yuki te demande 兄弟は？. Tu as un petit frère et une petite sœur. Réponds avec une phrase qui contient います.",
+   "instruction": "Yuki te demande si tu as des frères et sœurs. Tu as un petit frère et une petite sœur. Réponds avec une phrase qui contient います.",
    "because": "弟と妹がいます : と réunit les deux, が les annonce, います parce que ce sont des personnes.",
    "accepted": [
     "弟と妹がいます",
@@ -1161,7 +1217,10 @@
     "はい、弟と妹がいます",
     "僕は弟と妹がいます",
     "僕には弟と妹がいます",
-    "はい、おとうとといもうとがいます"
+    "はい、おとうとといもうとがいます",
+    "弟が一人と妹が一人います",
+    "弟が一人、妹が一人います",
+    "弟がいます。妹もいます"
    ],
    "mistakes": [
     {
@@ -1170,7 +1229,7 @@
     },
     {
      "text": "弟さんと妹さんがいます",
-     "why": "さん ne s'ajoute pas aux membres de ta propre famille."
+     "why": "さん ne s'ajoute pas aux membres de ta propre famille quand tu en parles à quelqu'un d'autre."
     },
     {
      "text": "弟と妹です",
@@ -1219,7 +1278,7 @@
      "correct": true
     },
     {
-     "text": "森さん、こんにちは。本屋の近くに何がありますか。",
+     "text": "森さん、こんにちは。本屋の近くに{何|なに}がありますか。",
      "correct": false,
      "why": "Tu demandes ce qu'il y a près de la librairie, comme si tu savais déjà où elle est."
     }
@@ -1229,22 +1288,22 @@
    "id": "l11-r2",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Tu as maintenant besoin des toilettes. Demande à Mme Mori où elles sont.",
-   "because": "お手洗い, は, puis どこですか. すみません adoucit la demande.",
+   "instruction": "Tu as compris le chemin. Tu cherches aussi les toilettes : demande à Mme Mori où elles sont.",
+   "because": "わかりました montre que tu as compris. Puis お手洗い, は, et どこですか. すみません adoucit la demande.",
    "sentence": "l11-otearai",
    "options": [
     {
-     "text": "すみません、お手洗いは何ですか。",
+     "text": "わかりました。すみません、お手洗いは{何|なん}ですか。",
      "correct": false,
-     "why": "何 veut dire « quoi » : tu demandes ce que sont des toilettes."
+     "why": "{何|なん} veut dire « quoi » : tu demandes ce que sont des toilettes."
     },
     {
-     "text": "すみません、出口はどこですか。",
+     "text": "わかりました。すみません、出口はどこですか。",
      "correct": false,
      "why": "出口, c'est la sortie. Tu cherches les toilettes."
     },
     {
-     "text": "すみません、お手洗いはどこですか。",
+     "text": "わかりました。すみません、お手洗いはどこですか。",
      "correct": true
     }
    ]

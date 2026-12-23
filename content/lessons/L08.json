@@ -2,11 +2,11 @@
  "id": "L08",
  "title": "À quelle heure ?",
  "place": "quai-de-gare",
- "goal": "Lire un horaire et fixer une heure de rendez-vous.",
+ "goal": "Demander l'heure et fixer un rendez-vous.",
  "able": "Tu sais demander et dire l'heure, indiquer un début et une fin, et confirmer un rendez-vous.",
  "sentences": [
   {
-   "id": "l08-ima-yoji",
+   "id": "l08-ima-nanji",
    "seg": [
     {
      "t": "ゆき",
@@ -27,12 +27,9 @@
      "t": "、"
     },
     {
-     "t": "4",
-     "r": "よ"
-    },
-    {
-     "t": "時",
-     "r": "じ"
+     "t": "何時",
+     "r": "なんじ",
+     "w": "1188770"
     },
     {
      "t": "です"
@@ -44,7 +41,7 @@
      "t": "。"
     }
    ],
-   "fr": "Yuki, il est quatre heures, là ?",
+   "fr": "Yuki, il est quelle heure, là ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -58,23 +55,12 @@
    "id": "l08-choudo",
    "seg": [
     {
-     "t": "いいえ",
-     "w": "1583250"
-    },
-    {
-     "t": "、"
-    },
-    {
      "t": "ちょうど",
      "w": "1427340"
     },
     {
-     "t": "4",
-     "r": "よ"
-    },
-    {
-     "t": "時",
-     "r": "じ"
+     "t": "4時",
+     "r": "よじ"
     },
     {
      "t": "半",
@@ -88,7 +74,7 @@
      "t": "。"
     }
    ],
-   "fr": "Non, il est quatre heures et demie pile.",
+   "fr": "Quatre heures et demie pile.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -107,47 +93,21 @@
      "w": "1268990"
     },
     {
-     "t": "は"
-    },
-    {
-     "t": "5",
-     "r": "ご"
-    },
-    {
-     "t": "時",
-     "r": "じ"
+     "t": "7時",
+     "r": "しちじ"
     },
     {
      "t": "5分",
      "r": "ごふん"
     },
     {
-     "t": "と"
-    },
-    {
-     "t": "7",
-     "r": "しち"
-    },
-    {
-     "t": "時",
-     "r": "じ"
-    },
-    {
-     "t": "半",
-     "r": "はん",
-     "w": "1478750"
-    },
-    {
      "t": "です"
-    },
-    {
-     "t": "ね"
     },
     {
      "t": "。"
     }
    ],
-   "fr": "L'après-midi, il y a 5 h 05 et 7 h 30, hein.",
+   "fr": "Il est sept heures cinq du soir.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -155,10 +115,11 @@
    "shows": [
     "ji-fun"
    ],
-   "review": "pending"
+   "review": "pending",
+   "speaker": "yuki"
   },
   {
-   "id": "l08-baito-rokuji",
+   "id": "l08-baito-nanji",
    "seg": [
     {
      "t": "アルバイト",
@@ -168,12 +129,9 @@
      "t": "は"
     },
     {
-     "t": "6",
-     "r": "ろく"
-    },
-    {
-     "t": "時",
-     "r": "じ"
+     "t": "何時",
+     "r": "なんじ",
+     "w": "1188770"
     },
     {
      "t": "から"
@@ -188,7 +146,7 @@
      "t": "。"
     }
    ],
-   "fr": "Ton petit boulot, c'est à partir de six heures ?",
+   "fr": "Ton petit boulot commence à quelle heure ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -202,13 +160,6 @@
    "id": "l08-rokuji-kuji",
    "seg": [
     {
-     "t": "はい",
-     "w": "1010080"
-    },
-    {
-     "t": "。"
-    },
-    {
      "t": "6",
      "r": "ろく"
     },
@@ -220,12 +171,8 @@
      "t": "から"
     },
     {
-     "t": "9",
-     "r": "く"
-    },
-    {
-     "t": "時",
-     "r": "じ"
+     "t": "9時",
+     "r": "くじ"
     },
     {
      "t": "まで"
@@ -237,7 +184,7 @@
      "t": "。"
     }
    ],
-   "fr": "Oui. De six heures à neuf heures.",
+   "fr": "De six heures à neuf heures.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -257,14 +204,6 @@
     },
     {
      "t": "、"
-    },
-    {
-     "t": "土曜日",
-     "r": "どようび",
-     "w": "1445590"
-    },
-    {
-     "t": "の"
     },
     {
      "t": "2",
@@ -292,7 +231,7 @@
      "t": "。"
     }
    ],
-   "fr": "Alors, samedi à deux heures, ça te va ?",
+   "fr": "Alors, deux heures, ça te va ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -306,6 +245,13 @@
    "id": "l08-daijoubu",
    "seg": [
     {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "、"
+    },
+    {
      "t": "大丈夫",
      "r": "だいじょうぶ",
      "w": "1414150"
@@ -317,12 +263,10 @@
      "t": "。"
     }
    ],
-   "fr": "C'est bon pour moi.",
+   "fr": "Oui, ça me va.",
    "register": "poli",
    "origin": {
-    "type": "tatoeba",
-    "id": "2304911",
-    "author": "bunbuku"
+    "type": "generated"
    },
    "shows": [],
    "review": "pending"
@@ -635,12 +579,8 @@
    "id": "l08-yojihan",
    "seg": [
     {
-     "t": "4",
-     "r": "よ"
-    },
-    {
-     "t": "時",
-     "r": "じ"
+     "t": "4時",
+     "r": "よじ"
     },
     {
      "t": "半",
@@ -708,28 +648,120 @@
     "kara-made"
    ],
    "review": "pending"
+  },
+  {
+   "id": "l08-doyou-yasumi",
+   "seg": [
+    {
+     "t": "日本語",
+     "r": "にほんご",
+     "w": "1464530"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "勉強",
+     "r": "べんきょう",
+     "w": "1512670"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "大丈夫",
+     "r": "だいじょうぶ",
+     "w": "1414150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Pour travailler le japonais, samedi, ça te va ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l08-hai-yasumi",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "休み",
+     "r": "やすみ",
+     "w": "1227500"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, samedi, je suis libre.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
   }
  ],
  "dialogue": [
   {
    "speaker": "leo",
-   "sentence": "l08-ima-yoji"
+   "sentence": "l08-ima-nanji"
   },
   {
    "speaker": "yuki",
    "sentence": "l08-choudo"
   },
   {
-   "speaker": "yuki",
-   "sentence": "l08-gogo"
-  },
-  {
    "speaker": "leo",
-   "sentence": "l08-baito-rokuji"
+   "sentence": "l08-baito-nanji"
   },
   {
    "speaker": "yuki",
    "sentence": "l08-rokuji-kuji"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l08-doyou-yasumi"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l08-hai-yasumi"
   },
   {
    "speaker": "leo",
@@ -748,11 +780,11 @@
   {
    "grammar": "ji-fun",
    "title": "Dire l'heure : {時|じ} et {分|ふん}",
-   "body": "On ajoute {時|じ} au nombre : {1時|いちじ}, {2時|にじ}, {3時|さんじ}, {5時|ごじ}, {6時|ろくじ}, {8時|はちじ}, {10時|じゅうじ}, {11時|じゅういちじ}, {12時|じゅうにじ}. Trois heures sont à retenir à part : {4時|よじ}, {7時|しちじ}, {9時|くじ}. Les minutes viennent ensuite, avec {分|ふん}, qui devient souvent ぷん : {1分|いっぷん}, {3分|さんぷん}, {4分|よんぷん}, {6分|ろっぷん}, {8分|はっぷん}, {10分|じゅっぷん}, mais {2分|にふん}, {5分|ごふん}, {7分|ななふん}, {9分|きゅうふん}. Au-delà de dix, c'est le dernier élément du nombre qui décide : {15分|じゅうごふん} finit par « cinq », {50分|ごじゅっぷん} par « dix ». Pour la demie, {半|はん} suit l'heure : {4時半|よじはん}. {午前|ごぜん}, avant midi, et {午後|ごご}, après midi, se placent devant : {午後2時|ごごにじ}. Pour demander l'heure : {今|いま}、{何時|なんじ}ですか, où {何時|なんじ} veut dire « quelle heure ».",
+   "body": "On ajoute {時|じ} au nombre : {1時|いちじ}, {2時|にじ}, {3時|さんじ}, {5時|ごじ}, {6時|ろくじ}, {8時|はちじ}, {10時|じゅうじ}, {11時|じゅういちじ}, {12時|じゅうにじ}. Trois formes sont à retenir à part : {4時|よじ}, {7時|しちじ}, {9時|くじ}. Les minutes viennent ensuite, avec {分|ふん}, qui devient souvent ぷん : {1分|いっぷん}, {3分|さんぷん}, {4分|よんぷん}, {6分|ろっぷん}, {8分|はっぷん}, {10分|じゅっぷん}, mais {2分|にふん}, {5分|ごふん}, {7分|ななふん}, {9分|きゅうふん}. Au-delà de dix, c'est le dernier élément du nombre qui décide : {15分|じゅうごふん} finit par « cinq », {50分|ごじゅっぷん} par « dix ». Pour la demie, {半|はん} suit l'heure : {4時半|よじはん}. {午前|ごぜん}, avant midi, et {午後|ごご}, après midi, se placent devant : {午後2時|ごごにじ}. Pour demander l'heure : {今|いま}、{何時|なんじ}ですか, où {何時|なんじ} veut dire « quelle heure ».",
    "trap": "Devant {時|じ}, on ne dit ni よん pour quatre ni きゅう pour neuf : {4時|よじ}, {9時|くじ}. Et {2時|にじ}, deux heures à l'horloge, n'est pas {2時間|にじかん}, une durée de deux heures. Tu entendras aussi ななじ, よんふん ou はちふん : les formes données plus haut suffisent.",
    "register": "{何時|なんじ}ですか est poli. À un inconnu, commence par すみません. Les horaires de train sont souvent écrits sur 24 heures : {17時|じゅうしちじ}, c'est cinq heures de l'après-midi.",
    "examples": [
-    "l08-ima-yoji",
+    "l08-ima-nanji",
     "l08-choudo",
     "l08-gogo",
     "l08-yojihan"
@@ -786,7 +818,7 @@
    "title": "Fixer un moment : に",
    "body": "に se place après une heure ou un jour et marque le moment où quelque chose se passe : {2時|にじ}に, « à deux heures ». D'ordinaire, un verbe suit pour dire ce qui se passe ; les verbes polis arrivent à la leçon suivante. Tu peux déjà confirmer un rendez-vous en t'arrêtant à に, quand on sait de quoi vous parlez : では、{土曜日|どようび}の{2時|にじ}に. Le jour et l'heure sont reliés par の.",
    "trap": "Quand tu dis seulement l'heure qu'il est, pas de に : {4時半|よじはん}です. Et pour demander si un créneau convient, c'est は : {土曜日|どようび}の{2時|にじ}は{大丈夫|だいじょうぶ}ですか. Autre limite : {今|いま}, « maintenant », ne prend pas ce に. La règle complète est plus large que ceci.",
-   "register": "La phrase arrêtée à に est courte : elle va bien avec quelqu'un que tu connais. Ailleurs, on finit d'ordinaire la phrase.",
+   "register": "La phrase arrêtée à に est courte, comme « à samedi, deux heures » en français. では est un peu plus soigné que じゃあ.",
    "examples": [
     "l08-doyou-ni",
     "l08-nichiyou-ni"
@@ -798,28 +830,28 @@
   }
  ],
  "guided": {
-  "sentence": "l08-gogo",
-  "intro": "Sur le quai, tu lis à voix haute les horaires de l'après-midi : 17:05 et 19:30.",
+  "sentence": "l08-rokuji-kuji",
+  "intro": "On te demande tes heures de travail : de six heures à neuf heures. Construis la réponse morceau par morceau.",
   "steps": [
    {
     "upto": 2,
-    "text": "Annonce la partie du tableau que tu lis : {午後|ごご}, puis は."
+    "text": "Commence par l'heure de début : {6時|ろくじ}."
+   },
+   {
+    "upto": 3,
+    "text": "から la suit et dit « à partir de »."
+   },
+   {
+    "upto": 4,
+    "text": "Puis l'heure de fin : {9時|くじ}. Devant {時|じ}, neuf se lit く."
    },
    {
     "upto": 5,
-    "text": "17 h, c'est {5時|ごじ} de l'après-midi. Ajoute les minutes : {5分|ごふん}."
+    "text": "まで la suit et dit « jusqu'à »."
    },
    {
-    "upto": 6,
-    "text": "Relie les deux horaires avec と, « et »."
-   },
-   {
-    "upto": 9,
-    "text": "19 h 30 devient {7時半|しちじはん} : sept se lit しち, et {半|はん} vaut trente minutes."
-   },
-   {
-    "upto": 11,
-    "text": "Ferme avec です. ね invite l'autre à regarder avec toi."
+    "upto": 7,
+    "text": "です ferme la phrase poliment. « Je travaille » reste sous-entendu : la question l'a déjà dit."
    }
   ]
  },
@@ -972,24 +1004,24 @@
    "id": "l08-e6",
    "part": "B",
    "type": "choice",
-   "instruction": "Écoute Yuki, qui lit les horaires. Lesquels donne-t-elle pour l'après-midi ?",
-   "because": "ごじごふん, puis しちじはん.",
+   "instruction": "Écoute Yuki. Quelle heure est-il ?",
+   "because": "ごご, la seconde moitié de la journée, puis しちじ et ごふん : sept heures cinq du soir.",
    "sentence": "l08-gogo",
    "listen": true,
    "options": [
     {
-     "text": "5 h 30 et 7 h 05.",
+     "text": "Une heure cinq de l'après-midi.",
      "correct": false,
-     "why": "Les minutes sont inversées : はん suit le second horaire."
+     "why": "Une heure se dit いちじ. Tu as entendu しちじ, sept heures."
     },
     {
-     "text": "5 h 05 et 7 h 30.",
+     "text": "Sept heures cinq du soir.",
      "correct": true
     },
     {
-     "text": "5 h 05 et 1 h 30.",
+     "text": "Sept heures cinquante du soir.",
      "correct": false,
-     "why": "Une heure se dit いちじ. Tu as entendu しちじ, sept heures."
+     "why": "Cinquante minutes se dit ごじゅっぷん. Tu as entendu ごふん, cinq minutes."
     }
    ]
   },
@@ -1083,21 +1115,21 @@
    "id": "l08-e9",
    "part": "B",
    "type": "order",
-   "instruction": "Demande à Yuki si son petit boulot commence à six heures.",
-   "because": "De quoi tu parles, アルバイトは, puis l'heure, から, et ですか.",
-   "sentence": "l08-baito-rokuji",
+   "instruction": "Demande à Yuki à quelle heure commence son petit boulot.",
+   "because": "De quoi tu parles, アルバイトは, puis {何時|なんじ}, から, et ですか.",
+   "sentence": "l08-baito-nanji",
    "pieces": [
     "から",
     "アルバイト",
     "ですか",
-    "6{時|じ}",
+    "何時",
     "は"
    ],
    "accepted": [
     [
      "アルバイト",
      "は",
-     "6{時|じ}",
+     "何時",
      "から",
      "ですか"
     ]
@@ -1107,7 +1139,7 @@
      "order": [
       "アルバイト",
       "から",
-      "6{時|じ}",
+      "何時",
       "は",
       "ですか"
      ],
@@ -1115,7 +1147,7 @@
     },
     {
      "order": [
-      "6{時|じ}",
+      "何時",
       "は",
       "アルバイト",
       "から",
@@ -1130,24 +1162,24 @@
    "part": "B",
    "type": "input",
    "instruction": "Écoute et écris ce que tu entends.",
-   "because": "いいえ、ちょうど{4時半|よじはん}です : « non, quatre heures et demie pile ».",
+   "because": "ちょうど{4時半|よじはん}です : « quatre heures et demie pile ».",
    "sentence": "l08-choudo",
    "listen": true,
    "accepted": [
-    "いいえ、ちょうど4時半です",
-    "いいえ、ちょうど四時半です",
-    "いいえ、ちょうどよじはんです",
-    "いいえ、丁度4時半です",
-    "いいえ、丁度四時半です",
-    "いいえ、ちょうど4じはんです"
+    "ちょうど4時半です",
+    "ちょうど四時半です",
+    "ちょうどよじはんです",
+    "丁度4時半です",
+    "丁度四時半です",
+    "ちょうど4じはんです"
    ],
    "mistakes": [
     {
-     "text": "いいえ、ちょうどよんじはんです",
+     "text": "ちょうどよんじはんです",
      "why": "Devant {時|じ}, quatre se lit よ."
     },
     {
-     "text": "いいえ、ちょうど4時です",
+     "text": "ちょうど4時です",
      "why": "Il manque {半|はん}, la demie."
     }
    ]
@@ -1192,7 +1224,12 @@
     "午後の2時半です",
     "午後の二時半です",
     "今は午後2時半です",
-    "今、午後の2時半です"
+    "今、午後の2時半です",
+    "今、2時30分です",
+    "今は2時30分です",
+    "今は二時三十分です",
+    "十四時三十分です",
+    "じゅうよじさんじゅっぷんです"
    ],
    "mistakes": [
     {

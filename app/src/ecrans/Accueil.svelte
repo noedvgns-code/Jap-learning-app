@@ -64,7 +64,7 @@
       <nav aria-label="Outils">
         <button onclick={() => va("ecoute")}><Icone nom="son" /> Écouter</button>
         <button onclick={() => va("ecriture")}><Icone nom="crayon" /> Écrire</button>
-        <button onclick={() => va("mots")}><Icone nom="liste" /> Mes mots</button>
+        <button onclick={() => va("mots")}><Icone nom="liste" /> Mots</button>
         <button onclick={() => va("reglages")}><Icone nom="reglages" /> Réglages</button>
       </nav>
 

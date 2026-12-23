@@ -68,6 +68,7 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
   for (const [i, c] of cited.entries()) {
     const { tokens } = analysis.sentences[`cite:${i}`]!;
     for (const m of c.marks) {
+      if (nanFaux(m.t, m.r, c.text.slice(m.begin + m.t.length))) add("F06", c.at, `« ${c.text} » : 何 se lit なに devant ${c.text[m.begin + 1]}`);
       if (!m.r) { add("F04", c.at, `kanji sans lecture dans un texte : ${m.t}`); continue; }
       const inside = tokens.filter((t) => t.begin >= m.begin && t.end <= m.begin + m.t.length);
       const whole = inside.reduce((n, t) => n + t.surface.length, 0) === m.t.length, read = inside.map((t) => t.reading).join("");
@@ -104,6 +105,7 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
         const [begin, end] = [pos, pos + seg.t.length];
         pos = end;
         checkSegment(seg, begin, end, a.tokens, at);
+        if (nanFaux(seg.t, seg.r, textOf(s.seg).slice(end))) add("F06", at, "何 se lit なに devant を, が, に et も");
       }
 
       // Grammaire : une forme encore inconnue n'est tolérée que dans un ensemble déjà appris (お願いします).
@@ -251,6 +253,9 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
 
 /** Phrases qui donnent leurs lectures aux textes de cette page : les leçons déjà vues, et les siennes. Un test n'influence jamais une leçon. */
 export const vuesDe = <T extends { id: string }>(ici: T, toutes: readonly T[], rank: ReadonlyMap<string, number>) => toutes.filter((l) => l.id === ici.id || (!l.id.startsWith("M") && (rank.get(l.id) ?? Infinity) <= rank.get(ici.id)!));
+
+/** 何 se lit なん devant です et les compteurs, なに devant ces particules. Ni l'analyse ni les leçons passées ne le garantissent. */
+const nanFaux = (t: string, r: string | undefined, suite: string) => t === "何" && r === "なん" && /^[をがにも]/.test(suite);
 
 interface Citation { at: string; text: string; marks: { t: string; r?: string; begin: number }[] }
 

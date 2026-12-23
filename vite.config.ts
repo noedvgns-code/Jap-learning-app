@@ -1,4 +1,5 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { join } from "node:path";
 import { svelte } from "@sveltejs/vite-plugin-svelte";
 import { defineConfig, type Plugin } from "vite";
@@ -10,6 +11,8 @@ import { annote, lexiqueDe, surTextes } from "./schema/lectures.ts";
 
 const ici = import.meta.dirname;
 const lis = <T>(f: string) => JSON.parse(readFileSync(join(ici, f), "utf8")) as T;
+
+const empreinte = (f: string) => { const b = readFileSync(join(ici, `public/dico/${f}.bin`)); return { v: createHash("sha256").update(b).digest("hex").slice(0, 10), octets: b.length }; };
 
 /** Espaces insécables de la typographie française. */
 const typo = (s: string) => s.replace(/« /g, "«\u00a0").replace(/ »/g, "\u00a0»").replace(/ ([?!;])/g, "\u202f$1").replace(/ :/g, "\u00a0:");
@@ -74,6 +77,7 @@ export function assemble(brouillons: boolean): { sommaire: Sommaire; paquets: Re
   const kana = strokes.filter(([c]) => /^[ぁ-ゖァ-ヶ]$/.test(c));
   return {
     sommaire: {
+      dico: { courants: empreinte("courants"), reste: empreinte("reste") },
       lecons: apercus, modules, lieux,
       tests: Object.fromEntries(Object.values(tests).map(({ test: t }) => [t.id, { place: t.place, questions: Object.fromEntries(t.questions.map((q) => [q.exercise.id, q.lesson])) }])),
       ajoutables: [...connus].filter((w) => !apercus.some((a) => a.bases.includes(`mot:${w}`))),

@@ -5,6 +5,12 @@ import type { Exercise } from "../../../schema/content.ts";
 export type Lexique = readonly (readonly [ecrit: string, lu: string])[];
 export type Jugement = { etat: "juste" } | { etat: "faux"; pourquoi: string } | { etat: "inconnu" };
 
+/** Ce qui a été répondu, et le jugement. Texte vide : la question a été passée. */
+export interface Rendu { texte: string; jugement: Jugement }
+
+/** La réponse à montrer dans un corrigé. */
+export const attendue = (ex: Exercise): string => (ex.type === "input" ? ex.accepted[0]! : ex.type === "order" ? ex.accepted[0]!.join("") : ex.options.find((o) => o.correct)!.text);
+
 /** Remplace les mots écrits en kanji par leur lecture, les plus longs d'abord. */
 export function enKana(texte: string, lexique: Lexique): string {
   return [...lexique].sort((a, b) => b[0].length - a[0].length).reduce((t, [e, l]) => t.replaceAll(e, l), texte);

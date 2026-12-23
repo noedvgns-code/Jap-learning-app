@@ -7,7 +7,7 @@ C'est quoi, ça ?|marché aux poissons|Demander le nom d'un objet inconnu.|こ�
 Ah bon ?|rue de quartier|Montrer que j'écoute et que ça m'intéresse.|そうですか・そうですね (intonation) ; ね ; よ|六 七 八 九 十
 Quel âge, quelle année ?|salle de classe|Parler de son âge, de sa famille et de ses études.|〜歳・〜年生 ; と (« et » entre noms) ; nombres jusqu'à 100|年 百 千 万 円
 #M2|Le quotidien|raconter une journée ordinaire et faire ses courses
-Au konbini à 2 h du matin|konbini|Acheter, comprendre le prix et la question sur le sac.|〜をください ; いくらですか|買 店 安 高 売
+Au konbini à 2 h du matin|konbini|Acheter, comprendre le prix et la question sur le sac.|〜をください ; いくらですか ; いりますか・温めますか|買 店 安 高 売
 À quelle heure ?|quai de gare de campagne|Lire un horaire et fixer une heure.|〜時〜分 ; 〜から〜まで ; に (moment)|時 分 半 今 間
 Ma journée|intérieur de train|Raconter une journée type à un collègue.|verbes en 〜ます ; を (objet) ; に・へ (direction)|行 食 飲 見 朝
 Hier et demain|rue de quartier|Dire ce que j'ai fait et ce que je ne ferai pas.|〜ました・〜ません・〜ませんでした ; で (lieu de l'action)|昼 夜 夕 毎 回

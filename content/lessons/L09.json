@@ -2,7 +2,7 @@
  "id": "L09",
  "title": "Ma journée",
  "place": "train",
- "goal": "Raconter une journée ordinaire : te lever, manger, partir, rentrer.",
+ "goal": "Raconter une journée ordinaire : te lever, manger, aller à la fac, rentrer.",
  "able": "Tu sais dire ce que tu fais d'habitude dans la journée, à quelle heure, et où tu vas.",
  "sentences": [
   {
@@ -26,17 +26,20 @@
      "t": "。"
     },
     {
+     "t": "今",
+     "r": "いま",
+     "w": "1288850"
+    },
+    {
+     "t": "から"
+    },
+    {
      "t": "大学",
      "r": "だいがく",
      "w": "1413240"
     },
     {
-     "t": "へ"
-    },
-    {
-     "t": "行きます",
-     "r": "いきます",
-     "w": "1578850"
+     "t": "です"
     },
     {
      "t": "か"
@@ -45,15 +48,12 @@
      "t": "。"
     }
    ],
-   "fr": "Bonjour, Léo. Vous allez à la fac ?",
+   "fr": "Bonjour, Léo. Vous partez à la fac ?",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
-   "shows": [
-    "masu",
-    "ni-he-direction"
-   ],
+   "shows": [],
    "review": "pending"
   },
   {
@@ -95,7 +95,7 @@
    "review": "pending"
   },
   {
-   "id": "l09-rokuji-ka",
+   "id": "l09-nanji-ka",
    "seg": [
     {
      "t": "毎朝",
@@ -106,13 +106,9 @@
      "t": "、"
     },
     {
-     "t": "六",
-     "r": "ろく",
-     "w": "1585310"
-    },
-    {
-     "t": "時",
-     "r": "じ"
+     "t": "何時",
+     "r": "なんじ",
+     "w": "1188770"
     },
     {
      "t": "に"
@@ -129,7 +125,7 @@
      "t": "。"
     }
    ],
-   "fr": "Vous vous levez à six heures tous les matins ?",
+   "fr": "Tous les matins, vous vous levez à quelle heure ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -142,13 +138,6 @@
   {
    "id": "l09-hachiji",
    "seg": [
-    {
-     "t": "いいえ",
-     "w": "1583250"
-    },
-    {
-     "t": "、"
-    },
     {
      "t": "八",
      "r": "はち",
@@ -170,7 +159,7 @@
      "t": "。"
     }
    ],
-   "fr": "Non, je me lève à huit heures.",
+   "fr": "Je me lève à huit heures.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -184,12 +173,37 @@
    "id": "l09-asagohan-ka",
    "seg": [
     {
+     "t": "へえ",
+     "w": "2019590"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "八",
+     "r": "はち",
+     "w": "1583090"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
      "t": "朝ごはん",
      "r": "あさごはん",
      "w": "1586330"
     },
     {
-     "t": "を"
+     "t": "は"
     },
     {
      "t": "食べます",
@@ -203,14 +217,13 @@
      "t": "。"
     }
    ],
-   "fr": "Vous prenez un petit déjeuner ?",
+   "fr": "Ah, à huit heures ! Et vous prenez un petit déjeuner ?",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [
-    "masu",
-    "wo-objet"
+    "masu"
    ],
    "review": "pending"
   },
@@ -256,10 +269,11 @@
     "masu",
     "wo-objet"
    ],
-   "review": "pending"
+   "review": "pending",
+   "speaker": "leo"
   },
   {
-   "id": "l09-terebi-ka",
+   "id": "l09-ken-ka",
    "seg": [
     {
      "t": "ケン",
@@ -280,16 +294,17 @@
      "t": "、"
     },
     {
-     "t": "テレビ",
-     "w": "1080510"
+     "t": "何時",
+     "r": "なんじ",
+     "w": "1188770"
     },
     {
-     "t": "を"
+     "t": "に"
     },
     {
-     "t": "見ます",
-     "r": "みます",
-     "w": "1259290"
+     "t": "帰ります",
+     "r": "かえります",
+     "w": "1221270"
     },
     {
      "t": "か"
@@ -298,14 +313,13 @@
      "t": "。"
     }
    ],
-   "fr": "Et vous, Ken, vous regardez la télé tous les soirs ?",
+   "fr": "Et vous, Ken, vous rentrez à quelle heure, le soir ?",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [
-    "masu",
-    "wo-objet"
+    "masu"
    ],
    "review": "pending"
   },
@@ -313,19 +327,8 @@
    "id": "l09-ken-yoru",
    "seg": [
     {
-     "t": "いいえ",
-     "w": "1583250"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "帰り",
-     "r": "かえり",
-     "w": "1221250"
-    },
-    {
-     "t": "は"
+     "t": "いつも",
+     "w": "1188890"
     },
     {
      "t": "十",
@@ -337,26 +340,27 @@
      "r": "じ"
     },
     {
-     "t": "です"
+     "t": "ごろ",
+     "w": "1579080"
+    },
+    {
+     "t": "帰ります",
+     "r": "かえります",
+     "w": "1221270"
     },
     {
      "t": "。"
     },
     {
-     "t": "晩ご飯",
-     "r": "ばんごはん",
-     "w": "1601340"
+     "t": "十一",
+     "r": "じゅういち"
     },
     {
-     "t": "を"
+     "t": "時",
+     "r": "じ"
     },
     {
-     "t": "食べます",
-     "r": "たべます",
-     "w": "1358280"
-    },
-    {
-     "t": "。"
+     "t": "に"
     },
     {
      "t": "寝ます",
@@ -367,14 +371,13 @@
      "t": "。"
     }
    ],
-   "fr": "Non. Je rentre à dix heures du soir. Je dîne et je me couche.",
+   "fr": "Je rentre toujours vers dix heures. Je me couche à onze heures.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [
-    "masu",
-    "wo-objet"
+    "masu"
    ],
    "review": "pending"
   },
@@ -389,14 +392,6 @@
      "t": "、"
     },
     {
-     "t": "帰り",
-     "r": "かえり",
-     "w": "1221250"
-    },
-    {
-     "t": "は"
-    },
-    {
      "t": "十",
      "r": "じゅう",
      "w": "1579840"
@@ -415,7 +410,7 @@
      "t": "。"
     }
    ],
-   "fr": "Ah, vous rentrez à dix heures.",
+   "fr": "Ah bon, à dix heures !",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -493,13 +488,6 @@
    "id": "l09-rokujihan",
    "seg": [
     {
-     "t": "いいえ",
-     "w": "1583250"
-    },
-    {
-     "t": "、"
-    },
-    {
      "t": "六",
      "r": "ろく",
      "w": "1585310"
@@ -525,7 +513,7 @@
      "t": "。"
     }
    ],
-   "fr": "Non, je me lève à six heures et demie.",
+   "fr": "Je me lève à six heures et demie.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -539,12 +527,12 @@
    "id": "l09-ban",
    "seg": [
     {
-     "t": "晩",
-     "r": "ばん",
-     "w": "1482110"
+     "t": "毎晩",
+     "r": "まいばん",
+     "w": "1524730"
     },
     {
-     "t": "は"
+     "t": "、"
     },
     {
      "t": "テレビ",
@@ -565,7 +553,7 @@
      "t": "。"
     }
    ],
-   "fr": "Et le soir, vous regardez la télé ?",
+   "fr": "Vous regardez la télé tous les soirs ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -580,8 +568,8 @@
    "id": "l09-tv",
    "seg": [
     {
-     "t": "はい",
-     "w": "1010080"
+     "t": "いいえ",
+     "w": "1583250"
     },
     {
      "t": "、"
@@ -600,7 +588,7 @@
      "t": "。"
     }
    ],
-   "fr": "Oui, de temps en temps.",
+   "fr": "Non, de temps en temps.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -776,6 +764,47 @@
    ],
    "review": "pending",
    "speaker": "ken"
+  },
+  {
+   "id": "l09-hai-pan",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "いつも",
+     "w": "1188890"
+    },
+    {
+     "t": "パン",
+     "w": "1103090"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "食べます",
+     "r": "たべます",
+     "w": "1358280"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, je mange toujours du pain.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "masu",
+    "wo-objet"
+   ],
+   "review": "pending"
   }
  ],
  "dialogue": [
@@ -789,7 +818,7 @@
   },
   {
    "speaker": "ken",
-   "sentence": "l09-rokuji-ka"
+   "sentence": "l09-nanji-ka"
   },
   {
    "speaker": "leo",
@@ -801,11 +830,11 @@
   },
   {
    "speaker": "leo",
-   "sentence": "l09-pan"
+   "sentence": "l09-hai-pan"
   },
   {
    "speaker": "leo",
-   "sentence": "l09-terebi-ka"
+   "sentence": "l09-ken-ka"
   },
   {
    "speaker": "ken",
@@ -821,11 +850,11 @@
    "grammar": "masu",
    "title": "Le verbe poli : ます",
    "body": "Le verbe vient à la fin de la phrase. Dans sa forme polie, il se termine par ます. Cette forme ne change pas selon la personne : 食べます peut vouloir dire « je mange », « il mange » ou « nous mangeons ». La situation dit qui.\nLe dictionnaire donne le verbe sous une autre forme. Pour passer à ます, il y a deux grands groupes. Dans le premier, on enlève る : {食|た}べる → 食べます, {起|お}きる → {起|お}きます, {寝|ね}る → {寝|ね}ます, {見|み}る → 見ます. Dans le second, le dernier son en « ou » devient un son en « i » : {飲|の}む → 飲みます, {行|い}く → 行きます, {働|はたら}く → 働きます, {帰|かえ}る → 帰ります. Deux verbes sont à part : する → します et {来|く}る → {来|き}ます.\nます sert pour ce que tu fais d'habitude (毎朝コーヒーを飲みます) comme pour ce que tu vas faire (今から家に帰ります). Il n'y a pas de futur à part : les mots autour et la situation tranchent.",
-   "trap": "帰る finit par る, mais il appartient au second groupe : {帰|かえ}ります, et non « {帰|かえ}ます ». L'écriture ne permet pas toujours de deviner le groupe : apprends chaque verbe avec sa forme en ます. Et n'ajoute pas です après ます : le verbe est déjà poli. À l'oreille, le « ou » final de ます s'entend à peine.",
+   "trap": "帰る finit par る, mais il appartient au second groupe : {帰|かえ}ります, et non « {帰|かえ}ます ». L'écriture ne permet pas toujours de deviner le groupe : apprends chaque verbe avec sa forme en ます. Et n'ajoute pas です après ます : le verbe est déjà poli. À l'oreille, le « ou » final de ます s'entend à peine. Dernier point : ます ne dit pas « je suis en train de ». L'action en cours a une autre forme, que tu verras plus tard.",
    "register": "ます est aux verbes ce que です est aux noms : la politesse ordinaire, sûre avec un voisin, un collègue ou un inconnu. Entre proches, on emploie une autre forme, que tu verras plus tard.",
    "examples": [
     "l09-hachiji",
-    "l09-rokuji-ka",
+    "l09-nanji-ka",
     "l09-pan",
     "l09-ima-kara",
     "l09-hataraku"
@@ -837,11 +866,10 @@
   {
    "grammar": "wo-objet",
    "title": "Ce sur quoi porte l'action : を",
-   "body": "を se place juste après la chose qu'on mange, qu'on boit, qu'on regarde, qu'on fait : パンを食べます, コーヒーを飲みます, テレビを見ます, シャワーを{浴|あ}びます. Il se lit « o », comme お, et ce caractère ne sert qu'à écrire cette particule. Pour demander ce que quelqu'un fait, on met を après {何|なに} : {何|なに}をしますか.",
+   "body": "を se place juste après la chose qu'on mange, qu'on boit, qu'on regarde, qu'on fait : パンを食べます, コーヒーを飲みます, テレビを見ます, シャワーを{浴|あ}びます. Il se lit « o », comme お, et ce caractère ne sert qu'à écrire cette particule. Pour demander ce que quelqu'un fait d'habitude ou va faire, on met を après {何|なに} : {何|なに}をしますか.",
    "trap": "L'ordre est l'inverse du français : la chose d'abord, le verbe à la fin. Autre piège : quand la chose devient ce dont on parle, は prend la place de を, on ne met pas les deux : テレビは毎日見ますよ, « la télé, je la regarde tous les jours ». Dans 朝ごはんはパンを食べます, le petit déjeuner est le thème (« au petit déjeuner ») et le pain est ce qu'on mange.",
-   "register": "を ne change pas avec la politesse. À l'oral, entre proches, on le laisse souvent tomber. Garde-le : avec lui, ta phrase est correcte partout.",
+   "register": "を ne change pas avec la politesse. À l'oral, on le laisse souvent tomber. Garde-le : avec lui, ta phrase est correcte partout.",
    "examples": [
-    "l09-asagohan-ka",
     "l09-pan",
     "l09-coffee",
     "l09-ban",
@@ -862,8 +890,7 @@
     "l09-daigaku",
     "l09-daigaku-ni",
     "l09-ima-kara",
-    "l09-doko",
-    "l09-ohayou"
+    "l09-doko"
    ],
    "refs": [
     "https://www.tofugu.com/japanese-grammar/particle-he/",
@@ -1040,24 +1067,24 @@
    "id": "l09-e7",
    "part": "B",
    "type": "choice",
-   "instruction": "Écoute Ken. À quelle heure rentre-t-il ?",
-   "because": "{帰|かえ}りは十時です : « je rentre à dix heures », mot à mot « le retour, c'est dix heures ».",
+   "instruction": "Écoute Ken. Vers quelle heure rentre-t-il, le soir ?",
+   "because": "じゅうじごろ : « vers dix heures ». Puis il se couche à {十一時|じゅういちじ}.",
    "sentence": "l09-ken-yoru",
    "listen": true,
    "options": [
     {
-     "text": "À neuf heures.",
+     "text": "Vers neuf heures.",
      "correct": false,
      "why": "Neuf heures se dit くじ. Tu as entendu じゅうじ."
     },
     {
-     "text": "À dix heures.",
+     "text": "Vers dix heures.",
      "correct": true
     },
     {
-     "text": "À huit heures.",
+     "text": "Vers onze heures.",
      "correct": false,
-     "why": "Huit heures se dit はちじ. Tu as entendu じゅうじ."
+     "why": "À onze heures, じゅういちじ, Ken se couche. Il rentre vers じゅうじ."
     }
    ]
   },
@@ -1201,12 +1228,20 @@
     "毎朝八時におきます",
     "私は毎朝八時に起きます",
     "私は毎朝8時に起きます",
-    "八時ごろ起きます",
-    "八時ごろに起きます",
-    "8時ごろ起きます",
-    "8時ごろに起きます",
-    "はちじごろおきます",
-    "はちじごろにおきます"
+    "いつも八時に起きます",
+    "いつも8時に起きます",
+    "いつもはちじにおきます",
+    "毎日八時に起きます",
+    "毎日8時に起きます",
+    "まいにちはちじにおきます",
+    "私はいつも八時に起きます",
+    "私は毎日八時に起きます",
+    "僕は毎朝八時に起きます",
+    "僕はいつも八時に起きます",
+    "私は朝八時に起きます",
+    "僕は8時に起きます",
+    "朝はいつも八時に起きます",
+    "朝はいつも8時に起きます"
    ],
    "mistakes": [
     {
@@ -1220,6 +1255,18 @@
     {
      "text": "八時起きます",
      "why": "Il manque に après l'heure."
+    },
+    {
+     "text": "八時ごろ起きます",
+     "why": "ごろ veut dire « vers » : « vers huit heures ». Pour l'heure juste, garde {八時|はちじ}に."
+    },
+    {
+     "text": "八時ごろに起きます",
+     "why": "ごろ veut dire « vers » : « vers huit heures ». Pour l'heure juste, garde {八時|はちじ}に."
+    },
+    {
+     "text": "はちじごろおきます",
+     "why": "ごろ veut dire « vers » : « vers huit heures ». Pour l'heure juste, garde {八時|はちじ}に."
     }
    ]
   },
@@ -1274,22 +1321,22 @@
    "id": "l09-r2",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Ken te demande si tu te lèves à six heures. Non : tu te lèves à six heures et demie.",
-   "because": "いいえ, puis l'heure exacte, に et {起|お}きます.",
+   "instruction": "Ken te demande à quelle heure tu te lèves. Tu te lèves à six heures et demie.",
+   "because": "L'heure, に, puis {起|お}きます.",
    "sentence": "l09-rokujihan",
    "options": [
     {
-     "text": "いいえ、六時半に{寝|ね}ます。",
+     "text": "六時半に{寝|ね}ます。",
      "correct": false,
      "why": "{寝|ね}ます veut dire « je me couche »."
     },
     {
-     "text": "いいえ、八時半に起きます。",
+     "text": "八時半に起きます。",
      "correct": false,
      "why": "Tu annonces huit heures et demie, pas six heures et demie."
     },
     {
-     "text": "いいえ、六時半に起きます。",
+     "text": "六時半に起きます。",
      "correct": true
     }
    ]
@@ -1298,23 +1345,23 @@
    "id": "l09-r3",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Ken te demande si tu regardes la télé le soir. Cela t'arrive de temps en temps.",
-   "because": "はい, puis 時々, « de temps en temps », et le verbe. テレビを est déjà dit par la question.",
+   "instruction": "Ken te demande si tu regardes la télé tous les soirs. Non, seulement de temps en temps.",
+   "because": "いいえ, car ce n'est pas tous les soirs, puis 時々, « de temps en temps », et le verbe. テレビを est déjà dit par la question.",
    "sentence": "l09-tv",
    "options": [
     {
-     "text": "はい、時々見ます。",
+     "text": "いいえ、時々見ます。",
      "correct": true
+    },
+    {
+     "text": "いいえ、いつも見ます。",
+     "correct": false,
+     "why": "いつも veut dire « toujours » : le contraire de ce que tu veux dire."
     },
     {
      "text": "はい、毎晩見ます。",
      "correct": false,
-     "why": "La phrase est correcte, mais elle dit « tous les soirs »."
-    },
-    {
-     "text": "はい、時々食べます。",
-     "correct": false,
-     "why": "食べます, c'est « je mange ». La question porte sur ce que tu regardes : 見ます."
+     "why": "Tu dirais que tu la regardes tous les soirs."
     }
    ]
   }
@@ -1331,7 +1378,7 @@
   },
   {
    "speaker": "ken",
-   "sentence": "l09-rokuji-ka"
+   "sentence": "l09-nanji-ka"
   },
   {
    "exercise": "l09-r2",

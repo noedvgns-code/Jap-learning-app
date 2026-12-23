@@ -95,9 +95,9 @@
      "t": "。"
     }
    ],
-   "fr": "Vous êtes de quel pays ?",
+   "fr": "Tu viens de quel pays ?",
    "register": "poli",
-   "speaker": "sato",
+   "speaker": "yuki",
    "origin": {
     "type": "generated"
    },
@@ -237,16 +237,69 @@
    "review": "pending"
   },
   {
-   "id": "m1-machi",
+   "id": "m1-suugaku",
    "seg": [
     {
-     "t": "この",
-     "w": "1582920"
+     "t": "あの",
+     "w": "1000420"
     },
     {
-     "t": "町",
-     "r": "まち",
-     "w": "1603990"
+     "t": "人",
+     "r": "ひと",
+     "w": "1580640"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "数学",
+     "r": "すうがく",
+     "w": "1372980"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "w": "1387990"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Cette personne-là est prof de maths, vous savez.",
+   "register": "poli",
+   "speaker": "sato",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "yo"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m1-neko",
+   "seg": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "w": "1387990"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
     },
     {
      "t": "は"
@@ -270,56 +323,13 @@
      "t": "。"
     }
    ],
-   "fr": "Cette ville est très connue, vous savez.",
-   "register": "poli",
-   "speaker": "sato",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "yo"
-   ],
-   "review": "pending"
-  },
-  {
-   "id": "m1-onaji-daigaku",
-   "seg": [
-    {
-     "t": "私",
-     "r": "わたし",
-     "w": "1311110"
-    },
-    {
-     "t": "も"
-    },
-    {
-     "t": "同じ",
-     "r": "おなじ",
-     "w": "1451750"
-    },
-    {
-     "t": "大学",
-     "r": "だいがく",
-     "w": "1413240"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "よ"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Moi aussi, je suis à la même université, tu sais.",
+   "fr": "Le chat du professeur est très connu, tu sais.",
    "register": "poli",
    "speaker": "leo",
    "origin": {
     "type": "generated"
    },
    "shows": [
-    "mo",
     "yo"
    ],
    "review": "pending"
@@ -418,6 +428,11 @@
       "text": "はじめまして。レオです。さようなら。",
       "correct": false,
       "why": "さようなら sert à se quitter. Tu coupes court à la rencontre."
+     },
+     {
+      "text": "はじめまして。レオさんです。さようなら。",
+      "correct": false,
+      "why": "On n'ajoute pas さん à son propre nom, et さようなら sert à se quitter."
      }
     ]
    }
@@ -490,7 +505,7 @@
     "id": "m1-q05",
     "part": "B",
     "type": "choice",
-    "instruction": "Mme Satō te pose une question. Écoute : que veut-elle savoir ?",
+    "instruction": "Yuki vient de te rencontrer et te pose une question. Écoute : que veut-elle savoir ?",
     "sentence": "m1-kuni-doko",
     "listen": true,
     "because": "国はどこですか : « votre pays, c'est où ? ». 国 est le pays, どこ veut dire « où », et か marque la question.",
@@ -518,39 +533,69 @@
     "id": "m1-q06",
     "part": "B",
     "type": "input",
-    "instruction": "Au Japon, tu rencontres un étudiant qui parle anglais. Demande-lui poliment s'il vient d'Amérique (le pays d'où il arrive, pas sa nationalité).",
+    "instruction": "Au Japon, tu rencontres un étudiant qui parle anglais. Demande-lui poliment, avec から, s'il vient d'Amérique.",
     "because": "から se place après le lieu de départ : アメリカから, « d'Amérique ». 来ました veut dire « vous êtes venu », et か en fait une question.",
     "accepted": [
      "アメリカから来ましたか",
-     "アメリカから来たんですか",
-     "アメリカからですか",
-     "あの、アメリカから来ましたか",
-     "あの、アメリカから来たんですか",
-     "あの、アメリカからですか",
-     "すみません、アメリカから来ましたか",
-     "すみません、アメリカから来たんですか",
-     "すみません、アメリカからですか",
-     "こんにちは。アメリカから来ましたか",
-     "こんにちは。アメリカから来たんですか",
-     "こんにちは。アメリカからですか",
      "アメリカからきましたか",
+     "アメリカから来たんですか",
      "アメリカからきたんですか",
-     "アメリカからきたのですか",
-     "アメリカからこられましたか",
      "アメリカから来たのですか",
+     "アメリカからきたのですか",
+     "アメリカからですか",
      "アメリカから来られましたか",
+     "アメリカからこられましたか",
      "アメリカからいらっしゃいましたか",
      "アメリカからいらっしゃったんですか",
      "アメリカからいらしたんですか",
+     "あの、アメリカから来ましたか",
+     "あの、アメリカからきましたか",
+     "あの、アメリカから来たんですか",
+     "あの、アメリカからきたんですか",
+     "あの、アメリカから来たのですか",
+     "あの、アメリカからきたのですか",
+     "あの、アメリカからですか",
+     "あの、アメリカから来られましたか",
+     "あの、アメリカからこられましたか",
+     "あの、アメリカからいらっしゃいましたか",
+     "あの、アメリカからいらっしゃったんですか",
+     "あの、アメリカからいらしたんですか",
+     "すみません、アメリカから来ましたか",
+     "すみません、アメリカからきましたか",
+     "すみません、アメリカから来たんですか",
+     "すみません、アメリカからきたんですか",
+     "すみません、アメリカから来たのですか",
+     "すみません、アメリカからきたのですか",
+     "すみません、アメリカからですか",
+     "すみません、アメリカから来られましたか",
+     "すみません、アメリカからこられましたか",
+     "すみません、アメリカからいらっしゃいましたか",
+     "すみません、アメリカからいらっしゃったんですか",
+     "すみません、アメリカからいらしたんですか",
+     "こんにちは。アメリカから来ましたか",
+     "こんにちは。アメリカからきましたか",
+     "こんにちは。アメリカから来たんですか",
+     "こんにちは。アメリカからきたんですか",
+     "こんにちは。アメリカから来たのですか",
+     "こんにちは。アメリカからきたのですか",
+     "こんにちは。アメリカからですか",
+     "こんにちは。アメリカから来られましたか",
+     "こんにちは。アメリカからこられましたか",
+     "こんにちは。アメリカからいらっしゃいましたか",
+     "こんにちは。アメリカからいらっしゃったんですか",
+     "こんにちは。アメリカからいらしたんですか",
      "あなたはアメリカから来ましたか",
-     "出身はアメリカですか",
-     "ご出身はアメリカですか",
-     "アメリカ出身ですか",
-     "アメリカの出身ですか",
-     "アメリカのご出身ですか",
-     "ご出身はアメリカでしょうか",
-     "国はアメリカですか",
-     "お国はアメリカですか"
+     "あなたはアメリカからきましたか",
+     "あなたはアメリカから来たんですか",
+     "あなたはアメリカからきたんですか",
+     "あなたはアメリカから来たのですか",
+     "あなたはアメリカからきたのですか",
+     "あなたはアメリカからですか",
+     "あなたはアメリカから来られましたか",
+     "あなたはアメリカからこられましたか",
+     "あなたはアメリカからいらっしゃいましたか",
+     "あなたはアメリカからいらっしゃったんですか",
+     "あなたはアメリカからいらしたんですか"
     ],
     "mistakes": [
      {
@@ -567,7 +612,15 @@
      },
      {
       "text": "アメリカ人ですか",
-      "why": "Cette question porte sur la nationalité : « vous êtes américain ? ». Ici, on demande d'où il vient, avec から."
+      "why": "Tu demandes sa nationalité : « vous êtes américain ? ». Pour le point de départ, il faut から."
+     },
+     {
+      "text": "出身はアメリカですか",
+      "why": "La question est correcte, mais on te demandait から."
+     },
+     {
+      "text": "国はアメリカですか",
+      "why": "La question est correcte, mais on te demandait から."
      }
     ]
    }
@@ -588,7 +641,7 @@
      {
       "text": "私も友達の医者です。",
       "correct": false,
-      "why": "Cette phrase dit « moi aussi, je suis le médecin d'un ami » : も porte sur 私, et {医者|いしゃ}, c'est toi."
+      "why": "も porte sur 私 : tu dis « moi aussi », comme si c'était toi, le médecin."
      },
      {
       "text": "私の医者も友達です。",
@@ -733,7 +786,27 @@
      "いいえ、会社員じゃないですよ",
      "いいえ、会社員ではないんです",
      "いいえ、会社員ではございません",
-     "いいえ、会社員じゃないです。ただの学生です"
+     "いいえ、会社員じゃないです。ただの学生です",
+     "いいえ、違います。会社員じゃないです",
+     "いいえ、違います。会社員じゃないです。学生です",
+     "いいえ、私は会社員じゃないです。学生です",
+     "会社員じゃないです。学生です",
+     "いえ、会社員じゃないです。学生です",
+     "いいえ、違います。会社員じゃありません",
+     "いいえ、違います。会社員じゃありません。学生です",
+     "いいえ、私は会社員じゃありません。学生です",
+     "会社員じゃありません。学生です",
+     "いえ、会社員じゃありません。学生です",
+     "いいえ、違います。会社員ではありません",
+     "いいえ、違います。会社員ではありません。学生です",
+     "いいえ、私は会社員ではありません。学生です",
+     "会社員ではありません。学生です",
+     "いえ、会社員ではありません。学生です",
+     "いいえ、違います。会社員ではないです",
+     "いいえ、違います。会社員ではないです。学生です",
+     "いいえ、私は会社員ではないです。学生です",
+     "会社員ではないです。学生です",
+     "いえ、会社員ではないです。学生です"
     ],
     "mistakes": [
      {
@@ -809,6 +882,11 @@
       "text": "D'un livre à toi, loin de vous deux.",
       "correct": false,
       "why": "Elle dit 私の, « mon » : le livre est à elle, qui parle."
+     },
+     {
+      "text": "D'un livre à toi, qu'elle tient dans la main.",
+      "correct": false,
+      "why": "Elle dit 私の, « mon » : le livre est à elle. Et pour une chose qu'elle tient, elle dirait これ."
      }
     ]
    }
@@ -887,24 +965,29 @@
     "id": "m1-q14",
     "part": "B",
     "type": "choice",
-    "instruction": "Mme Satō te parle. Écoute : que fait-elle ?",
-    "sentence": "m1-machi",
+    "instruction": "Mme Satō te parle de quelqu'un, un peu plus loin. Écoute : que fait-elle ?",
+    "sentence": "m1-suugaku",
     "listen": true,
-    "because": "とても{有名|ゆうめい}, « très connue ». よ, à la fin, signale qu'elle t'apprend quelque chose.",
+    "because": "数学の先生, « professeur de maths ». よ, à la fin, signale qu'elle t'apprend quelque chose.",
     "options": [
      {
-      "text": "Elle t'apprend que cette ville est très connue.",
+      "text": "Elle t'apprend que cette personne enseigne les maths.",
       "correct": true
      },
      {
-      "text": "Elle te demande si cette ville est très connue.",
+      "text": "Elle te demande si cette personne enseigne les maths.",
       "correct": false,
       "why": "Une question finirait par か. Ici, la phrase se termine par よ : elle te renseigne."
      },
      {
-      "text": "Elle t'apprend qu'elle adore cette ville.",
+      "text": "Elle t'apprend que cette personne étudie les maths.",
       "correct": false,
-      "why": "{有名|ゆうめい} veut dire « connu, célèbre ». « Adorer » se dit {大好き|だいすき}."
+      "why": "Un étudiant se dit 学生. Tu as entendu 先生, « professeur »."
+     },
+     {
+      "text": "Elle te demande si cette personne étudie les maths.",
+      "correct": false,
+      "why": "Une question finirait par か, et un étudiant se dit 学生. Tu as entendu 先生, puis よ."
      }
     ]
    }
@@ -915,31 +998,23 @@
     "id": "m1-q15",
     "part": "B",
     "type": "order",
-    "instruction": "Yuki te dit où elle étudie : c'est ton université, et elle ne le sait pas. Apprends-le-lui : « Moi aussi, je suis à la même université. »",
-    "sentence": "m1-onaji-daigaku",
-    "because": "私も, « moi aussi » ; {同じ|おなじ} se place directement devant {大学|だいがく} ; よ signale une information nouvelle pour elle.",
+    "instruction": "Yuki ne connaît pas la réputation du chat du professeur. Apprends-lui que ce chat est très connu. Commence par le chat.",
+    "sentence": "m1-neko",
+    "because": "先生の猫は annonce de qui tu parles ; とても se place devant 有名, qu'il renforce ; よ signale une information nouvelle pour elle.",
     "pieces": [
-     "同じ",
+     "とても",
      "よ",
-     "私",
-     "大学",
+     "先生の猫",
      "です",
-     "も"
+     "は",
+     "有名"
     ],
     "accepted": [
      [
-      "私",
-      "も",
-      "同じ",
-      "大学",
-      "です",
-      "よ"
-     ],
-     [
-      "私",
-      "も",
-      "大学",
-      "同じ",
+      "先生の猫",
+      "は",
+      "とても",
+      "有名",
       "です",
       "よ"
      ]
@@ -947,14 +1022,14 @@
     "mistakes": [
      {
       "order": [
-       "同じ",
-       "大学",
-       "も",
-       "私",
+       "先生の猫",
+       "は",
+       "有名",
+       "とても",
        "です",
        "よ"
       ],
-      "why": "も doit suivre ce qui s'ajoute : ici, c'est toi, donc 私も."
+      "why": "とても se place devant le mot qu'il renforce : とても有名."
      }
     ]
    }
@@ -983,6 +1058,11 @@
       "text": "Sa mère et une petite sœur.",
       "correct": false,
       "why": "{両親|りょうしん} désigne les deux parents, le père et la mère."
+     },
+     {
+      "text": "Sa mère et une grande sœur.",
+      "correct": false,
+      "why": "{両親|りょうしん} désigne les deux parents, et {妹|いもうと} une petite sœur."
      }
     ]
    }
@@ -1009,6 +1089,11 @@
       "text": "お{姉|ねえ}さんは{何年生|なんねんせい}ですか。",
       "correct": false,
       "why": "{何年生|なんねんせい} demande en quelle année d'études elle est, pas son âge."
+     },
+     {
+      "text": "お{兄|にい}さんは{何年生|なんねんせい}ですか。",
+      "correct": false,
+      "why": "お{兄|にい}さん, c'est le grand frère, et {何年生|なんねんせい} demande l'année d'études."
      }
     ]
    }
@@ -1062,7 +1147,37 @@
      "おとうとはじゅうにさいです",
      "わたしのおとうとはじゅうにさいです",
      "ぼくのおとうとはじゅうにさいです",
-     "弟はじゅうにさいです"
+     "弟はじゅうにさいです",
+     "うちの弟は12才です",
+     "うちの弟は12さいです",
+     "うちの弟は十二歳です",
+     "うちの弟は十二才です",
+     "うちの弟は十二さいです",
+     "うちの弟はじゅうに歳です",
+     "うちの弟はじゅうに才です",
+     "うちの弟はじゅうにさいです",
+     "うちのおとうとは12歳です",
+     "うちのおとうとは12才です",
+     "うちのおとうとは12さいです",
+     "うちのおとうとは十二歳です",
+     "うちのおとうとは十二才です",
+     "うちのおとうとは十二さいです",
+     "うちのおとうとはじゅうに歳です",
+     "うちのおとうとはじゅうに才です",
+     "うちのおとうとはじゅうにさいです",
+     "弟は12さいです",
+     "弟は十二さいです",
+     "おとうとは12歳です",
+     "おとうとは12才です",
+     "おとうとは12さいです",
+     "おとうとは十二歳です",
+     "おとうとは十二才です",
+     "おとうとは十二さいです",
+     "おとうとはじゅうに歳です",
+     "おとうとはじゅうに才です",
+     "私の弟は12さいです",
+     "私の弟は十二さいです",
+     "私の弟はじゅうにさいです"
     ],
     "mistakes": [
      {

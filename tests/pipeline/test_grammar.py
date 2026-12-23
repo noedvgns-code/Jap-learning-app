@@ -84,7 +84,7 @@ def test_ignore_les_faux_amis(text, gid):
 
 def test_identifiants_uniques_et_detecteur_ou_raison():
     points = json.loads(grammar.GRAMMAR.read_text("utf-8"))
-    assert len({p["id"] for p in points}) == len(points) == 167
+    assert len({p["id"] for p in points}) == len(points) == 168
     for p in points:
         assert bool(p["detect"]) != bool(p.get("why_no_detector")), p["id"]
 

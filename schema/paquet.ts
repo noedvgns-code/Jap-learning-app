@@ -8,6 +8,8 @@ export interface Plan { id: string; words: string[]; kanji: string[]; grammar: s
 export interface Apercu { id: string; module: string; title: string; place: string; goal: string; able: string; bases: string[] }
 export interface Module { id: string; titre: string; but: string; prevues: number }
 export interface Sommaire {
+  /** Empreinte et poids de chaque fichier du dictionnaire. */
+  dico: Record<"courants" | "reste", { v: string; octets: number }>;
   lecons: Apercu[];
   modules: Module[];
   /** Tests de module : la leçon que vérifie chaque question. */

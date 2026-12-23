@@ -2,14 +2,21 @@
  "id": "L07",
  "title": "Au konbini à 2 h du matin",
  "place": "konbini",
- "goal": "Acheter de quoi manger : demander un article et son prix, comprendre la réponse, régler la question du sac.",
- "able": "Tu sais demander un article, demander un prix, comprendre la réponse et prendre ou refuser un sac.",
+ "goal": "Acheter de quoi manger : demander un article et son prix, comprendre les questions de la caisse et y répondre.",
+ "able": "Tu sais demander un article et son prix, et répondre à la caisse pour le sac et le réchauffage.",
  "sentences": [
   {
-   "id": "l07-ken-baito",
+   "id": "l07-irasshai",
    "seg": [
     {
-     "t": "ケン",
+     "t": "いらっしゃいませ",
+     "w": "1000930"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "レオ",
      "name": true
     },
     {
@@ -24,22 +31,9 @@
     },
     {
      "t": "。"
-    },
-    {
-     "t": "アルバイト",
-     "w": "1019420"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
     }
    ],
-   "fr": "Bonsoir, Ken. Vous faites un petit boulot ici ?",
+   "fr": "Bienvenue ! Bonsoir, Léo.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -107,7 +101,7 @@
      "t": "。"
     }
    ],
-   "fr": "Ce bento et un thé, s'il vous plaît.",
+   "fr": "Ce bento et un thé, s'il te plaît.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -184,80 +178,8 @@
    "shows": [
     "ikura"
    ],
-   "review": "pending"
-  },
-  {
-   "id": "l07-fukuro-goen",
-   "seg": [
-    {
-     "t": "袋",
-     "r": "ふくろ",
-     "w": "1411070"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "5",
-     "r": "ご"
-    },
-    {
-     "t": "円",
-     "r": "えん",
-     "w": "1175570"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Le sac, c'est 5 yens.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "pending"
-  },
-  {
-   "id": "l07-fukuro-daijoubu",
-   "seg": [
-    {
-     "t": "じゃあ",
-     "w": "1005900"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "袋",
-     "r": "ふくろ",
-     "w": "1411070"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "大丈夫",
-     "r": "だいじょうぶ",
-     "w": "1414150"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Alors je me passe de sac.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "pending"
+   "review": "pending",
+   "speaker": "leo"
   },
   {
    "id": "l07-pan-ikura",
@@ -294,7 +216,7 @@
      "t": "。"
     }
    ],
-   "fr": "Excusez-moi, ce pain, il coûte combien ?",
+   "fr": "Excuse-moi, ce pain, il coûte combien ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -364,7 +286,7 @@
      "t": "。"
     }
    ],
-   "fr": "Alors, du pain et du lait, s'il vous plaît.",
+   "fr": "Alors, du pain et du lait, s'il te plaît.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -401,33 +323,6 @@
     }
    ],
    "fr": "Très bien. Ça fait 300 yens.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "pending"
-  },
-  {
-   "id": "l07-fukuro-mo",
-   "seg": [
-    {
-     "t": "袋",
-     "r": "ふくろ",
-     "w": "1411070"
-    },
-    {
-     "t": "も"
-    },
-    {
-     "t": "ください",
-     "w": "1184270"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Un sac aussi, s'il vous plaît.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -571,15 +466,190 @@
    },
    "shows": [],
    "review": "pending"
+  },
+  {
+   "id": "l07-yuki-baito",
+   "seg": [
+    {
+     "t": "ゆき",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "こんばんは",
+     "w": "1289480"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "アルバイト",
+     "w": "1019420"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Bonsoir, Yuki. Tu travailles ici ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l07-atatame",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "お弁当",
+     "r": "おべんとう",
+     "w": "1513065"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "温めます",
+     "r": "あたためます",
+     "w": "1586440"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Très bien. Je te réchauffe le bento ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "caisse"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l07-onegai",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "お願いします",
+     "r": "おねがいします",
+     "w": "1001720"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, s'il te plaît.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l07-fukuro-iru",
+   "seg": [
+    {
+     "t": "袋",
+     "r": "ふくろ",
+     "w": "1411070"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "いります",
+     "w": "1546640"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Tu veux un sac ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "caisse"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l07-daijoubu",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "大丈夫",
+     "r": "だいじょうぶ",
+     "w": "1414150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non, ça va.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
   }
  ],
  "dialogue": [
   {
-   "speaker": "leo",
-   "sentence": "l07-ken-baito"
+   "speaker": "yuki",
+   "sentence": "l07-irasshai"
   },
   {
-   "speaker": "ken",
+   "speaker": "leo",
+   "sentence": "l07-yuki-baito"
+  },
+  {
+   "speaker": "yuki",
    "sentence": "l07-hai-baito"
   },
   {
@@ -587,27 +657,31 @@
    "sentence": "l07-bento-ocha"
   },
   {
-   "speaker": "ken",
+   "speaker": "yuki",
+   "sentence": "l07-atatame"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l07-onegai"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l07-fukuro-iru"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l07-daijoubu"
+  },
+  {
+   "speaker": "yuki",
    "sentence": "l07-roppyaku"
-  },
-  {
-   "speaker": "leo",
-   "sentence": "l07-fukuro-ikura"
-  },
-  {
-   "speaker": "ken",
-   "sentence": "l07-fukuro-goen"
-  },
-  {
-   "speaker": "leo",
-   "sentence": "l07-fukuro-daijoubu"
   }
  ],
  "explanations": [
   {
    "grammar": "wo-kudasai",
    "title": "Demander quelque chose : X をください",
-   "body": "Nomme d'abord la chose, ajoute を, puis ください : {水|みず}をください, « de l'eau, s'il vous plaît ». を marque ce que tu demandes. Il s'écrit avec le caractère « wo » mais se lit « o ». Pour deux choses, relie-les avec と et ne mets を qu'à la fin : お{弁当|べんとう}とお{茶|ちゃ}をください. Pour une chose de plus, も prend la place de を : {袋|ふくろ}もください, « un sac aussi ». Pour ce que tu montres du doigt : これをください.",
+   "body": "Nomme d'abord la chose, ajoute を, puis ください : {水|みず}をください, « de l'eau, s'il vous plaît ». を marque ce que tu demandes. Il s'écrit avec le caractère « wo » mais se lit « o ». Pour deux choses, relie-les avec と et ne mets を qu'à la fin : お{弁当|べんとう}とお{茶|ちゃ}をください. Pour une chose de plus, も prend la place de を : {袋|ふくろ}もください, « un sac aussi ». Pour ce que tu tiens ou que tu as devant toi : これをください.",
    "trap": "L'ordre est l'inverse du français : « donnez-moi de l'eau » devient « de l'eau を donnez ». ください vient toujours après la chose. Et pas de mot pour « un », « de la » ou « des » : {水|みず} suffit.",
    "register": "ください est poli et direct : il convient dans un magasin ou un restaurant. À l'oral, を tombe souvent : {水|みず}ください. Tu entendras aussi お{願|ねが}いします à la place de をください, le même mot que dans よろしくお{願|ねが}いします.",
    "examples": [
@@ -636,6 +710,21 @@
     "https://imabi.org/to-cost-money-terminology/",
     "https://imabi.org/counters-with-sino-japanese-numbers-i/",
     "https://imabi.org/sino-japanese-numbers-2/"
+   ]
+  },
+  {
+   "grammar": "caisse",
+   "title": "Comprendre la caisse : 袋、いりますか et 温めますか",
+   "body": "À la caisse, deux questions reviennent souvent. 袋、いりますか, « voulez-vous un sac ? » : le verbe いる veut dire « avoir besoin de », et いります est sa forme polie. お弁当、温めますか, « je vous réchauffe le bento ? ». Retiens-les d'un bloc pour l'instant : la forme en ます s'explique à la leçon 9. Pour accepter : はい、お願いします. Pour refuser : いいえ、大丈夫です, « non, ça va ».",
+   "trap": "Ces questions ne disent ni « je » ni « vous » : c'est la situation qui le dit. Et 大丈夫です, « ça va », sert ici à refuser. Pour accepter, dis plutôt はい、お願いします.",
+   "register": "Les deux questions sont polies. La phrase exacte change d'un magasin à l'autre, et certaines caisses emploient des formules plus soignées. Repère le mot clé : 袋, le sac, ou {温|あたた}め, réchauffer.",
+   "examples": [
+    "l07-fukuro-iru",
+    "l07-atatame"
+   ],
+   "refs": [
+    "https://tatoeba.org/ja/sentences/show/2806584",
+    "https://tatoeba.org/ja/sentences/show/1401168"
    ]
   }
  ],
@@ -668,7 +757,7 @@
    "sentence": "l07-pan-ikura"
   },
   {
-   "speaker": "ken",
+   "speaker": "yuki",
    "sentence": "l07-hyakunijuu"
   },
   {
@@ -677,17 +766,17 @@
    "sentence": "l07-pan-gyuunyuu"
   },
   {
-   "speaker": "ken",
-   "sentence": "l07-sanbyaku"
+   "speaker": "yuki",
+   "sentence": "l07-fukuro-iru"
   },
   {
    "exercise": "l07-r3",
    "speaker": "leo",
-   "sentence": "l07-fukuro-mo"
+   "sentence": "l07-onegai"
   },
   {
-   "speaker": "ken",
-   "sentence": "l07-fukuro-goen"
+   "speaker": "yuki",
+   "sentence": "l07-sanbyaku"
   }
  ],
  "exercises": [
@@ -718,7 +807,7 @@
    "id": "l07-e2",
    "part": "A",
    "type": "choice",
-   "instruction": "Tu veux un thé. Demande-le à la caisse.",
+   "instruction": "Au restaurant, tu veux un thé. Demande-le.",
    "because": "La chose, puis をください.",
    "options": [
     {
@@ -733,7 +822,7 @@
     {
      "text": "お茶はどこですか。",
      "correct": false,
-     "why": "Tu demandes où est le thé. À la caisse, tu veux qu'on te le donne."
+     "why": "Tu demandes où est le thé. Ici, on te l'apporte : il suffit de le demander."
     }
    ]
   },
@@ -835,24 +924,24 @@
    "id": "l07-e7",
    "part": "B",
    "type": "choice",
-   "instruction": "Écoute Léo. Que décide-t-il pour le sac ?",
-   "because": "袋は大丈夫です : ici, 大丈夫 veut dire « pas la peine ».",
-   "sentence": "l07-fukuro-daijoubu",
+   "instruction": "Écoute Yuki, à la caisse. Que te demande-t-elle ?",
+   "because": "{袋|ふくろ}、いりますか : « tu veux un sac ? »",
+   "sentence": "l07-fukuro-iru",
    "listen": true,
    "options": [
     {
-     "text": "Il en demande un.",
+     "text": "Si elle doit réchauffer ton repas.",
      "correct": false,
-     "why": "Pour en demander un, il dirait {袋|ふくろ}もください."
+     "why": "Pour réchauffer, tu aurais entendu あたためますか."
     },
     {
-     "text": "Il demande son prix.",
-     "correct": false,
-     "why": "Pour le prix, tu aurais entendu いくら."
-    },
-    {
-     "text": "Il n'en veut pas.",
+     "text": "Si tu veux un sac.",
      "correct": true
+    },
+    {
+     "text": "Si tu veux un thé.",
+     "correct": false,
+     "why": "Le thé se dit おちゃ. Tu as entendu ふくろ, le sac."
     }
    ]
   },
@@ -973,7 +1062,7 @@
    "id": "l07-e11",
    "part": "B",
    "type": "input",
-   "instruction": "Tu as soif. Demande de l'eau à la caisse, poliment.",
+   "instruction": "Au restaurant, tu as soif. Demande de l'eau, poliment.",
    "because": "水をください. On dit aussi お水, un peu plus soigné, et お{願|ねが}いします à la place de をください.",
    "accepted": [
     "水をください",
@@ -1003,7 +1092,9 @@
     "すみません、水ください",
     "すみません、お水ください",
     "すみません、水をお願いします",
-    "すみません、お水をお願いします"
+    "すみません、お水をお願いします",
+    "すみません、水お願いします",
+    "すみません、お水お願いします"
    ],
    "mistakes": [
     {
@@ -1048,7 +1139,7 @@
    "id": "l07-r1",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Tu es à la caisse de Ken avec un pain dont tu ne connais pas le prix. Attire son attention et demande-le.",
+   "instruction": "Tu es à la caisse de Yuki avec un pain dont tu ne connais pas le prix. Attire son attention et demande-le.",
    "because": "すみません ouvre, このパンは dit de quoi tu parles, いくらですか demande le prix.",
    "sentence": "l07-pan-ikura",
    "options": [
@@ -1096,23 +1187,23 @@
    "id": "l07-r3",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Cette fois, tu veux aussi un sac.",
-   "because": "も veut dire « aussi » : le sac s'ajoute à tes achats.",
-   "sentence": "l07-fukuro-mo",
+   "instruction": "Yuki te demande si tu veux un sac. Accepte.",
+   "because": "はい、お願いします accepte poliment ce qu'on te propose.",
+   "sentence": "l07-onegai",
    "options": [
     {
-     "text": "袋もください。",
+     "text": "はい、お願いします。",
      "correct": true
     },
     {
-     "text": "袋は大丈夫です。",
+     "text": "いいえ、{大丈夫|だいじょうぶ}です。",
      "correct": false,
-     "why": "C'est refuser le sac."
+     "why": "C'est refuser : « non, ça va »."
     },
     {
-     "text": "袋はいくらですか。",
+     "text": "はい、いくらですか。",
      "correct": false,
-     "why": "Tu demandes seulement le prix : tu n'as pas dit que tu en voulais un."
+     "why": "Tu demandes un prix : Yuki ne sait toujours pas si tu veux le sac."
     }
    ]
   }
