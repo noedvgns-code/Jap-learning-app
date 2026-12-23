@@ -8,7 +8,7 @@
 - **Extraits** (`data/`) : 3 183 mots, 1 506 kanji, tracés des kana et des kanji (sauf 々), 115 061 phrases de natifs déclarés, dont 16 448 avec une traduction française.
 - **Programme** (`content/programme.json`, produit par script) : 60 leçons, 1 653 mots tous traduits, 300 kanji dont 100 à écrire, 167 points de grammaire. Le script refuse un mot introuvable, ambigu, doublé ou oublié.
 - **Grammaire** : 160 formes détectables, chacune avec au moins 2 phrases de natifs lues et vérifiées par un test. 7 points sans forme repérable. **Les explications ne sont pas écrites.**
-- **Contrôles** (`npm run verifier`) : 22 codes d'erreur, 43 erreurs volontaires, toutes attrapées ; une leçon juste passe sans alerte.
+- **Contrôles** (`npm run verifier`) : 24 codes d'erreur, 43 erreurs volontaires, toutes attrapées ; une leçon juste passe sans alerte.
 - **Automatisation** : contrôles à chaque envoi, vérification mensuelle de JMdict.
 
 Il n'y a encore **aucune leçon ni aucune interface**.
