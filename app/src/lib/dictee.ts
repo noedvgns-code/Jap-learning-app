@@ -53,12 +53,14 @@ export function conseils(pas: readonly Pas[]): string[] {
   return [...out];
 }
 
-export function corrige(reponse: string, phrase: Sentence, lexique: Lexique): { juste: boolean; pas: Pas[]; conseils: string[] } {
+export function corrige(reponse: string, phrase: Sentence, lexique: Lexique): { juste: boolean; loin: boolean; pas: Pas[]; conseils: string[] } {
   // Qui écrit en kanji ou en chiffres a bien entendu : on compare les lectures.
   const lu = [...phrase.seg.flatMap((s) => (s.r ? [[s.t, s.r] as const] : [])), ...lexique];
   const voulu = normalize(phrase.seg.map((s) => s.r ?? s.t).join("")), ecrit = normalize(enKana(reponse.normalize("NFKC"), lu));
   const pas = aligne(voulu, ecrit);
-  return { juste: voulu === ecrit, pas, conseils: conseils(pas) };
+  // Moins de la moitié de la phrase : comparer kana par kana n'apprendrait rien.
+  const loin = pas.filter((p) => p.voulu && p.voulu === p.ecrit).length < [...voulu].length / 2;
+  return { juste: voulu === ecrit, loin, pas, conseils: conseils(pas) };
 }
 
 /** Ordre d'une séance : jamais entendues, puis ratées la dernière fois, puis les plus anciennes. */

@@ -13,7 +13,7 @@
   const inscrite = $derived(etat.journal.some((e) => e.k === "apprend" && e.lecon === lecon.id));
   const aFaire = $derived.by(() => { const f = etat.file(Date.now()); return f.dues.length + f.nouvelles.length; });
   // Terminer ici vaut étape faite, même si l'on part vers les révisions.
-  async function revise() { if (!etat.etapes.has(`${lecon.id}/bilan`)) await etat.note({ k: "etape", lecon: lecon.id, etape: "bilan" }); va("revisions"); }
+  async function revise() { const page = location.hash; if (!etat.etapes.has(`${lecon.id}/bilan`)) await etat.note({ k: "etape", lecon: lecon.id, etape: "bilan" }); if (location.hash === page) va("revisions"); }
 </script>
 
 <Feuille lieu={lecon.place} haut={34}>

@@ -30,6 +30,10 @@ describe("dictée", () => {
     expect(c.juste).toBe(false);
     expect(c.conseils).toEqual([]);
   });
+  it("ne compare pas kana par kana une réponse sans rapport", () => {
+    expect(corrige("あ", sensei, []).loin).toBe(true);
+    expect(corrige("せんせはがくせですか", sensei, []).loin).toBe(false);
+  });
   it("commence par ce qui n'a jamais été entendu, puis ce qui a été raté", () => {
     const vu = new Map([["a", { t: 5, juste: true }], ["b", { t: 9, juste: false }], ["c", { t: 1, juste: true }]]);
     expect(choisit(["a", "b", "c", "d"], vu, 3)).toEqual(["d", "b", "c"]);

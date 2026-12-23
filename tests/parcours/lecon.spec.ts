@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { expect, test as base, type Page } from "@playwright/test";
 import type { Lesson } from "../../schema/content.ts";
+import { sansMarques } from "../../schema/lectures.ts";
 import { points } from "../../app/src/lib/traits.ts";
 
 const lit = <T,>(f: string) => JSON.parse(readFileSync(f, "utf8")) as T;
@@ -22,7 +23,7 @@ const test = base.extend<{ propre: void }>({
 
 const bouton = (p: Page, nom: string | RegExp) => p.getByRole("button", { name: nom, exact: true });
 /** Le texte est comparé sans les lectures posées au-dessus des kanji. */
-const nu = (t: string) => t.replace(/\s/g, "");
+const nu = (t: string) => sansMarques(t).replace(/\s/g, "");
 
 async function touche(p: Page, selecteur: string, texte: string) {
   const tous = p.locator(selecteur);
@@ -134,18 +135,23 @@ for (const l of suivantes) test(`${l.id} se joue en entier : chaque exercice acc
 });
 
 test("un double appui sur « suite » n'enjambe pas une étape", async ({ page }) => {
-  await page.goto("#/lecon/L01/recap");
-  // Deux touchers dans la même image, avant que l'enregistrement du premier soit fini.
-  await page.locator(".pied .suite").evaluate((b: HTMLButtonElement) => { b.click(); location.hash = "#/lecon/L01/ecoute"; });
+  const auBout = async () => {
+    await page.goto("#/lecon/L01/guide");
+    await bouton(page, "Commencer").click();
+    for (let i = 1; i < lecon.guided.steps.length; i++) await bouton(page, "Morceau suivant").click();
+    return bouton(page, "À toi maintenant");
+  };
+  // La page change avant que l'étape soit enregistrée : on reste là où l'on est allé.
+  await (await auBout()).evaluate((b: HTMLButtonElement) => { b.click(); location.hash = "#/lecon/L01/recap"; });
   await page.waitForTimeout(400);
-  expect(page.url()).toContain("#/lecon/L01/ecoute");
-  await page.goto("#/lecon/L01/recap");
-  await page.locator(".pied .suite").evaluate((b: HTMLButtonElement) => { b.click(); b.click(); });
-  await expect(bouton(page, "Commencer")).toBeVisible();
-  expect(page.url()).toContain("#/lecon/L01/guide");
+  expect(page.url()).toContain("#/lecon/L01/recap");
+  await (await auBout()).evaluate((b: HTMLButtonElement) => { b.click(); b.click(); });
+  await expect(page.getByText("Question 1 sur 5")).toBeVisible();
 });
 
 test("dictée : la cause de l'erreur est nommée, la séance va au bout", async ({ page }) => {
+  // Sans hasard, la séance commence par la première phrase de la leçon.
+  await page.addInitScript(() => { Math.random = () => 0; });
   await page.goto("#/ecoute");
   await expect(page.getByText("Ouvre d'abord une leçon")).toBeVisible();
   await page.goto("#/lecon/L01/scene");
@@ -154,11 +160,16 @@ test("dictée : la cause de l'erreur est nommée, la séance va au bout", async 
   await page.goto("#/ecoute");
   await bouton(page, "Commencer").click();
   const champ = page.getByLabel("Ce que tu entends");
+  await champ.fill("はじめましてゆっきです");
+  await bouton(page, "Vérifier").click();
+  await expect(page.locator(".retour .ecart")).toHaveText(["っ"]);
+  await expect(page.locator(".retour")).toContainText("Il n'y a pas de petit っ ici");
+  await bouton(page, "Phrase suivante").click();
   await champ.fill("あ");
   await bouton(page, "Vérifier").click();
-  await expect(page.locator(".retour .ecart").first()).toBeVisible();
+  await expect(page.getByText("C'est encore loin de la phrase")).toBeVisible();
   await bouton(page, "Phrase suivante").click();
-  for (let i = 2; i <= 8; i++) {
+  for (let i = 3; i <= 8; i++) {
     await expect(page.getByText(`Phrase ${i} sur 8`)).toBeVisible();
     await champ.fill("あ");
     await bouton(page, "Vérifier").click();

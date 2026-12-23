@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Lesson } from "../../../schema/content.ts";
   import Barre from "../lib/Barre.svelte";
-  import { planDe } from "../lib/contenu.ts";
+  import { planDe, portrait } from "../lib/contenu.ts";
   import { etat } from "../lib/etat.svelte.ts";
   import { garde } from "../lib/horsligne.svelte.ts";
   import { ETAPES, va, type Etape } from "../lib/route.svelte.ts";
@@ -16,19 +16,20 @@
 
   let { lecon, etape }: { lecon: Lesson; etape: Etape } = $props();
   const n = $derived(ETAPES.findIndex((e) => e.id === etape));
+  $effect(() => { for (const p of new Set(lecon.dialogue.map((d) => d.speaker))) new Image().src = portrait(p); });
   $effect(() => { garde(lecon.id); prepare(lecon.sentences.map((s) => `phrase:${s.id}`)); });
   $effect(() => { void etape; return arrete; });
 
   async function apres() {
-    // Pendant l'enregistrement, la page peut changer (double appui, bouton Retour) : on retient d'où l'on part.
-    const ici = etape, s = ETAPES[n + 1];
-    if (!etat.etapes.has(`${lecon.id}/${ici}`)) await etat.note({ k: "etape", lecon: lecon.id, etape: ici });
+    // Pendant l'enregistrement, on peut quitter la page (double appui, bouton Retour) : tout est retenu d'avance.
+    const page = location.hash, id = lecon.id, ici = etape, s = ETAPES[n + 1];
+    if (!etat.etapes.has(`${id}/${ici}`)) await etat.note({ k: "etape", lecon: id, etape: ici });
     // Les mots entrent dans les révisions à la fin de la première séance.
-    if (ici === "entrainement" && !etat.journal.some((e) => e.k === "apprend" && e.lecon === lecon.id)) {
-      await etat.note({ k: "apprend", lecon: lecon.id });
+    if (ici === "entrainement" && !etat.journal.some((e) => e.k === "apprend" && e.lecon === id)) {
+      await etat.note({ k: "apprend", lecon: id });
       navigator.storage?.persist?.().catch(() => {});
     }
-    if (etape === ici) va(s ? `lecon/${lecon.id}/${s.id}` : "");
+    if (location.hash === page) va(s ? `lecon/${id}/${s.id}` : "");
   }
   const suite = $derived(ETAPES[n + 1]?.titre ?? "Accueil");
 </script>

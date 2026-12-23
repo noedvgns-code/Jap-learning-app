@@ -56,7 +56,7 @@
    "shows": [
     "no-noms"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l03-leo-sensei",
@@ -99,7 +99,7 @@
    "shows": [
     "ja-nai-desu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l03-ken-ryugakusei",
@@ -132,7 +132,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l03-leo-senmon",
@@ -181,7 +181,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l03-leo-kensan",
@@ -219,7 +219,7 @@
    "shows": [
     "mo"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l03-ken-kaishain",
@@ -262,7 +262,7 @@
    "shows": [
     "ja-nai-desu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l03-leo-kaisha",
@@ -297,7 +297,7 @@
    "shows": [
     "no-noms"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l03-ken-france",
@@ -329,7 +329,7 @@
    "shows": [
     "no-noms"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l03-watashimo",
@@ -364,7 +364,7 @@
    "shows": [
     "mo"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -402,7 +402,7 @@
    "shows": [
     "no-noms"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "ken"
   },
   {
@@ -436,7 +436,7 @@
     "author": "tommy_san"
    },
    "shows": [],
-   "review": "pending",
+   "review": "ok",
    "speaker": "ken"
   },
   {
@@ -472,7 +472,7 @@
    "shows": [
     "ja-nai-desu"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "ken"
   },
   {
@@ -514,7 +514,7 @@
    "shows": [
     "no-noms"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -557,7 +557,7 @@
     "mo",
     "no-noms"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -599,7 +599,7 @@
    "shows": [
     "no-noms"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "ken"
   },
   {
@@ -642,7 +642,7 @@
    "shows": [
     "no-noms"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   }
  ],

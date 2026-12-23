@@ -52,7 +52,7 @@
     "yo",
     "no-noms"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l05-soudesuka",
@@ -81,7 +81,7 @@
    "shows": [
     "sou-desu-ka"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l05-yuumei",
@@ -108,7 +108,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l05-hee",
@@ -143,7 +143,7 @@
    "shows": [
     "ka-question"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l05-hontou",
@@ -173,7 +173,7 @@
    "shows": [
     "yo"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l05-neko-daijoubu",
@@ -220,7 +220,7 @@
     "san",
     "ka-question"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l05-daisuki",
@@ -250,7 +250,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l05-onaji",
@@ -293,7 +293,7 @@
     "ne",
     "mo"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l05-soudesune",
@@ -323,7 +323,7 @@
     "sou-desu-ka",
     "ne"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l05-hito",
@@ -368,7 +368,7 @@
    "shows": [
     "no-noms"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l05-senmon",
@@ -405,7 +405,7 @@
     "yo",
     "desu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l05-suugaku",
@@ -441,7 +441,7 @@
     "ka-question",
     "desu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l05-zero",
@@ -499,7 +499,7 @@
     "yo",
     "no-noms"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l05-naruhodo",
@@ -534,7 +534,7 @@
      "t": "。"
     }
    ],
-   "fr": "Je vois. C'est un professeur de maths.",
+   "fr": "Je vois. C'est bien un prof de maths.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -544,7 +544,7 @@
     "desu",
     "no-noms"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l05-daijoubu-yo",
@@ -574,7 +574,7 @@
    "shows": [
     "yo"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -619,7 +619,7 @@
     "kore-sore-are",
     "no-noms"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "yuki"
   }
  ],
@@ -665,7 +665,7 @@
   {
    "grammar": "sou-desu-ka",
    "title": "Réagir : そうですか et そうですね",
-   "body": "そう veut dire « ainsi, comme ça ». そうですか accueille une information que tu ne connaissais pas. Dite avec la voix qui descend, elle signifie « ah, d'accord », « je vois » : malgré か, tu n'attends pas de réponse. Seul, bref et très descendant, そうですか peut toutefois sonner froid : précédé de へえ ou de ああ, il montre que ça t'intéresse. そうですね marque l'accord, « oui, c'est vrai » : tu avais de quoi en juger toi-même. Allongé et retombant, そうですねえ sert aussi à prendre le temps de réfléchir, comme « voyons... ». La voix de l'application est synthétique : ne prends pas son intonation pour modèle sur ce point.",
+   "body": "そう veut dire « ainsi, comme ça ». そうですか accueille une information que tu ne connaissais pas. Dit avec la voix qui descend, il signifie « ah, d'accord », « je vois » : malgré か, tu n'attends pas de réponse. Seul, bref et très descendant, そうですか peut toutefois sonner froid : précédé de へえ ou de ああ, il montre que ça t'intéresse. そうですね marque l'accord, « oui, c'est vrai » : tu avais de quoi en juger toi-même. Allongé et retombant, そうですねえ sert aussi à prendre le temps de réfléchir, comme « voyons... ». La voix de l'application est synthétique : ne prends pas son intonation pour modèle sur ce point.",
    "trap": "Le « Ah bon ? » français monte à la fin. Si tu fais monter そうですか, il devient une vraie question, « ah oui ? vraiment ? » : surprise, demande de confirmation ou doute, selon le ton. Pour prendre simplement note, laisse la voix descendre. Autre piège : répondre そうですね à une nouvelle que tu ignorais revient à la confirmer, alors que tu n'en sais rien.",
    "register": "Les deux sont polis. Entre proches, on entend そっか ou そうだね ; reconnais-les, sans les employer avec un professeur ou un inconnu.",
    "examples": [

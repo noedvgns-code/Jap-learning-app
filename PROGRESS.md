@@ -1,17 +1,26 @@
 # Avancement
 
-**Phase 2 (pilote) : leçon 1 complète, relue et publiée. Arrêt prévu : l'utilisateur l'essaie et donne ou non son accord.** Rien n'est produit en série avant. Phases 0 et 1 validées et fusionnées dans `main`.
+**Pilote validé par l'utilisateur. Production autorisée. Le premier module (leçons 1 à 6) est en ligne, avec le nouvel accueil et la dictée.** Suite : module 2 par lots, et le moteur manquant (phase 3).
 
-## Phase 2, état
+## État
 
-- **Leçon 1** : 11 phrases, 7 répliques, 3 explications, 15 exercices, exemple guidé, jeu de rôle. Relue deux fois par un agent indépendant, remarques appliquées. Aucun natif ne l'a relue.
-- **Parcours** : scène, récap, exemple guidé, entraînement ; puis écoute, écriture, jeu de rôle, bilan. Scène pour ce qui se vit, Album pour ce qui se relit.
-- **Écrans** : accueil, révisions (FSRS, reconnaissance et production séparées), écriture libre, mots, réglages (furigana, lumière, export et import, signalements, crédits). Table des 46 hiragana et 46 katakana partout.
-- **Audio** : 91 fichiers VOICEVOX Nemo, lecture imposée et contrôlée. **Aucun humain n'a vérifié l'intonation.**
-- **Hors ligne** : service worker ; la leçon s'ouvre sans réseau, images et voix comprises.
-- **Décors** : sanctuaire de jour et Tokyo la nuit, dessinés en code (`npm run decors`), 4 plans, portrait et paysage, 261 à 286 Ko chacun. Seul le sanctuaire sert dans la leçon 1.
-- **Tests** : unitaires (`npm test`), parcours sur téléphone (droit, petit, couché) et iPad simulés (`npm run build`, puis `npm run parcours`). Pas d'essai sur de vrais appareils.
+- **Leçons** : 6 publiées sur 60. Chaque leçon a eu deux relectures indépendantes, la seconde après corrections. Aucun natif n'a relu.
+- **Accueil** : leçon à reprendre, révisions, outils, toutes les leçons par module, capacités acquises, modules en préparation.
+- **Contenu à la demande** : un sommaire à l'ouverture, un paquet par leçon. JavaScript de départ : 113 Ko compressés.
+- **Dictée** (« Écouter ») : phrases des scènes déjà ouvertes, écart montré kana par kana, cause nommée (voyelle longue, っ, ん, particule). Puis répétition à voix haute : on s'enregistre et on compare à l'oreille, rien n'est gardé.
+- **Moteur en place** : choix, réponse écrite, remise en ordre, compréhension orale, jeu de rôle, écriture au doigt, révisions FSRS, export et import.
+- **Moteur à faire** : tests de module et de niveau, test de placement, dictionnaire complet, histoires i+1, jeux de rôle à embranchements, séances kana, sons proches, synchronisation.
+- **Décors** : 8 lieux dessinés sur 21 (sanctuaire, tokyo-nuit, rue-de-quartier, toit, marche-aux-poissons, salle-de-classe, konbini, shotengai), 4 plans, moins de 400 Ko par format.
+- **Audio** : 344 fichiers VOICEVOX Nemo, lecture contrôlée. Une question monte, un écho retombe (`content/accents.json`, « retombe »). **Aucun humain n'a vérifié l'intonation.**
+- **Tests** : unitaires (`npm test`, `npm run test:pipeline`), parcours simulés sur téléphone et iPad, où chaque leçon est jouée en entier (`npm run build`, puis `npm run parcours`).
 - **Site** : `.github/workflows/pages.yml` publie depuis `main`.
+
+## Produire une leçon
+
+1. `redacteur` : `docs/guide-redaction.md`, `npm run cherche`. Leçon, notes, traductions proposées.
+2. `npm run relecture -- Lxx dossier`, puis `relecteur-japonais` : exercices à l'aveugle, puis tout le reste.
+3. Le rédacteur corrige. Une seconde relecture, par un autre agent, porte sur la version corrigée.
+4. Le chef de projet relit, passe `review` à `ok`, lance `npm run audio`, `npm run police`, ajoute la leçon à `content/published.json`.
 
 Pour travailler sur une leçon non publiée : `BROUILLONS=1 npm run build`. Après un changement de texte : `npm run police`, sinon un test échoue.
 
@@ -21,7 +30,7 @@ Pour travailler sur une leçon non publiée : `BROUILLONS=1 npm run build`. Apr�
 - **Extraits** (`data/`) : 3 184 mots, 1 506 kanji, tracés des kana et des kanji (sauf 々), 115 061 phrases de natifs déclarés, dont 16 448 avec une traduction française.
 - **Programme** (`content/programme.json`, produit par script) : 60 leçons, 1 654 mots tous traduits, 300 kanji dont 100 à écrire, 167 points de grammaire. Le script refuse un mot introuvable, ambigu, doublé ou oublié.
 - **Grammaire** : 160 formes détectables, chacune avec au moins 2 phrases de natifs lues et vérifiées par un test. 7 points sans forme repérable. **Les explications ne sont pas écrites.**
-- **Contrôles** (`npm run verifier`) : 24 codes d'erreur, 43 erreurs volontaires, toutes attrapées ; une leçon juste passe sans alerte.
+- **Contrôles** (`npm run verifier`) : 27 codes d'erreur, chacun prouvé par des erreurs volontaires, toutes attrapées ; une leçon juste passe sans alerte.
 - **Automatisation** : contrôles à chaque envoi, vérification mensuelle de JMdict.
 
 ## Trouvé en route
@@ -32,7 +41,7 @@ Pour travailler sur une leçon non publiée : `BROUILLONS=1 npm run build`. Apr�
 
 ## Limites connues
 
-- Les contrôles vérifient lectures, mots, progression, réponses et audio. Ils **ne jugent pas** si une phrase est naturelle ni si une explication est juste : c'est le travail du relecteur, en phase 2.
+- Les contrôles vérifient lectures, mots, progression, réponses et audio. Ils **ne jugent pas** si une phrase est naturelle ni si une explication est juste : c'est le travail du relecteur.
 - Ils ne distinguent pas les sens d'une même particule (で de lieu ou de cause) : à contrôler à la relecture.
 - Certains détecteurs sont volontairement larges. Une fausse alerte se corrige dans `content/grammar.json`, avec un test.
 
@@ -42,17 +51,18 @@ Pour travailler sur une leçon non publiée : `BROUILLONS=1 npm run build`. Apr�
 |---|---|
 | S01 | donnée mal formée |
 | M01, M02 | mot absent de JMdict ; mot ou lecture qui ne correspond pas à l'entrée |
-| F01, F02, F03 | lecture différente de l'analyse ; kanji sans lecture ; mot coupé en deux |
+| F01 à F05 | lecture différente de l'analyse ; kanji sans lecture ; mot coupé en deux ; lecture fausse dans un texte ; nombre mal lu |
 | V01, V02 | mot pas encore vu ; mot sans fiche |
 | G01 à G04 | grammaire pas encore vue ; point non illustré ; point non expliqué ; mot grammatical non identifié |
 | E01 à E05 | pas de bonne réponse ; fausse réponse acceptable ou double ; explication absente ; particules interchangeables ; morceaux incohérents |
-| A01, A02 | audio absent ; audio qui dit autre chose |
+| A01, A02, A04 | audio absent ; audio qui dit autre chose ; phrase dite par deux personnages |
 | I01 à I03 | référence cassée ; doublon ; phrase Tatoeba modifiée ou mal créditée |
 | R01, X01 | contenu publié sans relecture ; exception devenue inutile |
 
 ## Notes de reprise
 
 - Préparer la machine : `python3 -m venv .venv`, `pip install -r pipeline/requirements.txt`, `npm ci`, `npm run sources`.
+- `content/forms.json` choisit l'écriture et la lecture montrées en premier (四 よん, 二十歳), parmi celles du dictionnaire.
 - Après un changement de `content/words-by-lesson.txt` ou `content/programme.txt` : `pipeline/programme.py`, puis `pipeline/build_data.py`. Après un changement de grammaire : `pipeline/grammar_evidence.py`.
 - Domaines ajoutés à l'environnement cloud : `www.edrdg.org`, `tatoeba.org`, `downloads.tatoeba.org`, `voicevox.hiroshiba.jp`, `noedvgns-code.github.io`, `imabi.org`, `guidetojapanese.org`, `www.tofugu.com`, `www.jpf.go.jp`.
 - VOICEVOX, combinaison qui marche : `voicevox_core` 0.17.1 (wheel Linux), `voicevox_onnxruntime` 1.23.2, modèles de `VOICEVOX/voicevox_vvm`, dictionnaire Open JTalk 1.11 de `r9y9/open_jtalk`. Le cœur 0.16.4 refuse les modèles actuels. Lecture imposée avec `create_audio_query_from_kana`.

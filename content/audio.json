@@ -14,7 +14,7 @@
 {"id": "phrase:l02-france", "file": "p-l02-france.898d072a68.mp3", "reading": "ふらんすからきました。", "voice": "VOICEVOX Nemo, voix masculine 1"},
 {"id": "phrase:l02-paris", "file": "p-l02-paris.4056818b48.mp3", "reading": "ふらんすですか。ぱりですか。", "voice": "VOICEVOX Nemo, voix féminine 5"},
 {"id": "phrase:l02-lyon", "file": "p-l02-lyon.1d03ed393e.mp3", "reading": "いいえ、りよんからきました。", "voice": "VOICEVOX Nemo, voix masculine 1"},
-{"id": "phrase:l02-kotoba", "file": "p-l02-kotoba.1dce7a7def.mp3", "reading": "ことばはふらんすごですか。", "voice": "VOICEVOX Nemo, voix féminine 5"},
+{"id": "phrase:l02-furansugo", "file": "p-l02-furansugo.14b9350293.mp3", "reading": "ふらんすごですか。", "voice": "VOICEVOX Nemo, voix féminine 5"},
 {"id": "phrase:l02-hai-furansugo", "file": "p-l02-hai-furansugo.b19e5720b5.mp3", "reading": "はい、ふらんすごです。", "voice": "VOICEVOX Nemo, voix masculine 1"},
 {"id": "phrase:l02-sato", "file": "p-l02-sato.e7335f5843.mp3", "reading": "わたしはさとうです。どうぞよろしくおねがいします。", "voice": "VOICEVOX Nemo, voix féminine 5"},
 {"id": "phrase:l02-leo", "file": "p-l02-leo.06599cecbd.mp3", "reading": "れおです。こちらこそ、よろしくおねがいします。", "voice": "VOICEVOX Nemo, voix masculine 1"},

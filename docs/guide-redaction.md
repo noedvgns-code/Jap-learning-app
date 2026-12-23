@@ -9,6 +9,7 @@ npm run -s cherche -- lecon L03              mots, grammaire, phrases de natifs,
 npm run -s cherche -- mot 食べる              fiche d'un mot (écriture, lecture, identifiant ou français)
 npm run -s cherche -- phrases "motif" 20     phrases de natifs, par expression régulière
 npm run -s verifier -- L03                   contrôles bloquants sur cette leçon seule
+npm run -s relecture -- L03 dossier          la leçon telle que l'élève la verra : relis-la avant de rendre
 ```
 
 ## Ce que contient une leçon
@@ -49,6 +50,24 @@ Ces défauts ont été trouvés par la relecture. Ne les refais pas.
 8. Un étranger qui parle bien reste poli : pas d'impératif, pas de familier avec un aîné ou un inconnu.
 9. **N'enseigne pas une nuance que tu ne peux pas appuyer.** Pas de source, pas de nuance.
 
+## Vérités apprises sur le module 1
+
+Bilan de la première relecture des leçons 2 à 6 : 3 erreurs bloquantes, 25 points à revoir. Voici ce qui revenait.
+
+10. **Relis chaque explication à l'envers.** « Après から, mets le pays » : le pays est avant. Une consigne de position se vérifie sur la phrase elle-même, mot après mot. Même chose pour la raison d'une réponse à remettre en ordre.
+11. **Une lecture se dit pour le kanji seul** : 来 se lit く dans 来る, pas くる.
+12. **La lecture dépend du contexte.** L'app pose les lectures toute seule. Quand un mot en a plusieurs (何, 人, 四, 年), écris-la : `{何|なに}`, `{人|ひと}`, `{四年生|よねんせい}`. Marque le kanji seul : `フランス{語|ご}`.
+13. **Une réponse grammaticale mais hors sujet n'est pas « fausse ».** Dis ce qu'elle veut dire, puis pourquoi ce n'est pas ce qu'on demande. Si l'inversion se dit à l'oral, écris « dans l'ordre de base » dans l'énoncé.
+14. **L'explication ne doit pas contredire la leçon.** Si よ est à doser, un personnage n'enchaîne pas trois よ. Si une règle a une exception dans tes propres phrases (弟さん), la règle est mal écrite.
+15. **も, それ, あの demandent un point d'appui** déjà dit ou montré. Une scène ne s'ouvre pas sur も.
+16. **Une demande à un inconnu commence par すみません.** Une phrase juste peut être abrupte.
+17. **Tournure sans appui, tournure retirée.** 少しです et 言葉はフランス語ですか étaient grammaticales, mais introuvables chez les natifs : elles sont sorties. Cherche chaque phrase écrite par toi (`cherche -- phrases`) et note son appui dans ton bilan.
+18. **Le français aussi s'accorde d'une leçon à l'autre** : Yuki et Léo se tutoient, tous les autres se vouvoient. Une chose « là-bas » (あれ) n'est pas un lieu (あそこ).
+19. **Une phrase, un seul personnage** : elle n'a qu'un fichier audio. Le contrôle A04 le refuse.
+20. **Les traductions de JMdict trompent souvent** (勉強 « rabais », 学部 « U.E.R. », 十 « utilisé dans les documents officiels »). Relis-les toutes.
+21. **Un objectif annoncé se travaille** : au moins un exercice le fait produire.
+22. **Chaque réplique répond à la précédente.** Une question reste une question : quand か prend seulement acte (そうですか, フランスですか), dis-le dans ton bilan, la voix doit retomber.
+
 ## Vocabulaire et grammaire
 
 Seulement ce que `cherche -- lecon` liste comme déjà vu ou nouveau. **Emploie en contexte autant de mots nouveaux que le naturel le permet**, au moins un tiers ; les autres vivent dans leurs fiches et les révisions. Ne tords jamais une phrase pour caser un mot. Si une phrase naturelle demande une forme pas encore vue, change de phrase.
@@ -59,7 +78,7 @@ Un mot qui a plusieurs lectures ou sens : vérifie que l'identifiant est le bon 
 
 - Tutoiement, phrases courtes, vocabulaire courant. Un terme de grammaire seulement s'il aide, et expliqué.
 - Pas de romaji, sauf pour une prononciation trompeuse (は lu « wa »).
-- Guillemets « », apostrophe droite. Le japonais s'écrit tel quel dans le texte, sans lecture : l'app l'ajoute.
+- Guillemets « », apostrophe droite. Le japonais s'écrit tel quel dans le texte, l'app ajoute les lectures (sauf cas du point 12).
 - Pas de ton enfantin, de félicitations, de slogan ni d'emoji.
 - `refs` : pages réellement consultées (imabi.org, guidetojapanese.org, www.tofugu.com, www.jpf.go.jp). Ouvre-les avec `curl -sL` et vérifie qu'elles parlent du point. Ne recopie rien.
 

@@ -2,8 +2,8 @@
  "id": "L02",
  "title": "D'où viens-tu ?",
  "place": "rue-de-quartier",
- "goal": "Répondre à une voisine curieuse : d'où tu viens et quelles langues tu parles.",
- "able": "Tu sais dire d'où tu viens et ta nationalité, poser la même question, et répondre sur les langues.",
+ "goal": "Répondre à une voisine curieuse : d'où tu viens, ta nationalité, et le nom de ta langue.",
+ "able": "Tu sais dire d'où tu viens et ta nationalité, poser la même question, et nommer une langue.",
  "sentences": [
   {
    "id": "l02-doko-bonjour",
@@ -43,7 +43,7 @@
     "kara-kimashita",
     "ka-question"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l02-france",
@@ -74,7 +74,7 @@
    "shows": [
     "kara-kimashita"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l02-paris",
@@ -115,7 +115,7 @@
     "ka-question",
     "desu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l02-lyon",
@@ -151,19 +151,11 @@
    "shows": [
     "kara-kimashita"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
-   "id": "l02-kotoba",
+   "id": "l02-furansugo",
    "seg": [
-    {
-     "t": "言葉",
-     "r": "ことば",
-     "w": "1264540"
-    },
-    {
-     "t": "は"
-    },
     {
      "t": "フランス語",
      "r": "ふらんすご",
@@ -179,7 +171,7 @@
      "t": "。"
     }
    ],
-   "fr": "Votre langue, c'est le français ?",
+   "fr": "C'est du français ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -188,7 +180,8 @@
     "ka-question",
     "jin-go"
    ],
-   "review": "pending"
+   "review": "ok",
+   "speaker": "sato"
   },
   {
    "id": "l02-hai-furansugo",
@@ -212,7 +205,7 @@
      "t": "。"
     }
    ],
-   "fr": "Oui, c'est le français.",
+   "fr": "Oui, c'est du français.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -221,7 +214,8 @@
     "jin-go",
     "desu"
    ],
-   "review": "pending"
+   "review": "ok",
+   "speaker": "leo"
   },
   {
    "id": "l02-sato",
@@ -267,7 +261,7 @@
     "desu",
     "hajimemashite"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l02-leo",
@@ -307,7 +301,7 @@
     "desu",
     "hajimemashite"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l02-america",
@@ -346,7 +340,7 @@
     "jin-go",
     "ka-question"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l02-furansujin",
@@ -381,7 +375,7 @@
    "shows": [
     "jin-go"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l02-shusshin",
@@ -417,7 +411,7 @@
     "ka-question",
     "desu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l02-shusshin-lyon",
@@ -449,7 +443,7 @@
    "shows": [
     "desu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l02-dokokara",
@@ -484,7 +478,7 @@
     "kara-kimashita",
     "ka-question"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "sato"
   },
   {
@@ -520,7 +514,7 @@
     "jin-go",
     "ka-question"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -547,7 +541,7 @@
     "jin-go",
     "desu"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -580,7 +574,7 @@
    "shows": [
     "desu"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   }
  ],
@@ -600,14 +594,6 @@
   {
    "speaker": "leo",
    "sentence": "l02-lyon"
-  },
-  {
-   "speaker": "sato",
-   "sentence": "l02-kotoba"
-  },
-  {
-   "speaker": "leo",
-   "sentence": "l02-hai-furansugo"
   },
   {
    "speaker": "sato",
@@ -646,7 +632,7 @@
     "l02-america",
     "l02-furansujin",
     "l02-nihonjin",
-    "l02-kotoba",
+    "l02-furansugo",
     "l02-hai-furansugo",
     "l02-nihongo"
    ],
@@ -664,7 +650,7 @@
     "l02-paris",
     "l02-shusshin",
     "l02-nihonjin",
-    "l02-kotoba"
+    "l02-furansugo"
    ],
    "refs": [
     "https://www.tofugu.com/japanese-grammar/particle-ka/",
@@ -1154,23 +1140,23 @@
    "id": "l02-r3",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Elle veut savoir si ta langue est bien le français. C'est le cas. Réponds-lui.",
-   "because": "はい confirme, puis フランス語です nomme la langue.",
-   "sentence": "l02-hai-furansugo",
+   "instruction": "Elle se présente à son tour. Donne ton nom et rends-lui la politesse.",
+   "because": "こちらこそ renvoie la formule : « c'est moi qui… ». Elle vient de la dire en premier.",
+   "sentence": "l02-leo",
    "options": [
     {
-     "text": "はい、フランス人です。",
+     "text": "レオさんです。こちらこそ、よろしくお願いします。",
      "correct": false,
-     "why": "Tu donnes ta nationalité. Elle demande quelle est ta langue : フランス語."
+     "why": "さん ne s'ajoute jamais à son propre nom."
     },
     {
-     "text": "はい、フランス語です。",
+     "text": "レオです。こちらこそ、よろしくお願いします。",
      "correct": true
     },
     {
-     "text": "フランスから来ました。",
+     "text": "いいえ、レオから来ました。",
      "correct": false,
-     "why": "Cela dit d'où tu viens. Sa question porte sur la langue."
+     "why": "から suit l'endroit d'où tu viens, pas ton nom."
     }
    ]
   }
@@ -1196,12 +1182,12 @@
   },
   {
    "speaker": "sato",
-   "sentence": "l02-kotoba"
+   "sentence": "l02-sato"
   },
   {
    "exercise": "l02-r3",
    "speaker": "leo",
-   "sentence": "l02-hai-furansugo"
+   "sentence": "l02-leo"
   }
  ]
 }

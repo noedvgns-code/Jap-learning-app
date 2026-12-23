@@ -45,7 +45,7 @@
    "shows": [
     "sai-nensei"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l06-hatachi",
@@ -81,7 +81,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l06-juukyuusai",
@@ -118,7 +118,7 @@
     "sai-nensei",
     "nombres-100"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l06-nannensei",
@@ -150,7 +150,7 @@
    "shows": [
     "sai-nensei"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l06-daigaku",
@@ -181,7 +181,7 @@
    "shows": [
     "sai-nensei"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l06-kyoudai",
@@ -204,7 +204,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l06-otouto-imouto",
@@ -237,7 +237,7 @@
    "shows": [
     "to-et"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l06-otoutosan",
@@ -273,7 +273,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l06-kyusai",
@@ -311,7 +311,7 @@
     "sai-nensei",
     "nombres-100"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l06-ninensei",
@@ -335,7 +335,7 @@
    "shows": [
     "sai-nensei"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l06-senpai",
@@ -359,7 +359,7 @@
      "t": "。"
     }
    ],
-   "fr": "Un ancien est en quatrième année.",
+   "fr": "Mon aîné de la fac est en quatrième année.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -367,7 +367,7 @@
    "shows": [
     "sai-nensei"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -416,7 +416,7 @@
     "sai-nensei",
     "nombres-100"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l06-oniisan",
@@ -458,7 +458,7 @@
    "shows": [
     "sai-nensei"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l06-kurasu",
@@ -507,7 +507,7 @@
    "shows": [
     "to-et"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "tanaka"
   },
   {
@@ -557,7 +557,7 @@
    "shows": [
     "to-et"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -589,7 +589,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending",
+   "review": "ok",
    "speaker": "tanaka"
   }
  ],

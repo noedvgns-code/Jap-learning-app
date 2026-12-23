@@ -66,6 +66,7 @@
     <div class="retour" tabindex="-1" bind:this={retour} aria-live="polite">
       {#if resultat}
         {#if resultat.juste}<p><strong class="oui">Oui.</strong> Tout est là.</p>
+        {:else if resultat.loin}<p>C'est encore loin de la phrase. Réécoute-la lentement, en la suivant des yeux.</p>
         {:else}
           <p class="ja pas" lang="ja" aria-label="Ta réponse, comparée à la phrase">{#each resultat.pas as p}{#if p.voulu === p.ecrit}<span>{p.voulu}</span>{:else}<span class="ecart">{#if p.ecrit}<s>{p.ecrit}</s>{/if}{#if p.voulu}<b>{p.voulu}</b>{/if}</span>{/if}{/each}</p>
           {#if resultat.conseils.length}<ul>{#each resultat.conseils as c}<li>{c}</li>{/each}</ul>{:else}<p>Réécoute en suivant la phrase des yeux.</p>{/if}
