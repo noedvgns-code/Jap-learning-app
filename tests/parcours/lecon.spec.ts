@@ -48,7 +48,12 @@ async function trace(p: Page, signe: string) {
     await p.mouse.up();
   }
 }
-const deborde = (p: Page) => p.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1);
+/** Tout ce qui se lit ou se touche doit tenir dans la largeur, même quand le parent coupe ce qui dépasse. */
+const dehors = (p: Page) => p.evaluate(() => [...document.querySelectorAll<HTMLElement>("main p, main h2, main h3, button:not(.objet), input, .gens img, .bulle, header")]
+  .filter((e) => e.offsetParent).map((e) => [e, e.getBoundingClientRect()] as const)
+  .filter(([, r]) => r.width > 0 && (r.left < -1 || r.right > innerWidth + 1)).map(([e, r]) => `${e.className || e.tagName} ${Math.round(r.left)}→${Math.round(r.right)}`));
+/** La bulle entière reste visible sous la barre du haut. */
+const bulleCoupee = (p: Page) => p.evaluate(() => { const b = document.querySelector(".bulle")?.getBoundingClientRect(), h = document.querySelector("header")!.getBoundingClientRect(); return b ? b.top < h.bottom - 1 : false; });
 
 test("la leçon entière, de la scène au bilan, puis les révisions", async ({ page }) => {
   await page.goto("");
@@ -203,9 +208,33 @@ test("rien ne déborde, la nuit comme le jour, et les boutons restent assez gran
     for (const h of ["", ...["scene", "recap", "guide", "entrainement", "ecoute", "ecriture", "jeu", "bilan"].map((e) => `lecon/L01/${e}`), "revisions", "ecriture", "ecriture/前", "mots", "reglages"]) {
       await page.goto(`#/${h}`);
       await page.waitForTimeout(60);
-      expect(await deborde(page), h).toBe(false);
+      expect(await dehors(page), h).toEqual([]);
       const petits = await page.evaluate(() => [...document.querySelectorAll<HTMLElement>("button:not(.mot)")].filter((b) => b.offsetParent && (b.offsetHeight < 40 || b.offsetWidth < 40)).map((b) => b.textContent!.trim() || b.ariaLabel));
       expect(petits, h).toEqual([]);
     }
+  }
+});
+
+test("scène, exemple guidé et jeu de rôle : la bulle et les réponses restent entières à chaque réplique", async ({ page }) => {
+  const sain = async (ou: string) => { await page.waitForTimeout(260); expect(await dehors(page), ou).toEqual([]); expect(await bulleCoupee(page), ou).toBe(false); };
+  await page.goto("#/lecon/L01/scene");
+  for (let i = 0; i < lecon.dialogue.length; i++) {
+    await bouton(page, "Voir en français").click();
+    await sain(`scène ${i}`);
+    if (i < lecon.dialogue.length - 1) await bouton(page, "Suite").click();
+  }
+  await page.goto("#/lecon/L01/guide");
+  await bouton(page, "Commencer").click();
+  for (let i = 1; i < lecon.guided.steps.length; i++) { await sain(`guide ${i}`); await bouton(page, "Morceau suivant").click(); }
+  await sain("guide, fin");
+  await page.goto("#/lecon/L01/jeu");
+  await bouton(page, "Commencer").click();
+  for (const t of lecon.roleplay) {
+    await sain(`jeu ${t.sentence}`);
+    if (!("exercise" in t)) { await bouton(page, "Suite").click(); continue; }
+    const ex = lecon.exercises.find((e) => e.id === t.exercise)!;
+    if (ex.type === "choice") await touche(page, ".option", ex.options.find((o) => !o.correct)!.text);
+    await sain(`jeu ${t.exercise}, erreur`);
+    await resous(page, t.exercise);
   }
 });

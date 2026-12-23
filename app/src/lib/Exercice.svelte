@@ -91,7 +91,7 @@
 </div>
 
 <style>
-  .exercice { display: grid; gap: 14px; }
+  .exercice { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .consigne { font-weight: 500; font-size: 1.25rem; line-height: 1.5; }
   .options { display: grid; gap: 9px; }
   .option { width: 100%; min-height: 54px; padding: 8px 18px; font-size: 1.2rem; line-height: 1.7; background: var(--papier-2); border-radius: 14px 18px 15px 20px / 17px 14px 19px 15px; }

@@ -11,7 +11,7 @@
   const parts = $derived<(string | string[])[]>(t.split(/([\u3000-\u30ff\u3400-\u9fff\uff00-\uffef]+)/u).flatMap((s, i): (string | string[])[] => (i % 2 ? s.split(/(?<=[。、！？])/u).map((x) => x.split(re).filter(Boolean)) : [s])));
 </script>
 
-{#each parts as p}{#if typeof p === "string"}{p}{:else}<span class={["ja", { uni: p.join("").length < 11 }]} lang="ja">{#each p as m}{const r = $derived(lus.get(m))}{#if r && lectures}{const [a, k, l, b] = $derived(decoupe(m, r))}{a}<ruby>{k}<rt>{l}</rt></ruby>{b}{:else}{m}{/if}{/each}</span>{/if}{/each}
+{#each parts as p}{#if typeof p === "string"}{p}{:else}<span class={["ja", { uni: p.join("").length < 11 }]} lang="ja">{#each p as m}{const r = $derived(lus.get(m))}{#if r && lectures}{const [a, k, l, b] = $derived(decoupe(m, r))}{a}<ruby>{k}<rt>{l}</rt></ruby>{b}{:else}{m}{/if}{/each}</span><wbr />{/if}{/each}
 
 <style>
   /* Un mot court ne se coupe pas en bout de ligne. */
