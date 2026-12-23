@@ -112,6 +112,9 @@ test("une erreur est expliquée, une réponse inconnue n'est pas déclarée faus
   await champ.fill("レオだよ");
   await bouton(page, "Vérifier").click();
   await expect(page.locator(".retour")).toContainText("Je ne sais pas juger cette réponse");
+  await bouton(page, "Signaler ma réponse").click();
+  await page.goto("#/reglages");
+  await expect(page.getByText("レオだよ")).toBeVisible();
 });
 
 test("la table des kana s'ouvre partout, avec les 46 signes et leur son", async ({ page }) => {

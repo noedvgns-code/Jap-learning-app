@@ -31,7 +31,13 @@
   $effect(() => { if (champ) { wanakana.bind(champ); return () => { if (champ) wanakana.unbind(champ); }; } });
   $effect(() => { if (verdict || abandon) retour?.scrollIntoView({ block: "nearest" }); });
 
+  let signale = $state(false);
+  async function signaler() {
+    await etat.note({ k: "signale", phrase: ex.id, texte: champ!.value, remarque: `Réponse à : ${ex.instruction}` });
+    signale = true;
+  }
   function rend(v: Jugement) {
+    signale = false;
     verdict = v;
     if (premier === null) { premier = v.etat === "juste"; etat.note({ k: "exercice", exercice: ex.id, juste: premier }); }
     if (v.etat === "juste" && phrase) joue(`phrase:${phrase.id}`);
@@ -72,6 +78,7 @@
     {#if verdict?.etat === "faux" && !abandon}<p><strong class="non">Non.</strong> <Texte t={verdict.pourquoi} /></p>{/if}
     {#if verdict?.etat === "inconnu" && !abandon}
       <p>{#if ex.type === "order"}Ce n'est pas l'ordre attendu, et je n'ai pas d'explication toute prête pour celui-ci. Essaie encore, ou regarde la réponse.{:else}Je ne sais pas juger cette réponse. Elle est peut-être juste, mais elle n'est pas dans ma liste.{/if}</p>
+      {#if ex.type === "input"}{#if signale}<p class="oui" role="status">Gardée dans les réglages, pour la montrer à un natif.</p>{:else}<button class="lien" onclick={signaler}>Signaler ma réponse</button>{/if}{/if}
     {/if}
     {#if verdict && !termine && ex.type !== "choice"}<button class="lien" onclick={() => (abandon = true)}>Voir la réponse</button>{/if}
     {#if termine}

@@ -162,7 +162,9 @@ Direction : l'album au crayon gras décrit dans `PROMPT.md`. L'image d'exemple n
 - Une seule boîte à outils commune : palette, grain, irrégularité des bords, lumières. Aucun décor ne définit ses propres réglages.
 - Quatre plans par décor, rendus en WebP au build. Seuls quelques petits éléments sont animés.
 - Chaque décor déclare sa zone calme, où se pose le contenu, et ses objets à toucher.
-- Pilote : le sanctuaire de jour et la rue de Tokyo la nuit sous la pluie, avant toute interface. Puis trois mises en page vraiment différentes, au choix.
+- Pilote : le sanctuaire de jour et la rue de Tokyo la nuit sous la pluie, avant toute interface. Puis trois mises en page au choix.
+- **Mise en page retenue** : la Scène pour ce qui se vit (dialogue, exemple guidé, jeu de rôle), l'Album pour ce qui se relit et se travaille (récapitulatif juste après la scène, exercices, écriture, bilan). Cahier abandonné.
+- **Table des kana** : un bouton あア dans la barre de tous les écrans. Les 46 hiragana et les 46 katakana simples, son au toucher, lettres latines masquables.
 
 **Les 21 lieux de la V1** : sanctuaire de quartier (pilote, leçon 1 et séances de kana), grande avenue de Tokyo la nuit, ruelle d'izakaya, yatai, konbini, temple de montagne, salon de thé, chambre de ryokan, réception d'hôtel, quai de gare de campagne, intérieur de train, sentō, shōtengai, marché aux poissons, rue de quartier, festival d'été, port d'Hokkaidō sous la neige, plage d'Okinawa, librairie de Jinbōchō, salle de classe, toit d'immeuble.
 

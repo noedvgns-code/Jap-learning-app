@@ -2,7 +2,7 @@ name: Site
 on:
   push:
     branches: [main]
-    paths: [app/**, content/**, data/**, decors/**, schema/**, package-lock.json, vite.config.ts, .github/workflows/pages.yml]
+    paths: [app/**, content/**, data/**, decors/**, schema/**, public/**, package-lock.json, vite.config.ts, .github/workflows/pages.yml]
   workflow_dispatch:
 permissions:
   contents: read

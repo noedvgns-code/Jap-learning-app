@@ -15,6 +15,8 @@ Versions exactes, adresses et empreintes : [`pipeline/sources.json`](pipeline/so
 | [Zen Maru Gothic](https://github.com/googlefonts/zen-marugothic) | enseignes des décors | SIL OFL 1.1 | The Zen Project Authors |
 | [Klee One](https://github.com/fontworks-fonts/Klee) | japonais de l'interface, tracé proche de l'écriture à la main | SIL OFL 1.1 | The Klee Project Authors |
 | [Alegreya Sans](https://github.com/huertatipografica/Alegreya-Sans) | français de l'interface | SIL OFL 1.1 | The Alegreya Sans Project Authors |
+| [VOICEVOX Nemo](https://voicevox.hiroshiba.jp/nemo/) | voix de l'app (`public/audio/`) | [conditions de VOICEVOX Nemo](https://voicevox.hiroshiba.jp/nemo/term/) | VOICEVOX Nemo |
+| [VOICEVOX Core](https://github.com/VOICEVOX/voicevox_core), son [ONNX Runtime](https://github.com/VOICEVOX/onnxruntime-builder) et le dictionnaire [Open JTalk](https://open-jtalk.sourceforge.net/) | fabrication des voix, non distribués | MIT ; conditions propres ; BSD modifiée | VOICEVOX ; Nagoya Institute of Technology |
 
 Le contenu de ce projet dérivé de ces sources est publié en **CC BY-SA 4.0**.
 
@@ -22,6 +24,7 @@ Le contenu de ce projet dérivé de ces sources est publié en **CC BY-SA 4.0**.
 
 - **JMdict et KANJIDIC2** : crédit dans une page de l'app, lien vers la licence, mise à jour régulière des données. Une tâche mensuelle signale les nouvelles versions.
 - **Tatoeba** : l'auteur accompagne chaque phrase. Les contrôles refusent un auteur faux ou une phrase modifiée.
+- **VOICEVOX Nemo** : usage libre, commercial ou non, avec le crédit « VOICEVOX Nemo ». Interdits : s'en servir pour l'apprentissage automatique, pour un contenu contraire aux bonnes mœurs, ou nuire à autrui. **Quiconque réutilise les fichiers de `public/audio/` doit respecter ces mêmes conditions** ; ils ne sont pas sous CC BY-SA.
 - **Listes JLPT** : estimations non officielles, à dire dans l'app.
 
 ## Traductions françaises de JMdict
@@ -39,5 +42,4 @@ Je n'ai pas trouvé de licence écrite propre à ces textes. Ils sont dérivés 
 
 ## Pas encore utilisées
 
-- **VOICEVOX** (audio, phase 2) : usage permis avec le crédit « VOICEVOX:nom de la voix ». Les conditions propres à chaque voix restent à lire avant de choisir.
 - **Kanjium** (accent de hauteur) : CC BY-SA 4.0, fiabilité à évaluer.
