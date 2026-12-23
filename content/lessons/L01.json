@@ -94,7 +94,7 @@
      "t": "。"
     }
    ],
-   "fr": "Ravi de faire votre connaissance.",
+   "fr": "Au plaisir de faire votre connaissance.",
    "register": "poli",
    "origin": {
     "type": "tatoeba",
@@ -125,7 +125,7 @@
      "t": "。"
     }
    ],
-   "fr": "Tout le plaisir est pour moi.",
+   "fr": "Moi de même, au plaisir de faire votre connaissance.",
    "register": "poli",
    "origin": {
     "type": "tatoeba",
@@ -215,6 +215,13 @@
    "id": "l01-leo-reponse",
    "seg": [
     {
+     "t": "はじめまして",
+     "w": "1625780"
+    },
+    {
+     "t": "。"
+    },
+    {
      "t": "レオ",
      "name": true
     },
@@ -233,7 +240,7 @@
      "t": "。"
     }
    ],
-   "fr": "Je m'appelle Léo. Ravi de vous rencontrer.",
+   "fr": "Enchanté. Je m'appelle Léo. Au plaisir de faire votre connaissance.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -271,7 +278,7 @@
      "t": "。"
     }
    ],
-   "fr": "Voici M. Tanaka, mon professeur.",
+   "fr": "Je vous présente le professeur Tanaka.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -279,7 +286,8 @@
    "shows": [
     "desu"
    ],
-   "review": "pending"
+   "review": "pending",
+   "speaker": "leo"
   },
   {
    "id": "l01-watashi",
@@ -312,7 +320,8 @@
    "shows": [
     "desu"
    ],
-   "review": "pending"
+   "review": "pending",
+   "speaker": "leo"
   },
   {
    "id": "l01-yuki-gakusei",
@@ -422,7 +431,7 @@
    "grammar": "desu",
    "title": "Dire qui est qui : A は B です",
    "body": "Tu annonces d'abord de qui tu parles, puis は. Tu dis ensuite ce que tu en dis, et です ferme la phrase poliment : ゆきさんは学生です, « Yuki est étudiante ». Quand la situation suffit, la première moitié disparaît : レオです, « je suis Léo ». Attention à la lecture : dans ce rôle, は s'écrit « ha » mais se lit « wa ».",
-   "trap": "En français, impossible d'oublier « je ». En japonais, un mot pour « je » à chaque phrase sonne lourd. 私 existe, mais on le garde pour lever un doute ou pour attirer l'attention sur soi. Autre réflexe à perdre : です ne se place pas au milieu comme « est », il vient à la fin.",
+   "trap": "En français, impossible d'oublier « je ». En japonais, un mot pour « je » à chaque phrase sonne lourd. 私 existe, mais on le garde pour lever un doute, pour passer à soi ou pour se distinguer des autres. Autre réflexe à perdre : です ne se place pas au milieu comme « est », il vient à la fin.",
    "register": "です est la forme polie, celle qu'il te faut avec quelqu'un que tu rencontres. Entre proches, on parle autrement ; tu le verras plus tard.",
    "examples": [
     "l01-yuki-gakusei",
@@ -453,8 +462,8 @@
   {
    "grammar": "hajimemashite",
    "title": "Ouvrir et fermer une présentation",
-   "body": "はじめまして ouvre : on le dit une seule fois, à la première rencontre. Vient ensuite ton nom. よろしくお願いします ferme : tu demandes à l'autre de bien t'accueillir ; どうぞ devant rend la formule plus soignée. Si l'autre l'a dit avant toi, réponds こちらこそ、よろしくお願いします : « c'est plutôt à moi de le dire ».",
-   "trap": "Le réflexe « Bonjour, enchanté » : ne colle pas こんにちは à はじめまして. こんにちは s'adresse plutôt à des gens que l'on connaît déjà. はじめまして suffit.",
+   "body": "はじめまして ouvre : on le dit une seule fois par personne, à la première rencontre. Vient ensuite ton nom. よろしくお願いします ferme : tu demandes à l'autre de bien t'accueillir. Aucune formule française ne correspond vraiment : les traductions de la leçon disent seulement ce que nous dirions à ce moment-là. Ajouter どうぞ devant rend la formule plus soignée. Si l'autre l'a dit avant toi, réponds こちらこそ、よろしくお願いします : « c'est plutôt à moi de le dire ».",
+   "trap": "Le réflexe « Bonjour, enchanté » : はじめまして suffit pour ouvrir, こんにちは n'est pas nécessaire. Et n'oublie pas よろしくお願いします : une présentation polie se termine d'ordinaire par là.",
    "register": "Donner seulement son prénom passe bien entre jeunes ou avec des étrangers. Dans un cadre plus sérieux, on donne son nom de famille. よろしくお願いします sert aussi ailleurs, surtout quand on demande un service.",
    "examples": [
     "l01-douzo",
@@ -469,11 +478,11 @@
  ],
  "guided": {
   "sentence": "l01-tanaka-sensei",
-  "intro": "À ton tour de présenter ton professeur, M. Tanaka, à Yuki. On construit la phrase morceau par morceau.",
+  "intro": "À ton tour de présenter ton professeur, M. Tanaka, à quelqu'un qui ne le connaît pas. On construit la phrase morceau par morceau.",
   "steps": [
    {
     "upto": 1,
-    "text": "Commence par désigner la personne. こちら veut dire « cette personne », avec politesse. On accompagne le mot de la main ouverte."
+    "text": "Commence par désigner la personne. こちら, mot à mot « de ce côté-ci », sert ici à dire « cette personne » avec politesse. On l'accompagne de la main ouverte."
    },
    {
     "upto": 2,
@@ -606,7 +615,7 @@
    "part": "A",
    "type": "choice",
    "instruction": "Le lendemain après-midi, tu croises Yuki. Que lui dis-tu ?",
-   "because": "こんにちは convient en journée, avec quelqu'un que tu connais déjà.",
+   "because": "こんにちは convient en journée, quand on croise quelqu'un.",
    "options": [
     {
      "text": "こんにちは。",
@@ -636,7 +645,7 @@
     {
      "text": "Il est professeur.",
      "correct": false,
-     "why": "Pour un professeur, tu aurais entendu 先生 (せんせい)."
+     "why": "Pour un professeur, tu aurais entendu 先生."
     },
     {
      "text": "Il est étudiant.",
@@ -645,7 +654,7 @@
     {
      "text": "Il est ton ami.",
      "correct": false,
-     "why": "Pour un ami, tu aurais entendu 友達 (ともだち)."
+     "why": "Pour un ami, tu aurais entendu 友達."
     }
    ]
   },
@@ -702,7 +711,16 @@
     "レオです",
     "私はレオです",
     "はじめまして、レオです",
-    "はじめまして、私はレオです"
+    "はじめまして、私はレオです",
+    "私、レオです",
+    "僕はレオです",
+    "私の名前はレオです",
+    "レオと申します",
+    "私はレオと申します",
+    "レオといいます",
+    "はじめまして。レオです。よろしくお願いします",
+    "はじめまして。レオです。どうぞよろしくお願いします",
+    "レオです。よろしくお願いします"
    ],
    "mistakes": [
     {
@@ -714,10 +732,6 @@
      "why": "さん ne s'ajoute jamais à son propre nom."
     },
     {
-     "text": "私レオです",
-     "why": "À l'oral, は disparaît parfois entre proches. Dans une présentation polie, garde-le : 私はレオです."
-    },
-    {
      "text": "レオ",
      "why": "Un nom tout seul est trop sec avec quelqu'un que tu rencontres. Ajoute です."
     }
@@ -727,7 +741,7 @@
    "id": "l01-e10",
    "part": "B",
    "type": "order",
-   "instruction": "Présente ton professeur, M. Tanaka, à Yuki.",
+   "instruction": "Présente ton professeur, M. Tanaka, à quelqu'un qui ne le connaît pas.",
    "because": "こちら désigne la personne, は l'annonce, puis son nom avec 先生, et です ferme.",
    "sentence": "l01-tanaka-sensei",
    "pieces": [
@@ -783,20 +797,20 @@
    "id": "l01-e12",
    "part": "B",
    "type": "choice",
-   "instruction": "Tu parles à Yuki et tu veux dire « vous êtes étudiante ». Par quoi commences-tu ?",
-   "because": "Quand on connaît le nom de la personne, on l'emploie avec さん, même en lui parlant.",
+   "instruction": "Tu parles à Yuki et tu as besoin de la désigner. Quel mot choisis-tu ?",
+   "because": "Quand il faut désigner la personne à qui l'on parle, on emploie son nom avec さん. Le plus souvent, on ne dit rien du tout.",
    "options": [
     {
-     "text": "あなたは",
+     "text": "あなた",
      "correct": false,
      "why": "あなた existe, mais on l'évite quand on connaît le nom de la personne."
     },
     {
-     "text": "ゆきさんは",
+     "text": "ゆきさん",
      "correct": true
     },
     {
-     "text": "ゆきは",
+     "text": "ゆき",
      "correct": false,
      "why": "Sans さん, c'est réservé aux proches. Vous venez de vous rencontrer."
     }
@@ -855,21 +869,21 @@
    "part": "jeu",
    "type": "choice",
    "instruction": "Le professeur Tanaka se présente. Réponds-lui.",
-   "because": "Ton nom sans さん, puis la formule qui ferme.",
+   "because": "はじめまして en retour, ton nom sans さん, puis la formule qui ferme.",
    "sentence": "l01-leo-reponse",
    "options": [
     {
-     "text": "田中です。よろしくお願いします。",
+     "text": "はじめまして。田中です。よろしくお願いします。",
      "correct": false,
      "why": "田中, c'est son nom à lui. Donne le tien."
     },
     {
-     "text": "レオです。さようなら。",
+     "text": "はじめまして。レオです。さようなら。",
      "correct": false,
      "why": "Tu coupes court à la rencontre : さようなら sert à se quitter."
     },
     {
-     "text": "レオです。よろしくお願いします。",
+     "text": "はじめまして。レオです。よろしくお願いします。",
      "correct": true
     }
    ]

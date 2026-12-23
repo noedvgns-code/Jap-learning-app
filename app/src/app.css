@@ -1,3 +1,4 @@
+@font-face { font-family: "Klee"; src: url("./polices/klee.woff2") format("woff2"); font-weight: 600; font-display: swap; }
 /* Couleurs de l'interface, prises dans la boîte de crayons des décors. */
 :root {
   --papier: #fffdf6;
@@ -13,7 +14,7 @@
   --faux-fond: #fbe3da;
   --mot: #3a5aa3;
   --fr: "Alegreya Sans", system-ui, sans-serif;
-  --ja: "Klee One", "Hiragino Maru Gothic ProN", "Noto Sans JP", sans-serif;
+  --ja: "Klee", "Hiragino Maru Gothic ProN", "Noto Sans JP", sans-serif;
   color: var(--encre);
   font: 400 1.125rem/1.45 var(--fr);
   -webkit-text-size-adjust: 100%;
@@ -58,5 +59,13 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   background: var(--papier);
   -webkit-mask: var(--bord) 0 0 / 880px 22px repeat-x; mask: var(--bord) 0 0 / 880px 22px repeat-x;
 }
-@media (prefers-reduced-motion: reduce) { @media (min-width: 700px) { :root { font-size: 18px; } body { font-size: 1.125rem; } }
-*, *::before, *::after { animation: none !important; transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+a { color: var(--mot); }
+.texte { max-width: 38em; font-size: 1.15rem; }
+.oui { color: var(--juste); } .non { color: var(--faux); }
+.rond { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; color: var(--mot); }
+.rond:active, .rond[aria-pressed="true"] { background: var(--papier-2); }
+.lien { min-height: 44px; color: var(--encre-2); text-decoration: underline; text-underline-offset: 3px; }
+input, textarea { font: inherit; font-size: 1.15rem; color: var(--encre); background: var(--papier); border: 2px solid var(--encre-2); border-radius: 12px 15px 13px 16px; padding: 10px 14px; width: 100%; }
+rt { font-size: 0.5em; font-weight: 400; color: var(--encre-2); user-select: none; -webkit-user-select: none; }

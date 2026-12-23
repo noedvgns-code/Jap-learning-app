@@ -46,6 +46,7 @@ const ERRORS: [string, string, Edit][] = [
   ["exemple qui n'illustre pas le point", "G02", (l) => { l.explanations[0]!.examples = ["s-atta"]; }],
   ["exemple inexistant", "I01", (l) => { l.explanations[0]!.examples = ["s-inconnue"]; }],
   ["personnage inconnu", "I01", (l) => { l.dialogue[0]!.speaker = "fantome"; }],
+  ["voix d'un personnage inconnu", "I01", (l) => { l.sentences[0]!.speaker = "fantome"; }],
   ["exemple guidé incomplet", "E05", (l) => { l.guided.steps.pop(); l.guided.steps.unshift({ upto: 1, text: "x" }); }],
   ["exemple guidé dans le désordre", "E05", (l) => { l.guided.steps.reverse(); }],
   ["jeu de rôle vers un exercice absent", "I01", (l) => { l.roleplay[1] = { exercise: "e-choix", speaker: "leo", sentence: "s-gakusei" }; }],

@@ -70,7 +70,7 @@ def demandes() -> list[dict]:
         # Une phrase est dite par le personnage qui la prononce dans la leçon.
         who = {t["sentence"]: t["speaker"] for t in lesson["dialogue"] + lesson["roleplay"]}
         for s in lesson["sentences"]:
-            v = speakers[who.get(s["id"], PAR_DEFAUT)]["voice"]
+            v = speakers[who.get(s["id"]) or s.get("speaker") or PAR_DEFAUT]["voice"]
             out.append({"id": f"phrase:{s['id']}", "text": "".join(names.get(x["t"], x["t"]) if x.get("name") else x["t"] for x in s["seg"]), "reading": lecture(s["seg"]), "sound": attendu(s["seg"]), "voice": v})
         ids += programme[lesson["id"]]["words"]
     for f in sorted((ROOT / "content/places").glob("*.json")):

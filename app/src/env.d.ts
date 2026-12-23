@@ -1,5 +1,4 @@
-declare module "virtual:fiches" {
-  import type { Fiche } from "./lib/types.ts";
-  const fiches: Record<string, Fiche>;
-  export default fiches;
+declare module "virtual:contenu" {
+  const contenu: import("./lib/contenu.ts").Contenu;
+  export default contenu;
 }

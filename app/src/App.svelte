@@ -1,39 +1,45 @@
 <script lang="ts">
-  import FicheMot from "./lib/FicheMot.svelte";
-  import type { Lecture, Lieu } from "./lib/types.ts";
-  import Album from "./maquettes/Album.svelte";
-  import Cahier from "./maquettes/Cahier.svelte";
-  import DansLaScene from "./maquettes/DansLaScene.svelte";
   import bord from "../../decors/interface/bord.webp";
+  import Accueil from "./ecrans/Accueil.svelte";
+  import EcritureLibre from "./ecrans/EcritureLibre.svelte";
+  import Lecon from "./ecrans/Lecon.svelte";
+  import Mots from "./ecrans/Mots.svelte";
+  import Reglages from "./ecrans/Reglages.svelte";
+  import Revisions from "./ecrans/Revisions.svelte";
+  import { fiches, lecons, phrases } from "./lib/contenu.ts";
+  import { etat, ui } from "./lib/etat.svelte.ts";
+  import FicheMot from "./lib/FicheMot.svelte";
+  import FichePhrase from "./lib/FichePhrase.svelte";
+  import { lumiere } from "./lib/lumiere.svelte.ts";
+  import { ETAPES, route, type Etape } from "./lib/route.svelte.ts";
+  import TableKana from "./lib/TableKana.svelte";
 
-  const MAQUETTES = { album: ["Album", Album], scene: ["Scène", DansLaScene], cahier: ["Cahier", Cahier] } as const;
-  type Nom = keyof typeof MAQUETTES;
-  const [a, b] = location.hash.slice(1).split("-");
-  let nom = $state<Nom>(a && a in MAQUETTES ? (a as Nom) : "album");
-  let lieu = $state<Lieu>(b === "nuit" ? "tokyo-nuit" : "sanctuaire");
-  let lecture = $state<Lecture>("toujours");
-  let mot = $state<string | null>(null);
-  $effect(() => history.replaceState(null, "", `#${nom}-${lieu === "sanctuaire" ? "jour" : "nuit"}`));
-  const Vue = $derived(MAQUETTES[nom][1]);
+  const [ecran, a, b] = $derived(route.morceaux);
+  const lecon = $derived(ecran === "lecon" ? lecons.find((l) => l.id === a) : undefined);
+  const etape = $derived<Etape>(ETAPES.find((e) => e.id === b)?.id ?? "scene");
+  const nuit = $derived(lumiere.moment === "nuit");
+  $effect(() => {
+    document.documentElement.classList.toggle("nuit", nuit);
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", nuit ? "#252b5c" : "#fffdf6");
+  });
 </script>
 
-<div class={["app", { nuit: lieu === "tokyo-nuit" }]} style:--bord={`url(${bord})`}>
-  <!-- Barre d'essai, absente de la future app -->
-  <div class="essai" role="toolbar" aria-label="Choisir la maquette">
-    {#each Object.entries(MAQUETTES) as [k, [titre]]}<button aria-pressed={nom === k} onclick={() => (nom = k as Nom)}>{titre}</button>{/each}
-    <span></span>
-    <button aria-pressed={lieu === "tokyo-nuit"} onclick={() => (lieu = lieu === "sanctuaire" ? "tokyo-nuit" : "sanctuaire")}>Nuit</button>
-    <button aria-pressed={lecture === "toujours"} onclick={() => (lecture = lecture === "toujours" ? "jamais" : "toujours")}>Lectures</button>
-  </div>
-  <main>{#key nom}<Vue {lieu} {lecture} ouvre={(m: string) => (mot = m)} />{/key}</main>
-  {#if mot}<FicheMot {mot} ferme={() => (mot = null)} />{/if}
+<div class="app" style:--bord={`url(${bord})`}>
+  {#if etat.sansMemoire}<p class="alerte" role="alert">Ce navigateur ne garde pas tes progrès. Quitte la navigation privée ou libère de la place.</p>{/if}
+  {#if lecon}{#key lecon.id}<Lecon {lecon} {etape} />{/key}
+  {:else if ecran === "revisions"}<Revisions />
+  {:else if ecran === "ecriture"}<EcritureLibre signe={a} />
+  {:else if ecran === "mots"}<Mots />
+  {:else if ecran === "reglages"}<Reglages />
+  {:else}<Accueil />{/if}
+
+  {#if ui.phrase && phrases.has(ui.phrase)}<FichePhrase id={ui.phrase} />{/if}
+  {#if ui.mot && fiches[ui.mot]}{#key ui.mot}<FicheMot mot={ui.mot} />{/key}{/if}
+  {#if ui.kana}<TableKana />{/if}
 </div>
 
 <style>
-  .app { height: 100dvh; display: grid; grid-template-rows: auto 1fr; }
-  .essai { display: flex; gap: 2px; padding: calc(4px + env(safe-area-inset-top)) 6px 4px; background: #1b1f4f; color: #fffdf6; font-size: 0.98rem; }
-  .essai span { flex: 1; }
-  .essai button { min-height: 40px; padding: 4px 9px; border-radius: 9px; }
-  .essai button[aria-pressed="true"] { background: #fffdf6; color: #1b1f4f; font-weight: 700; }
-  main { position: relative; min-height: 0; overflow: hidden; }
+  .app { height: 100dvh; display: flex; flex-direction: column; background: var(--papier); }
+  .app > :global(main) { flex: 1; min-height: 0; position: relative; }
+  .alerte { padding: 8px 16px; background: var(--faux-fond); color: var(--faux); }
 </style>

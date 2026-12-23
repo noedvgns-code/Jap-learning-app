@@ -21,6 +21,8 @@ export const Sentence = z.strictObject({
   seg: z.array(Segment).min(1),
   fr: text,
   register: z.enum(["neutre", "poli", "familier", "honorifique"]),
+  /** Qui la dit, quand elle n'est ni dans le dialogue ni dans le jeu de rôle. */
+  speaker: slug.optional(),
   origin: z.discriminatedUnion("type", [
     z.strictObject({ type: z.literal("tatoeba"), id: z.string().regex(/^\d+$/), author: text }),
     z.strictObject({ type: z.literal("generated") }),

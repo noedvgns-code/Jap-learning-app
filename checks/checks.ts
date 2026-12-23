@@ -166,6 +166,7 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
         else if (!lesson.sentences.some((s) => s.id === x && s.shows.includes(e.grammar))) add("G02", `${lesson.id}/${x}`, `exemple de « ${e.grammar} » qui ne l'annonce pas`);
       }
     }
+    for (const s of lesson.sentences) if (s.speaker && !input.speakers.includes(s.speaker)) add("I01", `${lesson.id}/${s.id}`, `personnage inconnu : ${s.speaker}`);
     const model = lesson.sentences.find((s) => s.id === lesson.guided.sentence);
     if (!model) add("I01", lesson.id, `exemple guidé : phrase inconnue ${lesson.guided.sentence}`);
     else {

@@ -159,5 +159,14 @@
     "version": "2c47eb0",
     "sha256": "f9793559a0ecad1622c15e68674860d7d00ce2736cf02b3f46b083e989c74ec7",
     "volatile": true
+  },
+  "font_japonais": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/kleeone/KleeOne-SemiBold.ttf",
+    "file": "klee-one-semibold.ttf",
+    "license": "SIL Open Font License 1.1",
+    "license_url": "https://openfontlicense.org/",
+    "credit": "The Klee Project Authors",
+    "version": "google/fonts main",
+    "sha256": "b031ec426c23ca1143ef1f7d58bee7a79efe119ed654152f121c922202b303fd"
   }
 }

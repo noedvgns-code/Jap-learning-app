@@ -1,0 +1,208 @@
+import { readFileSync } from "node:fs";
+import { expect, test as base, type Page } from "@playwright/test";
+import type { Lesson } from "../../schema/content.ts";
+import { points } from "../../app/src/lib/traits.ts";
+
+const lecon = JSON.parse(readFileSync("content/lessons/L01.json", "utf8")) as Lesson;
+const traces = new Map(JSON.parse(readFileSync("data/strokes.json", "utf8")) as [string, string[]][]);
+
+/** Toute erreur du navigateur fait échouer le parcours. */
+const test = base.extend<{ propre: void }>({
+  propre: [async ({ page }, use) => {
+    const erreurs: string[] = [];
+    page.on("pageerror", (e) => erreurs.push(e.message));
+    page.on("console", (m) => { if (m.type() === "error" && !m.text().includes("ERR_INTERNET_DISCONNECTED")) erreurs.push(m.text()); });
+    await use();
+    expect(erreurs).toEqual([]);
+  }, { auto: true }],
+});
+
+const bouton = (p: Page, nom: string | RegExp) => p.getByRole("button", { name: nom, exact: true });
+/** Le texte est comparé sans les lectures posées au-dessus des kanji. */
+const nu = (t: string) => t.replace(/\s/g, "");
+
+async function touche(p: Page, selecteur: string, texte: string) {
+  const tous = p.locator(selecteur);
+  let i = -1;
+  await expect.poll(async () => {
+    const etats = await tous.evaluateAll((l) => l.map((e) => { const c = e.cloneNode(true) as Element; c.querySelectorAll("rt").forEach((r) => r.remove()); return (e as HTMLButtonElement).disabled ? "" : c.textContent!.replace(/\s/g, ""); }));
+    return (i = etats.indexOf(nu(texte)));
+  }, { message: `introuvable : ${texte}` }).toBeGreaterThanOrEqual(0);
+  await tous.nth(i).click();
+}
+async function resous(p: Page, id: string) {
+  const ex = lecon.exercises.find((e) => e.id === id)!;
+  if (ex.type === "choice") await touche(p, ".option", ex.options.find((o) => o.correct)!.text);
+  else if (ex.type === "order") { for (const m of ex.accepted[0]!) await touche(p, ".reserve .morceau", m); await bouton(p, "Vérifier").click(); }
+  else { await p.getByLabel("Ta réponse en japonais").fill(ex.accepted[0]!); await bouton(p, "Vérifier").click(); }
+  await expect(p.locator(".retour")).toContainText("Oui.");
+  await bouton(p, "Suite").click();
+}
+async function trace(p: Page, signe: string) {
+  const zone = p.getByRole("img", { name: `Zone pour écrire ${signe}` }), b = (await zone.boundingBox())!;
+  for (const d of traces.get(signe)!) {
+    const t = points(d);
+    const vers = ([x, y]: readonly [number, number]) => [b.x + (x / 109) * b.width, b.y + (y / 109) * b.height] as const;
+    await p.mouse.move(...vers(t[0]!)); await p.mouse.down();
+    for (const q of t.slice(1)) await p.mouse.move(...vers(q));
+    await p.mouse.up();
+  }
+}
+const deborde = (p: Page) => p.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1);
+
+test("la leçon entière, de la scène au bilan, puis les révisions", async ({ page }) => {
+  await page.goto("");
+  await bouton(page, "Entrer dans la scène").click();
+  for (let i = 1; i < lecon.dialogue.length; i++) await bouton(page, "Suite").click();
+  await bouton(page, "Le récap").click();
+  await page.locator(".pied").getByRole("button", { name: "Explications" }).click();
+  await page.locator(".pied").getByRole("button", { name: "Mots" }).click();
+  await bouton(page, "Exemple guidé").click();
+  await bouton(page, "Commencer").click();
+  for (let i = 1; i < lecon.guided.steps.length; i++) await bouton(page, "Morceau suivant").click();
+  await bouton(page, "À toi maintenant").click();
+
+  for (const e of lecon.exercises.filter((x) => x.part === "A")) await resous(page, e.id);
+  await expect(page.getByText("5 sur 5 du premier coup")).toBeVisible();
+  await bouton(page, "Écoute et production").click();
+  for (const e of lecon.exercises.filter((x) => x.part === "B")) await resous(page, e.id);
+  await expect(page.getByText("7 sur 7 du premier coup")).toBeVisible();
+  await bouton(page, "Écriture").click();
+
+  await trace(page, "人");
+  await expect(page.getByText("Bien tracé.")).toBeVisible();
+  await bouton(page, "Essaie de mémoire").click();
+  await trace(page, "人");
+  await expect(page.getByText("2 traits de mémoire")).toBeVisible();
+  await bouton(page, "Jeu de rôle").click();
+
+  await bouton(page, "Commencer").click();
+  for (const t of lecon.roleplay) {
+    if ("exercise" in t) await resous(page, t.exercise);
+    else await bouton(page, "Suite").click();
+  }
+  await bouton(page, "Le bilan").click();
+  await expect(page.getByRole("heading", { name: lecon.able })).toBeVisible();
+  await bouton(page, "Réviser").click();
+
+  await expect(page.getByText("10 cartes.")).toBeVisible();
+  await bouton(page, "Voir la réponse").click();
+  await page.getByRole("button", { name: /^Facile/ }).click();
+  await expect(page.getByText("9 cartes.")).toBeVisible();
+  // Tout survit à une fermeture de l'app.
+  await page.goto("");
+  await page.reload();
+  await expect(page.getByText("9 cartes t'attendent")).toBeVisible();
+  await expect(page.getByText(lecon.able)).toBeVisible();
+});
+
+test("une erreur est expliquée, une réponse inconnue n'est pas déclarée fausse", async ({ page }) => {
+  await page.goto("#/lecon/L01/entrainement");
+  await touche(page, ".option", "レオさんです。");
+  await expect(page.locator(".retour")).toContainText("Non.");
+  await expect(page.locator(".retour")).toContainText("jamais à son propre nom");
+  await page.goto("#/lecon/L01/ecoute");
+  for (const id of ["l01-e6", "l01-e7", "l01-e8"]) await resous(page, id);
+  const champ = page.getByLabel("Ta réponse en japonais");
+  // Lettres latines transformées en kana au fil de la frappe.
+  await champ.pressSequentially("reosandesu");
+  await expect(champ).toHaveValue("れおさんです");
+  await bouton(page, "Vérifier").click();
+  await expect(page.locator(".retour")).toContainText("ne s'ajoute jamais à son propre nom");
+  await champ.fill("レオだよ");
+  await bouton(page, "Vérifier").click();
+  await expect(page.locator(".retour")).toContainText("Je ne sais pas juger cette réponse");
+});
+
+test("la table des kana s'ouvre partout, avec les 46 signes et leur son", async ({ page }) => {
+  const larges = page.viewportSize()!.width >= 760;
+  for (const h of ["", "lecon/L01/scene", "lecon/L01/recap", "lecon/L01/entrainement", "lecon/L01/ecriture", "lecon/L01/jeu", "revisions", "ecriture"]) {
+    await page.goto(`#/${h}`);
+    await bouton(page, "Table des kana").click();
+    await expect(page.locator("dialog .grille button:visible")).toHaveCount(larges ? 92 : 46);
+    await bouton(page, "Fermer").click();
+  }
+  await bouton(page, "Table des kana").click();
+  if (!larges) await bouton(page, "Katakana").click();
+  await expect(page.locator("dialog .grille button:visible", { hasText: "ア" })).toBeVisible();
+  const son = page.locator("dialog .grille button:visible", { hasText: "ア" });
+  await son.click();
+  await expect(son).toHaveClass(/actif/);
+  await bouton(page, "Cacher les lettres latines").click();
+  await expect(page.locator("dialog small")).toHaveCount(0);
+});
+
+test("explorer le décor : toucher un objet ouvre sa fiche et l'ajoute aux mots", async ({ page }) => {
+  await page.goto("#/lecon/L01/scene");
+  await bouton(page, "Explorer le décor").click();
+  expect(await page.locator(".objet").count()).toBeGreaterThanOrEqual(6);
+  await bouton(page, "Objet : 鳥居").click();
+  await expect(page.getByText("torii, portique d'un sanctuaire")).toBeVisible();
+  await bouton(page, "Ajouter à mes mots").click();
+  await bouton(page, "Fermer").click();
+  await page.goto("#/mots");
+  await expect(page.locator("main li")).toHaveCount(1);
+  await expect(page.locator("main li")).toContainText("鳥居");
+});
+
+test("signaler une phrase, exporter, puis importer sur un autre appareil sans rien effacer", async ({ page, browser }) => {
+  await page.goto("#/lecon/L01/bilan");
+  await bouton(page, "Ajouter ces mots à mes révisions").click();
+  await page.goto("#/lecon/L01/scene");
+  await bouton(page, "À propos de cette phrase").click();
+  await page.getByLabel(/Un doute/).fill("À vérifier");
+  await bouton(page, "Signaler").click();
+  await bouton(page, "Fermer").click();
+  await page.goto("#/reglages");
+  await expect(page.getByText("À vérifier")).toBeVisible();
+  await page.evaluate(() => { Object.defineProperty(navigator, "canShare", { value: () => false }); });
+  const [fichier] = await Promise.all([page.waitForEvent("download"), bouton(page, "Exporter").click()]);
+  const chemin = await fichier.path();
+
+  const autre = await browser.newPage();
+  await autre.goto(page.url().split("#")[0] + "#/lecon/L01/scene");
+  await bouton(autre, "Explorer le décor").click();
+  await bouton(autre, "Objet : 鳥居").click();
+  await bouton(autre, "Ajouter à mes mots").click();
+  await autre.goto(page.url());
+  await autre.locator('input[type="file"]').setInputFiles(chemin);
+  await expect(autre.getByText("2 entrées ajoutées. Rien n'a été effacé.")).toBeVisible();
+  await autre.locator('input[type="file"]').setInputFiles({ name: "x.json", mimeType: "application/json", buffer: Buffer.from("{}") });
+  await expect(autre.getByText("n'est pas une sauvegarde")).toBeVisible();
+  await autre.goto(page.url().split("#")[0] + "#/mots");
+  await expect(autre.locator("main li")).toHaveCount(28);
+  await autre.close();
+});
+
+test("sans connexion, la leçon s'ouvre avec ses images et ses voix", async ({ page, context }) => {
+  await page.goto("");
+  await bouton(page, "Entrer dans la scène").click();
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await bouton(page, "Accueil").click();
+  await expect(page.getByText("Disponible sans connexion.")).toBeVisible({ timeout: 20_000 });
+  await context.setOffline(true);
+  await page.reload();
+  await bouton(page, /Entrer dans la scène|Continuer/).click();
+  await page.waitForFunction(() => [...document.querySelectorAll<HTMLImageElement>(".decor img, .gens img")].every((i) => i.complete && i.naturalWidth > 0));
+  await bouton(page, "Suite").click();
+  await expect(bouton(page, "Écouter la phrase")).toHaveAttribute("aria-pressed", "true");
+  const lu = await page.evaluate(async () => { const c = await caches.open("lecons"), k = await c.keys(); return (await (await c.match(k.find((r) => r.url.endsWith(".mp3"))!))!.blob()).size; });
+  expect(lu).toBeGreaterThan(1000);
+});
+
+test("rien ne déborde, la nuit comme le jour, et les boutons restent assez grands", async ({ page }) => {
+  for (const heure of ["12:00", "22:00"]) {
+    await page.clock.setFixedTime(new Date(`2027-01-05T${heure}:00+01:00`));
+    await page.goto("");
+    await page.reload();
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+    await expect.poll(() => page.evaluate(() => document.documentElement.classList.contains("nuit"))).toBe(heure === "22:00");
+    for (const h of ["", ...["scene", "recap", "guide", "entrainement", "ecoute", "ecriture", "jeu", "bilan"].map((e) => `lecon/L01/${e}`), "revisions", "ecriture", "ecriture/前", "mots", "reglages"]) {
+      await page.goto(`#/${h}`);
+      await page.waitForTimeout(60);
+      expect(await deborde(page), h).toBe(false);
+      const petits = await page.evaluate(() => [...document.querySelectorAll<HTMLElement>("button:not(.mot)")].filter((b) => b.offsetParent && (b.offsetHeight < 40 || b.offsetWidth < 40)).map((b) => b.textContent!.trim() || b.ariaLabel));
+      expect(petits, h).toEqual([]);
+    }
+  }
+});

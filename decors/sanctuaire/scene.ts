@@ -35,7 +35,7 @@ function pavillon(p: Plan, x: number, y: number, s: number) {
   });
 }
 
-function torii(p: Plan, x: number, y: number, s: number) {
+export function torii(p: Plan, x: number, y: number, s: number) {
   p.en(x, y, s, () => {
     p.peins(union(rond(-172, 4, 84, 15), rond(200, 4, 84, 15)), "sableOmbre", { opacite: 0.9 });
     for (const a of [-1, 1]) {

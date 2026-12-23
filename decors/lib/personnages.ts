@@ -3,7 +3,7 @@ import type { Couleur } from "./palette.ts";
 import { amas, courbe, poly, rect, rond, trait, union } from "./formes.ts";
 import type { Plan } from "./plan.ts";
 
-export interface Allure { haut: Couleur; hautOmbre: Couleur; col: Couleur; cheveux: Couleur; coupe: "carre" | "court"; sac?: Couleur }
+export interface Allure { haut: Couleur; hautOmbre: Couleur; col: Couleur; cheveux: Couleur; coupe: "carre" | "court"; sac?: Couleur; lunettes?: boolean; cravate?: Couleur }
 
 export function personnage(p: Plan, x: number, y: number, s: number, a: Allure) {
   p.en(x, y, s, () => {
@@ -16,12 +16,17 @@ export function personnage(p: Plan, x: number, y: number, s: number, a: Allure) 
     p.peins(union(trait([[-106, -150], [-98, -60], [-104, 30]], 7, 5), trait([[106, -150], [98, -60], [104, 30]], 7, 5)), a.hautOmbre, { dans: buste, opacite: 0.8, bord: 2 });
     if (a.sac) p.peins(union(trait([[-76, -274], [-84, -150], [-80, 30]], 26), trait([[76, -274], [84, -150], [80, 30]], 26)), a.sac, { dans: buste });
     p.peins(poly([[-52, -282], [52, -282], [0, -206]], 14), a.col);
+    if (a.cravate) p.peins(poly([[-15, -262], [15, -262], [22, -90], [0, -62], [-22, -90]], 5), a.cravate, { dans: buste });
     p.peins(rect(-30, -330, 60, 68, 22), "peau"); p.peins(rect(-30, -318, 60, 22, 10), "boisClair", { opacite: 0.4 });
     // tête
     p.peins(union(rond(-98, -420, 18, 24), rond(98, -420, 18, 24)), "peau");
     p.peins(rond(0, -430, 98, 108), "peau");
     p.peins(union(rond(-54, -392, 20, 13), rond(54, -392, 20, 13)), "corail", { opacite: 0.45, bord: 5 });
     p.peins(union(rond(-36, -424, 8, 11), rond(36, -424, 8, 11)), "cheveux", { bord: 1.6 });
+    if (a.lunettes) {
+      const verre = (x0: number) => trait([[-27, -4], [-20, -24], [0, -28], [20, -24], [27, -4], [20, 17], [0, 22], [-20, 17], [-27, -4]].map(([u, v]) => [x0 + u!, -424 + v!] as [number, number]), 5, 5);
+      p.peins(union(verre(-37), verre(37), trait([[-10, -428], [10, -428]], 5, 5), trait([[-64, -430], [-94, -436]], 5, 5), trait([[64, -430], [94, -436]], 5, 5)), "boisSombre", { bord: 1.5 });
+    }
     p.peins(trait([[-18, -384], [0, -374], [18, -384]], 6, 6), "vermillonSombre", { bord: 1.5 });
     if (a.coupe === "carre") {
       p.peins(courbe([[-116, -400], [-112, -520], [-40, -596], [44, -596], [112, -520], [116, -400], [92, -440], [84, -486], [20, -492], [-40, -474], [-86, -486], [-94, -440]]), a.cheveux);
@@ -36,4 +41,5 @@ export function personnage(p: Plan, x: number, y: number, s: number, a: Allure) 
 export const ALLURES = {
   yuki: { haut: "ambre", hautOmbre: "vermillonClair", col: "blanc", cheveux: "cheveux", coupe: "carre" },
   leo: { haut: "rideau", hautOmbre: "nuitBas", col: "blanc", cheveux: "boisSombre", coupe: "court", sac: "feuilleSombre" },
+  tanaka: { haut: "pierreSombre", hautOmbre: "ardoise", col: "blanc", cheveux: "pierre", coupe: "court", lunettes: true, cravate: "vermillonSombre" },
 } as const satisfies Record<string, Allure>;

@@ -1,17 +1,16 @@
 <script lang="ts">
-  import type { Lieu } from "./types.ts";
+  import { decor, PLANS } from "./contenu.ts";
+  import { lumiere } from "./lumiere.svelte.ts";
 
-  let { lieu, place = "50% 50%" }: { lieu: Lieu; place?: string } = $props();
-  const images = import.meta.glob<string>("../../../decors/*/rendu/*.webp", { eager: true, query: "?url", import: "default" });
-  const url = (f: string, p: string) => images[`../../../decors/${lieu}/rendu/${f}-${p}.webp`]!;
-  const PLANS = ["ciel", "lointain", "sujet", "avant"];
+  /** `anime` : feuilles ou pluie. Coupé sur les petites images d'en-tête. */
+  let { lieu, place = "50% 50%", anime = true }: { lieu: string; place?: string; anime?: boolean } = $props();
 
   let toile = $state<HTMLCanvasElement>();
   /** Pluie la nuit, quelques feuilles le jour. Rien si l'utilisateur préfère moins de mouvement. */
   $effect(() => {
     const c = toile, g = c?.getContext("2d"), pluie = lieu === "tokyo-nuit";
     const calme = matchMedia("(prefers-reduced-motion: reduce)");
-    if (!c || !g || calme.matches) return;
+    if (!c || !g || !anime || calme.matches) return;
     let w = 0, h = 0, id = 0, avant = 0;
     const taille = () => { w = c.width = c.clientWidth; h = c.height = c.clientHeight; };
     const ro = new ResizeObserver(taille);
@@ -50,16 +49,20 @@
 <div class="decor" aria-hidden="true">
   {#each PLANS as p (lieu + p)}
     <picture>
-      <source media="(min-aspect-ratio: 1/1)" srcset={url("paysage", p)} />
-      <img src={url("portrait", p)} alt="" style:object-position={place} class={p} />
+      <source media="(min-aspect-ratio: 1/1)" srcset={decor(lieu, "paysage", p)} />
+      <img src={decor(lieu, "portrait", p)} alt="" style:object-position={place} class={p} />
     </picture>
   {/each}
+  <div class={["heure", lumiere.moment]}></div>
   <canvas bind:this={toile}></canvas>
 </div>
 
 <style>
-  .decor, img, canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .decor, img, canvas, .heure { position: absolute; inset: 0; width: 100%; height: 100%; }
   .decor { overflow: hidden; }
   img { object-fit: cover; }
+  /* Un voile de couleur suit l'heure : le même décor, une autre lumière. */
+  .heure { mix-blend-mode: multiply; }
+  .matin { background: #ffe9cf; } .soir { background: linear-gradient(#ffc08f, #ffdcb0); } .nuit { background: #7d86d8; }
   canvas { pointer-events: none; }
 </style>
