@@ -34,7 +34,7 @@
    "shows": [
     "desu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l01-leo",
@@ -76,7 +76,7 @@
    "shows": [
     "desu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l01-douzo",
@@ -94,7 +94,7 @@
      "t": "。"
     }
    ],
-   "fr": "Au plaisir de faire votre connaissance.",
+   "fr": "Ravi de faire votre connaissance.",
    "register": "poli",
    "origin": {
     "type": "tatoeba",
@@ -104,7 +104,7 @@
    "shows": [
     "hajimemashite"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l01-kochirakoso",
@@ -125,7 +125,7 @@
      "t": "。"
     }
    ],
-   "fr": "Moi de même, au plaisir de faire votre connaissance.",
+   "fr": "Moi de même, ravie de faire votre connaissance.",
    "register": "poli",
    "origin": {
     "type": "tatoeba",
@@ -135,7 +135,7 @@
    "shows": [
     "hajimemashite"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l01-kochira",
@@ -177,7 +177,7 @@
    "shows": [
     "san"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l01-tanaka",
@@ -209,7 +209,7 @@
    "shows": [
     "desu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l01-leo-reponse",
@@ -240,7 +240,7 @@
      "t": "。"
     }
    ],
-   "fr": "Enchanté. Je m'appelle Léo. Au plaisir de faire votre connaissance.",
+   "fr": "Enchanté. Je m'appelle Léo. Ravi de faire votre connaissance.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -249,7 +249,7 @@
     "desu",
     "hajimemashite"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l01-tanaka-sensei",
@@ -286,7 +286,7 @@
    "shows": [
     "desu"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -320,7 +320,7 @@
    "shows": [
     "desu"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -357,7 +357,7 @@
     "desu",
     "san"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l01-yuki-tomodachi",
@@ -393,7 +393,7 @@
     "desu",
     "san"
    ],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "dialogue": [
@@ -431,7 +431,7 @@
    "grammar": "desu",
    "title": "Dire qui est qui : A は B です",
    "body": "Tu annonces d'abord de qui tu parles, puis は. Tu dis ensuite ce que tu en dis, et です ferme la phrase poliment : ゆきさんは学生です, « Yuki est étudiante ». Quand la situation suffit, la première moitié disparaît : レオです, « je suis Léo ». Attention à la lecture : dans ce rôle, は s'écrit « ha » mais se lit « wa ».",
-   "trap": "En français, impossible d'oublier « je ». En japonais, un mot pour « je » à chaque phrase sonne lourd. 私 existe, mais on le garde pour lever un doute, pour passer à soi ou pour se distinguer des autres. Autre réflexe à perdre : です ne se place pas au milieu comme « est », il vient à la fin.",
+   "trap": "En français, impossible d'oublier « je ». En japonais, un mot pour « je » à chaque phrase sonne lourd. 私 existe, mais on le garde pour lever un doute, pour se mettre à parler de soi ou pour se distinguer des autres. Autre réflexe à perdre : です ne se place pas au milieu comme « est », il vient à la fin.",
    "register": "です est la forme polie, celle qu'il te faut avec quelqu'un que tu rencontres. Entre proches, on parle autrement ; tu le verras plus tard.",
    "examples": [
     "l01-yuki-gakusei",
@@ -720,7 +720,11 @@
     "レオといいます",
     "はじめまして。レオです。よろしくお願いします",
     "はじめまして。レオです。どうぞよろしくお願いします",
-    "レオです。よろしくお願いします"
+    "レオです。よろしくお願いします",
+    "ぼくはレオです",
+    "レオともうします",
+    "私はレオともうします",
+    "レオと言います"
    ],
    "mistakes": [
     {
