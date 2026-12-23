@@ -63,7 +63,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l11-asoko",
@@ -119,7 +119,7 @@
    "shows": [
     "arimasu-imasu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l11-tonari",
@@ -160,7 +160,7 @@
    "shows": [
     "positions"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l11-migihidari",
@@ -200,7 +200,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l11-neko-mise",
@@ -260,7 +260,7 @@
     "arimasu-imasu",
     "positions"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l11-honya-neko",
@@ -294,7 +294,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l11-naka",
@@ -346,7 +346,7 @@
     "arimasu-imasu",
     "positions"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l11-wakarimashita",
@@ -372,7 +372,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l11-otearai",
@@ -419,7 +419,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -465,7 +465,7 @@
    "shows": [
     "positions"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "mori"
   },
   {
@@ -510,7 +510,7 @@
    "shows": [
     "arimasu-imasu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l11-erebeetaa",
@@ -547,7 +547,7 @@
    "shows": [
     "arimasu-imasu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l11-koko",
@@ -582,7 +582,7 @@
    "shows": [
     "arimasu-imasu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l11-isu",
@@ -628,7 +628,7 @@
     "arimasu-imasu",
     "positions"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l11-kagi",
@@ -674,7 +674,7 @@
     "arimasu-imasu",
     "positions"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l11-kyoudai",
@@ -711,7 +711,7 @@
    "shows": [
     "arimasu-imasu"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -756,7 +756,7 @@
    "shows": [
     "positions"
    ],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "dialogue": [
@@ -834,7 +834,7 @@
  ],
  "guided": {
   "sentence": "l11-kagi",
-  "intro": "Tu remarques une clé oubliée sur un bureau. Signale-le : il y a une clé sur le bureau.",
+  "intro": "Tu remarques une clé oubliée. Dis ce que tu vois : il y a une clé sur le bureau.",
   "steps": [
    {
     "upto": 1,
@@ -1220,7 +1220,8 @@
     "はい、おとうとといもうとがいます",
     "弟が一人と妹が一人います",
     "弟が一人、妹が一人います",
-    "弟がいます。妹もいます"
+    "弟がいます。妹もいます",
+    "はい、います。弟と妹です"
    ],
    "mistakes": [
     {

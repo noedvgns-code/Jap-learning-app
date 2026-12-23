@@ -68,6 +68,19 @@ Bilan de la première relecture des leçons 2 à 6 : 3 erreurs bloquantes, 25 po
 21. **Un objectif annoncé se travaille** : au moins un exercice le fait produire.
 22. **Chaque réplique répond à la précédente.** Une question reste une question : quand か prend seulement acte (そうですか, フランスですか), dis-le dans ton bilan, la voix doit retomber.
 
+## Vérités apprises sur le module 2
+
+Aucune faute de japonais bloquante à la relecture finale, mais des dialogues à refaire.
+
+23. **Une scène n'est pas un interrogatoire.** Trois questions de suite sans réaction, c'est un manuel. On rebondit (へえ、八時ですか), on rend la question, on rend le salut.
+24. **On demande une heure, on ne la propose pas** : 何時に起きますか, pas 六時に起きますか.
+25. **Un rendez-vous a un objet.** Dis pour quoi avant de dire quand.
+26. **Le lieu décide de ce qu'on dit.** Au konbini, on prend sa boisson au rayon ; au restaurant, on la demande. Écris la scène qui sert vraiment à l'élève (à la caisse, il doit surtout comprendre et répondre).
+27. **Une bonne réponse ne se devine pas** : ni la seule à finir par « …… », ni la seule à combiner les deux morceaux répétés, ni donnée par la question suivante. Des pièges croisés, ou quatre options.
+28. **La situation de l'énoncé doit appeler la phrase attendue.** « Ton ami cherche sa clé » appelle 鍵は…, pas 鍵があります.
+29. **Dis ce que la forme ne fait pas** quand le français pousse à l'erreur : ます n'est pas « en train de ».
+30. **何 se lit なに devant を, が, に, も.** Le contrôle F06 refuse なん.
+
 ## Vocabulaire et grammaire
 
 Seulement ce que `cherche -- lecon` liste comme déjà vu ou nouveau. **Emploie en contexte autant de mots nouveaux que le naturel le permet**, au moins un tiers ; les autres vivent dans leurs fiches et les révisions. Ne tords jamais une phrase pour caser un mot. Si une phrase naturelle demande une forme pas encore vue, change de phrase.

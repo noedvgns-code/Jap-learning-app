@@ -57,7 +57,7 @@
    "shows": [
     "masen-ka"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l12-kotowari",
@@ -119,7 +119,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l12-doyoubi",
@@ -149,7 +149,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l12-daijoubu",
@@ -180,7 +180,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l12-machi",
@@ -225,7 +225,7 @@
    "shows": [
     "mashou"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "yuki"
   },
   {
@@ -273,7 +273,7 @@
    "shows": [
     "de-moyen"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l12-basu",
@@ -305,7 +305,7 @@
     "mashou",
     "de-moyen"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l12-doko-kara",
@@ -342,7 +342,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l12-ekimae",
@@ -407,7 +407,7 @@
    "shows": [
     "mashou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l12-dokoe",
@@ -451,7 +451,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -490,7 +490,7 @@
    "shows": [
     "mashou"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "yuki"
   },
   {
@@ -534,7 +534,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -588,7 +588,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending",
+   "review": "ok",
    "speaker": "yuki"
   },
   {
@@ -626,7 +626,7 @@
    "shows": [
     "mashou"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -658,7 +658,7 @@
    "shows": [
     "masen-ka"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "yuki"
   },
   {
@@ -690,11 +690,18 @@
    "shows": [
     "mashou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l12-machi-de",
    "seg": [
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
     {
      "t": "町",
      "r": "まち",
@@ -719,7 +726,7 @@
      "t": "。"
     }
    ],
-   "fr": "Allons manger en ville.",
+   "fr": "Alors, allons manger en ville.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -727,7 +734,7 @@
    "shows": [
     "mashou"
    ],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "dialogue": [

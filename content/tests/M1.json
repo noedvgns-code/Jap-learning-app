@@ -33,7 +33,7 @@
    "shows": [
     "desu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m1-kochira-yuki",
@@ -68,7 +68,7 @@
    "shows": [
     "san"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m1-kuni-doko",
@@ -104,7 +104,7 @@
    "shows": [
     "ka-question"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m1-tomu-koukou",
@@ -147,7 +147,7 @@
    "shows": [
     "no-noms"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m1-are-hon",
@@ -191,7 +191,7 @@
     "kore-sore-are",
     "no-noms"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m1-sono-hon",
@@ -234,7 +234,7 @@
    "shows": [
     "kono-sono-ano"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m1-suugaku",
@@ -283,7 +283,7 @@
    "shows": [
     "yo"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m1-neko",
@@ -332,7 +332,7 @@
    "shows": [
     "yo"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m1-kazoku",
@@ -374,7 +374,7 @@
    "shows": [
     "to-et"
    ],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "questions": [
@@ -495,6 +495,11 @@
       "text": "いいえ、フランスです。",
       "correct": false,
       "why": "フランス seul, c'est le pays. Pour la langue, il faut ajouter {語|ご}."
+     },
+     {
+      "text": "いいえ、{日本語|にほんご}です。",
+      "correct": false,
+      "why": "{日本語|にほんご}, c'est le japonais. Tu parlais français."
      }
     ]
    }
@@ -595,7 +600,10 @@
      "あなたはアメリカからこられましたか",
      "あなたはアメリカからいらっしゃいましたか",
      "あなたはアメリカからいらっしゃったんですか",
-     "あなたはアメリカからいらしたんですか"
+     "あなたはアメリカからいらしたんですか",
+     "アメリカからの留学生ですか",
+     "あの、アメリカからの留学生ですか",
+     "すみません、アメリカからの留学生ですか"
     ],
     "mistakes": [
      {
@@ -838,7 +846,7 @@
     "id": "m1-q10",
     "part": "B",
     "type": "choice",
-    "instruction": "Devant l'étal de Mme Mori, tu ramasses une clé. Tu la tiens et tu lui demandes, en face de toi, si c'est la sienne. Que dis-tu ?",
+    "instruction": "Devant l'étal de Mme Mori, tu ramasses une clé. Elle est en face de toi : la clé dans la main, demande-lui si c'est la sienne.",
     "because": "これ désigne une chose près de celui qui parle : la clé est dans ta main.",
     "options": [
      {
@@ -1070,37 +1078,6 @@
   {
    "lesson": "L06",
    "exercise": {
-    "id": "m1-q17",
-    "part": "B",
-    "type": "choice",
-    "instruction": "Yuki vient de te dire qu'elle a une grande sœur. Demande-lui quel âge a sa sœur.",
-    "because": "お{姉|ねえ}さん, la grande sœur de la personne à qui tu parles ; {何歳|なんさい}, « quel âge ».",
-    "options": [
-     {
-      "text": "お{姉|ねえ}さんは{何歳|なんさい}ですか。",
-      "correct": true
-     },
-     {
-      "text": "お{兄|にい}さんは{何歳|なんさい}ですか。",
-      "correct": false,
-      "why": "お{兄|にい}さん, c'est le grand frère. La grande sœur se dit お{姉|ねえ}さん."
-     },
-     {
-      "text": "お{姉|ねえ}さんは{何年生|なんねんせい}ですか。",
-      "correct": false,
-      "why": "{何年生|なんねんせい} demande en quelle année d'études elle est, pas son âge."
-     },
-     {
-      "text": "お{兄|にい}さんは{何年生|なんねんせい}ですか。",
-      "correct": false,
-      "why": "お{兄|にい}さん, c'est le grand frère, et {何年生|なんねんせい} demande l'année d'études."
-     }
-    ]
-   }
-  },
-  {
-   "lesson": "L06",
-   "exercise": {
     "id": "m1-q18",
     "part": "B",
     "type": "input",
@@ -1195,6 +1172,37 @@
      {
       "text": "弟は二十歳です",
       "why": "{二十歳|はたち} veut dire « vingt ans ». Douze, c'est « dix, deux » : {十二|じゅうに}."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L06",
+   "exercise": {
+    "id": "m1-q17",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Yuki vient de te dire qu'elle a une grande sœur. Demande-lui quel âge a sa sœur.",
+    "because": "お{姉|ねえ}さん, la grande sœur de la personne à qui tu parles ; {何歳|なんさい}, « quel âge ».",
+    "options": [
+     {
+      "text": "お{姉|ねえ}さんは{何歳|なんさい}ですか。",
+      "correct": true
+     },
+     {
+      "text": "お{兄|にい}さんは{何歳|なんさい}ですか。",
+      "correct": false,
+      "why": "お{兄|にい}さん, c'est le grand frère. La grande sœur se dit お{姉|ねえ}さん."
+     },
+     {
+      "text": "お{姉|ねえ}さんは{何年生|なんねんせい}ですか。",
+      "correct": false,
+      "why": "{何年生|なんねんせい} demande en quelle année d'études elle est, pas son âge."
+     },
+     {
+      "text": "お{兄|にい}さんは{何年生|なんねんせい}ですか。",
+      "correct": false,
+      "why": "お{兄|にい}さん, c'est le grand frère, et {何年生|なんねんせい} demande l'année d'études."
      }
     ]
    }

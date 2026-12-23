@@ -49,7 +49,7 @@
    "shows": [
     "ji-fun"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l08-choudo",
@@ -82,7 +82,7 @@
    "shows": [
     "ji-fun"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l08-gogo",
@@ -115,7 +115,7 @@
    "shows": [
     "ji-fun"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "yuki"
   },
   {
@@ -154,7 +154,7 @@
    "shows": [
     "ji-fun"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l08-rokuji-kuji",
@@ -193,7 +193,7 @@
     "ji-fun",
     "kara-made"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l08-doyou-daijoubu",
@@ -239,7 +239,7 @@
    "shows": [
     "ji-fun"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l08-daijoubu",
@@ -269,7 +269,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l08-doyou-ni",
@@ -313,7 +313,7 @@
     "ji-fun",
     "ni-moment"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l08-baito-asa",
@@ -359,7 +359,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l08-asa-hiru",
@@ -402,7 +402,7 @@
    "shows": [
     "kara-made"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l08-yasumi-itsu",
@@ -435,7 +435,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l08-nichiyou",
@@ -458,7 +458,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l08-nichiyou-daijoubu",
@@ -517,7 +517,7 @@
    "shows": [
     "ji-fun"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l08-nichiyou-ni",
@@ -573,7 +573,7 @@
     "ji-fun",
     "ni-moment"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l08-yojihan",
@@ -604,7 +604,7 @@
    "shows": [
     "ji-fun"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l08-getsu-do",
@@ -647,7 +647,7 @@
    "shows": [
     "kara-made"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l08-doyou-yasumi",
@@ -697,7 +697,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l08-hai-yasumi",
@@ -735,7 +735,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "dialogue": [
@@ -817,7 +817,7 @@
    "grammar": "ni-moment",
    "title": "Fixer un moment : に",
    "body": "に se place après une heure ou un jour et marque le moment où quelque chose se passe : {2時|にじ}に, « à deux heures ». D'ordinaire, un verbe suit pour dire ce qui se passe ; les verbes polis arrivent à la leçon suivante. Tu peux déjà confirmer un rendez-vous en t'arrêtant à に, quand on sait de quoi vous parlez : では、{土曜日|どようび}の{2時|にじ}に. Le jour et l'heure sont reliés par の.",
-   "trap": "Quand tu dis seulement l'heure qu'il est, pas de に : {4時半|よじはん}です. Et pour demander si un créneau convient, c'est は : {土曜日|どようび}の{2時|にじ}は{大丈夫|だいじょうぶ}ですか. Autre limite : {今|いま}, « maintenant », ne prend pas ce に. La règle complète est plus large que ceci.",
+   "trap": "Quand tu dis seulement l'heure qu'il est, pas de に : {4時半|よじはん}です. Et pour demander si un créneau convient, tu peux dire は : {土曜日|どようび}の{2時|にじ}は{大丈夫|だいじょうぶ}ですか. Autre limite : {今|いま}, « maintenant », ne prend pas ce に. La règle complète est plus large que ceci.",
    "register": "La phrase arrêtée à に est courte, comme « à samedi, deux heures » en français. では est un peu plus soigné que じゃあ.",
    "examples": [
     "l08-doyou-ni",
@@ -1229,7 +1229,8 @@
     "今は2時30分です",
     "今は二時三十分です",
     "十四時三十分です",
-    "じゅうよじさんじゅっぷんです"
+    "じゅうよじさんじゅっぷんです",
+    "2時半ですよ"
    ],
    "mistakes": [
     {

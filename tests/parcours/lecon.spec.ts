@@ -267,6 +267,33 @@ test("explorer le décor : toucher un objet ouvre sa fiche et l'ajoute aux mots"
   await expect(page.locator("main li")).toContainText("鳥居");
 });
 
+test("chercher un mot : français, lettres latines, mots rares, puis sans connexion @affichage", async ({ page, context }) => {
+  await page.goto("");
+  await bouton(page, "Mots").click();
+  const champ = page.getByLabel("Chercher un mot"), premier = page.locator("main li").first();
+  await champ.fill("chat");
+  await expect(premier).toContainText("猫");
+  await champ.fill("neko");
+  await expect(premier).toContainText("ねこ");
+  expect(await dehors(page)).toEqual([]);
+  // Un mot déjà vu dans une leçon ouvre sa fiche.
+  await champ.fill("torii");
+  await premier.getByRole("button").click();
+  await expect(page.getByRole("dialog")).toContainText("torii, portique d'un sanctuaire");
+  await bouton(page, "Fermer").click();
+  await champ.fill("xqzwv");
+  await expect(page.getByText("Rien trouvé parmi les mots courants.")).toBeVisible();
+  await bouton(page, /Chercher aussi les mots rares/).click();
+  await expect(page.getByText("Rien trouvé.", { exact: true })).toBeVisible({ timeout: 20_000 });
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await context.setOffline(true);
+  await page.goto("#/mots");
+  await page.reload();
+  await champ.fill("École");
+  await expect(premier).toContainText("学校");
+  await expect(page.getByRole("button", { name: /mots rares/ })).toHaveCount(0);
+});
+
 test("signaler une phrase, exporter, puis importer sur un autre appareil sans rien effacer", async ({ page, browser }) => {
   await page.goto("#/lecon/L01/bilan");
   await bouton(page, "Ajouter ces mots à mes révisions").click();

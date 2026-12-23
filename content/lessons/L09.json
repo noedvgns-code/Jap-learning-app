@@ -54,11 +54,18 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l09-daigaku",
    "seg": [
+    {
+     "t": "おはようございます",
+     "w": "1612820"
+    },
+    {
+     "t": "。"
+    },
     {
      "t": "はい",
      "w": "1010080"
@@ -83,7 +90,7 @@
      "t": "。"
     }
    ],
-   "fr": "Oui, je vais à la fac.",
+   "fr": "Bonjour. Oui, je vais à la fac.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -92,7 +99,7 @@
     "masu",
     "ni-he-direction"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l09-nanji-ka",
@@ -133,7 +140,7 @@
    "shows": [
     "masu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l09-hachiji",
@@ -167,7 +174,7 @@
    "shows": [
     "masu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l09-asagohan-ka",
@@ -225,7 +232,7 @@
    "shows": [
     "masu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l09-pan",
@@ -269,7 +276,7 @@
     "masu",
     "wo-objet"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -321,7 +328,7 @@
    "shows": [
     "masu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l09-ken-yoru",
@@ -379,7 +386,7 @@
    "shows": [
     "masu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l09-juuji",
@@ -416,11 +423,21 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l09-doko",
    "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
     {
      "t": "どこ",
      "w": "1577140"
@@ -440,18 +457,16 @@
      "t": "。"
     }
    ],
-   "fr": "Où allez-vous ?",
+   "fr": "Léo, où allez-vous ?",
    "register": "poli",
    "origin": {
-    "type": "tatoeba",
-    "id": "200933",
-    "author": "KK_kaku_"
+    "type": "generated"
    },
    "shows": [
     "masu",
     "ni-he-direction"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l09-daigaku-ni",
@@ -482,7 +497,7 @@
     "masu",
     "ni-he-direction"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l09-rokujihan",
@@ -521,7 +536,7 @@
    "shows": [
     "masu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l09-ban",
@@ -562,7 +577,7 @@
     "masu",
     "wo-objet"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l09-tv",
@@ -596,7 +611,7 @@
    "shows": [
     "masu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l09-hataraku",
@@ -635,7 +650,7 @@
    "shows": [
     "masu"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "ken"
   },
   {
@@ -681,7 +696,7 @@
     "masu",
     "wo-objet"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -720,7 +735,7 @@
     "masu",
     "wo-objet"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -762,7 +777,7 @@
     "masu",
     "ni-he-direction"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "ken"
   },
   {
@@ -804,7 +819,7 @@
     "masu",
     "wo-objet"
    ],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "dialogue": [
@@ -1241,7 +1256,9 @@
     "私は朝八時に起きます",
     "僕は8時に起きます",
     "朝はいつも八時に起きます",
-    "朝はいつも8時に起きます"
+    "朝はいつも8時に起きます",
+    "朝の八時に起きます",
+    "朝の8時に起きます"
    ],
    "mistakes": [
     {
@@ -1321,7 +1338,7 @@
    "id": "l09-r2",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Ken te demande à quelle heure tu te lèves. Tu te lèves à six heures et demie.",
+   "instruction": "Ken te demande à quelle heure tu te lèves. Cette fois, tu te lèves à six heures et demie.",
    "because": "L'heure, に, puis {起|お}きます.",
    "sentence": "l09-rokujihan",
    "options": [

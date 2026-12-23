@@ -39,7 +39,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l07-hai-baito",
@@ -68,7 +68,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l07-bento-ocha",
@@ -109,7 +109,7 @@
    "shows": [
     "wo-kudasai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l07-roppyaku",
@@ -143,7 +143,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l07-fukuro-ikura",
@@ -178,7 +178,7 @@
    "shows": [
     "ikura"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -224,7 +224,7 @@
    "shows": [
     "ikura"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l07-hyakunijuu",
@@ -251,7 +251,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l07-pan-gyuunyuu",
@@ -294,7 +294,7 @@
    "shows": [
     "wo-kudasai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l07-sanbyaku",
@@ -328,7 +328,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l07-mizu",
@@ -359,7 +359,7 @@
    "shows": [
     "wo-kudasai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l07-koohii",
@@ -389,7 +389,7 @@
    "shows": [
     "wo-kudasai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l07-tamago",
@@ -426,7 +426,7 @@
    "shows": [
     "ikura"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l07-konbini-doko",
@@ -465,7 +465,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l07-yuki-baito",
@@ -507,7 +507,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l07-atatame",
@@ -547,7 +547,7 @@
    "shows": [
     "caisse"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l07-onegai",
@@ -574,7 +574,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l07-fukuro-iru",
@@ -606,7 +606,7 @@
    "shows": [
     "caisse"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l07-daijoubu",
@@ -636,7 +636,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "dialogue": [
@@ -683,7 +683,7 @@
    "title": "Demander quelque chose : X をください",
    "body": "Nomme d'abord la chose, ajoute を, puis ください : {水|みず}をください, « de l'eau, s'il vous plaît ». を marque ce que tu demandes. Il s'écrit avec le caractère « wo » mais se lit « o ». Pour deux choses, relie-les avec と et ne mets を qu'à la fin : お{弁当|べんとう}とお{茶|ちゃ}をください. Pour une chose de plus, も prend la place de を : {袋|ふくろ}もください, « un sac aussi ». Pour ce que tu tiens ou que tu as devant toi : これをください.",
    "trap": "L'ordre est l'inverse du français : « donnez-moi de l'eau » devient « de l'eau を donnez ». ください vient toujours après la chose. Et pas de mot pour « un », « de la » ou « des » : {水|みず} suffit.",
-   "register": "ください est poli et direct : il convient dans un magasin ou un restaurant. À l'oral, を tombe souvent : {水|みず}ください. Tu entendras aussi お{願|ねが}いします à la place de をください, le même mot que dans よろしくお{願|ねが}いします.",
+   "register": "ください est poli et direct : il convient dans un magasin ou un restaurant. À l'oral, を tombe souvent : {水|みず}ください. Tu entendras aussi お{願|ねが}いします à la place de ください, le même mot que dans よろしくお{願|ねが}いします.",
    "examples": [
     "l07-bento-ocha",
     "l07-mizu",
@@ -1063,7 +1063,7 @@
    "part": "B",
    "type": "input",
    "instruction": "Au restaurant, tu as soif. Demande de l'eau, poliment.",
-   "because": "水をください. On dit aussi お水, un peu plus soigné, et お{願|ねが}いします à la place de をください.",
+   "because": "水をください. On dit aussi お水, un peu plus soigné, et お{願|ねが}いします à la place de ください.",
    "accepted": [
     "水をください",
     "みずをください",

@@ -33,7 +33,7 @@
     {:else if recherche.courants !== "pret"}<p class="discret" role="status">Ouverture du dictionnaire.</p>
     {:else}
       <p class="cache" role="status">{recherche.pour === recherche.tape ? `${recherche.entrees.length} résultats` : ""}</p>
-      <ul>
+      <ul class="trouves">
         {#each recherche.entrees.map((e) => ({ ...e, formes: formes(e) })) as { formes: [premier, autre], ...e } (e.id)}
           <li>
             {#snippet mot()}<span class="ja" lang="ja">{premier}</span>{#if autre}<small class="ja" lang="ja">{autre}</small>{/if}<span class="sens" lang={e.anglais ? "en" : undefined}>{e.sens}</span>{#if e.anglais}<span class="discret ou">en anglais</span>{/if}{/snippet}
@@ -63,6 +63,8 @@
   li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; border-bottom: 2px dotted var(--trait); }
   .mot { display: flex; flex-wrap: wrap; column-gap: 10px; align-items: baseline; padding: 10px 0; overflow-wrap: anywhere; }
   .ja { font-size: 1.3rem; } small.ja { font-size: 1rem; color: var(--encre-2); }
+  /* La police de l'app n'a que les signes des leçons : ici, celle de l'appareil, pour ne pas mélanger deux styles dans un mot. */
+  .trouves .ja { font-family: "Hiragino Sans", "Noto Sans JP", sans-serif; }
   .sens, .ou { flex: 1 0 100%; line-height: 1.3; } .ou { font-size: 1rem; }
   .fiche { color: var(--mot); text-decoration: underline; text-underline-offset: 3px; }
   .source { font-size: 1rem; margin-top: 16px; }

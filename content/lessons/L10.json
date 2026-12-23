@@ -32,7 +32,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l10-kinou-nani",
@@ -72,7 +72,7 @@
    "shows": [
     "mashita-masen"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l10-souji",
@@ -143,7 +143,7 @@
     "mashita-masen",
     "de-lieu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l10-sanpo-ka",
@@ -175,7 +175,7 @@
    "shows": [
     "mashita-masen"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l10-sanpo-iie",
@@ -211,7 +211,7 @@
    "shows": [
     "mashita-masen"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l10-shokudou",
@@ -250,7 +250,7 @@
     "mashita-masen",
     "de-lieu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l10-ashita-mo",
@@ -291,7 +291,7 @@
    "shows": [
     "ni-he-direction"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l10-ashita-iie",
@@ -328,7 +328,7 @@
    "shows": [
     "mashita-masen"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l10-sentaku",
@@ -365,7 +365,7 @@
    "shows": [
     "de-lieu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l10-ashita-nani",
@@ -403,7 +403,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l10-souji-sentaku",
@@ -438,7 +438,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l10-renshuu",
@@ -481,7 +481,7 @@
     "mashita-masen",
     "de-lieu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l10-tv",
@@ -520,7 +520,7 @@
    "shows": [
     "mashita-masen"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -568,7 +568,7 @@
     "author": "small_snow"
    },
    "shows": [],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -610,7 +610,7 @@
     "mashita-masen",
     "ni-he-direction"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -642,7 +642,7 @@
    "shows": [
     "mashita-masen"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -687,7 +687,7 @@
    "shows": [
     "mashita-masen"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "sato"
   }
  ],
