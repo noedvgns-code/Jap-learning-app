@@ -1,11 +1,12 @@
 <script lang="ts">
   import Barre from "../lib/Barre.svelte";
   import { chargeTout } from "../lib/chargement.svelte.ts";
-  import { lecons, modules, vignette, type Apercu } from "../lib/contenu.ts";
+  import { lecons, modules, tests, vignette, type Apercu } from "../lib/contenu.ts";
   import { etat } from "../lib/etat.svelte.ts";
   import Feuille from "../lib/Feuille.svelte";
   import { horsLigne } from "../lib/horsligne.svelte.ts";
   import Icone from "../lib/Icone.svelte";
+  import { resultatDe } from "../lib/resultats.ts";
   import { duree } from "../lib/revisions.ts";
   import { ETAPES, va } from "../lib/route.svelte.ts";
 
@@ -20,7 +21,7 @@
 
   /** Leçon proposée : celle qui a été ouverte en dernier si elle n'est pas finie, sinon la première qui reste à faire. */
   const lecon = $derived.by(() => {
-    const ouverte = etat.journal.findLast((e) => e.k === "etape");
+    const ouverte = etat.journal.findLast((e) => e.k === "etape" && lecons.some((l) => l.id === e.lecon));
     const derniere = lecons.find((l) => ouverte?.k === "etape" && l.id === ouverte.lecon);
     return derniere && !finie(derniere) ? derniere : (lecons.find((l) => !finie(l)) ?? derniere ?? lecons[0]);
   });
@@ -81,6 +82,9 @@
                   <li><button onclick={() => ouvre(l)}><img src={vignette(l.place)} alt="" width="540" height="360" loading="lazy" /><strong>{l.title}</strong>{#if e}<small class={{ oui: e === "finie" }}>{#if e === "finie"}<Icone nom="coche" taille={18} />{/if}{e}</small>{/if}</button></li>
                 {/each}
               </ol>
+              {#if tests[m.id]}{const r = $derived(resultatDe(m.id, tests[m.id]!.questions, etat.journal))}
+                <button class="test" onclick={() => va(`test/${m.id}`)}><Icone nom="coche" /><span><strong>Test du module</strong><small>{r ? `Dernier résultat : ${r.justes} sur ${r.total}` : "Pour vérifier, ou pour sauter ce que tu sais déjà"}</small></span></button>
+              {/if}
               {#if m.prevues > m.lecons.length}<p class="discret">{m.prevues - m.lecons.length} {m.prevues - m.lecons.length > 1 ? "autres leçons en préparation" : "autre leçon en préparation"}.</p>{/if}
               {#if sait.length}<h4>Ce que tu sais faire</h4><ul class="sait">{#each sait as l}<li><span class="oui"><Icone nom="coche" taille={20} /></span>{l.able}</li>{/each}</ul>{/if}
             {/if}
@@ -117,6 +121,7 @@
   img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin-bottom: 4px; border-radius: 9px 13px 8px 14px / 12px 8px 13px 9px; }
   li strong { font-size: 1.12rem; line-height: 1.2; }
   li small { display: flex; align-items: center; gap: 4px; } li small.oui { color: var(--juste); }
+  .test { width: 100%; display: flex; align-items: center; gap: 12px; margin: 16px 0 6px; padding: 12px 16px; text-align: left; color: var(--mot); background: var(--papier-2); border-radius: 14px 18px 15px 20px; } .test small { display: block; }
   h4 { font-size: 1.1rem; margin-top: 12px; }
   .sait li { display: flex; gap: 8px; align-items: baseline; margin: 4px 0; }
   .venir { margin-top: 28px; padding-top: 18px; border-top: 2px dotted var(--trait); }

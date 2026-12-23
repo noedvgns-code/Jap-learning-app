@@ -4,8 +4,8 @@ import { svelte } from "@sveltejs/vite-plugin-svelte";
 import { defineConfig, type Plugin } from "vite";
 import { generateSW } from "workbox-build";
 import { z } from "zod";
-import type { Paquet, Sommaire } from "./schema/paquet.ts";
-import { Lesson, Place, ProgrammeLesson, Speaker } from "./schema/content.ts";
+import type { Paquet, PaquetTest, Sommaire } from "./schema/paquet.ts";
+import { Lesson, ModuleTest, Place, ProgrammeLesson, Speaker, unitOf } from "./schema/content.ts";
 import { annote, lexiqueDe, surTextes } from "./schema/lectures.ts";
 
 const ici = import.meta.dirname;
@@ -19,7 +19,7 @@ const typoTout = <T>(v: T): T => JSON.parse(JSON.stringify(v), (_, x: unknown) =
  * Rassemble le contenu des leçons publiées, et rien d'autre : un sommaire léger, lu à l'ouverture,
  * et un paquet complet par leçon. BROUILLONS=1 montre aussi les leçons pas encore relues, pour les essais.
  */
-export function assemble(brouillons: boolean): { sommaire: Sommaire; paquets: Record<string, Paquet> } {
+export function assemble(brouillons: boolean): { sommaire: Sommaire; paquets: Record<string, Paquet>; tests: Record<string, PaquetTest> } {
   interface Mot { id: string; kanji: string[]; kana: string[]; usually_kana: boolean; fr: string[]; fr_source: "jmdict" | "generated" | null; level: string | null }
   const publiees = lis<string[]>("content/published.json");
   const lecons = readdirSync(join(ici, "content/lessons")).sort().filter((f) => brouillons || publiees.includes(f.replace(".json", ""))).map((f) => typoTout(Lesson.parse(lis(`content/lessons/${f}`))));
@@ -63,17 +63,25 @@ export function assemble(brouillons: boolean): { sommaire: Sommaire; paquets: Re
     apercus.push({ id: l.id, module: plan.module, title: l.title, place: l.place, goal: l.goal, able: l.able, bases });
     for (const w of utiles) connus.add(w);
   }
+  // Un test arrive après la dernière leçon de son module : il connaît toutes les lectures vues jusque-là.
+  const tests = Object.fromEntries((existsSync(join(ici, "content/tests")) ? readdirSync(join(ici, "content/tests")).sort() : []).filter((f) => brouillons || publiees.includes(f.replace(".json", ""))).map((f) => {
+    const t = typoTout(ModuleTest.parse(lis(`content/tests/${f}`))), fin = programme.findLastIndex((p) => p.module === t.id), u = unitOf(t);
+    const lexique = lexiqueDe([...lecons.filter((x) => rang.get(x.id)! <= fin), u], programme.slice(0, fin + 1).reverse().flatMap((p) => p.words.map((w) => mots.get(w)!)));
+    const exercises = surTextes(u, (x) => annote(x, lexique)).exercises, lettres = JSON.stringify([t.questions, t.sentences]);
+    return [t.id, { test: { ...t, questions: t.questions.map((q, i) => ({ ...q, exercise: exercises[i]! })) }, audio: sons(t.sentences.map((s) => `phrase:${s.id}`)), lexique: lexique.filter(([e]) => lettres.includes(e)) } satisfies PaquetTest];
+  }));
   const modules = readFileSync(join(ici, "content/programme.txt"), "utf8").split("\n").filter((x) => /^#M\d/.test(x)).map((x) => { const [id = "", titre = "", but = ""] = x.slice(1).split("|"); return { id, titre: typo(titre), but: typo(but), prevues: programme.filter((p) => p.module === id).length }; });
   const kana = strokes.filter(([c]) => /^[ぁ-ゖァ-ヶ]$/.test(c));
   return {
     sommaire: {
       lecons: apercus, modules, lieux,
+      tests: Object.fromEntries(Object.values(tests).map(({ test: t }) => [t.id, { place: t.place, questions: Object.fromEntries(t.questions.map((q) => [q.exercise.id, q.lesson])) }])),
       ajoutables: [...connus].filter((w) => !apercus.some((a) => a.bases.includes(`mot:${w}`))),
       aEcrire: [...aEcrire].filter((k) => apercus.some((a) => a.bases.includes(`kanji:${k}`))).join(""),
       traces: Object.fromEntries(kana), audio: sons([...son.keys()].filter((k) => k.startsWith("kana:"))),
       personnages: z.record(z.string(), Speaker).parse(lis("content/speakers.json")),
     },
-    paquets,
+    paquets, tests,
   };
 }
 
@@ -87,8 +95,8 @@ function contenu(): Plugin {
     resolveId: (s) => (s === nom ? id : undefined),
     load(s) {
       if (s !== id) return;
-      const { sommaire, paquets } = assemble(process.env["BROUILLONS"] === "1");
-      const urls = Object.entries(paquets).map(([n, p]) => {
+      const { sommaire, paquets, tests } = assemble(process.env["BROUILLONS"] === "1");
+      const urls = Object.entries({ ...paquets, ...tests }).map(([n, p]) => {
         const source = JSON.stringify(p);
         return `${JSON.stringify(n)}: ${construit ? `import.meta.ROLLUP_FILE_URL_${this.emitFile({ type: "asset", name: `lecon-${n}.json`, source })}` : JSON.stringify(`data:application/json;base64,${Buffer.from(source).toString("base64")}`)}`;
       });

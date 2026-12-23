@@ -1,0 +1,1088 @@
+{
+ "id": "M1",
+ "place": "sanctuaire",
+ "sentences": [
+  {
+   "id": "m1-mori",
+   "seg": [
+    {
+     "t": "はじめまして",
+     "w": "1625780"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "森",
+     "r": "もり",
+     "name": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Enchantée. Je m'appelle Mori.",
+   "register": "poli",
+   "speaker": "mori",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "desu"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m1-kochira-yuki",
+   "seg": [
+    {
+     "t": "こちら",
+     "w": "1004500"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "ゆき",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je vous présente Yuki.",
+   "register": "poli",
+   "speaker": "leo",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "san"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m1-kuni-doko",
+   "seg": [
+    {
+     "t": "国",
+     "r": "くに",
+     "w": "1592250"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どこ",
+     "w": "1577140"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Vous êtes de quel pays ?",
+   "register": "poli",
+   "speaker": "sato",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ka-question"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m1-tomu-koukou",
+   "seg": [
+    {
+     "t": "トム",
+     "name": true
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "高校",
+     "r": "こうこう",
+     "w": "1283500"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "友達",
+     "r": "ともだち",
+     "w": "1540170"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Tom est un ami du lycée.",
+   "register": "poli",
+   "speaker": "leo",
+   "origin": {
+    "type": "tatoeba",
+    "id": "2280814",
+    "author": "tommy_san"
+   },
+   "shows": [
+    "no-noms"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m1-are-hon",
+   "seg": [
+    {
+     "t": "あれ",
+     "w": "1000580"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "本",
+     "r": "ほん",
+     "w": "1522150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ça, là-bas, c'est mon livre.",
+   "register": "poli",
+   "speaker": "yuki",
+   "origin": {
+    "type": "tatoeba",
+    "id": "229641",
+    "author": "tommy_san"
+   },
+   "shows": [
+    "kore-sore-are",
+    "no-noms"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m1-sono-hon",
+   "seg": [
+    {
+     "t": "その",
+     "w": "1006830"
+    },
+    {
+     "t": "本",
+     "r": "ほん",
+     "w": "1522150"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Le livre que tu as là est à moi.",
+   "register": "poli",
+   "speaker": "leo",
+   "origin": {
+    "type": "tatoeba",
+    "id": "10901768",
+    "author": "small_snow"
+   },
+   "shows": [
+    "kono-sono-ano"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m1-machi",
+   "seg": [
+    {
+     "t": "この",
+     "w": "1582920"
+    },
+    {
+     "t": "町",
+     "r": "まち",
+     "w": "1603990"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "とても",
+     "w": "1008630"
+    },
+    {
+     "t": "有名",
+     "r": "ゆうめい",
+     "w": "1541620"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Cette ville est très connue, vous savez.",
+   "register": "poli",
+   "speaker": "sato",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "yo"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m1-onaji-daigaku",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "同じ",
+     "r": "おなじ",
+     "w": "1451750"
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "w": "1413240"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Moi aussi, je suis à la même université, tu sais.",
+   "register": "poli",
+   "speaker": "leo",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mo",
+    "yo"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m1-kazoku",
+   "seg": [
+    {
+     "t": "家族",
+     "r": "かぞく",
+     "w": "1192150"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "両親",
+     "r": "りょうしん",
+     "w": "1602710"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "妹",
+     "r": "いもうと",
+     "w": "1524590"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Dans ma famille, il y a mes parents et ma petite sœur.",
+   "register": "poli",
+   "speaker": "ken",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "to-et"
+   ],
+   "review": "pending"
+  }
+ ],
+ "questions": [
+  {
+   "lesson": "L01",
+   "exercise": {
+    "id": "m1-q01",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Une femme s'adresse à toi. Écoute : que fait-elle ?",
+    "sentence": "m1-mori",
+    "listen": true,
+    "because": "はじめまして se dit à une première rencontre. Juste après, le nom suivi de です, sans さん, est celui de la personne qui parle.",
+    "options": [
+     {
+      "text": "Elle te rencontre pour la première fois et se présente.",
+      "correct": true
+     },
+     {
+      "text": "Elle prend congé et te rappelle son nom.",
+      "correct": false,
+      "why": "はじめまして ouvre une première rencontre. Pour se quitter, on dit par exemple さようなら."
+     },
+     {
+      "text": "Elle te présente une autre personne, une certaine Mori.",
+      "correct": false,
+      "why": "Elle ne présente personne d'autre : après はじめまして, un nom sans さん suivi de です est le sien."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L01",
+   "exercise": {
+    "id": "m1-q02",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Ta voisine, Mme Satō, que tu rencontres pour la première fois, vient de se présenter et de finir par よろしくお願いします. Tu t'appelles Léo. Que lui réponds-tu ?",
+    "because": "Ton nom sans さん, puis こちらこそ, « c'est plutôt à moi de le dire », avec よろしくお願いします.",
+    "options": [
+     {
+      "text": "はじめまして。レオです。こちらこそ、よろしくお願いします。",
+      "correct": true
+     },
+     {
+      "text": "はじめまして。レオさんです。こちらこそ、よろしくお願いします。",
+      "correct": false,
+      "why": "さん marque le respect envers les autres : on ne l'ajoute pas à son propre nom."
+     },
+     {
+      "text": "はじめまして。レオです。さようなら。",
+      "correct": false,
+      "why": "さようなら sert à se quitter. Tu coupes court à la rencontre."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L01",
+   "exercise": {
+    "id": "m1-q03",
+    "part": "B",
+    "type": "order",
+    "instruction": "M. Tanaka ne connaît pas ton amie Yuki. Présente-la-lui : « Je vous présente Yuki. »",
+    "sentence": "m1-kochira-yuki",
+    "because": "こちら désigne poliment la personne à côté de toi, は l'annonce, puis vient son nom avec さん, et です ferme la phrase.",
+    "pieces": [
+     "は",
+     "ゆきさん",
+     "です",
+     "こちら"
+    ],
+    "accepted": [
+     [
+      "こちら",
+      "は",
+      "ゆきさん",
+      "です"
+     ]
+    ],
+    "mistakes": [
+     {
+      "order": [
+       "ゆきさん",
+       "は",
+       "こちら",
+       "です"
+      ],
+      "why": "Cette phrase dit plutôt où est Yuki : « Yuki est par ici ». Pour la présenter, commence par こちら."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L02",
+   "exercise": {
+    "id": "m1-q04",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Mme Satō t'entend parler français au téléphone et te demande : {英語|えいご}ですか。 Réponds-lui que non, c'est du français.",
+    "because": "La langue d'un pays se forme avec {語|ご} : フランス{語|ご}, « le français ».",
+    "options": [
+     {
+      "text": "いいえ、フランス{語|ご}です。",
+      "correct": true
+     },
+     {
+      "text": "いいえ、フランス{人|じん}です。",
+      "correct": false,
+      "why": "フランス{人|じん} désigne une personne française, pas la langue."
+     },
+     {
+      "text": "いいえ、フランスです。",
+      "correct": false,
+      "why": "フランス seul, c'est le pays. Pour la langue, il faut ajouter {語|ご}."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L02",
+   "exercise": {
+    "id": "m1-q05",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Mme Satō te pose une question. Écoute : que veut-elle savoir ?",
+    "sentence": "m1-kuni-doko",
+    "listen": true,
+    "because": "国はどこですか : « votre pays, c'est où ? ». 国 est le pays, どこ veut dire « où », et か marque la question.",
+    "options": [
+     {
+      "text": "De quel pays tu viens.",
+      "correct": true
+     },
+     {
+      "text": "Quelle langue tu parles.",
+      "correct": false,
+      "why": "La langue se dirait avec {語|ご} ou le mot {言葉|ことば}. Elle demande le {国|くに}, le pays."
+     },
+     {
+      "text": "Si tu es français.",
+      "correct": false,
+      "why": "Elle ne propose aucun pays : どこ, « où », attend que tu le donnes."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L02",
+   "exercise": {
+    "id": "m1-q06",
+    "part": "B",
+    "type": "input",
+    "instruction": "Au Japon, tu rencontres un étudiant qui parle anglais. Demande-lui poliment s'il vient d'Amérique (le pays d'où il arrive, pas sa nationalité).",
+    "because": "から se place après le lieu de départ : アメリカから, « d'Amérique ». 来ました veut dire « vous êtes venu », et か en fait une question.",
+    "accepted": [
+     "アメリカから来ましたか",
+     "アメリカから来たんですか",
+     "アメリカからですか",
+     "あの、アメリカから来ましたか",
+     "あの、アメリカから来たんですか",
+     "あの、アメリカからですか",
+     "すみません、アメリカから来ましたか",
+     "すみません、アメリカから来たんですか",
+     "すみません、アメリカからですか",
+     "こんにちは。アメリカから来ましたか",
+     "こんにちは。アメリカから来たんですか",
+     "こんにちは。アメリカからですか",
+     "アメリカからきましたか",
+     "アメリカからきたんですか",
+     "アメリカからきたのですか",
+     "アメリカからこられましたか",
+     "アメリカから来たのですか",
+     "アメリカから来られましたか",
+     "アメリカからいらっしゃいましたか",
+     "アメリカからいらっしゃったんですか",
+     "アメリカからいらしたんですか",
+     "あなたはアメリカから来ましたか",
+     "出身はアメリカですか",
+     "ご出身はアメリカですか",
+     "アメリカ出身ですか",
+     "アメリカの出身ですか",
+     "アメリカのご出身ですか",
+     "ご出身はアメリカでしょうか",
+     "国はアメリカですか",
+     "お国はアメリカですか"
+    ],
+    "mistakes": [
+     {
+      "text": "アメリカから来ました",
+      "why": "Sans か à la fin, tu affirmes : « Je viens d'Amérique. »"
+     },
+     {
+      "text": "アメリカは来ましたか",
+      "why": "は annonce de quoi l'on parle : « et l'Amérique, elle est venue ? ». Pour le point de départ, il faut から."
+     },
+     {
+      "text": "アメリカに来ましたか",
+      "why": "に indiquerait la destination : « vous êtes venu en Amérique ? ». Pour le point de départ, il faut から."
+     },
+     {
+      "text": "アメリカ人ですか",
+      "why": "Cette question porte sur la nationalité : « vous êtes américain ? ». Ici, on demande d'où il vient, avec から."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L03",
+   "exercise": {
+    "id": "m1-q07",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Ken te dit : {友達|ともだち}は{医者|いしゃ}です。 Toi aussi, tu as un ami qui est médecin. Que lui réponds-tu ?",
+    "because": "私の{友達|ともだち}, « mon ami » ; も, « aussi », se place après lui, puisque c'est lui qui s'ajoute, et remplace は.",
+    "options": [
+     {
+      "text": "私の友達も医者です。",
+      "correct": true
+     },
+     {
+      "text": "私も友達の医者です。",
+      "correct": false,
+      "why": "Cette phrase dit « moi aussi, je suis le médecin d'un ami » : も porte sur 私, et {医者|いしゃ}, c'est toi."
+     },
+     {
+      "text": "私の医者も友達です。",
+      "correct": false,
+      "why": "Cela veut dire « mon médecin aussi est un ami » : も porte sur le médecin, pas sur ton ami."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L03",
+   "exercise": {
+    "id": "m1-q08",
+    "part": "B",
+    "type": "order",
+    "instruction": "Ken te demande qui est Tom. Réponds-lui que c'est un ami du lycée, en commençant par Tom.",
+    "sentence": "m1-tomu-koukou",
+    "because": "Dans « A の B », le nom principal vient en dernier : {高校|こうこう}の{友達|ともだち}, « un ami du lycée ».",
+    "pieces": [
+     "高校",
+     "です",
+     "トム",
+     "友達",
+     "の",
+     "は"
+    ],
+    "accepted": [
+     [
+      "トム",
+      "は",
+      "高校",
+      "の",
+      "友達",
+      "です"
+     ]
+    ],
+    "mistakes": [
+     {
+      "order": [
+       "トム",
+       "は",
+       "友達",
+       "の",
+       "高校",
+       "です"
+      ],
+      "why": "{友達|ともだち}の{高校|こうこう} veut dire « le lycée d'un ami ». Le nom principal, « ami », se met après の."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L03",
+   "exercise": {
+    "id": "m1-q09",
+    "part": "B",
+    "type": "input",
+    "instruction": "Ta voisine, Mme Satō, croit que tu travailles en entreprise et te demande : {会社員|かいしゃいん}ですか。 Détrompe-la poliment, en reprenant ce mot.",
+    "because": "La négation vient après le nom : {会社員|かいしゃいん}じゃないです, ou plus soigné, {会社員|かいしゃいん}ではありません.",
+    "accepted": [
+     "会社員じゃないです",
+     "会社員じゃありません",
+     "会社員ではありません",
+     "会社員ではないです",
+     "会社員じゃないんです",
+     "私は会社員じゃないです",
+     "私は会社員じゃありません",
+     "私は会社員ではありません",
+     "私は会社員ではないです",
+     "私は会社員じゃないんです",
+     "僕は会社員じゃないです",
+     "僕は会社員じゃありません",
+     "僕は会社員ではありません",
+     "僕は会社員ではないです",
+     "僕は会社員じゃないんです",
+     "ぼくは会社員じゃないです",
+     "ぼくは会社員じゃありません",
+     "ぼくは会社員ではありません",
+     "ぼくは会社員ではないです",
+     "ぼくは会社員じゃないんです",
+     "いいえ、会社員じゃないです",
+     "いいえ、会社員じゃありません",
+     "いいえ、会社員ではありません",
+     "いいえ、会社員ではないです",
+     "いいえ、会社員じゃないんです",
+     "いいえ、私は会社員じゃないです",
+     "いいえ、私は会社員じゃありません",
+     "いいえ、私は会社員ではありません",
+     "いいえ、私は会社員ではないです",
+     "いいえ、私は会社員じゃないんです",
+     "いいえ、僕は会社員じゃないです",
+     "いいえ、僕は会社員じゃありません",
+     "いいえ、僕は会社員ではありません",
+     "いいえ、僕は会社員ではないです",
+     "いいえ、僕は会社員じゃないんです",
+     "いいえ、ぼくは会社員じゃないです",
+     "いいえ、ぼくは会社員じゃありません",
+     "いいえ、ぼくは会社員ではありません",
+     "いいえ、ぼくは会社員ではないです",
+     "いいえ、ぼくは会社員じゃないんです",
+     "いえ、会社員じゃないです",
+     "いえ、会社員じゃありません",
+     "いえ、会社員ではありません",
+     "いえ、会社員ではないです",
+     "いえ、会社員じゃないんです",
+     "いえ、私は会社員じゃないです",
+     "いえ、私は会社員じゃありません",
+     "いえ、私は会社員ではありません",
+     "いえ、私は会社員ではないです",
+     "いえ、私は会社員じゃないんです",
+     "いえ、僕は会社員じゃないです",
+     "いえ、僕は会社員じゃありません",
+     "いえ、僕は会社員ではありません",
+     "いえ、僕は会社員ではないです",
+     "いえ、僕は会社員じゃないんです",
+     "いえ、ぼくは会社員じゃないです",
+     "いえ、ぼくは会社員じゃありません",
+     "いえ、ぼくは会社員ではありません",
+     "いえ、ぼくは会社員ではないです",
+     "いえ、ぼくは会社員じゃないんです",
+     "いいえ、会社員じゃないです。学生です",
+     "いいえ、会社員じゃないです。大学生です",
+     "いいえ、会社員じゃないです。留学生です",
+     "いいえ、会社員じゃありません。学生です",
+     "いいえ、会社員じゃありません。大学生です",
+     "いいえ、会社員じゃありません。留学生です",
+     "いいえ、会社員ではありません。学生です",
+     "いいえ、会社員ではありません。大学生です",
+     "いいえ、会社員ではありません。留学生です",
+     "いいえ、会社員ではないです。学生です",
+     "いいえ、会社員ではないです。大学生です",
+     "いいえ、会社員ではないです。留学生です",
+     "いいえ、会社員じゃないんです。学生です",
+     "いいえ、会社員じゃないんです。大学生です",
+     "いいえ、会社員じゃないんです。留学生です",
+     "いいえ、会社員じゃなくて、学生です",
+     "いいえ、会社員じゃなくて、大学生です",
+     "いいえ、会社員じゃなくて、留学生です",
+     "いいえ、私は会社員じゃなくて、学生です",
+     "いいえ、私は会社員じゃなくて、大学生です",
+     "いいえ、私は会社員じゃなくて、留学生です",
+     "いいえ、会社員じゃないですよ",
+     "いいえ、会社員ではないんです",
+     "いいえ、会社員ではございません",
+     "いいえ、会社員じゃないです。ただの学生です"
+    ],
+    "mistakes": [
+     {
+      "text": "会社員です",
+      "why": "Tu confirmes que tu es employé. Il faut la forme négative, après le nom."
+     },
+     {
+      "text": "いいえ、会社員です",
+      "why": "いいえ dit non, mais la suite affirme que tu es employé. Il faut la forme négative."
+     },
+     {
+      "text": "はい、会社員じゃないです",
+      "why": "はい confirmerait ce que dit Mme Satō. Pour la détromper, commence par いいえ."
+     },
+     {
+      "text": "会社じゃないです",
+      "why": "{会社|かいしゃ}, c'est l'entreprise : tu dis « ce n'est pas une entreprise ». L'employé, c'est {会社員|かいしゃいん}."
+     },
+     {
+      "text": "いいえ、会社員じゃない",
+      "why": "Sans です, c'est familier. Avec ta voisine, garde la forme polie."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L04",
+   "exercise": {
+    "id": "m1-q10",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Devant l'étal de Mme Mori, tu ramasses une clé. Tu la tiens et tu lui demandes, en face de toi, si c'est la sienne. Que dis-tu ?",
+    "because": "これ désigne une chose près de celui qui parle : la clé est dans ta main.",
+    "options": [
+     {
+      "text": "これは{森|もり}さんの{鍵|かぎ}ですか。",
+      "correct": true
+     },
+     {
+      "text": "それは{森|もり}さんの{鍵|かぎ}ですか。",
+      "correct": false,
+      "why": "それ désigne une chose près de la personne qui t'écoute. Or c'est toi qui tiens la clé."
+     },
+     {
+      "text": "あれは{森|もり}さんの{鍵|かぎ}ですか。",
+      "correct": false,
+      "why": "あれ désigne une chose loin de vous deux. La clé est dans ta main."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L04",
+   "exercise": {
+    "id": "m1-q11",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Yuki, à côté de toi, parle d'un objet. Écoute : de quoi s'agit-il ?",
+    "sentence": "m1-are-hon",
+    "listen": true,
+    "because": "あれ montre une chose loin des deux personnes. 私の{本|ほん}, c'est le livre de celle qui parle.",
+    "options": [
+     {
+      "text": "D'un livre à elle, loin de vous deux.",
+      "correct": true
+     },
+     {
+      "text": "D'un livre à elle, qu'elle tient dans la main.",
+      "correct": false,
+      "why": "Pour une chose qu'elle tient, elle dirait これ. あれ désigne une chose éloignée."
+     },
+     {
+      "text": "D'un livre à toi, loin de vous deux.",
+      "correct": false,
+      "why": "Elle dit 私の, « mon » : le livre est à elle, qui parle."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L04",
+   "exercise": {
+    "id": "m1-q12",
+    "part": "B",
+    "type": "order",
+    "instruction": "Yuki, en face de toi, tient un livre. Apprends-lui que ce livre est à toi. Commence par le livre.",
+    "sentence": "m1-sono-hon",
+    "because": "その{本|ほん}, le livre près d'elle. Puis は, et {私|わたし}のです, « c'est le mien » : après の, le nom déjà dit n'a pas besoin d'être répété.",
+    "pieces": [
+     "の",
+     "その",
+     "私",
+     "です",
+     "本",
+     "は"
+    ],
+    "accepted": [
+     [
+      "その",
+      "本",
+      "は",
+      "私",
+      "の",
+      "です"
+     ]
+    ],
+    "mistakes": [
+     {
+      "order": [
+       "私",
+       "の",
+       "本",
+       "は",
+       "その",
+       "です"
+      ],
+      "why": "その ne s'emploie jamais seul : il lui faut un nom juste derrière, ici {本|ほん}."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L05",
+   "exercise": {
+    "id": "m1-q13",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Avec Mme Satō, tu viens de voir le chat du professeur faire un bond étonnant. Elle te dit : あの{猫|ねこ}はすごいですね。 Tu es de son avis. Que réponds-tu ?",
+    "because": "そうですね marque l'accord sur une chose dont tu peux juger toi aussi : « oui, c'est vrai ».",
+    "options": [
+     {
+      "text": "そうですね。",
+      "correct": true
+     },
+     {
+      "text": "そうですか。",
+      "correct": false,
+      "why": "そうですか accueille une chose que tu ignorais. Ici, tu as vu la même chose qu'elle."
+     },
+     {
+      "text": "そうじゃないです。",
+      "correct": false,
+      "why": "Tu la contredis : « ce n'est pas ça ». Tu voulais être d'accord."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L05",
+   "exercise": {
+    "id": "m1-q14",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Mme Satō te parle. Écoute : que fait-elle ?",
+    "sentence": "m1-machi",
+    "listen": true,
+    "because": "とても{有名|ゆうめい}, « très connue ». よ, à la fin, signale qu'elle t'apprend quelque chose.",
+    "options": [
+     {
+      "text": "Elle t'apprend que cette ville est très connue.",
+      "correct": true
+     },
+     {
+      "text": "Elle te demande si cette ville est très connue.",
+      "correct": false,
+      "why": "Une question finirait par か. Ici, la phrase se termine par よ : elle te renseigne."
+     },
+     {
+      "text": "Elle t'apprend qu'elle adore cette ville.",
+      "correct": false,
+      "why": "{有名|ゆうめい} veut dire « connu, célèbre ». « Adorer » se dit {大好き|だいすき}."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L05",
+   "exercise": {
+    "id": "m1-q15",
+    "part": "B",
+    "type": "order",
+    "instruction": "Yuki te dit où elle étudie : c'est ton université, et elle ne le sait pas. Apprends-le-lui : « Moi aussi, je suis à la même université. »",
+    "sentence": "m1-onaji-daigaku",
+    "because": "私も, « moi aussi » ; {同じ|おなじ} se place directement devant {大学|だいがく} ; よ signale une information nouvelle pour elle.",
+    "pieces": [
+     "同じ",
+     "よ",
+     "私",
+     "大学",
+     "です",
+     "も"
+    ],
+    "accepted": [
+     [
+      "私",
+      "も",
+      "同じ",
+      "大学",
+      "です",
+      "よ"
+     ],
+     [
+      "私",
+      "も",
+      "大学",
+      "同じ",
+      "です",
+      "よ"
+     ]
+    ],
+    "mistakes": [
+     {
+      "order": [
+       "同じ",
+       "大学",
+       "も",
+       "私",
+       "です",
+       "よ"
+      ],
+      "why": "も doit suivre ce qui s'ajoute : ici, c'est toi, donc 私も."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L06",
+   "exercise": {
+    "id": "m1-q16",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Ken parle de sa famille. Écoute : de qui se compose-t-elle, en plus de lui ?",
+    "sentence": "m1-kazoku",
+    "listen": true,
+    "because": "{両親|りょうしん}, le père et la mère ; と, « et » ; {妹|いもうと}, la petite sœur.",
+    "options": [
+     {
+      "text": "Ses deux parents et une petite sœur.",
+      "correct": true
+     },
+     {
+      "text": "Ses deux parents et une grande sœur.",
+      "correct": false,
+      "why": "{妹|いもうと} désigne une petite sœur, plus jeune que lui."
+     },
+     {
+      "text": "Sa mère et une petite sœur.",
+      "correct": false,
+      "why": "{両親|りょうしん} désigne les deux parents, le père et la mère."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L06",
+   "exercise": {
+    "id": "m1-q17",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Yuki vient de te dire qu'elle a une grande sœur. Demande-lui quel âge a sa sœur.",
+    "because": "お{姉|ねえ}さん, la grande sœur de la personne à qui tu parles ; {何歳|なんさい}, « quel âge ».",
+    "options": [
+     {
+      "text": "お{姉|ねえ}さんは{何歳|なんさい}ですか。",
+      "correct": true
+     },
+     {
+      "text": "お{兄|にい}さんは{何歳|なんさい}ですか。",
+      "correct": false,
+      "why": "お{兄|にい}さん, c'est le grand frère. La grande sœur se dit お{姉|ねえ}さん."
+     },
+     {
+      "text": "お{姉|ねえ}さんは{何年生|なんねんせい}ですか。",
+      "correct": false,
+      "why": "{何年生|なんねんせい} demande en quelle année d'études elle est, pas son âge."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L06",
+   "exercise": {
+    "id": "m1-q18",
+    "part": "B",
+    "type": "input",
+    "instruction": "Tu parles de ta famille à Mme Satō. Dis-lui que ton petit frère a douze ans.",
+    "because": "{弟|おとうと}, ton petit frère, sans さん ; douze, « dix, deux », {十二|じゅうに} ; puis {歳|さい} pour l'âge.",
+    "accepted": [
+     "弟は12歳です",
+     "弟は12才です",
+     "弟は十二歳です",
+     "弟は十二才です",
+     "弟はじゅうに歳です",
+     "弟はじゅうに才です",
+     "私の弟は12歳です",
+     "私の弟は12才です",
+     "私の弟は十二歳です",
+     "私の弟は十二才です",
+     "私の弟はじゅうに歳です",
+     "私の弟はじゅうに才です",
+     "僕の弟は12歳です",
+     "僕の弟は12才です",
+     "僕の弟は十二歳です",
+     "僕の弟は十二才です",
+     "僕の弟はじゅうに歳です",
+     "僕の弟はじゅうに才です",
+     "ぼくの弟は12歳です",
+     "ぼくの弟は12才です",
+     "ぼくの弟は十二歳です",
+     "ぼくの弟は十二才です",
+     "ぼくの弟はじゅうに歳です",
+     "ぼくの弟はじゅうに才です",
+     "弟は12歳ですよ",
+     "弟は12歳なんです",
+     "弟は12です",
+     "弟は十二歳ですよ",
+     "弟は十二歳なんです",
+     "弟は十二です",
+     "私の弟は12歳ですよ",
+     "私の弟は12歳なんです",
+     "私の弟は12です",
+     "私の弟は十二歳ですよ",
+     "私の弟は十二歳なんです",
+     "私の弟は十二です",
+     "うちの弟は12歳です",
+     "おとうとはじゅうにさいです",
+     "わたしのおとうとはじゅうにさいです",
+     "ぼくのおとうとはじゅうにさいです",
+     "弟はじゅうにさいです"
+    ],
+    "mistakes": [
+     {
+      "text": "弟さんは12歳です",
+      "why": "さん honore la famille des autres. Pour ton propre petit frère, dis {弟|おとうと}."
+     },
+     {
+      "text": "妹は12歳です",
+      "why": "{妹|いもうと}, c'est la petite sœur. Le petit frère se dit {弟|おとうと}."
+     },
+     {
+      "text": "弟は12年生です",
+      "why": "{年生|ねんせい} compte les années d'études. Pour l'âge, emploie {歳|さい}."
+     },
+     {
+      "text": "弟は二十歳です",
+      "why": "{二十歳|はたち} veut dire « vingt ans ». Douze, c'est « dix, deux » : {十二|じゅうに}."
+     }
+    ]
+   }
+  }
+ ]
+}

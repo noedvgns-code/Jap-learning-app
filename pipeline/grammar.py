@@ -6,6 +6,7 @@ Un motif est une suite d'éléments séparés par des espaces :
   方=ホウ         forme et lecture
   か#助詞・終助詞  forme et début de la nature grammaticale
   [動詞:連用形]    nature (et forme de conjugaison), quel que soit le mot
+  [サ変!一緒]      la même chose, sauf ce mot
   …               n'importe quelle suite de mots, sans changer de phrase
   ^               début de phrase
 """
@@ -56,10 +57,11 @@ def compile_element(spec: str):
         return spec
     if spec.startswith("["):
         pos, _, form = spec[1:-1].partition(":")
+        pos, _, sauf = pos.partition("!")
         if pos == "、":
             return True, lambda t: t.surface == "、"
         pos = SHORT.get(pos, pos)
-        return False, lambda t: t.pos.startswith(pos) and t.form.startswith(form)
+        return False, lambda t: t.pos.startswith(pos) and t.form.startswith(form) and t.dict != (sauf or None)
     body, _, pos = spec.partition("#")
     if body.startswith("="):
         want = body[1:]

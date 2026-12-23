@@ -1,0 +1,1252 @@
+{
+ "id": "L12",
+ "title": "On y va ensemble ?",
+ "place": "quai-de-gare",
+ "goal": "Proposer une sortie, accepter ou refuser, et choisir comment y aller.",
+ "able": "Tu sais inviter quelqu'un, accepter ou refuser en douceur, et proposer un moyen de transport.",
+ "sentences": [
+  {
+   "id": "l12-shokuji",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "これから",
+     "w": "1004790"
+    },
+    {
+     "t": "一緒",
+     "r": "いっしょ",
+     "w": "1163400"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "食事",
+     "r": "しょくじ",
+     "w": "1358490"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "しません",
+     "w": "1157170"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo, ça te dit qu'on aille manger ensemble, là ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "masen-ka"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l12-kotowari",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "今日",
+     "r": "きょう",
+     "w": "1579110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "ちょっと",
+     "w": "1163940"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "5",
+     "r": "ご"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "アルバイト",
+     "w": "1019420"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "あります",
+     "w": "1296400"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Désolé, aujourd'hui, ça tombe mal… J'ai mon job à partir de cinq heures.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l12-doyoubi",
+   "seg": [
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "fr": "Alors, samedi ?",
+   "register": "neutre",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l12-daijoubu",
+   "seg": [
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "大丈夫",
+     "r": "だいじょうぶ",
+     "w": "1414150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Samedi, ça me va.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l12-machi",
+   "seg": [
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "町",
+     "r": "まち",
+     "w": "1603990"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "食事",
+     "r": "しょくじ",
+     "w": "1358490"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "しましょう",
+     "w": "1157170"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Samedi, allons manger en ville.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashou"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l12-densha",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "ぜひ",
+     "w": "1374530"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "町",
+     "r": "まち",
+     "w": "1603990"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "w": "1443530"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "w": "1578850"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, avec plaisir. On va en ville en train ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "de-moyen"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l12-basu",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "バス",
+     "w": "1098390"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "行きましょう",
+     "r": "いきましょう",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non, allons-y en bus.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashou",
+    "de-moyen"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l12-doko-kara",
+   "seg": [
+    {
+     "t": "バス",
+     "w": "1098390"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どこ",
+     "w": "1577140"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "出ます",
+     "r": "でます",
+     "w": "1338240"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il part d'où, le bus ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l12-ekimae",
+   "seg": [
+    {
+     "t": "駅",
+     "r": "えき",
+     "w": "1175140"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "w": "1392580"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "出ます",
+     "r": "でます",
+     "w": "1338240"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "10",
+     "r": "じゅう"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "駅",
+     "r": "えき",
+     "w": "1175140"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "会いましょう",
+     "r": "あいましょう",
+     "w": "1198180"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il part de devant la gare. Retrouvons-nous à la gare à dix heures.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashou"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l12-dokoe",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "ぜひ",
+     "w": "1374530"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "どこ",
+     "w": "1577140"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "w": "1578850"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, avec plaisir. On va où ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending",
+   "speaker": "leo"
+  },
+  {
+   "id": "l12-shokudou",
+   "seg": [
+    {
+     "t": "町",
+     "r": "まち",
+     "w": "1603990"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "食堂",
+     "r": "しょくどう",
+     "w": "1358550"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "行きましょう",
+     "r": "いきましょう",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Allons dans un petit restaurant, en ville.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashou"
+   ],
+   "review": "pending",
+   "speaker": "yuki"
+  },
+  {
+   "id": "l12-nanji",
+   "seg": [
+    {
+     "t": "次",
+     "r": "つぎ",
+     "w": "1316380"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "w": "1443530"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "いつ",
+     "w": "1188760"
+    },
+    {
+     "t": "来ます",
+     "r": "きます",
+     "w": "1547720"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Le prochain train arrive quand ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending",
+   "speaker": "leo"
+  },
+  {
+   "id": "l12-yoji",
+   "seg": [
+    {
+     "t": "4",
+     "r": "よ"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "45",
+     "r": "よんじゅうご"
+    },
+    {
+     "t": "分",
+     "r": "ふん"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "5",
+     "r": "ご"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "着きます",
+     "r": "つきます",
+     "w": "1422970"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "À quatre heures quarante-cinq. On arrive à cinq heures.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending",
+   "speaker": "yuki"
+  },
+  {
+   "id": "l12-kippu",
+   "seg": [
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "切符",
+     "r": "きっぷ",
+     "w": "1385170"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "買いましょう",
+     "r": "かいましょう",
+     "w": "1473740"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Alors, achetons les billets.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashou"
+   ],
+   "review": "pending",
+   "speaker": "leo"
+  },
+  {
+   "id": "l12-sanpo",
+   "seg": [
+    {
+     "t": "散歩",
+     "r": "さんぽ",
+     "w": "1303620"
+    },
+    {
+     "t": "しません",
+     "w": "1157170"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Et si on allait se promener ?",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "169347",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "masen-ka"
+   ],
+   "review": "pending",
+   "speaker": "yuki"
+  },
+  {
+   "id": "l12-norimashou",
+   "seg": [
+    {
+     "t": "バス",
+     "w": "1098390"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "乗りましょう",
+     "r": "のりましょう",
+     "w": "1355120"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Montons dans le bus.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "198175",
+    "author": "small_snow"
+   },
+   "shows": [
+    "mashou"
+   ],
+   "review": "pending"
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": "yuki",
+   "sentence": "l12-shokuji"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l12-kotowari"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l12-doyoubi"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l12-daijoubu"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l12-machi"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l12-densha"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l12-basu"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l12-doko-kara"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l12-ekimae"
+  }
+ ],
+ "explanations": [
+  {
+   "grammar": "masen-ka",
+   "title": "Inviter : 〜ませんか",
+   "body": "Pars de la forme en ます, remplace ます par ません et ajoute か : 行きます donne 行きませんか. Mot à mot « vous n'y allez pas ? » ; avec un verbe d'action, c'est le plus souvent une invitation polie, « ça vous dit d'y aller ? ». 一緒に, « ensemble », l'accompagne souvent : 一緒に行きませんか. Pour accepter, ええ、ぜひ, « oui, avec plaisir ». Pour refuser, on évite d'ordinaire le non tout net : 今日はちょっと……, « aujourd'hui, c'est un peu… ». La phrase reste en suspens, et l'autre comprend que ce n'est pas possible. Tu peux ajouter la raison, comme Léo avec son job.",
+   "trap": "Après une invitation, ce ちょっと ne veut pas dire « oui, un petit peu » : c'est un refus. Et n'oublie pas か : 行きません, seul, veut dire « je n'y vais pas ».",
+   "register": "〜ませんか est poli : il convient avec Yuki comme avec quelqu'un que tu connais peu. Entre amis proches, on emploie une forme plus familière, que tu verras plus tard.",
+   "examples": [
+    "l12-shokuji",
+    "l12-sanpo"
+   ],
+   "refs": [
+    "https://imabi.org/the-particle-ka-%e3%81%8b-ii-%ef%bd%9e%e3%81%aa%e3%81%84%e3%81%8b/",
+    "https://www.tofugu.com/japanese/chotto/"
+   ]
+  },
+  {
+   "grammar": "mashou",
+   "title": "Proposer : 〜ましょう",
+   "body": "Remplace ます par ましょう : 行きます donne 行きましょう, « allons-y ». {食|た}べます donne {食|た}べましょう, et します donne しましょう. Celui qui parle propose de faire la chose ensemble, ou répond à une invitation en lançant l'action. Avec ませんか, on demande d'abord à l'autre s'il en a envie ; avec ましょう, on propose plus directement. C'est une règle simplifiée : les deux se suivent souvent dans une même conversation.",
+   "trap": "ましょう n'est pas un futur. « Demain, je vais en ville » se dit avec 行きます ; 行きましょう entraîne l'autre avec toi.",
+   "register": "Poli. Avec か, 行きましょうか, « on y va ? », demande l'avis de l'autre.",
+   "examples": [
+    "l12-basu",
+    "l12-norimashou",
+    "l12-kippu",
+    "l12-machi"
+   ],
+   "refs": [
+    "https://imabi.org/the-volitional-i/",
+    "https://www.tofugu.com/japanese-grammar/verb-volitional-form-you/"
+   ]
+  },
+  {
+   "grammar": "de-moyen",
+   "title": "Le moyen de transport : で",
+   "body": "で, placé après un véhicule, dit avec quoi on se déplace : 電車で行きます, « j'y vais en train ». C'est la même chose avec バス, タクシー, 自転車 (le vélo), 地下鉄 (le métro) ou 飛行機 (l'avion). Tu connais déjà で pour le lieu d'une action : 町で食事をします, « je mange en ville ». Le mot placé devant te dit de quel で il s'agit : un lieu, c'est là que l'action se passe ; un véhicule, c'est le moyen. La destination, elle, prend へ ou に : 町へ電車で行きます.",
+   "trap": "Avec {乗|の}ります, « monter », le véhicule n'est plus le moyen mais l'endroit où l'on monte : il prend に, バスに{乗|の}ります. Et pour dire simplement que tu marches, {歩|ある}きます suffit, sans で.",
+   "register": "で ne change pas avec la politesse.",
+   "examples": [
+    "l12-densha",
+    "l12-basu"
+   ],
+   "refs": [
+    "https://imabi.org/the-particle-de-%e3%81%a7-i/",
+    "https://www.tofugu.com/japanese-grammar/particle-de/"
+   ]
+  }
+ ],
+ "guided": {
+  "sentence": "l12-shokuji",
+  "intro": "Tu es Yuki. Propose à Léo d'aller manger ensemble maintenant, sans le bousculer.",
+  "steps": [
+   {
+    "upto": 2,
+    "text": "Commence par son nom, avec さん."
+   },
+   {
+    "upto": 4,
+    "text": "これから : « maintenant, à partir de là »."
+   },
+   {
+    "upto": 6,
+    "text": "一緒に : « ensemble »."
+   },
+   {
+    "upto": 8,
+    "text": "食事 est le repas ; を annonce ce qu'on fait."
+   },
+   {
+    "upto": 10,
+    "text": "します devient しません, puis か : « ça te dit ? »."
+   }
+  ]
+ },
+ "roleplay": [
+  {
+   "speaker": "yuki",
+   "sentence": "l12-shokuji"
+  },
+  {
+   "exercise": "l12-r1",
+   "speaker": "leo",
+   "sentence": "l12-dokoe"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l12-shokudou"
+  },
+  {
+   "exercise": "l12-r2",
+   "speaker": "leo",
+   "sentence": "l12-nanji"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l12-yoji"
+  },
+  {
+   "exercise": "l12-r3",
+   "speaker": "leo",
+   "sentence": "l12-kippu"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l12-e1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Invite poliment Yuki à y aller avec toi.",
+   "because": "ませんか en fait une invitation, et 一緒に ajoute « ensemble ».",
+   "options": [
+    {
+     "text": "一緒に行きません。",
+     "correct": false,
+     "why": "Sans か, c'est un constat : « je n'y vais pas avec vous »."
+    },
+    {
+     "text": "一緒に行きませんか。",
+     "correct": true
+    },
+    {
+     "text": "一緒に行きましたか。",
+     "correct": false,
+     "why": "ましたか porte sur le passé : « est-ce que vous y êtes allés ensemble ? »."
+    }
+   ]
+  },
+  {
+   "id": "l12-e2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Complète 「バス＿行きましょう。」, « allons-y en bus ».",
+   "because": "Le bus est ici le moyen de transport : で.",
+   "context": "Le bus est le moyen de se déplacer, pas la destination.",
+   "options": [
+    {
+     "text": "に",
+     "correct": false,
+     "why": "バスに行きましょう voudrait dire qu'on va jusqu'au bus, comme à une destination."
+    },
+    {
+     "text": "を",
+     "correct": false,
+     "why": "を marque ce sur quoi porte une action. Le bus est ici le moyen."
+    },
+    {
+     "text": "で",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l12-e3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Yuki te demande : 土曜日に町へ行きませんか。 Tu en as très envie. Que réponds-tu ?",
+   "because": "ええ、ぜひ accepte avec plaisir.",
+   "options": [
+    {
+     "text": "土曜日はちょっと……。",
+     "correct": false,
+     "why": "C'est un refus poli : tu dis que samedi ne convient pas."
+    },
+    {
+     "text": "ええ、ぜひ。",
+     "correct": true
+    },
+    {
+     "text": "いいえ、行きません。",
+     "correct": false,
+     "why": "C'est un refus, et un refus sec."
+    }
+   ]
+  },
+  {
+   "id": "l12-e4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Yuki t'invite à manger aujourd'hui, mais tu ne peux pas. Refuse en douceur.",
+   "because": "今日はちょっと……, sans finir la phrase : c'est la façon douce de dire non.",
+   "options": [
+    {
+     "text": "今日は行きません。",
+     "correct": false,
+     "why": "Le sens est juste, mais c'est un refus tranché : « aujourd'hui, je n'irai pas »."
+    },
+    {
+     "text": "ええ、ぜひ。",
+     "correct": false,
+     "why": "Tu acceptes avec enthousiasme."
+    },
+    {
+     "text": "今日はちょっと……。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l12-e5",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Propose : « prenons le train ».",
+   "because": "電車で dit le moyen, et ましょう propose.",
+   "options": [
+    {
+     "text": "電車で行きました。",
+     "correct": false,
+     "why": "ました parle du passé : « j'y suis allé en train »."
+    },
+    {
+     "text": "電車で行きましょう。",
+     "correct": true
+    },
+    {
+     "text": "電車で行きません。",
+     "correct": false,
+     "why": "Cela veut dire « je n'y vais pas en train »."
+    }
+   ]
+  },
+  {
+   "id": "l12-e6",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Léo, que Yuki vient d'inviter à manger. Que répond-il ?",
+   "because": "今日はちょっと refuse, et 五時からアルバイトがあります donne la raison.",
+   "sentence": "l12-kotowari",
+   "listen": true,
+   "options": [
+    {
+     "text": "Il accepte, pour cinq heures.",
+     "correct": false,
+     "why": "Cinq heures est l'heure où son job commence : avec ちょっと, il refuse."
+    },
+    {
+     "text": "Il refuse : il a son job à partir de cinq heures.",
+     "correct": true
+    },
+    {
+     "text": "Il refuse : il a cours jusqu'à cinq heures.",
+     "correct": false,
+     "why": "Tu as entendu から, « à partir de », et アルバイト, un job d'étudiant."
+    }
+   ]
+  },
+  {
+   "id": "l12-e7",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Yuki. À quelle heure est le train ?",
+   "because": "よじ よんじゅうごふん : quatre heures quarante-cinq.",
+   "sentence": "l12-yoji",
+   "listen": true,
+   "options": [
+    {
+     "text": "À quatre heures quinze.",
+     "correct": false,
+     "why": "Quinze se dit じゅうご ; tu as entendu よんじゅうご, quarante-cinq."
+    },
+    {
+     "text": "À cinq heures.",
+     "correct": false,
+     "why": "Cinq heures est l'heure d'arrivée."
+    },
+    {
+     "text": "À quatre heures quarante-cinq.",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l12-e8",
+   "part": "B",
+   "type": "order",
+   "instruction": "Propose à quelqu'un d'aller manger en ville samedi. Commence par le jour.",
+   "because": "Le moment avec に, le lieu avec で, ce qu'on fait avec を, et le verbe à la fin.",
+   "sentence": "l12-machi",
+   "pieces": [
+    "食事を",
+    "町で",
+    "しましょう",
+    "土曜日に"
+   ],
+   "accepted": [
+    [
+     "土曜日に",
+     "町で",
+     "食事を",
+     "しましょう"
+    ],
+    [
+     "土曜日に",
+     "食事を",
+     "町で",
+     "しましょう"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "土曜日に",
+      "町で",
+      "しましょう",
+      "食事を"
+     ],
+     "why": "Le verbe ferme la phrase : 食事を vient avant しましょう."
+    }
+   ]
+  },
+  {
+   "id": "l12-e9",
+   "part": "B",
+   "type": "order",
+   "instruction": "Propose d'aller à pied ensemble, avec ませんか. Commence par 一緒に.",
+   "because": "一緒に (ensemble), puis le verbe avec ませんか, qui ferme la phrase.",
+   "pieces": [
+    "か",
+    "{歩|ある}きません",
+    "一緒に"
+   ],
+   "accepted": [
+    [
+     "一緒に",
+     "{歩|ある}きません",
+     "か"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "{歩|ある}きません",
+      "か",
+      "一緒に"
+     ],
+     "why": "Le verbe et か ferment la phrase : 一緒に se place avant."
+    },
+    {
+     "order": [
+      "一緒に",
+      "か",
+      "{歩|ある}きません"
+     ],
+     "why": "か se met tout à la fin, après le verbe."
+    }
+   ]
+  },
+  {
+   "id": "l12-e10",
+   "part": "B",
+   "type": "input",
+   "instruction": "Écoute et écris ce que tu entends.",
+   "because": "バスに乗りましょう : « montons dans le bus ». Avec {乗|の}ります, le véhicule prend に.",
+   "sentence": "l12-norimashou",
+   "listen": true,
+   "accepted": [
+    "バスに乗りましょう",
+    "バスにのりましょう"
+   ],
+   "mistakes": [
+    {
+     "text": "バスで乗りましょう",
+     "why": "On monte « dans » le bus : {乗|の}ります demande に, pas で."
+    },
+    {
+     "text": "バスに乗りません",
+     "why": "Tu as écrit « je ne monte pas dans le bus ». Écoute la fin : ましょう."
+    }
+   ]
+  },
+  {
+   "id": "l12-e11",
+   "part": "B",
+   "type": "input",
+   "instruction": "Yuki te demande comment aller en ville. Propose d'y aller en train, avec ましょう.",
+   "because": "電車で行きましょう : le moyen avec で, puis ましょう pour proposer.",
+   "accepted": [
+    "電車で行きましょう",
+    "でんしゃでいきましょう",
+    "電車でいきましょう",
+    "でんしゃで行きましょう",
+    "町へ電車で行きましょう",
+    "町まで電車で行きましょう",
+    "町に電車で行きましょう",
+    "まちへでんしゃでいきましょう",
+    "まちまででんしゃでいきましょう",
+    "まちにでんしゃでいきましょう",
+    "電車で町へ行きましょう",
+    "電車で町に行きましょう",
+    "電車で町まで行きましょう",
+    "でんしゃでまちへいきましょう",
+    "じゃ、電車で行きましょう",
+    "じゃあ、電車で行きましょう"
+   ],
+   "mistakes": [
+    {
+     "text": "電車に行きましょう",
+     "why": "に indiquerait la destination. Le moyen de transport prend で."
+    },
+    {
+     "text": "電車を行きましょう",
+     "why": "を ne dit pas le moyen. Emploie で."
+    },
+    {
+     "text": "電車で行きます",
+     "why": "Cela annonce que tu y vas en train. Pour proposer, termine avec ましょう."
+    }
+   ]
+  },
+  {
+   "id": "l12-e12",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Tu veux savoir d'où part le bus. Que demandes-tu ?",
+   "because": "どこから : « d'où » ; 出ます : « part ».",
+   "sentence": "l12-doko-kara",
+   "options": [
+    {
+     "text": "バスはどこまで行きますか。",
+     "correct": false,
+     "why": "どこまで demande jusqu'où va le bus."
+    },
+    {
+     "text": "バスはどこから出ますか。",
+     "correct": true
+    },
+    {
+     "text": "バスは{何時|なんじ}に出ますか。",
+     "correct": false,
+     "why": "{何時|なんじ} demande l'heure du départ, pas l'endroit."
+    }
+   ]
+  },
+  {
+   "id": "l12-r1",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Cette fois, tu n'as pas de job aujourd'hui. Yuki t'invite à manger : accepte et demande où vous allez.",
+   "because": "ええ、ぜひ accepte ; どこへ demande la destination.",
+   "sentence": "l12-dokoe",
+   "options": [
+    {
+     "text": "すみません、今日はちょっと……。",
+     "correct": false,
+     "why": "C'est un refus, alors que tu es libre et que tu dois accepter."
+    },
+    {
+     "text": "ええ、ぜひ。いつ行きますか。",
+     "correct": false,
+     "why": "いつ demande « quand ». Yuki l'a déjà dit, これから, et on te demande où."
+    },
+    {
+     "text": "ええ、ぜひ。どこへ行きますか。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l12-r2",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Vous y allez en train. Demande quand arrive le prochain.",
+   "because": "次の電車 : le prochain train ; いつ : quand ; 来ます : venir, arriver.",
+   "sentence": "l12-nanji",
+   "options": [
+    {
+     "text": "次の電車はどこへ行きますか。",
+     "correct": false,
+     "why": "どこへ demande où va le train, pas quand il arrive."
+    },
+    {
+     "text": "次の電車はいつ来ますか。",
+     "correct": true
+    },
+    {
+     "text": "次の電車はどこから出ますか。",
+     "correct": false,
+     "why": "どこから demande d'où il part, pas à quel moment il arrive."
+    }
+   ]
+  },
+  {
+   "id": "l12-r3",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Vous avez le temps avant le train. Propose d'acheter les billets.",
+   "because": "切符を (les billets), puis 買いましょう pour proposer.",
+   "sentence": "l12-kippu",
+   "options": [
+    {
+     "text": "じゃ、{切符|きっぷ}を{買|か}いました。",
+     "correct": false,
+     "why": "ました dit que c'est déjà fait."
+    },
+    {
+     "text": "じゃ、{切符|きっぷ}を{売|う}りましょう。",
+     "correct": false,
+     "why": "{売|う}ります veut dire « vendre »."
+    },
+    {
+     "text": "じゃ、切符を買いましょう。",
+     "correct": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-/** Usage : tsx checks/run.ts [L02 …]. Avec une leçon, seule celle-ci est contrôlée, et l'audio pas encore fabriqué est ignoré. */
+/** Usage : tsx checks/run.ts [L02 M1 …]. Avec une leçon, seule celle-ci est contrôlée, et l'audio pas encore fabriqué est ignoré. */
 import { runChecks } from "./checks.ts";
 import { analyse, loadContent } from "./load.ts";
 
@@ -9,5 +9,5 @@ if (seules.length) {
 // Toutes les leçons sont lues : les lectures affichées dépendent des leçons précédentes.
 const issues = runChecks(input, analyse).filter((i) => !seules.length || seules.some((l) => i.where.startsWith(l) || i.where.startsWith(`${l.toLowerCase()}-`)));
 for (const i of issues) console.log(`${i.code}  ${i.where}  ${i.message}`);
-console.log(`${seules.length || input.lessons.length} leçon(s) contrôlée(s), dont ${input.published.length} publiée(s) : ${issues.length} problème(s)`);
-process.exit(issues.length || (seules.length && !seules.every((s) => input.lessons.some((l) => (l as { id?: string }).id === s))) ? 1 : 0);
+console.log(`${seules.length || input.lessons.length + input.tests.length} leçon(s) ou test(s) contrôlée(s), dont ${input.published.length} publiée(s) : ${issues.length} problème(s)`);
+process.exit(issues.length || (seules.length && !seules.every((s) => [...input.lessons, ...input.tests].some((l) => (l as { id?: string }).id === s))) ? 1 : 0);

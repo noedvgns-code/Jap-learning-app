@@ -1,5 +1,5 @@
 /** Mini-programme et leçon valides, réservés aux tests. Ce n'est pas du contenu de l'app. */
-import type { Lesson } from "../../schema/content.ts";
+import type { Lesson, ModuleTest } from "../../schema/content.ts";
 import type { Input } from "../../checks/types.ts";
 import { loadGrammar, loadParticles } from "../../checks/load.ts";
 import { readingOf } from "../../checks/japanese.ts";
@@ -53,6 +53,7 @@ export function validInput(): Input {
   const lesson = validLesson();
   return {
     lessons: [lesson],
+    tests: [],
     programme: [
       plan("L01", ["1311110", "1206900", "1579260", "1540170", "1198180", "1365850", "1554310", "1277450", "1547720"]),
       ...Array.from({ length: 37 }, (_, i) => plan(`L${String(i + 2).padStart(2, "0")}`, [])),
@@ -78,4 +79,19 @@ export function validInput(): Input {
     speakers: ["yuki", "leo"],
     places: ["sanctuaire"],
   };
+}
+
+/** Test d'un module réduit à la leçon L39. À placer dans un programme où L39 est seule en « M9 ». */
+export function withTest(): Input {
+  const input = validInput();
+  input.programme.find((p) => p.id === "L39")!.module = "M9";
+  const q = (id: string) => ({ lesson: "L39", exercise: { id, part: "B" as const, listen: false, because: "Raison.", type: "choice" as const, instruction: "Complète.", options: [{ text: "です", correct: true }, { text: "ます", correct: false, why: "ます s'attache à un verbe." }] } });
+  const test: ModuleTest = {
+    id: "M9", place: "sanctuaire", questions: [q("m9-a"), q("m9-b")],
+    sentences: [{ id: "m9-tomodachi", fr: "C'est un ami.", register: "poli", origin: { type: "generated" }, shows: ["desu"], review: "ok", seg: [{ t: "友達", r: "ともだち", w: "1540170" }, { t: "です" }, { t: "。" }] }],
+  };
+  input.tests = [test];
+  input.published.push("M9");
+  input.audio.push({ id: "phrase:m9-tomodachi", file: "t.mp3", reading: "ともだちです", voice: "a" });
+  return input;
 }

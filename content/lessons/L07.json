@@ -1,0 +1,1120 @@
+{
+ "id": "L07",
+ "title": "Au konbini à 2 h du matin",
+ "place": "konbini",
+ "goal": "Acheter de quoi manger : demander un article et son prix, comprendre la réponse, régler la question du sac.",
+ "able": "Tu sais demander un article, demander un prix, comprendre la réponse et prendre ou refuser un sac.",
+ "sentences": [
+  {
+   "id": "l07-ken-baito",
+   "seg": [
+    {
+     "t": "ケン",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "こんばんは",
+     "w": "1289480"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "アルバイト",
+     "w": "1019420"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Bonsoir, Ken. Vous faites un petit boulot ici ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l07-hai-baito",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "アルバイト",
+     "w": "1019420"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, c'est mon petit boulot.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l07-bento-ocha",
+   "seg": [
+    {
+     "t": "この",
+     "w": "1582920"
+    },
+    {
+     "t": "お弁当",
+     "r": "おべんとう",
+     "w": "1513065"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "お茶",
+     "r": "おちゃ",
+     "w": "1002430"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ce bento et un thé, s'il vous plaît.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "wo-kudasai"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l07-roppyaku",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "600",
+     "r": "ろっぴゃく"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "w": "1175570"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Très bien. Ça fait 600 yens.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l07-fukuro-ikura",
+   "seg": [
+    {
+     "t": "袋",
+     "r": "ふくろ",
+     "w": "1411070"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "いくら",
+     "w": "1219980"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Le sac, c'est combien ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ikura"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l07-fukuro-goen",
+   "seg": [
+    {
+     "t": "袋",
+     "r": "ふくろ",
+     "w": "1411070"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "5",
+     "r": "ご"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "w": "1175570"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Le sac, c'est 5 yens.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l07-fukuro-daijoubu",
+   "seg": [
+    {
+     "t": "じゃあ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "袋",
+     "r": "ふくろ",
+     "w": "1411070"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "大丈夫",
+     "r": "だいじょうぶ",
+     "w": "1414150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Alors je me passe de sac.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l07-pan-ikura",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "この",
+     "w": "1582920"
+    },
+    {
+     "t": "パン",
+     "w": "1103090"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "いくら",
+     "w": "1219980"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Excusez-moi, ce pain, il coûte combien ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ikura"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l07-hyakunijuu",
+   "seg": [
+    {
+     "t": "120",
+     "r": "ひゃくにじゅう"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "w": "1175570"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "120 yens.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l07-pan-gyuunyuu",
+   "seg": [
+    {
+     "t": "じゃあ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "パン",
+     "w": "1103090"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "牛乳",
+     "r": "ぎゅうにゅう",
+     "w": "1231590"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Alors, du pain et du lait, s'il vous plaît.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "wo-kudasai"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l07-sanbyaku",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "300",
+     "r": "さんびゃく"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "w": "1175570"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Très bien. Ça fait 300 yens.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l07-fukuro-mo",
+   "seg": [
+    {
+     "t": "袋",
+     "r": "ふくろ",
+     "w": "1411070"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Un sac aussi, s'il vous plaît.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l07-mizu",
+   "seg": [
+    {
+     "t": "水",
+     "r": "みず",
+     "w": "1371260"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "De l'eau, s'il vous plaît.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "143718",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "wo-kudasai"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l07-koohii",
+   "seg": [
+    {
+     "t": "コーヒー",
+     "w": "1049180"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Un café, s'il vous plaît.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "224884",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "wo-kudasai"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l07-tamago",
+   "seg": [
+    {
+     "t": "卵",
+     "r": "たまご",
+     "w": "1549140"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "いくら",
+     "w": "1219980"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "fr": "Les œufs, c'est combien ?",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "10159570",
+    "author": "small_snow"
+   },
+   "shows": [
+    "ikura"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l07-konbini-doko",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "コンビニ",
+     "w": "1053280"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どこ",
+     "w": "1577140"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Excusez-moi, où est-ce qu'il y a une supérette ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": "leo",
+   "sentence": "l07-ken-baito"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l07-hai-baito"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l07-bento-ocha"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l07-roppyaku"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l07-fukuro-ikura"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l07-fukuro-goen"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l07-fukuro-daijoubu"
+  }
+ ],
+ "explanations": [
+  {
+   "grammar": "wo-kudasai",
+   "title": "Demander quelque chose : X をください",
+   "body": "Nomme d'abord la chose, ajoute を, puis ください : {水|みず}をください, « de l'eau, s'il vous plaît ». を marque ce que tu demandes. Il s'écrit avec le caractère « wo » mais se lit « o ». Pour deux choses, relie-les avec と et ne mets を qu'à la fin : お{弁当|べんとう}とお{茶|ちゃ}をください. Pour une chose de plus, も prend la place de を : {袋|ふくろ}もください, « un sac aussi ». Pour ce que tu montres du doigt : これをください.",
+   "trap": "L'ordre est l'inverse du français : « donnez-moi de l'eau » devient « de l'eau を donnez ». ください vient toujours après la chose. Et pas de mot pour « un », « de la » ou « des » : {水|みず} suffit.",
+   "register": "ください est poli et direct : il convient dans un magasin ou un restaurant. À l'oral, を tombe souvent : {水|みず}ください. Tu entendras aussi お{願|ねが}いします à la place de をください, le même mot que dans よろしくお{願|ねが}いします.",
+   "examples": [
+    "l07-bento-ocha",
+    "l07-mizu",
+    "l07-koohii",
+    "l07-pan-gyuunyuu"
+   ],
+   "refs": [
+    "https://www.tofugu.com/japanese-grammar/kudasai/",
+    "https://imabi.org/the-particle-wo-%e3%82%92-i/"
+   ]
+  },
+  {
+   "grammar": "ikura",
+   "title": "Demander un prix : いくらですか",
+   "body": "Annonce la chose avec は, puis いくらですか : {卵|たまご}はいくらですか, « les œufs, c'est combien ? ». La réponse donne le nombre, {円|えん} et です. Les centaines se font avec {百|ひゃく} : {100円|ひゃくえん}, {200円|にひゃくえん}, {500円|ごひゃくえん}. Trois changent de son : {300円|さんびゃくえん}, {600円|ろっぴゃくえん}, {800円|はっぴゃくえん}. On ajoute le reste derrière : {120円|ひゃくにじゅうえん}, {450円|よんひゃくごじゅうえん}. Mille se dit {千|せん}, avec {3000円|さんぜんえん} et {8000円|はっせんえん}. Devant {円|えん}, quatre se lit よ : {4円|よえん}.",
+   "trap": "Ne confonds pas いくら, le prix, et いくつ, le nombre d'objets ou l'âge. {円|えん} se lit « en » : on n'entend pas le « y » de « yen ».",
+   "register": "いくらですか est poli et passe partout. Plus soigné, おいくらですか s'entend aussi.",
+   "examples": [
+    "l07-fukuro-ikura",
+    "l07-tamago",
+    "l07-pan-ikura"
+   ],
+   "refs": [
+    "https://imabi.org/to-cost-money-terminology/",
+    "https://imabi.org/counters-with-sino-japanese-numbers-i/",
+    "https://imabi.org/sino-japanese-numbers-2/"
+   ]
+  }
+ ],
+ "guided": {
+  "sentence": "l07-bento-ocha",
+  "intro": "Tu es à la caisse. Tu veux le bento que tu viens de poser et un thé. Construis la demande morceau par morceau.",
+  "steps": [
+   {
+    "upto": 2,
+    "text": "Montre ce que tu veux : この, « ce …-ci », puis お{弁当|べんとう}."
+   },
+   {
+    "upto": 4,
+    "text": "Ajoute la deuxième chose avec と, « et » : お{茶|ちゃ}."
+   },
+   {
+    "upto": 5,
+    "text": "Pose を après toute la liste, une seule fois. Il se lit « o »."
+   },
+   {
+    "upto": 7,
+    "text": "Termine par ください. La demande est complète et polie."
+   }
+  ]
+ },
+ "roleplay": [
+  {
+   "exercise": "l07-r1",
+   "speaker": "leo",
+   "sentence": "l07-pan-ikura"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l07-hyakunijuu"
+  },
+  {
+   "exercise": "l07-r2",
+   "speaker": "leo",
+   "sentence": "l07-pan-gyuunyuu"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l07-sanbyaku"
+  },
+  {
+   "exercise": "l07-r3",
+   "speaker": "leo",
+   "sentence": "l07-fukuro-mo"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l07-fukuro-goen"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l07-e1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu es à la caisse et tu veux savoir le prix du bento que tu tiens. Que dis-tu ?",
+   "because": "いくら demande un prix, et この désigne le bento que tu tiens.",
+   "options": [
+    {
+     "text": "このお弁当はいくつですか。",
+     "correct": false,
+     "why": "いくつ demande un nombre d'objets ou un âge, pas un prix."
+    },
+    {
+     "text": "このお弁当はいくらですか。",
+     "correct": true
+    },
+    {
+     "text": "このお弁当はどこですか。",
+     "correct": false,
+     "why": "どこ demande un lieu. Le bento est déjà dans tes mains."
+    }
+   ]
+  },
+  {
+   "id": "l07-e2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu veux un thé. Demande-le à la caisse.",
+   "because": "La chose, puis をください.",
+   "options": [
+    {
+     "text": "お茶をください。",
+     "correct": true
+    },
+    {
+     "text": "お茶はいくらですか。",
+     "correct": false,
+     "why": "Tu demandes le prix du thé, pas le thé."
+    },
+    {
+     "text": "お茶はどこですか。",
+     "correct": false,
+     "why": "Tu demandes où est le thé. À la caisse, tu veux qu'on te le donne."
+    }
+   ]
+  },
+  {
+   "id": "l07-e3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Demande un bento et un thé, les deux. Complète : お弁当＿お茶をください。",
+   "because": "と relie les deux choses que tu demandes.",
+   "options": [
+    {
+     "text": "は",
+     "correct": false,
+     "why": "は annonce de quoi on parle. Il ne réunit pas deux choses dans une même demande."
+    },
+    {
+     "text": "か",
+     "correct": false,
+     "why": "Entre deux noms, か veut dire « ou » : la caisse ne saurait pas quoi te donner."
+    },
+    {
+     "text": "と",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l07-e4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu tends à la caisse l'article que tu tiens. Comment dis-tu « Celui-ci, s'il vous plaît » ?",
+   "because": "これ remplace le nom de la chose, puis をください.",
+   "options": [
+    {
+     "text": "このをください。",
+     "correct": false,
+     "why": "この se met toujours devant un nom. Tout seul, il faut これ."
+    },
+    {
+     "text": "これをください。",
+     "correct": true
+    },
+    {
+     "text": "これはいくらですか。",
+     "correct": false,
+     "why": "C'est « combien coûte ceci ? » : tu n'as encore rien demandé."
+    }
+   ]
+  },
+  {
+   "id": "l07-e5",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Comment se lit le prix 300円 ?",
+   "because": "Après さん, {百|ひゃく} se prononce びゃく : さんびゃくえん.",
+   "options": [
+    {
+     "text": "さんひゃくえん",
+     "correct": false,
+     "why": "Après さん, le son change : on ne garde pas ひゃく."
+    },
+    {
+     "text": "さんびゃくえん",
+     "correct": true
+    },
+    {
+     "text": "さんぜんえん",
+     "correct": false,
+     "why": "C'est 3 000 yens : ぜん appartient à {千|せん}, mille."
+    }
+   ]
+  },
+  {
+   "id": "l07-e6",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute la caisse. Combien dois-tu payer ?",
+   "because": "ろっぴゃく, c'est six cents.",
+   "sentence": "l07-roppyaku",
+   "listen": true,
+   "options": [
+    {
+     "text": "600 yens.",
+     "correct": true
+    },
+    {
+     "text": "800 yens.",
+     "correct": false,
+     "why": "Huit cents se dit はっぴゃく."
+    },
+    {
+     "text": "60 yens.",
+     "correct": false,
+     "why": "Soixante se dit ろくじゅう : tu aurais entendu じゅう."
+    }
+   ]
+  },
+  {
+   "id": "l07-e7",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Léo. Que décide-t-il pour le sac ?",
+   "because": "袋は大丈夫です : ici, 大丈夫 veut dire « pas la peine ».",
+   "sentence": "l07-fukuro-daijoubu",
+   "listen": true,
+   "options": [
+    {
+     "text": "Il en demande un.",
+     "correct": false,
+     "why": "Pour en demander un, il dirait {袋|ふくろ}もください."
+    },
+    {
+     "text": "Il demande son prix.",
+     "correct": false,
+     "why": "Pour le prix, tu aurais entendu いくら."
+    },
+    {
+     "text": "Il n'en veut pas.",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l07-e8",
+   "part": "B",
+   "type": "order",
+   "instruction": "Demande du pain et du lait.",
+   "because": "じゃあ ouvre la phrase, と relie les deux choses, を vient après la liste, ください ferme.",
+   "sentence": "l07-pan-gyuunyuu",
+   "pieces": [
+    "を",
+    "牛乳",
+    "ください",
+    "じゃあ",
+    "と",
+    "パン"
+   ],
+   "accepted": [
+    [
+     "じゃあ",
+     "パン",
+     "と",
+     "牛乳",
+     "を",
+     "ください"
+    ],
+    [
+     "じゃあ",
+     "牛乳",
+     "と",
+     "パン",
+     "を",
+     "ください"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "じゃあ",
+      "パン",
+      "を",
+      "牛乳",
+      "と",
+      "ください"
+     ],
+     "why": "を se place après toute la liste, juste avant ください."
+    },
+    {
+     "order": [
+      "じゃあ",
+      "ください",
+      "パン",
+      "と",
+      "牛乳",
+      "を"
+     ],
+     "why": "Le français commence par « donnez-moi » ; en japonais, ください vient à la fin."
+    }
+   ]
+  },
+  {
+   "id": "l07-e9",
+   "part": "B",
+   "type": "order",
+   "instruction": "Demande le prix de ce pain.",
+   "because": "D'abord la chose, このパンは, puis la question いくらですか.",
+   "pieces": [
+    "いくら",
+    "このパン",
+    "ですか",
+    "は"
+   ],
+   "accepted": [
+    [
+     "このパン",
+     "は",
+     "いくら",
+     "ですか"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "いくら",
+      "は",
+      "このパン",
+      "ですか"
+     ],
+     "why": "は suit la chose dont on parle. Le mot interrogatif いくら vient ensuite."
+    }
+   ]
+  },
+  {
+   "id": "l07-e10",
+   "part": "B",
+   "type": "input",
+   "instruction": "Écoute et écris ce que tu entends.",
+   "because": "袋はいくらですか : « le sac, c'est combien ? »",
+   "sentence": "l07-fukuro-ikura",
+   "listen": true,
+   "accepted": [
+    "袋はいくらですか",
+    "ふくろはいくらですか"
+   ],
+   "mistakes": [
+    {
+     "text": "ふくろわいくらですか",
+     "why": "La particule qui se dit « wa » s'écrit は."
+    },
+    {
+     "text": "袋はいくつですか",
+     "why": "いくつ demande un nombre. Tu as entendu いくら, le prix."
+    }
+   ]
+  },
+  {
+   "id": "l07-e11",
+   "part": "B",
+   "type": "input",
+   "instruction": "Tu as soif. Demande de l'eau à la caisse, poliment.",
+   "because": "水をください. On dit aussi お水, un peu plus soigné, et お{願|ねが}いします à la place de をください.",
+   "accepted": [
+    "水をください",
+    "みずをください",
+    "お水をください",
+    "おみずをください",
+    "水ください",
+    "みずください",
+    "お水ください",
+    "おみずください",
+    "水をお願いします",
+    "みずをお願いします",
+    "お水をお願いします",
+    "おみずをお願いします",
+    "水をおねがいします",
+    "みずをおねがいします",
+    "お水をおねがいします",
+    "おみずをおねがいします",
+    "水お願いします",
+    "お水お願いします",
+    "みずおねがいします",
+    "おみずおねがいします",
+    "すみません、水をください",
+    "すみません、みずをください",
+    "すみません、お水をください",
+    "すみません、おみずをください",
+    "すみません、水ください",
+    "すみません、お水ください",
+    "すみません、水をお願いします",
+    "すみません、お水をお願いします"
+   ],
+   "mistakes": [
+    {
+     "text": "水です",
+     "why": "C'est « c'est de l'eau » : tu ne demandes rien."
+    },
+    {
+     "text": "水はいくらですか",
+     "why": "Tu demandes le prix de l'eau, pas l'eau elle-même."
+    },
+    {
+     "text": "ください水",
+     "why": "ください vient après la chose demandée."
+    }
+   ]
+  },
+  {
+   "id": "l07-e12",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Dans la rue, tu cherches une supérette. Demande à un passant.",
+   "because": "すみません ouvre la demande, puis どこですか demande le lieu.",
+   "sentence": "l07-konbini-doko",
+   "options": [
+    {
+     "text": "すみません、コンビニはいくらですか。",
+     "correct": false,
+     "why": "いくら demande un prix : tu demanderais combien coûte la supérette."
+    },
+    {
+     "text": "すみません、コンビニはどこですか。",
+     "correct": true
+    },
+    {
+     "text": "すみません、コンビニは何ですか。",
+     "correct": false,
+     "why": "何 demande ce qu'est la chose : « une supérette, c'est quoi ? »."
+    }
+   ]
+  },
+  {
+   "id": "l07-r1",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Tu es à la caisse de Ken avec un pain dont tu ne connais pas le prix. Attire son attention et demande-le.",
+   "because": "すみません ouvre, このパンは dit de quoi tu parles, いくらですか demande le prix.",
+   "sentence": "l07-pan-ikura",
+   "options": [
+    {
+     "text": "すみません、このパンはいくつですか。",
+     "correct": false,
+     "why": "いくつ demande combien de pains, pas leur prix."
+    },
+    {
+     "text": "すみません、このパンはいくらですか。",
+     "correct": true
+    },
+    {
+     "text": "すみません、このパンは何ですか。",
+     "correct": false,
+     "why": "Tu demandes ce que c'est. Tu sais déjà que c'est du pain."
+    }
+   ]
+  },
+  {
+   "id": "l07-r2",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Le prix te convient. Prends le pain, avec du lait.",
+   "because": "Les deux choses reliées par と, puis をください.",
+   "sentence": "l07-pan-gyuunyuu",
+   "options": [
+    {
+     "text": "じゃあ、パンと牛乳は大丈夫です。",
+     "correct": false,
+     "why": "Tu refuses les deux : « pas la peine »."
+    },
+    {
+     "text": "じゃあ、パンと牛乳はいくらですか。",
+     "correct": false,
+     "why": "Tu demandes le prix au lieu d'acheter."
+    },
+    {
+     "text": "じゃあ、パンと牛乳をください。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l07-r3",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Cette fois, tu veux aussi un sac.",
+   "because": "も veut dire « aussi » : le sac s'ajoute à tes achats.",
+   "sentence": "l07-fukuro-mo",
+   "options": [
+    {
+     "text": "袋もください。",
+     "correct": true
+    },
+    {
+     "text": "袋は大丈夫です。",
+     "correct": false,
+     "why": "C'est refuser le sac."
+    },
+    {
+     "text": "袋はいくらですか。",
+     "correct": false,
+     "why": "Tu demandes seulement le prix : tu n'as pas dit que tu en voulais un."
+    }
+   ]
+  }
+ ]
+}

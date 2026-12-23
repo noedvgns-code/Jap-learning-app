@@ -2,7 +2,7 @@
  * Contrôles bloquants. Une leçon ne sort que si la liste rendue est vide.
  * Chaque code a au moins une erreur volontaire dans tests/checks/.
  */
-import { EVERYWHERE, Lesson, type Exercise, type Segment } from "../schema/content.ts";
+import { EVERYWHERE, Lesson, ModuleTest, unitOf, type Exercise, type Segment, type Unit } from "../schema/content.ts";
 import { hasKanji, isNumber, matchesWord, normalize, numberReadings, readingOf, textOf, toHiragana } from "./japanese.ts";
 import { annote, lexiqueDe, parties, surTextes } from "../schema/lectures.ts";
 import type { Analyse, Input, Issue, Token } from "./types.ts";
@@ -31,16 +31,33 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
     }
   }
 
-  duplicates(input, lessons, add);
-
   const rank = new Map(input.programme.map((l, i) => [l.id, i]));
+  /** Leçons, puis tests de module : un test vient juste après la dernière leçon de son module. */
+  const units: Unit[] = [...lessons];
+  for (const [i, raw] of input.tests.entries()) {
+    const r = ModuleTest.safeParse(raw);
+    if (!r.success) {
+      const id = (raw as { id?: unknown } | null)?.id;
+      for (const e of r.error.issues) add("S01", String(id ?? `test n° ${i + 1}`), `${e.path.join(".")} : ${e.message}`);
+      continue;
+    }
+    const t = r.data, module = input.programme.filter((p) => p.module === t.id), last = module.at(-1);
+    if (last) rank.set(t.id, rank.get(last.id)!);
+    units.push(unitOf(t));
+    for (const q of t.questions) if (!module.some((p) => p.id === q.lesson)) add("T01", `${t.id}/${q.exercise.id}`, `question sur ${q.lesson}, qui n'est pas dans ce module`);
+    for (const p of module) if (t.questions.filter((q) => q.lesson === p.id).length < 2) add("T01", t.id, `moins de deux questions sur ${p.id}`);
+    if (input.published.includes(t.id)) for (const p of module) if (!input.published.includes(p.id)) add("T01", t.id, `test publié avant la leçon ${p.id}`);
+  }
+
+  duplicates(input, units, add);
+
   const grammar = new Map(input.grammar.map((g) => [g.id, g]));
   const wordLesson = new Map(input.programme.flatMap((l) => l.words.map((w) => [w, l.id] as const)));
-  const cited = lessons.flatMap((l) => citations(l, lessons, input));
+  const cited = units.flatMap((l) => citations(l, units, input, rank));
   const analysis = analyse({
-    sentences: [...lessons.flatMap((l) => l.sentences.map((s) => ({ id: s.id, text: textOf(s.seg) }))), ...cited.map((c, i) => ({ id: `cite:${i}`, text: c.text }))],
+    sentences: [...units.flatMap((l) => l.sentences.map((s) => ({ id: s.id, text: textOf(s.seg) }))), ...cited.map((c, i) => ({ id: `cite:${i}`, text: c.text }))],
     words: [...new Set([
-      ...lessons.flatMap((l) => l.sentences.flatMap((s) => s.seg.flatMap((g) => g.w ?? []))),
+      ...units.flatMap((l) => l.sentences.flatMap((s) => s.seg.flatMap((g) => g.w ?? []))),
       ...input.programme.filter((p) => input.published.includes(p.id)).flatMap((p) => p.words),
     ])],
   });
@@ -60,11 +77,11 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
     }
   }
 
-  for (const lesson of lessons) {
-    const here = rank.get(lesson.id);
-    const plan = here === undefined ? undefined : input.programme[here];
+  for (const lesson of units) {
+    const here = rank.get(lesson.id), isTest = lesson.id.startsWith("M");
+    const plan = here === undefined ? undefined : isTest ? { words: [], grammar: [] } : input.programme[here];
     if (here === undefined || !plan) {
-      add("I01", lesson.id, "leçon absente du programme");
+      add("I01", lesson.id, isTest ? "module absent du programme" : "leçon absente du programme");
       continue;
     }
     const isKnown = (at: string | undefined) => at !== undefined && (rank.get(at) ?? Infinity) <= here;
@@ -194,10 +211,11 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
       voix.set(l.sentence, l.speaker);
     }
     for (const s of lesson.sentences) if (s.speaker && !input.speakers.includes(s.speaker)) add("I01", `${lesson.id}/${s.id}`, `personnage inconnu : ${s.speaker}`);
-    const model = lesson.sentences.find((s) => s.id === lesson.guided.sentence);
-    if (!model) add("I01", lesson.id, `exemple guidé : phrase inconnue ${lesson.guided.sentence}`);
+    const guided = lesson.guided, model = lesson.sentences.find((s) => s.id === guided?.sentence);
+    if (!guided) { /* Un test n'a pas d'exemple guidé. */ }
+    else if (!model) add("I01", lesson.id, `exemple guidé : phrase inconnue ${guided.sentence}`);
     else {
-      const upto = lesson.guided.steps.map((x) => x.upto);
+      const upto = guided.steps.map((x) => x.upto);
       const words = model.seg.filter((x) => !/^[。、！？]+$/.test(x.t)).length;
       if (upto.some((n, i) => n <= (upto[i - 1] ?? 0)) || (upto.at(-1) ?? 0) < words || upto.at(-1)! > model.seg.length) {
         add("E05", `${lesson.id}/guide`, "les étapes ne construisent pas la phrase entière, dans l'ordre");
@@ -226,19 +244,22 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
     if (!usedExceptions.has(k) && x.sentence !== EVERYWHERE) add("X01", x.sentence, `exception de lecture inutile pour ${x.segment}`);
   }
   for (const id of input.published) {
-    if (!lessons.some((l) => l.id === id)) add("I01", id, "leçon publiée introuvable ou invalide");
+    if (!units.some((l) => l.id === id)) add("I01", id, "leçon publiée introuvable ou invalide");
   }
   return issues;
 }
 
+/** Phrases qui donnent leurs lectures aux textes de cette page : les leçons déjà vues, et les siennes. Un test n'influence jamais une leçon. */
+export const vuesDe = <T extends { id: string }>(ici: T, toutes: readonly T[], rank: ReadonlyMap<string, number>) => toutes.filter((l) => l.id === ici.id || (!l.id.startsWith("M") && (rank.get(l.id) ?? Infinity) <= rank.get(ici.id)!));
+
 interface Citation { at: string; text: string; marks: { t: string; r?: string; begin: number }[] }
 
 /** Suites de japonais citées dans les textes d'une leçon, avec la lecture que l'app affichera. Celles que l'auteur a écrites lui-même ne sont pas comparées. */
-function citations(lesson: Lesson, lessons: Lesson[], input: Input): Citation[] {
-  const rank = new Map(input.programme.map((l, i) => [l.id, i])), here = rank.get(lesson.id);
+function citations(lesson: Unit, units: Unit[], input: Input, rank: Map<string, number>): Citation[] {
+  const here = rank.get(lesson.id);
   if (here === undefined) return [];
   const words = input.programme.slice(0, here + 1).reverse().flatMap((p) => p.words.flatMap((w) => input.mots.get(w) ?? []));
-  const lexique = lexiqueDe(lessons.filter((l) => (rank.get(l.id) ?? Infinity) <= here), words);
+  const lexique = lexiqueDe(vuesDe(lesson, units, rank), words);
   const out: Citation[] = [], seen = new Set<string>();
   const cite = (raw: string, ou: string) => {
     let run: Citation | null = null;
@@ -262,7 +283,7 @@ function citations(lesson: Lesson, lessons: Lesson[], input: Input): Citation[] 
 }
 
 /** Chaque réplique à trouver renvoie à un exercice « jeu » dont la bonne réponse est bien la phrase dite ensuite. */
-function checkRoleplay(lesson: Lesson, add: Add) {
+function checkRoleplay(lesson: Unit, add: Add) {
   const used = new Set<string>();
   for (const turn of lesson.roleplay) {
     if (!("exercise" in turn)) continue;
@@ -314,7 +335,7 @@ function checkExercise(ex: Exercise, at: string, add: Add) {
   }
 }
 
-function duplicates(input: Input, lessons: Lesson[], add: Add) {
+function duplicates(input: Input, lessons: Unit[], add: Add) {
   const once = (kind: string, ids: string[]) => {
     const seen = new Set<string>();
     for (const id of ids) {

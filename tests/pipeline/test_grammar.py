@@ -52,6 +52,13 @@ def found(text):
     ("食べ始める。", "hajimeru-owaru"),
     ("行くことになっている。", "koto-ni-natte-iru"),
     ("だから、行かない。", "connecteurs-recit"),
+    ("昨日は勉強しませんでした。", "mashita-masen"),
+    ("駅から家まで歩く。", "kara-made"),
+    ("雨がやむまで待つ。", "made-madeni"),
+    ("六時までに帰る。", "made-madeni"),
+    ("食事の前に手を洗う。", "mae-ato"),
+    ("店の前に猫がいます。", "positions"),
+    ("買い物に行く。", "ni-iku"),
 ])
 def test_reconnait(text, gid):
     assert gid in found(text)
@@ -59,6 +66,9 @@ def test_reconnait(text, gid):
 
 @pytest.mark.parametrize("text,gid", [
     ("水をください。", "nasai-ordre"),
+    ("店の前に猫がいます。", "mae-ato"),
+    ("八時まで働きます。", "made-madeni"),
+    ("一緒に行きませんか。", "ni-iku"),
     ("水をください。", "sonkeigo"),
     ("ありがとうございます。", "kenjougo"),
     ("雨が降るそうだ。", "sou-da-apparence"),

@@ -101,6 +101,14 @@ export const Lesson = z.strictObject({
   exercises: z.array(Exercise),
 });
 
+/** Test de fin de module : phrases inédites, chaque question renvoie à la leçon à revoir. Mêmes contrôles qu'une leçon. */
+export const ModuleTest = z.strictObject({
+  id: z.string().regex(/^M\d{1,2}$/),
+  place: slug,
+  sentences: z.array(Sentence),
+  questions: z.array(z.strictObject({ lesson: lessonId, exercise: Exercise })).min(1),
+});
+
 export const GrammarPoint = z.strictObject({
   id: slug,
   title: text,
@@ -145,7 +153,7 @@ export const Speaker = z.strictObject({ name: text, voice: z.strictObject({ styl
 
 /** Objets à toucher dans un décor : centre et rayon, en pixels du décor. */
 const spot = z.tuple([z.number(), z.number(), z.number()]);
-export const Place = z.strictObject({ /** Sous un toit : pas de feuilles qui tombent. */ interieur: z.literal(true).optional(), objects: z.array(z.strictObject({ w: wordId, portrait: spot, paysage: spot })) });
+export const Place = z.strictObject({ /** Lieu couvert ou bord de mer : pas de feuilles qui tombent. */ sansFeuilles: z.literal(true).optional(), objects: z.array(z.strictObject({ w: wordId, portrait: spot, paysage: spot })) });
 
 export type Speaker = z.infer<typeof Speaker>;
 export type Place = z.infer<typeof Place>;
@@ -153,6 +161,10 @@ export type Segment = z.infer<typeof Segment>;
 export type Sentence = z.infer<typeof Sentence>;
 export type Exercise = z.infer<typeof Exercise>;
 export type Lesson = z.infer<typeof Lesson>;
+export type ModuleTest = z.infer<typeof ModuleTest>;
+/** Ce que les contrôles et la pose des lectures savent traiter : une leçon, ou un test ramené à la même forme. */
+export type Unit = Omit<Lesson, "guided"> & { guided: Lesson["guided"] | null };
+export const unitOf = (t: ModuleTest): Unit => ({ id: t.id, title: t.id, place: t.place, goal: "", able: "", sentences: t.sentences, dialogue: [], explanations: [], guided: null, roleplay: [], exercises: t.questions.map((q) => q.exercise) });
 export type GrammarPoint = z.infer<typeof GrammarPoint>;
 export type Particle = z.infer<typeof Particle>;
 export type ProgrammeLesson = z.infer<typeof ProgrammeLesson>;

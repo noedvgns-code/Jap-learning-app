@@ -26,5 +26,68 @@
     "written": "よねんせい",
     "sudachi": "よんねんせい",
     "reason": "Devant 年, quatre se lit よ : JMdict donne よねんせい pour 四年生."
+  },
+  {
+    "sentence": "*",
+    "segment": "何時",
+    "written": "なんじ",
+    "sudachi": "なんどき",
+    "reason": "« Quelle heure » : JMdict 1188770 donne なんじ."
+  },
+  {
+    "sentence": "*",
+    "segment": "何時",
+    "written": "なんじ",
+    "sudachi": "いつ",
+    "reason": "« Quelle heure » : JMdict 1188770 donne なんじ."
+  },
+  {
+    "sentence": "*",
+    "segment": "何分",
+    "written": "なんぷん",
+    "sudachi": "なんぶん",
+    "reason": "« Combien de minutes » : JMdict 1189320 donne なんぷん."
+  },
+  {
+    "sentence": "*",
+    "segment": "四時",
+    "written": "よじ",
+    "sudachi": "よんじ",
+    "reason": "Heure à lecture fixe : JMdict 1307230 donne よじ."
+  },
+  {
+    "sentence": "*",
+    "segment": "4時",
+    "written": "よじ",
+    "sudachi": "よんじ",
+    "reason": "Heure à lecture fixe : JMdict 1307230 donne よじ."
+  },
+  {
+    "sentence": "*",
+    "segment": "七時",
+    "written": "しちじ",
+    "sudachi": "ななじ",
+    "reason": "Heure à lecture fixe : JMdict 2845363 donne しちじ."
+  },
+  {
+    "sentence": "*",
+    "segment": "7時",
+    "written": "しちじ",
+    "sudachi": "ななじ",
+    "reason": "Heure à lecture fixe : JMdict 2845363 donne しちじ."
+  },
+  {
+    "sentence": "*",
+    "segment": "九時",
+    "written": "くじ",
+    "sudachi": "きゅうじ",
+    "reason": "Heure à lecture fixe : JMdict 2845349 donne くじ."
+  },
+  {
+    "sentence": "*",
+    "segment": "9時",
+    "written": "くじ",
+    "sudachi": "きゅうじ",
+    "reason": "Heure à lecture fixe : JMdict 2845349 donne くじ."
   }
 ]

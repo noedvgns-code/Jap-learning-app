@@ -8,7 +8,7 @@ it("la police contient tous les caractères affichés (sinon : npm run police)",
   expect([...caracteres()].filter((c) => !police.has(c))).toEqual([]);
 });
 
-const { sommaire, paquets } = assemble(true);
+const { sommaire, paquets, tests } = assemble(true);
 
 it("chaque leçon tient dans son budget hors ligne, et chaque son annoncé existe", () => {
   for (const [id, p] of Object.entries(paquets)) {
@@ -33,6 +33,14 @@ it("un paquet se suffit à lui-même : fiches, kanji, tracés, voix", () => {
   }
 });
 
+it("un test de module n'emploie que des mots dont la fiche existe, et ne montre aucune phrase de leçon", () => {
+  const fiches = new Set(Object.values(paquets).flatMap((p) => Object.keys(p.fiches))), dits = new Set(Object.values(paquets).flatMap((p) => p.lecon.sentences.map((s) => s.id)));
+  for (const [id, { test }] of Object.entries(tests)) for (const s of test.sentences) {
+    expect(dits.has(s.id), `${id} ${s.id}`).toBe(false);
+    for (const g of s.seg) if (g.w) expect(fiches.has(g.w), `${id} ${s.id} ${g.t}`).toBe(true);
+  }
+});
+
 it("le sommaire annonce les mêmes cartes que les paquets", () => {
   for (const l of sommaire.lecons) {
     const p = paquets[l.id]!.plan;
@@ -46,6 +54,7 @@ it("chaque lieu a sa petite image", () => {
 
 it("aucune leçon non publiée n'entre dans l'app", () => {
   const publiees = JSON.parse(readFileSync("content/published.json", "utf8")) as string[], a = assemble(false);
-  expect(a.sommaire.lecons.map((l) => l.id)).toEqual(publiees);
-  expect(Object.keys(a.paquets)).toEqual(publiees);
+  expect(a.sommaire.lecons.map((l) => l.id)).toEqual(publiees.filter((x) => x.startsWith("L")));
+  expect([...Object.keys(a.paquets), ...Object.keys(a.tests)]).toEqual(publiees);
+  expect(Object.keys(a.sommaire.tests)).toEqual(Object.keys(a.tests));
 });

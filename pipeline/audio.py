@@ -68,15 +68,16 @@ def demandes() -> list[dict]:
     reglages = json.loads((ROOT / "content/accents.json").read_text("utf-8"))
     names, retombe = reglages.get("noms", {}), set(reglages.get("retombe", []))
     out, ids = [], []
-    for f in sorted((ROOT / "content/lessons").glob("*.json")):
+    for f in [*sorted((ROOT / "content/lessons").glob("*.json")), *sorted((ROOT / "content/tests").glob("*.json"))]:
         lesson = json.loads(f.read_text("utf-8"))
         # Une phrase est dite par le personnage qui la prononce dans la leçon.
-        who = {t["sentence"]: t["speaker"] for t in lesson["dialogue"] + lesson["roleplay"]}
+        who = {t["sentence"]: t["speaker"] for t in lesson.get("dialogue", []) + lesson.get("roleplay", [])}
         for s in lesson["sentences"]:
             v = speakers[who.get(s["id"]) or s.get("speaker") or PAR_DEFAUT]["voice"]
             text = "".join(names.get(x["t"], x["t"]) if x.get("name") else x["t"] for x in s["seg"])
             out.append({"id": f"phrase:{s['id']}", "text": text, "autres": [text.replace(x["t"], x["r"]) for x in s["seg"] if x.get("r") and not x.get("name")], "monte": text.endswith("か。") and f"phrase:{s['id']}" not in retombe, "reading": lecture(s["seg"]), "sound": attendu(s["seg"]), "voice": v})
-        ids += programme[lesson["id"]]["words"]
+        if lesson["id"] in programme:
+            ids += programme[lesson["id"]]["words"]
     for f in sorted((ROOT / "content/places").glob("*.json")):
         ids += [o["w"] for o in json.loads(f.read_text("utf-8"))["objects"]]
     for i in dict.fromkeys(ids):

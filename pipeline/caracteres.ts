@@ -1,5 +1,5 @@
 /** Caractères japonais (et chiffres) que l'app affiche. Sert à réduire la police, et au test qui vérifie qu'il n'en manque aucun. */
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -13,6 +13,7 @@ export function caracteres(): Set<string> {
   const words = new Set([...plan.flatMap((p) => p.words), ...readdirSync(join(ROOT, "content/places")).flatMap((f) => [...read(`content/places/${f}`).matchAll(/"(\d{7})"/g)].map((m) => m[1]!))]);
   const texte = [
     ...lessons.map((f) => read(`content/lessons/${f}`)),
+    ...(existsSync(join(ROOT, "content/tests")) ? readdirSync(join(ROOT, "content/tests")).map((f) => read(`content/tests/${f}`)) : []),
     read("content/word-notes.json"),
     ...readdirSync(join(ROOT, "content/notes")).map((f) => read(`content/notes/${f}`)),
     JSON.stringify((JSON.parse(read("data/words.json")) as { id: string }[]).filter((w) => words.has(w.id))),

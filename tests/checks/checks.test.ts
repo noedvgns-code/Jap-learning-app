@@ -2,8 +2,8 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { runChecks } from "../../checks/checks.ts";
 import { analyse } from "../../checks/load.ts";
 import type { Analysis, Input } from "../../checks/types.ts";
-import type { Lesson } from "../../schema/content.ts";
-import { validInput } from "./fixture.ts";
+import type { Lesson, ModuleTest } from "../../schema/content.ts";
+import { validInput, withTest } from "./fixture.ts";
 
 type Edit = (lesson: Lesson, input: Input) => void;
 const sentence = (l: Lesson, id: string) => l.sentences.find((s) => s.id === id)!;
@@ -89,12 +89,28 @@ const ERRORS: [string, string, Edit][] = [
   ["exception qui ne sert plus", "X01", (_, i) => { i.exceptions.push({ ...i.exceptions[1]!, sentence: "s-atta" }); }],
 ];
 
+/** Erreurs dans un test de module ; la première ligne n'en contient aucune. */
+const MODULE: [string, string, (t: ModuleTest, input: Input) => void][] = [
+  ["test juste", "", () => {}],
+  ["forme fausse", "S01", (t) => { t.questions = []; }],
+  ["module inconnu", "I01", (t) => { t.id = "M8"; }],
+  ["question sur la leçon d'un autre module", "T01", (t) => { t.questions[0]!.lesson = "L40"; }],
+  ["leçon presque pas vérifiée", "T01", (t) => { t.questions.pop(); }],
+  ["test publié avant une leçon du module", "T01", (_, i) => { i.programme.find((p) => p.id === "L38")!.module = "M9"; }],
+  ["mot pas encore vu", "V01", (_, i) => { i.programme.find((p) => p.id === "L01")!.words = i.programme[0]!.words.filter((w) => w !== "1540170"); i.programme.find((p) => p.id === "L40")!.words.push("1540170"); }],
+  ["phrase déjà employée dans une leçon", "I02", (t, i) => { t.sentences.push({ ...structuredClone((i.lessons[0] as Lesson).sentences[0]!), id: "m9-copie" }); }],
+  ["phrase sans relecture", "R01", (t) => { t.sentences[0]!.review = "pending"; }],
+  ["voix absente", "A01", (_, i) => { i.audio = i.audio.filter((a) => a.id !== "phrase:m9-tomodachi"); }],
+  ["mauvaise réponse sans explication", "E03", (t) => { const e = t.questions[0]!.exercise; if (e.type === "choice") delete e.options[1]!.why; }],
+];
+const buildTest = (edit: (typeof MODULE)[number][2]) => { const input = withTest(); edit(input.tests[0] as ModuleTest, input); return input; };
+
 const build = (edit: Edit) => {
   const input = validInput();
   edit(input.lessons[0] as Lesson, input);
   return input;
 };
-const inputs = [() => {}, ...ERRORS.map((e) => e[2]), ...FINE.map((e) => e[1])].map(build);
+const inputs = [() => {}, ...ERRORS.map((e) => e[2]), ...FINE.map((e) => e[1])].map(build).concat(MODULE.map((e) => buildTest(e[2])));
 let codes: string[][];
 
 beforeAll(() => {
@@ -121,6 +137,14 @@ beforeAll(() => {
 it("une leçon juste passe sans aucun problème", () => expect(codes[0]).toEqual([]));
 
 it.each(FINE.map(([label], i) => [label, ERRORS.length + 1 + i] as const))("%s : accepté", (_, i) => expect(codes[i]).toEqual([]));
+
+describe("tests de module", () => {
+  const debut = 1 + ERRORS.length + FINE.length;
+  it("un test juste passe sans aucun problème", () => expect(codes[debut]).toEqual([]));
+  it.each(MODULE.slice(1).map(([label, code], i) => [label, code, debut + 1 + i] as const))("%s → %s", (_, code, i) => {
+    expect(codes[i]!.map((c) => c.slice(0, 3))).toContain(code);
+  });
+});
 
 describe("chaque erreur volontaire est attrapée", () => {
   it.each(ERRORS.map(([label, code], i) => [label, code, i + 1] as const))("%s → %s", (_, code, i) => {

@@ -23,12 +23,13 @@ function loadTatoeba() {
   }));
 }
 
+const dossier = (d: string) => (existsSync(join(ROOT, d)) ? readdirSync(join(ROOT, d)).filter((f) => f.endsWith(".json")).sort().map((f) => read(`${d}/${f}`)) : []);
+
 export function loadContent(): Input {
-  const dir = join(ROOT, "content/lessons");
-  const files = existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".json")).sort() : [];
   const decors = join(ROOT, "decors");
   return {
-    lessons: files.map((f) => read(`content/lessons/${f}`)),
+    lessons: dossier("content/lessons"),
+    tests: dossier("content/tests"),
     programme: z.array(ProgrammeLesson).parse(read("content/programme.json")),
     grammar: loadGrammar(),
     particles: loadParticles(),

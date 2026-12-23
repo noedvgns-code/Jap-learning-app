@@ -1,0 +1,1263 @@
+{
+ "id": "L10",
+ "title": "Hier et demain",
+ "place": "rue-de-quartier",
+ "goal": "Dire ce que tu as fait hier et ce que tu ne feras pas demain.",
+ "able": "Tu sais raconter ce que tu as fait, dire ce que tu n'as pas fait ou ne feras pas, et préciser où.",
+ "sentences": [
+  {
+   "id": "l10-konnichiwa",
+   "seg": [
+    {
+     "t": "こんにちは",
+     "w": "1289400"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Bonjour, Léo.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l10-kinou-nani",
+   "seg": [
+    {
+     "t": "昨日",
+     "r": "きのう",
+     "w": "1579260"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "なに",
+     "w": "1577100"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "しました",
+     "w": "1157170"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Qu'est-ce que vous avez fait hier ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashita-masen"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l10-souji",
+   "seg": [
+    {
+     "t": "午前",
+     "r": "ごぜん",
+     "w": "1269060"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "部屋",
+     "r": "へや",
+     "w": "1499320"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "掃除",
+     "r": "そうじ",
+     "w": "1399790"
+    },
+    {
+     "t": "しました",
+     "w": "1157170"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "午後",
+     "r": "ごご",
+     "w": "1268990"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "w": "1413240"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "勉強",
+     "r": "べんきょう",
+     "w": "1512670"
+    },
+    {
+     "t": "しました",
+     "w": "1157170"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Le matin, j'ai fait le ménage dans ma chambre. L'après-midi, j'ai étudié à la fac.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashita-masen",
+    "de-lieu"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l10-sanpo-ka",
+   "seg": [
+    {
+     "t": "夕方",
+     "r": "ゆうがた",
+     "w": "1542790"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "散歩",
+     "r": "さんぽ",
+     "w": "1303620"
+    },
+    {
+     "t": "しました",
+     "w": "1157170"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Et en fin d'après-midi, vous vous êtes promené ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashita-masen"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l10-sanpo-iie",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "散歩",
+     "r": "さんぽ",
+     "w": "1303620"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "しませんでした",
+     "w": "1157170"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non, je ne me suis pas promené.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashita-masen"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l10-shokudou",
+   "seg": [
+    {
+     "t": "食堂",
+     "r": "しょくどう",
+     "w": "1358550"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "友達",
+     "r": "ともだち",
+     "w": "1540170"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "会いました",
+     "r": "あいました",
+     "w": "1198180"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "J'ai vu un ami à la cantine.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashita-masen",
+    "de-lieu"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l10-ashita-mo",
+   "seg": [
+    {
+     "t": "明日",
+     "r": "あした",
+     "w": "1584660"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "w": "1413240"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "w": "1578850"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Demain aussi, vous allez à la fac ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ni-he-direction"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l10-ashita-iie",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "明日",
+     "r": "あした",
+     "w": "1584660"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "行きません",
+     "r": "いきません",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non, demain je n'y vais pas.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashita-masen"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l10-sentaku",
+   "seg": [
+    {
+     "t": "勉強",
+     "r": "べんきょう",
+     "w": "1512670"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "しません",
+     "w": "1157170"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "洗濯",
+     "r": "せんたく",
+     "w": "1390980"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "します",
+     "w": "1157170"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je ne vais pas étudier. Je vais faire la lessive.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashita-masen"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l10-ashita-nani",
+   "seg": [
+    {
+     "t": "明日",
+     "r": "あした",
+     "w": "1584660"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "なに",
+     "w": "1577100"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "します",
+     "w": "1157170"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Qu'est-ce que vous faites demain ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l10-souji-sentaku",
+   "seg": [
+    {
+     "t": "掃除",
+     "r": "そうじ",
+     "w": "1399790"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "洗濯",
+     "r": "せんたく",
+     "w": "1390980"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "します",
+     "w": "1157170"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Le ménage et la lessive.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l10-renshuu",
+   "seg": [
+    {
+     "t": "家",
+     "r": "いえ",
+     "w": "1191730"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "日本語",
+     "r": "にほんご",
+     "w": "1464530"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "練習",
+     "r": "れんしゅう",
+     "w": "1559160"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "しました",
+     "w": "1157170"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "J'ai travaillé mon japonais à la maison.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashita-masen",
+    "de-lieu"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l10-tv",
+   "seg": [
+    {
+     "t": "昨日",
+     "r": "きのう",
+     "w": "1579260"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "テレビ",
+     "w": "1080510"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "見ました",
+     "r": "みました",
+     "w": "1259290"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Hier, j'ai regardé la télé.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "156803",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "mashita-masen"
+   ],
+   "review": "pending",
+   "speaker": "leo"
+  },
+  {
+   "id": "l10-getsuyou",
+   "seg": [
+    {
+     "t": "毎週",
+     "r": "まいしゅう",
+     "w": "1524690"
+    },
+    {
+     "t": "月曜日",
+     "r": "げつようび",
+     "w": "1255890"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "部屋",
+     "r": "へや",
+     "w": "1499320"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "掃除",
+     "r": "そうじ",
+     "w": "1399790"
+    },
+    {
+     "t": "します",
+     "w": "1157170"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je fais le ménage dans ma chambre tous les lundis.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "9445823",
+    "author": "small_snow"
+   },
+   "shows": [],
+   "review": "pending",
+   "speaker": "leo"
+  },
+  {
+   "id": "l10-gakkou",
+   "seg": [
+    {
+     "t": "昨日",
+     "r": "きのう",
+     "w": "1579260"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "学校",
+     "r": "がっこう",
+     "w": "1206730"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "行きました",
+     "r": "いきました",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Hier, je suis allé à l'école.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "156775",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "mashita-masen",
+    "ni-he-direction"
+   ],
+   "review": "pending",
+   "speaker": "leo"
+  },
+  {
+   "id": "l10-ikimasen",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "行きませんでした",
+     "r": "いきませんでした",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non, je n'y suis pas allé.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "229435",
+    "author": "small_snow"
+   },
+   "shows": [
+    "mashita-masen"
+   ],
+   "review": "pending",
+   "speaker": "leo"
+  },
+  {
+   "id": "l10-yuube",
+   "seg": [
+    {
+     "t": "ゆうべ",
+     "w": "1542640"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "w": "1579840"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "寝ました",
+     "r": "ねました",
+     "w": "1360010"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Hier soir, vous vous êtes couché à dix heures ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashita-masen"
+   ],
+   "review": "pending",
+   "speaker": "sato"
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": "sato",
+   "sentence": "l10-konnichiwa"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l10-kinou-nani"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l10-souji"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l10-sanpo-ka"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l10-sanpo-iie"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l10-shokudou"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l10-ashita-mo"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l10-ashita-iie"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l10-sentaku"
+  }
+ ],
+ "explanations": [
+  {
+   "grammar": "mashita-masen",
+   "title": "Le passé et la négation : ました, ません, ませんでした",
+   "body": "Pars de la forme en ます : le début ne bouge pas, seul ます change. {食|た}べます, « je mange » ou « je mangerai ». {食|た}べました, « j'ai mangé ». {食|た}べません, « je ne mange pas » ou « je ne mangerai pas ». {食|た}べませんでした, « je n'ai pas mangé ». C'est pareil pour tous les verbes, y compris します et {来|き}ます. Comme avec ます, rien n'indique qui agit.\nAvec 掃除, 散歩 ou {勉強|べんきょう}, on ajoute します : 掃除しました, 散歩しませんでした.\nLes mots comme {昨日|きのう}, {明日|あした}, {先週|せんしゅう} ou {毎週|まいしゅう} se passent d'ordinaire de に : {昨日|きのう}、テレビを{見|み}ました. L'heure le garde ({八時|はちじ}に), et le plus souvent le jour de la semaine aussi ({月曜日|げつようび}に).",
+   "trap": "La négation au passé n'est pas une variante de ました : c'est ません suivi de でした. Et ません ne regarde pas que le présent : {明日|あした}は行きません, « demain, je n'irai pas ». Dans une phrase négative, は prend souvent la place de を : {散歩|さんぽ}はしませんでした. Il met la chose à part : ça, non, par contraste avec le reste.",
+   "register": "Les quatre formes ont la même politesse que です. Pour une question, ajoute か. Pour répondre non : いいえ, puis le verbe à la forme négative.",
+   "examples": [
+    "l10-kinou-nani",
+    "l10-tv",
+    "l10-ashita-iie",
+    "l10-sanpo-iie",
+    "l10-ikimasen",
+    "l10-yuube"
+   ],
+   "refs": [
+    "https://www.tofugu.com/japanese-grammar/masu/",
+    "https://imabi.org/time-iii-absolute-time/",
+    "https://www.tofugu.com/japanese-grammar/particle-wa/"
+   ]
+  },
+  {
+   "grammar": "de-lieu",
+   "title": "Le lieu où l'on fait quelque chose : で",
+   "body": "で suit le lieu où une action se passe : {大学|だいがく}で{勉強|べんきょう}します, {食堂|しょくどう}で{友達|ともだち}に{会|あ}います, {家|いえ}で{練習|れんしゅう}します.\nに, vu à la leçon précédente, marque le but d'un trajet. Demande-toi si tu vas quelque part ou si tu y fais quelque chose. {大学|だいがく}に{行|い}きます, « je vais à la fac » ; {大学|だいがく}で{勉強|べんきょう}します, « j'étudie à la fac ». Avec {会|あ}います, la personne que l'on voit prend に, et le lieu で.",
+   "trap": "Le français dit « à » dans les deux cas, le japonais non : « j'étudie à la fac » prend で. Et で ne marque pas l'heure : « à huit heures » reste {八時|はちじ}に. La règle est simplifiée : quelques verbes demandent に sans qu'on se déplace, tu les verras plus tard.",
+   "register": "で ne change pas avec la politesse. Pour demander où quelque chose se fait : どこで{勉強|べんきょう}しますか.",
+   "examples": [
+    "l10-souji",
+    "l10-shokudou",
+    "l10-renshuu"
+   ],
+   "refs": [
+    "https://www.tofugu.com/japanese-grammar/particle-de/",
+    "https://guidetojapanese.org/learn/grammar/verbparticles"
+   ]
+  }
+ ],
+ "guided": {
+  "sentence": "l10-renshuu",
+  "intro": "Mme Satō te demande ce que tu as fait hier. Réponds que tu as travaillé ton japonais à la maison.",
+  "steps": [
+   {
+    "upto": 2,
+    "text": "Plante d'abord le décor : {家|いえ}, la maison, puis で, car c'est là que l'action se passe."
+   },
+   {
+    "upto": 5,
+    "text": "Dis ce que tu as travaillé : {日本語|にほんご}の{練習|れんしゅう}, « un entraînement de japonais ». の relie les deux noms."
+   },
+   {
+    "upto": 6,
+    "text": "Ajoute を : cet entraînement est ce que tu as fait."
+   },
+   {
+    "upto": 7,
+    "text": "Termine avec しました, le passé de します. La phrase est polie."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "l10-e1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu as regardé la télé hier. Que dis-tu ?",
+   "because": "L'action est passée : ます devient ました.",
+   "options": [
+    {
+     "text": "{昨日|きのう}、テレビを{見|み}ます。",
+     "correct": false,
+     "why": "{見|み}ます ne dit pas le passé. Avec « hier », il faut ました."
+    },
+    {
+     "text": "{昨日|きのう}、テレビを{見|み}ました。",
+     "correct": true
+    },
+    {
+     "text": "{昨日|きのう}、テレビを{見|み}ません。",
+     "correct": false,
+     "why": "{見|み}ません dit « je ne regarde pas » : c'est une négation, et pas au passé."
+    }
+   ]
+  },
+  {
+   "id": "l10-e2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu n'as pas mangé hier soir. Dis « je n'ai pas mangé », poliment.",
+   "because": "La négation au passé : ません, puis でした.",
+   "options": [
+    {
+     "text": "{食|た}べません。",
+     "correct": false,
+     "why": "Cette forme dit « je ne mange pas » ou « je ne mangerai pas ». Elle ne dit pas le passé."
+    },
+    {
+     "text": "{食|た}べませんでした。",
+     "correct": true
+    },
+    {
+     "text": "{食|た}べませんました。",
+     "correct": false,
+     "why": "ません ne prend pas ました. Le passé se forme avec でした."
+    }
+   ]
+  },
+  {
+   "id": "l10-e3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Complète la phrase : {大学|だいがく}＿{勉強|べんきょう}します。",
+   "because": "Étudier est une action faite sur place : le lieu prend で.",
+   "context": "La phrase dit où tu étudies, pas où tu te rends.",
+   "options": [
+    {
+     "text": "に",
+     "correct": false,
+     "why": "に marque le but d'un trajet. Ici, tu ne vas nulle part : tu étudies sur place."
+    },
+    {
+     "text": "で",
+     "correct": true
+    },
+    {
+     "text": "を",
+     "correct": false,
+     "why": "を marque ce sur quoi porte l'action. La fac est le lieu, pas la chose étudiée."
+    }
+   ]
+  },
+  {
+   "id": "l10-e4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Dis que demain tu ne feras pas la lessive.",
+   "because": "ません sert aussi pour ce qu'on ne fera pas.",
+   "options": [
+    {
+     "text": "{明日|あした}は{洗濯|せんたく}をしません。",
+     "correct": true
+    },
+    {
+     "text": "{明日|あした}は{洗濯|せんたく}をしませんでした。",
+     "correct": false,
+     "why": "しませんでした est un passé. Il ne va pas avec « demain »."
+    },
+    {
+     "text": "{明日|あした}は{洗濯|せんたく}をします。",
+     "correct": false,
+     "why": "La phrase est correcte, mais elle dit que tu la feras."
+    }
+   ]
+  },
+  {
+   "id": "l10-e5",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu as fait le ménage avant-hier. Que dis-tu ?",
+   "because": "{一昨日|おととい}, « avant-hier », sans に, puis le verbe au passé.",
+   "options": [
+    {
+     "text": "{明後日|あさって}、{掃除|そうじ}しました。",
+     "correct": false,
+     "why": "{明後日|あさって}, c'est « après-demain » : il ne va pas avec un passé."
+    },
+    {
+     "text": "{昨日|きのう}、{掃除|そうじ}しました。",
+     "correct": false,
+     "why": "La phrase est correcte, mais {昨日|きのう} veut dire « hier »."
+    },
+    {
+     "text": "{一昨日|おととい}、{掃除|そうじ}しました。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l10-e6",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Léo. Qu'a-t-il fait l'après-midi ?",
+   "because": "{午後|ごご}は{大学|だいがく}で{勉強|べんきょう}しました : l'après-midi, il a étudié à la fac.",
+   "sentence": "l10-souji",
+   "listen": true,
+   "options": [
+    {
+     "text": "Il a fait le ménage.",
+     "correct": false,
+     "why": "Le ménage, {掃除|そうじ}, c'était le matin : {午前|ごぜん}."
+    },
+    {
+     "text": "Il s'est promené.",
+     "correct": false,
+     "why": "Une promenade se dit さんぽ, que tu n'as pas entendu."
+    },
+    {
+     "text": "Il a étudié à la fac.",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l10-e7",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Léo. Que va-t-il faire demain ?",
+   "because": "{勉強|べんきょう}はしません écarte les études. {洗濯|せんたく}をします dit ce qu'il fera.",
+   "sentence": "l10-sentaku",
+   "listen": true,
+   "options": [
+    {
+     "text": "Étudier.",
+     "correct": false,
+     "why": "Tu as entendu べんきょう, mais suivi de しません : il n'étudiera pas."
+    },
+    {
+     "text": "La lessive.",
+     "correct": true
+    },
+    {
+     "text": "Le ménage.",
+     "correct": false,
+     "why": "Le ménage se dit そうじ. Tu as entendu せんたく, la lessive."
+    }
+   ]
+  },
+  {
+   "id": "l10-e8",
+   "part": "B",
+   "type": "order",
+   "instruction": "Dis que tu as vu un ami à la cantine.",
+   "because": "Le lieu prend で, la personne que tu vois prend に, et le verbe vient à la fin.",
+   "sentence": "l10-shokudou",
+   "pieces": [
+    "に",
+    "会いました",
+    "食堂",
+    "友達",
+    "で"
+   ],
+   "accepted": [
+    [
+     "食堂",
+     "で",
+     "友達",
+     "に",
+     "会いました"
+    ],
+    [
+     "友達",
+     "に",
+     "食堂",
+     "で",
+     "会いました"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "友達",
+      "で",
+      "食堂",
+      "に",
+      "会いました"
+     ],
+     "why": "Les deux particules sont échangées : で suit le lieu, に la personne que tu vois."
+    }
+   ]
+  },
+  {
+   "id": "l10-e9",
+   "part": "B",
+   "type": "order",
+   "instruction": "Dis qu'hier, tu n'as pas étudié à la maison. Commence par « hier ».",
+   "because": "昨日は ouvre la phrase, 家で dit où, et しませんでした ferme.",
+   "pieces": [
+    "で",
+    "昨日",
+    "しませんでした",
+    "は",
+    "家",
+    "勉強"
+   ],
+   "accepted": [
+    [
+     "昨日",
+     "は",
+     "家",
+     "で",
+     "勉強",
+     "しませんでした"
+    ],
+    [
+     "昨日",
+     "家",
+     "で",
+     "勉強",
+     "は",
+     "しませんでした"
+    ],
+    [
+     "昨日",
+     "勉強",
+     "は",
+     "家",
+     "で",
+     "しませんでした"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "昨日",
+      "は",
+      "勉強",
+      "で",
+      "家",
+      "しませんでした"
+     ],
+     "why": "で suit le lieu, ici 家, et non l'activité."
+    }
+   ]
+  },
+  {
+   "id": "l10-e10",
+   "part": "B",
+   "type": "input",
+   "instruction": "Écoute et écris ce que tu entends.",
+   "because": "昨日は学校に行きました : « hier, je suis allé à l'école ».",
+   "sentence": "l10-gakkou",
+   "listen": true,
+   "accepted": [
+    "昨日は学校に行きました",
+    "きのうはがっこうにいきました",
+    "昨日は学校にいきました",
+    "きのうは学校に行きました",
+    "昨日はがっこうに行きました",
+    "きのうは学校にいきました"
+   ],
+   "mistakes": [
+    {
+     "text": "昨日は学校に行きます",
+     "why": "Écoute la fin : いきました, au passé."
+    },
+    {
+     "text": "昨日は学校へ行きました",
+     "why": "Le sens est le même, mais tu as entendu « に », pas « え »."
+    },
+    {
+     "text": "昨日わがっこうにいきました",
+     "why": "La particule qui se dit « wa » s'écrit は."
+    }
+   ]
+  },
+  {
+   "id": "l10-e11",
+   "part": "B",
+   "type": "input",
+   "instruction": "Mme Satō te demande : {昨日|きのう}は{大学|だいがく}に{行|い}きましたか。 Tu n'y es pas allé. Réponds poliment, en commençant par « non ».",
+   "because": "いいえ, puis le verbe à la forme négative du passé.",
+   "accepted": [
+    "いいえ、行きませんでした",
+    "いいえ、いきませんでした",
+    "いいえ、大学に行きませんでした",
+    "いいえ、大学へ行きませんでした",
+    "いいえ、大学には行きませんでした",
+    "いいえ、大学へは行きませんでした",
+    "いいえ、だいがくにいきませんでした",
+    "いいえ、だいがくにはいきませんでした",
+    "いいえ、昨日は行きませんでした",
+    "いいえ、きのうはいきませんでした",
+    "いいえ、昨日は大学に行きませんでした",
+    "いいえ、昨日は大学へ行きませんでした",
+    "いいえ、きのうはだいがくにいきませんでした",
+    "いいえ、昨日は大学には行きませんでした",
+    "いいえ、昨日は大学へは行きませんでした"
+   ],
+   "mistakes": [
+    {
+     "text": "いいえ、行きません",
+     "why": "Cette réponse parle d'aujourd'hui ou de plus tard. La question porte sur hier : ませんでした."
+    },
+    {
+     "text": "いいえ、行きました",
+     "why": "いきました veut dire que tu y es allé, ce qui contredit いいえ."
+    },
+    {
+     "text": "はい、行きませんでした",
+     "why": "La question est « êtes-vous allé ? » : pour dire non, réponds いいえ."
+    }
+   ]
+  },
+  {
+   "id": "l10-e12",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Dis « je me promène tous les matins ».",
+   "because": "{毎朝|まいあさ} se passe de に, et ます dit l'habitude.",
+   "options": [
+    {
+     "text": "{毎朝|まいあさ}に{散歩|さんぽ}します。",
+     "correct": false,
+     "why": "{毎朝|まいあさ} s'emploie sans に."
+    },
+    {
+     "text": "{毎朝|まいあさ}{散歩|さんぽ}します。",
+     "correct": true
+    },
+    {
+     "text": "{毎晩|まいばん}{散歩|さんぽ}します。",
+     "correct": false,
+     "why": "La phrase est correcte, mais {毎晩|まいばん} veut dire « tous les soirs »."
+    }
+   ]
+  },
+  {
+   "id": "l10-r1",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Mme Satō te demande ce que tu fais demain. Tu vas faire le ménage et la lessive.",
+   "because": "と relie les deux noms, puis をします.",
+   "sentence": "l10-souji-sentaku",
+   "options": [
+    {
+     "text": "掃除と洗濯をします。",
+     "correct": true
+    },
+    {
+     "text": "{掃除|そうじ}と{洗濯|せんたく}をしました。",
+     "correct": false,
+     "why": "しました est un passé. La question porte sur demain."
+    },
+    {
+     "text": "{掃除|そうじ}と{洗濯|せんたく}をしません。",
+     "correct": false,
+     "why": "Cette réponse dit que tu ne les feras pas."
+    }
+   ]
+  },
+  {
+   "id": "l10-r2",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Elle te demande ce que tu as fait hier. Tu as travaillé ton japonais à la maison.",
+   "because": "Le lieu avec で, puis ce que tu as fait, au passé.",
+   "sentence": "l10-renshuu",
+   "options": [
+    {
+     "text": "{家|いえ}に{日本語|にほんご}の{練習|れんしゅう}をしました。",
+     "correct": false,
+     "why": "La maison est le lieu de l'action, pas le but d'un trajet : で."
+    },
+    {
+     "text": "{家|いえ}で{日本語|にほんご}の{練習|れんしゅう}をします。",
+     "correct": false,
+     "why": "します ne dit pas le passé. La question porte sur hier."
+    },
+    {
+     "text": "家で日本語の練習をしました。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l10-r3",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Elle te demande si tu t'es promené en fin d'après-midi. Ce n'est pas le cas.",
+   "because": "いいえ, puis le passé négatif. は met la promenade à part.",
+   "sentence": "l10-sanpo-iie",
+   "options": [
+    {
+     "text": "はい、{散歩|さんぽ}はしませんでした。",
+     "correct": false,
+     "why": "La question est « vous êtes-vous promené ? » : pour dire non, commence par いいえ."
+    },
+    {
+     "text": "いいえ、散歩はしませんでした。",
+     "correct": true
+    },
+    {
+     "text": "いいえ、{散歩|さんぽ}はしません。",
+     "correct": false,
+     "why": "しません ne dit pas le passé : on croirait que tu parles de plus tard ou de tes habitudes."
+    }
+   ]
+  }
+ ],
+ "roleplay": [
+  {
+   "speaker": "sato",
+   "sentence": "l10-ashita-nani"
+  },
+  {
+   "exercise": "l10-r1",
+   "speaker": "leo",
+   "sentence": "l10-souji-sentaku"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l10-kinou-nani"
+  },
+  {
+   "exercise": "l10-r2",
+   "speaker": "leo",
+   "sentence": "l10-renshuu"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l10-sanpo-ka"
+  },
+  {
+   "exercise": "l10-r3",
+   "speaker": "leo",
+   "sentence": "l10-sanpo-iie"
+  }
+ ]
+}

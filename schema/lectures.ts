@@ -3,14 +3,14 @@
  * Elles sont posées à la construction, sous la forme {学生|がくせい}, puis affichées telles quelles.
  * Un auteur peut écrire lui-même {人|じん} quand la lecture dépend du contexte.
  */
-import type { Lesson } from "./content.ts";
+import type { Unit } from "./content.ts";
 
 export type Lexique = [ecrit: string, lu: string][];
 const KANJI = /[\u3400-\u9fff々]/;
 const MARQUE = /(\{[^{}|]+\|[ぁ-ゖァ-ヶー]+\})/u;
 
 /** Mots de la leçon d'abord : 何 se lit comme dans sa scène. Puis ce qui a déjà été vu, du plus récent au plus ancien. */
-export function lexiqueDe(vues: readonly Lesson[], mots: readonly { kanji: string[]; kana: string[]; usually_kana: boolean }[]): Lexique {
+export function lexiqueDe(vues: readonly Pick<Unit, "sentences">[], mots: readonly { kanji: string[]; kana: string[]; usually_kana: boolean }[]): Lexique {
   const out = new Map<string, string>();
   const pose = (t: string | undefined, r: string | undefined) => { if (t && r && KANJI.test(t) && !out.has(t)) out.set(t, r); };
   for (const l of [...vues].reverse()) for (const s of l.sentences) for (const g of s.seg) pose(g.t, g.r);
@@ -32,11 +32,11 @@ export const parties = (t: string): [texte: string, lecture?: string][] =>
 export const sansMarques = (t: string) => parties(t).map(([x]) => x).join("");
 
 /** Applique `f` à chaque texte libre d'une leçon. Les phrases et les réponses à écrire ont leur propre forme. */
-export function surTextes(l: Lesson, f: (t: string, ou: string) => string): Lesson {
+export function surTextes<T extends Unit>(l: T, f: (t: string, ou: string) => string): T {
   return {
     ...l,
     explanations: l.explanations.map((e) => ({ ...e, title: f(e.title, `${e.grammar}/title`), body: f(e.body, `${e.grammar}/body`), trap: f(e.trap, `${e.grammar}/trap`), register: f(e.register, `${e.grammar}/register`) })),
-    guided: { ...l.guided, intro: f(l.guided.intro, "guide/intro"), steps: l.guided.steps.map((s, i) => ({ ...s, text: f(s.text, `guide/${i + 1}`) })) },
+    guided: l.guided && { ...l.guided, intro: f(l.guided.intro, "guide/intro"), steps: l.guided.steps.map((s, i) => ({ ...s, text: f(s.text, `guide/${i + 1}`) })) },
     exercises: l.exercises.map((e) => {
       const g = (t: string, ou: string) => f(t, `${e.id}/${ou}`);
       const base = { instruction: g(e.instruction, "instruction"), because: g(e.because, "because") };

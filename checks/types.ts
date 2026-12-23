@@ -33,6 +33,8 @@ export interface Analysis {
 export interface Input {
   /** Leçons telles que lues sur le disque, pas encore validées. */
   lessons: unknown[];
+  /** Tests de module, dans le même état. */
+  tests: unknown[];
   programme: ProgrammeLesson[];
   grammar: GrammarPoint[];
   particles: Particle[];

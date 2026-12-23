@@ -1,6 +1,6 @@
 /** Demande les paquets des leçons, une seule fois chacun. */
 import { urls } from "virtual:contenu";
-import { ajoute, paquets, type Paquet } from "./contenu.ts";
+import { ajoute, paquets, type Paquet, type PaquetTest } from "./contenu.ts";
 
 const la = $state<Record<string, boolean>>({});
 export const panne = $state<{ oui: boolean }>({ oui: false });
@@ -12,7 +12,7 @@ export function charge(id: string): Promise<void> {
   const p = (async () => {
     const r = await fetch(urls[id]!);
     if (!r.ok) throw new Error(`leçon ${id} : ${r.status}`);
-    ajoute((await r.json()) as Paquet);
+    ajoute((await r.json()) as Paquet | PaquetTest);
     la[id] = true;
   })();
   enCours.set(id, p);

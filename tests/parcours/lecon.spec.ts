@@ -1,13 +1,13 @@
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { expect, test as base, type Page } from "@playwright/test";
-import type { Lesson } from "../../schema/content.ts";
+import type { Exercise, Lesson, ModuleTest } from "../../schema/content.ts";
 import { sansMarques } from "../../schema/lectures.ts";
 import { points } from "../../app/src/lib/traits.ts";
 
 const lit = <T,>(f: string) => JSON.parse(readFileSync(f, "utf8")) as T;
 const lecon = lit<Lesson>("content/lessons/L01.json");
 /** Les leçons en ligne, ou toutes si l'app a été construite avec BROUILLONS=1. */
-const suivantes = (process.env.BROUILLONS ? readdirSync("content/lessons").map((f) => f.slice(0, 3)) : lit<string[]>("content/published.json")).filter((id) => id !== "L01").map((id) => lit<Lesson>(`content/lessons/${id}.json`));
+const suivantes = (process.env.BROUILLONS ? readdirSync("content/lessons").map((f) => f.slice(0, 3)) : lit<string[]>("content/published.json")).filter((id) => id.startsWith("L")).filter((id) => id !== "L01").map((id) => lit<Lesson>(`content/lessons/${id}.json`));
 const traces = new Map(JSON.parse(readFileSync("data/strokes.json", "utf8")) as [string, string[]][]);
 
 /** Toute erreur du navigateur fait échouer le parcours. */
@@ -34,8 +34,8 @@ async function touche(p: Page, selecteur: string, texte: string) {
   }, { message: `introuvable : ${texte}` }).toBeGreaterThanOrEqual(0);
   await tous.nth(i).click();
 }
-async function resous(p: Page, id: string, l = lecon) {
-  const ex = l.exercises.find((e) => e.id === id)!;
+const resous = (p: Page, id: string, l = lecon) => repond(p, l.exercises.find((e) => e.id === id)!);
+async function repond(p: Page, ex: Exercise) {
   if (ex.type === "choice") await touche(p, ".option", ex.options.find((o) => o.correct)!.text);
   else if (ex.type === "order") { for (const m of ex.accepted[0]!) await touche(p, ".reserve .morceau", m); await bouton(p, "Vérifier").click(); }
   else { await p.getByLabel("Ta réponse en japonais").fill(ex.accepted[0]!); await bouton(p, "Vérifier").click(); }
@@ -132,6 +132,28 @@ for (const l of suivantes) test(`${l.id} se joue en entier : chaque exercice acc
   await bouton(page, "Le bilan").click();
   await expect(page.locator(".bilan")).toContainText("Les formes de la leçon");
   expect(await dehors(page)).toEqual([]);
+});
+
+const testsDeModule = existsSync("content/tests") ? readdirSync("content/tests").map((f) => f.replace(".json", "")).filter((id) => process.env.BROUILLONS || lit<string[]>("content/published.json").includes(id)) : [];
+for (const id of testsDeModule) test(`test du module ${id} : tout se répond, une erreur envoie vers la bonne leçon`, async ({ page }) => {
+  const t = lit<ModuleTest>(`content/tests/${id}.json`), [rate, ...bonnes] = t.questions;
+  await page.goto("");
+  await page.getByRole("button", { name: /^Test du module/ }).click();
+  await bouton(page, "Commencer").click();
+  // La première question est ratée : une mauvaise option, ou la réponse demandée.
+  const ex = rate!.exercise;
+  if (ex.type === "choice") { await touche(page, ".option", ex.options.find((o) => !o.correct)!.text); await repond(page, ex); }
+  else { await bouton(page, "Voir la réponse").click(); await bouton(page, "Suite").click(); }
+  for (const q of bonnes) await repond(page, q.exercise);
+  await expect(page.getByRole("heading", { name: `${bonnes.length} sur ${t.questions.length}` })).toBeVisible();
+  // Rien n'a été suivi : les leçons réussies peuvent rejoindre les révisions d'un coup.
+  await bouton(page, "Ajouter ces mots à mes révisions").click();
+  await expect(bouton(page, "Ajouter ces mots à mes révisions")).toHaveCount(0);
+  await expect(page.getByRole("button", { name: /^Revoir/ })).toHaveCount(1);
+  await page.getByRole("button", { name: /^Revoir/ }).click();
+  expect(page.url()).toContain(`#/lecon/${rate!.lesson}/recap`);
+  await page.goto("#/");
+  await expect(page.getByText(`Dernier résultat : ${bonnes.length} sur ${t.questions.length}`)).toBeVisible();
 });
 
 test("un double appui sur « suite » n'enjambe pas une étape", async ({ page }) => {

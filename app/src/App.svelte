@@ -8,20 +8,21 @@
   import Reglages from "./ecrans/Reglages.svelte";
   import Revisions from "./ecrans/Revisions.svelte";
   import { charge, chargeTout, panne, paquet, pret } from "./lib/chargement.svelte.ts";
-  import { fiches, lecons, phrases } from "./lib/contenu.ts";
+  import { fiches, lecons, phrases, tests } from "./lib/contenu.ts";
   import Barre from "./lib/Barre.svelte";
   import { etat, ui } from "./lib/etat.svelte.ts";
   import FicheMot from "./lib/FicheMot.svelte";
   import FichePhrase from "./lib/FichePhrase.svelte";
   import { lumiere } from "./lib/lumiere.svelte.ts";
   import { ETAPES, route, type Etape } from "./lib/route.svelte.ts";
+  import Test from "./ecrans/Test.svelte";
   import TableKana from "./lib/TableKana.svelte";
 
   const [ecran, a, b] = $derived(route.morceaux);
   const demande = $derived(ecran === "lecon" ? lecons.find((l) => l.id === a)?.id : undefined);
   const lecon = $derived(demande ? paquet(demande)?.lecon : undefined);
   /** Les autres pages piochent dans toutes les leçons. */
-  const attend = $derived(demande ? !lecon : ["revisions", "ecriture", "ecoute", "mots", "reglages"].includes(ecran ?? "") && !pret());
+  const attend = $derived(demande ? !lecon : ["revisions", "ecriture", "ecoute", "mots", "reglages", "test"].includes(ecran ?? "") && !pret());
   const cherche = () => (demande ? charge(demande) : chargeTout()).catch(() => {});
   $effect(() => { if (attend) cherche(); });
   const etape = $derived<Etape>(ETAPES.find((e) => e.id === b)?.id ?? "scene");
@@ -47,6 +48,7 @@
   {:else if ecran === "revisions"}<Revisions />
   {:else if ecran === "ecriture"}<EcritureLibre signe={a} />
   {:else if ecran === "ecoute"}<Ecoute />
+  {:else if ecran === "test" && a && tests[a]}{#key a}<Test id={a} />{/key}
   {:else if ecran === "mots"}<Mots />
   {:else if ecran === "reglages"}<Reglages />
   {:else}<Accueil />{/if}
