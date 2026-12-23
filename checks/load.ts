@@ -4,7 +4,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { gunzipSync } from "node:zlib";
 import { z } from "zod";
-import { AudioEntry, GrammarPoint, Particle, ProgrammeLesson, ReadingException } from "../schema/content.ts";
+import { Speaker, AudioEntry, GrammarPoint, Particle, ProgrammeLesson, ReadingException } from "../schema/content.ts";
 import type { Analyse, Analysis, Input } from "./types.ts";
 
 export const ROOT = join(import.meta.dirname, "..");
@@ -35,8 +35,9 @@ export function loadContent(): Input {
     exceptions: z.array(ReadingException).parse(readOr("content/reading-exceptions.json", [])),
     audio: z.array(AudioEntry).parse(readOr("content/audio.json", [])),
     tatoeba: loadTatoeba(),
-    hasFile: (p) => existsSync(join(ROOT, "audio", p)),
+    hasFile: (p) => existsSync(join(ROOT, "public/audio", p)),
     published: z.array(z.string()).parse(readOr("content/published.json", [])),
+    speakers: Object.keys(z.record(z.string(), Speaker).parse(read("content/speakers.json"))),
     places: readdirSync(decors).filter((d) => existsSync(join(decors, d, "scene.ts"))),
   };
 }

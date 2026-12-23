@@ -44,6 +44,8 @@ export interface Input {
   hasFile: (path: string) => boolean;
   /** Leçons publiées dans l'app. */
   published: string[];
+  /** Personnages connus. */
+  speakers: string[];
   /** Lieux qui ont un décor. */
   places: string[];
 }

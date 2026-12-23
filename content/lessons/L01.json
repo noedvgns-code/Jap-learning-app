@@ -3,6 +3,7 @@
  "title": "Enchanté",
  "place": "sanctuaire",
  "goal": "Te présenter à quelqu'un que tu rencontres pour la première fois.",
+ "able": "Tu sais te présenter, répondre à une présentation et présenter quelqu'un d'autre.",
  "sentences": [
   {
    "id": "l01-yuki",
@@ -106,7 +107,7 @@
    "review": "pending"
   },
   {
-   "id": "l01-kochira",
+   "id": "l01-kochirakoso",
    "seg": [
     {
      "t": "こちらこそ",
@@ -135,55 +136,366 @@
     "hajimemashite"
    ],
    "review": "pending"
+  },
+  {
+   "id": "l01-kochira",
+   "seg": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "w": "1387990"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "こちら",
+     "w": "1004500"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Professeur, je vous présente Léo.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "san"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l01-tanaka",
+   "seg": [
+    {
+     "t": "はじめまして",
+     "w": "1625780"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "田中",
+     "r": "たなか",
+     "name": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Enchanté. Je m'appelle Tanaka.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "desu"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l01-leo-reponse",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "よろしくお願いします",
+     "r": "よろしくおねがいします",
+     "w": "2133750"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je m'appelle Léo. Ravi de vous rencontrer.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "desu",
+    "hajimemashite"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l01-tanaka-sensei",
+   "seg": [
+    {
+     "t": "こちら",
+     "w": "1004500"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "田中",
+     "r": "たなか",
+     "name": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "w": "1387990"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Voici M. Tanaka, mon professeur.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "desu"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l01-watashi",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "学生",
+     "r": "がくせい",
+     "w": "1206900"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je suis étudiant.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "desu"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l01-yuki-gakusei",
+   "seg": [
+    {
+     "t": "ゆき",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "学生",
+     "r": "がくせい",
+     "w": "1206900"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Yuki est étudiante.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "desu",
+    "san"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l01-yuki-tomodachi",
+   "seg": [
+    {
+     "t": "ゆき",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "友達",
+     "r": "ともだち",
+     "w": "1540170"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Yuki est une amie.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "desu",
+    "san"
+   ],
+   "review": "pending"
   }
  ],
  "dialogue": [
   {
-   "speaker": "Yuki",
-   "voice": "a",
+   "speaker": "yuki",
    "sentence": "l01-yuki"
   },
   {
-   "speaker": "Léo",
-   "voice": "b",
+   "speaker": "leo",
    "sentence": "l01-leo"
   },
   {
-   "speaker": "Léo",
-   "voice": "b",
+   "speaker": "leo",
    "sentence": "l01-douzo"
   },
   {
-   "speaker": "Yuki",
-   "voice": "a",
+   "speaker": "yuki",
+   "sentence": "l01-kochirakoso"
+  },
+  {
+   "speaker": "yuki",
    "sentence": "l01-kochira"
+  },
+  {
+   "speaker": "tanaka",
+   "sentence": "l01-tanaka"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l01-leo-reponse"
   }
  ],
  "explanations": [
   {
    "grammar": "desu",
-   "body": "Pour dire qui tu es, pose un nom et ajoute です. C'est une façon polie de présenter quelque chose : « je suis… », « c'est… ». Rien dans la phrase ne dit « je » : la situation suffit.",
-   "trap": "En français, impossible d'oublier « je ». En japonais, un mot pour « je » à chaque phrase sonne lourd. Il existe, mais on le garde pour lever un doute ou pour insister : « moi, … ».",
-   "register": "Entre amis proches, です disparaît le plus souvent. Avec quelqu'un que tu rencontres, garde-le."
+   "title": "Dire qui est qui : A は B です",
+   "body": "Tu annonces d'abord de qui tu parles, puis は. Tu dis ensuite ce que tu en dis, et です ferme la phrase poliment : ゆきさんは学生です, « Yuki est étudiante ». Quand la situation suffit, la première moitié disparaît : レオです, « je suis Léo ». Attention à la lecture : dans ce rôle, は s'écrit « ha » mais se lit « wa ».",
+   "trap": "En français, impossible d'oublier « je ». En japonais, un mot pour « je » à chaque phrase sonne lourd. 私 existe, mais on le garde pour lever un doute ou pour attirer l'attention sur soi. Autre réflexe à perdre : です ne se place pas au milieu comme « est », il vient à la fin.",
+   "register": "です est la forme polie, celle qu'il te faut avec quelqu'un que tu rencontres. Entre proches, on parle autrement ; tu le verras plus tard.",
+   "examples": [
+    "l01-yuki-gakusei",
+    "l01-watashi",
+    "l01-tanaka"
+   ],
+   "refs": [
+    "https://imabi.org/copular-sentences-ii%e3%80%80%e3%82%b3%e3%83%94%e3%83%a5%e3%83%a9%e6%96%87%ef%bc%88%e4%b8%81%e5%af%a7%e4%bd%93%ef%bc%89/",
+    "https://www.tofugu.com/japanese-grammar/particle-wa/",
+    "https://www.tofugu.com/japanese-grammar/desu/",
+    "https://imabi.org/nouns-and-pronouns%e3%80%80%e5%90%8d%e8%a9%9e%e3%81%a8%e4%bb%a3%e5%90%8d%e8%a9%9e/"
+   ]
   },
   {
    "grammar": "san",
-   "body": "さん s'ajoute au nom de la personne à qui tu parles, et le plus souvent aussi de celle dont tu parles.",
-   "trap": "Jamais après ton propre nom.",
-   "register": "C'est le choix sûr avec presque tout le monde. Une exception à connaître tout de suite : un professeur s'appelle 先生 (せんせい), pas さん."
+   "title": "Le nom des autres : さん et 先生",
+   "body": "さん s'ajoute au nom de la personne à qui tu parles, et le plus souvent aussi de celle dont tu parles. Les Japonais l'ajoutent en général au nom de famille ; avec un étranger, ils le mettent volontiers après le prénom, comme Yuki avec レオさん. Un professeur fait exception : son nom est suivi de 先生.",
+   "trap": "Jamais après ton propre nom : レオさんです, en parlant de toi, fait sourire. Et n'empile pas : 先生 remplace さん, il ne s'y ajoute pas.",
+   "register": "さん est le choix sûr avec presque tout le monde. L'oublier avec quelqu'un que tu connais peu est mal vu.",
+   "examples": [
+    "l01-kochira",
+    "l01-yuki-tomodachi"
+   ],
+   "refs": [
+    "https://imabi.org/honorifics-i-%e6%95%ac%e7%a7%b0-i-%ef%bd%9e%e3%81%95%e3%82%93-%ef%bd%9e%e6%a7%98-etc-2/"
+   ]
   },
   {
    "grammar": "hajimemashite",
-   "body": "はじめまして se dit une seule fois, à la première rencontre. よろしくお願いします clôt la présentation : tu demandes à l'autre de bien t'accueillir. Tu réentendras cette formule ailleurs, surtout quand on demande un service.",
-   "trap": "Aucune des deux formules ne se traduit mot à mot. Apprends-les entières, avec leur moment.",
-   "register": "Les deux sont polies."
+   "title": "Ouvrir et fermer une présentation",
+   "body": "はじめまして ouvre : on le dit une seule fois, à la première rencontre. Vient ensuite ton nom. よろしくお願いします ferme : tu demandes à l'autre de bien t'accueillir ; どうぞ devant rend la formule plus soignée. Si l'autre l'a dit avant toi, réponds こちらこそ、よろしくお願いします : « c'est plutôt à moi de le dire ».",
+   "trap": "Le réflexe « Bonjour, enchanté » : ne colle pas こんにちは à はじめまして. こんにちは s'adresse plutôt à des gens que l'on connaît déjà. はじめまして suffit.",
+   "register": "Donner seulement son prénom passe bien entre jeunes ou avec des étrangers. Dans un cadre plus sérieux, on donne son nom de famille. よろしくお願いします sert aussi ailleurs, surtout quand on demande un service.",
+   "examples": [
+    "l01-douzo",
+    "l01-kochirakoso",
+    "l01-leo-reponse"
+   ],
+   "refs": [
+    "https://imabi.org/greetings-ii%e3%80%80%e6%8c%a8%e6%8b%b6%e8%a1%a8%e7%8f%be%e3%80%81%e3%81%9d%e3%81%ae%e4%ba%8c/",
+    "https://www.tofugu.com/japanese/yoroshiku-onegaishimasu-meaning/"
+   ]
   }
  ],
+ "guided": {
+  "sentence": "l01-tanaka-sensei",
+  "intro": "À ton tour de présenter ton professeur, M. Tanaka, à Yuki. On construit la phrase morceau par morceau.",
+  "steps": [
+   {
+    "upto": 1,
+    "text": "Commence par désigner la personne. こちら veut dire « cette personne », avec politesse. On accompagne le mot de la main ouverte."
+   },
+   {
+    "upto": 2,
+    "text": "Ajoute は, lu « wa » : il annonce que la suite parle de cette personne."
+   },
+   {
+    "upto": 4,
+    "text": "Dis maintenant qui c'est : son nom, puis 先生 puisque c'est un professeur. Pas de さん en plus."
+   },
+   {
+    "upto": 5,
+    "text": "Ferme avec です. La phrase est complète et polie."
+   }
+  ]
+ },
  "exercises": [
   {
    "id": "l01-e1",
+   "part": "A",
    "type": "choice",
    "instruction": "Léo donne son nom à quelqu'un qu'il ne connaît pas. Que dit-il ?",
+   "because": "Son nom, puis です. Rien de plus.",
    "options": [
     {
      "text": "レオさんです。",
@@ -200,6 +512,400 @@
      "why": "ます termine un verbe. レオ est un nom : ici, c'est です qui convient."
     }
    ]
+  },
+  {
+   "id": "l01-e2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Complète la phrase « Je suis étudiant » : 私＿学生です。",
+   "because": "は se place juste après ce dont on parle, ici 私. Il se lit « wa ».",
+   "options": [
+    {
+     "text": "さん",
+     "correct": false,
+     "why": "さん suit le nom de quelqu'un d'autre. On ne l'ajoute pas à « je »."
+    },
+    {
+     "text": "です",
+     "correct": false,
+     "why": "です ferme la phrase. Il est déjà à sa place, à la fin."
+    },
+    {
+     "text": "は",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l01-e3",
+   "part": "A",
+   "type": "order",
+   "instruction": "Dis que Yuki est étudiante.",
+   "because": "D'abord de qui on parle, ゆきさん, puis は. Ensuite ce qu'on en dit, 学生, et です à la fin.",
+   "sentence": "l01-yuki-gakusei",
+   "pieces": [
+    "学生",
+    "です",
+    "ゆきさん",
+    "は"
+   ],
+   "accepted": [
+    [
+     "ゆきさん",
+     "は",
+     "学生",
+     "です"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "学生",
+      "は",
+      "ゆきさん",
+      "です"
+     ],
+     "why": "Cette phrase existe, mais elle dit autre chose : « l'étudiante, c'est Yuki ». Ici, on parle de Yuki : son nom vient en premier."
+    },
+    {
+     "order": [
+      "ゆきさん",
+      "は",
+      "です",
+      "学生"
+     ],
+     "why": "です ne se met pas au milieu comme « est » en français. Il ferme la phrase."
+    }
+   ]
+  },
+  {
+   "id": "l01-e4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu appelles ton professeur, M. Tanaka. Comment dis-tu ?",
+   "because": "À son professeur, on dit 先生 après le nom, ou 先生 tout seul.",
+   "options": [
+    {
+     "text": "田中さん",
+     "correct": false,
+     "why": "Le ton est poli, mais à son propre professeur on dit 先生."
+    },
+    {
+     "text": "田中先生さん",
+     "correct": false,
+     "why": "先生 suffit : il marque déjà le respect. On n'ajoute pas さん derrière."
+    },
+    {
+     "text": "田中先生",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l01-e5",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Le lendemain après-midi, tu croises Yuki. Que lui dis-tu ?",
+   "because": "こんにちは convient en journée, avec quelqu'un que tu connais déjà.",
+   "options": [
+    {
+     "text": "こんにちは。",
+     "correct": true
+    },
+    {
+     "text": "はじめまして。",
+     "correct": false,
+     "why": "C'est réservé à la toute première rencontre. Vous vous êtes déjà vus hier."
+    },
+    {
+     "text": "さようなら。",
+     "correct": false,
+     "why": "C'est pour se quitter, pas pour se saluer en arrivant."
+    }
+   ]
+  },
+  {
+   "id": "l01-e6",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Léo. Que dit-il de lui, en plus de son nom ?",
+   "because": "学生です : « je suis étudiant ». Aucun mot pour « je », la situation suffit.",
+   "sentence": "l01-leo",
+   "listen": true,
+   "options": [
+    {
+     "text": "Il est professeur.",
+     "correct": false,
+     "why": "Pour un professeur, tu aurais entendu 先生 (せんせい)."
+    },
+    {
+     "text": "Il est étudiant.",
+     "correct": true
+    },
+    {
+     "text": "Il est ton ami.",
+     "correct": false,
+     "why": "Pour un ami, tu aurais entendu 友達 (ともだち)."
+    }
+   ]
+  },
+  {
+   "id": "l01-e7",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Yuki. Qui présente-t-elle ?",
+   "because": "こちらはレオさんです : ce qui suit は dit qui est la personne présentée.",
+   "sentence": "l01-kochira",
+   "listen": true,
+   "options": [
+    {
+     "text": "Le professeur.",
+     "correct": false,
+     "why": "先生, au début, sert à l'appeler. C'est à lui qu'elle parle."
+    },
+    {
+     "text": "Léo.",
+     "correct": true
+    },
+    {
+     "text": "Elle-même.",
+     "correct": false,
+     "why": "Elle ne dirait pas さん après son propre nom, et こちら désigne ici quelqu'un d'autre."
+    }
+   ]
+  },
+  {
+   "id": "l01-e8",
+   "part": "B",
+   "type": "input",
+   "instruction": "Écoute et écris ce que tu entends.",
+   "because": "私は学生です, « je suis étudiant ». La particule s'entend « wa » mais s'écrit は.",
+   "sentence": "l01-watashi",
+   "listen": true,
+   "accepted": [
+    "私は学生です"
+   ],
+   "mistakes": [
+    {
+     "text": "わたしわがくせいです",
+     "why": "Tu as bien entendu, mais la particule qui se dit « wa » s'écrit は."
+    }
+   ]
+  },
+  {
+   "id": "l01-e9",
+   "part": "B",
+   "type": "input",
+   "instruction": "Tu t'appelles Léo. Donne ton nom, poliment.",
+   "because": "レオです suffit. 私はレオです est juste aussi, un peu plus appuyé.",
+   "accepted": [
+    "レオです",
+    "私はレオです",
+    "はじめまして、レオです",
+    "はじめまして、私はレオです"
+   ],
+   "mistakes": [
+    {
+     "text": "レオさんです",
+     "why": "さん ne s'ajoute jamais à son propre nom."
+    },
+    {
+     "text": "私はレオさんです",
+     "why": "さん ne s'ajoute jamais à son propre nom."
+    },
+    {
+     "text": "私レオです",
+     "why": "À l'oral, は disparaît parfois entre proches. Dans une présentation polie, garde-le : 私はレオです."
+    },
+    {
+     "text": "レオ",
+     "why": "Un nom tout seul est trop sec avec quelqu'un que tu rencontres. Ajoute です."
+    }
+   ]
+  },
+  {
+   "id": "l01-e10",
+   "part": "B",
+   "type": "order",
+   "instruction": "Présente ton professeur, M. Tanaka, à Yuki.",
+   "because": "こちら désigne la personne, は l'annonce, puis son nom avec 先生, et です ferme.",
+   "sentence": "l01-tanaka-sensei",
+   "pieces": [
+    "は",
+    "田中先生",
+    "です",
+    "こちら"
+   ],
+   "accepted": [
+    [
+     "こちら",
+     "は",
+     "田中先生",
+     "です"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "田中先生",
+      "は",
+      "こちら",
+      "です"
+     ],
+     "why": "Cette phrase peut vouloir dire « M. Tanaka est par ici ». Pour le présenter, commence par こちら."
+    }
+   ]
+  },
+  {
+   "id": "l01-e11",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Tu tiens la porte et tu laisses passer quelqu'un. Que dis-tu ?",
+   "because": "どうぞ invite l'autre à passer, à prendre, à commencer.",
+   "options": [
+    {
+     "text": "どうも。",
+     "correct": false,
+     "why": "C'est plutôt ce que te répondra la personne, pour te remercier."
+    },
+    {
+     "text": "ごめんなさい。",
+     "correct": false,
+     "why": "C'est pour demander pardon. Tu n'as rien fait de mal !"
+    },
+    {
+     "text": "どうぞ。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l01-e12",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Tu parles à Yuki et tu veux dire « vous êtes étudiante ». Par quoi commences-tu ?",
+   "because": "Quand on connaît le nom de la personne, on l'emploie avec さん, même en lui parlant.",
+   "options": [
+    {
+     "text": "あなたは",
+     "correct": false,
+     "why": "あなた existe, mais on l'évite quand on connaît le nom de la personne."
+    },
+    {
+     "text": "ゆきさんは",
+     "correct": true
+    },
+    {
+     "text": "ゆきは",
+     "correct": false,
+     "why": "Sans さん, c'est réservé aux proches. Vous venez de vous rencontrer."
+    }
+   ]
+  },
+  {
+   "id": "l01-r1",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Yuki vient de se présenter. Réponds-lui.",
+   "because": "La même formule en retour, puis ton nom et ce que tu fais.",
+   "sentence": "l01-leo",
+   "options": [
+    {
+     "text": "はじめまして。レオさんです。学生です。",
+     "correct": false,
+     "why": "Pas de さん après ton propre nom."
+    },
+    {
+     "text": "はじめまして。レオです。学生です。",
+     "correct": true
+    },
+    {
+     "text": "さようなら。レオです。学生です。",
+     "correct": false,
+     "why": "さようなら sert à se quitter. Vous venez de vous rencontrer."
+    }
+   ]
+  },
+  {
+   "id": "l01-r2",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Termine ta présentation.",
+   "because": "C'est la formule qui ferme une présentation. どうぞ la rend plus soignée.",
+   "sentence": "l01-douzo",
+   "options": [
+    {
+     "text": "どうぞよろしくお願いします。",
+     "correct": true
+    },
+    {
+     "text": "こちらこそ、よろしくお願いします。",
+     "correct": false,
+     "why": "こちらこそ répond à quelqu'un qui l'a dit avant toi. Ici, tu es le premier."
+    },
+    {
+     "text": "ごめんなさい。",
+     "correct": false,
+     "why": "Tu n'as pas à t'excuser : tu te présentes."
+    }
+   ]
+  },
+  {
+   "id": "l01-r3",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Le professeur Tanaka se présente. Réponds-lui.",
+   "because": "Ton nom sans さん, puis la formule qui ferme.",
+   "sentence": "l01-leo-reponse",
+   "options": [
+    {
+     "text": "田中です。よろしくお願いします。",
+     "correct": false,
+     "why": "田中, c'est son nom à lui. Donne le tien."
+    },
+    {
+     "text": "レオです。さようなら。",
+     "correct": false,
+     "why": "Tu coupes court à la rencontre : さようなら sert à se quitter."
+    },
+    {
+     "text": "レオです。よろしくお願いします。",
+     "correct": true
+    }
+   ]
+  }
+ ],
+ "roleplay": [
+  {
+   "speaker": "yuki",
+   "sentence": "l01-yuki"
+  },
+  {
+   "exercise": "l01-r1",
+   "speaker": "leo",
+   "sentence": "l01-leo"
+  },
+  {
+   "exercise": "l01-r2",
+   "speaker": "leo",
+   "sentence": "l01-douzo"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l01-kochirakoso"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l01-kochira"
+  },
+  {
+   "speaker": "tanaka",
+   "sentence": "l01-tanaka"
+  },
+  {
+   "exercise": "l01-r3",
+   "speaker": "leo",
+   "sentence": "l01-leo-reponse"
   }
  ]
 }

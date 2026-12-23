@@ -31,7 +31,17 @@ export const Sentence = z.strictObject({
   review: z.enum(["pending", "ok", "rejected"]),
 });
 
-const base = { id: slug, instruction: text, sentence: slug.optional() };
+const base = {
+  id: slug,
+  /** Séance où l'exercice est proposé : A (comprendre), B (écouter et produire), jeu (réplique du jeu de rôle). */
+  part: z.enum(["A", "B", "jeu"]),
+  instruction: text,
+  sentence: slug.optional(),
+  /** La phrase est seulement entendue ; son texte n'apparaît qu'après la réponse. */
+  listen: z.boolean().default(false),
+  /** Pourquoi la bonne réponse est la bonne. */
+  because: text,
+};
 
 export const Exercise = z.discriminatedUnion("type", [
   z.strictObject({
@@ -56,7 +66,17 @@ export const Exercise = z.discriminatedUnion("type", [
   }),
 ]);
 
-export const Line = z.strictObject({ speaker: text, voice: text, sentence: slug });
+export const Line = z.strictObject({ speaker: slug, sentence: slug });
+
+/** Jeu de rôle : l'app joue des répliques, l'élève choisit les siennes. */
+export const Turn = z.union([Line, z.strictObject({ exercise: slug, speaker: slug, sentence: slug })]);
+
+/** Exemple guidé : la phrase se construit morceau par morceau. `upto` compte les segments déjà posés. */
+export const Guided = z.strictObject({
+  sentence: slug,
+  intro: text,
+  steps: z.array(z.strictObject({ upto: z.number().int().min(1), text })).min(2),
+});
 
 export const Lesson = z.strictObject({
   id: lessonId,
@@ -65,7 +85,17 @@ export const Lesson = z.strictObject({
   goal: text,
   sentences: z.array(Sentence),
   dialogue: z.array(Line).min(2),
-  explanations: z.array(z.strictObject({ grammar: slug, body: text, trap: text, register: text })),
+  explanations: z.array(z.strictObject({
+    grammar: slug, title: text, body: text, trap: text, register: text,
+    /** Phrases de la leçon qui montrent le point. */
+    examples: z.array(slug).min(1),
+    /** Pages consultées, jamais recopiées. */
+    refs: z.array(z.url()).min(1),
+  })),
+  guided: Guided,
+  roleplay: z.array(Turn).min(2),
+  /** Ce que l'élève sait faire à la fin : « Tu sais… ». */
+  able: text,
   exercises: z.array(Exercise),
 });
 
@@ -105,8 +135,18 @@ export const ReadingException = z.strictObject({
   reason: z.string().min(15, "expliquer pourquoi la lecture écrite est la bonne"),
 });
 
-export const AudioEntry = z.strictObject({ sentence: slug, file: text, reading: text, voice: text });
+/** `id` : phrase:l01-yuki, mot:1311110 ou kana:あ. */
+export const AudioEntry = z.strictObject({ id: z.string().regex(/^(phrase|mot|kana):.+$/), file: text, reading: text, voice: text });
 
+/** Personnage d'un dialogue. La voix est un style VOICEVOX. */
+export const Speaker = z.strictObject({ name: text, voice: z.strictObject({ style: z.number().int(), label: text }) });
+
+/** Objets à toucher dans un décor : centre et rayon, en pixels du décor. */
+const spot = z.tuple([z.number(), z.number(), z.number()]);
+export const Place = z.strictObject({ objects: z.array(z.strictObject({ w: wordId, portrait: spot, paysage: spot })) });
+
+export type Speaker = z.infer<typeof Speaker>;
+export type Place = z.infer<typeof Place>;
 export type Segment = z.infer<typeof Segment>;
 export type Sentence = z.infer<typeof Sentence>;
 export type Exercise = z.infer<typeof Exercise>;

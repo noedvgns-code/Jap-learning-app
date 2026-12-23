@@ -1,0 +1,23 @@
+{
+ "yuki": {
+  "name": "Yuki",
+  "voice": {
+   "style": 10005,
+   "label": "VOICEVOX Nemo, voix féminine 1"
+  }
+ },
+ "leo": {
+  "name": "Léo",
+  "voice": {
+   "style": 10001,
+   "label": "VOICEVOX Nemo, voix masculine 1"
+  }
+ },
+ "tanaka": {
+  "name": "M. Tanaka",
+  "voice": {
+   "style": 10002,
+   "label": "VOICEVOX Nemo, voix masculine 3"
+  }
+ }
+}

@@ -60,6 +60,9 @@ def main() -> None:
             missing.append(f"{r['kana']} {r['kanji']} ({r['level']})")
     # Mots enseignés hors des listes JLPT (conversation, vie pratique)
     taught = {i for ids in programme.build()[0].values() for i in ids}
+    # Objets à toucher dans les décors
+    shown = {o["w"] for f in (ROOT / "content" / "places").glob("*.json") for o in json.loads(f.read_text("utf-8"))["objects"]}
+    taught |= shown
     for i in sorted(taught - levels.keys()):
         levels[i] = None
     write("words.json", [word(jm[i], lv) for i, lv in levels.items()])

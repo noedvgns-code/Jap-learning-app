@@ -37,10 +37,13 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
   const wordLesson = new Map(input.programme.flatMap((l) => l.words.map((w) => [w, l.id] as const)));
   const analysis = analyse({
     sentences: lessons.flatMap((l) => l.sentences.map((s) => ({ id: s.id, text: textOf(s.seg) }))),
-    words: [...new Set(lessons.flatMap((l) => l.sentences.flatMap((s) => s.seg.flatMap((g) => g.w ?? []))))],
+    words: [...new Set([
+      ...lessons.flatMap((l) => l.sentences.flatMap((s) => s.seg.flatMap((g) => g.w ?? []))),
+      ...input.programme.filter((p) => input.published.includes(p.id)).flatMap((p) => p.words),
+    ])],
   });
   const usedExceptions = new Set<number>();
-  const audio = new Map(input.audio.map((a) => [a.sentence, a]));
+  const audio = new Map(input.audio.map((a) => [a.id, a]));
 
   for (const lesson of lessons) {
     const here = rank.get(lesson.id);
@@ -94,7 +97,7 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
 
       if (published) {
         if (s.review !== "ok") add("R01", at, `phrase publiée sans relecture (${s.review})`);
-        const file = audio.get(s.id);
+        const file = audio.get(`phrase:${s.id}`);
         if (!file || !input.hasFile(file.file)) add("A01", at, "audio manquant");
         else if (normalize(file.reading) !== normalize(readingOf(s.seg))) {
           add("A02", at, `audio lu « ${file.reading} », texte lu « ${readingOf(s.seg)} »`);
@@ -152,8 +155,35 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
     }
 
     const ids = new Set(lesson.sentences.map((s) => s.id));
-    for (const l of lesson.dialogue) if (!ids.has(l.sentence)) add("I01", lesson.id, `dialogue : phrase inconnue ${l.sentence}`);
-    for (const e of lesson.explanations) if (!grammar.has(e.grammar)) add("I01", lesson.id, `explication : point inconnu ${e.grammar}`);
+    for (const l of [...lesson.dialogue, ...lesson.roleplay]) {
+      if (!ids.has(l.sentence)) add("I01", lesson.id, `dialogue : phrase inconnue ${l.sentence}`);
+      if (!input.speakers.includes(l.speaker)) add("I01", lesson.id, `personnage inconnu : ${l.speaker}`);
+    }
+    for (const e of lesson.explanations) {
+      if (!grammar.has(e.grammar)) add("I01", lesson.id, `explication : point inconnu ${e.grammar}`);
+      for (const x of e.examples) {
+        if (!ids.has(x)) add("I01", lesson.id, `exemple : phrase inconnue ${x}`);
+        else if (!lesson.sentences.some((s) => s.id === x && s.shows.includes(e.grammar))) add("G02", `${lesson.id}/${x}`, `exemple de « ${e.grammar} » qui ne l'annonce pas`);
+      }
+    }
+    const model = lesson.sentences.find((s) => s.id === lesson.guided.sentence);
+    if (!model) add("I01", lesson.id, `exemple guidé : phrase inconnue ${lesson.guided.sentence}`);
+    else {
+      const upto = lesson.guided.steps.map((x) => x.upto);
+      const words = model.seg.filter((x) => !/^[。、！？]+$/.test(x.t)).length;
+      if (upto.some((n, i) => n <= (upto[i - 1] ?? 0)) || (upto.at(-1) ?? 0) < words || upto.at(-1)! > model.seg.length) {
+        add("E05", `${lesson.id}/guide`, "les étapes ne construisent pas la phrase entière, dans l'ordre");
+      }
+    }
+    checkRoleplay(lesson, add);
+    if (published) {
+      for (const w of plan.words) {
+        const file = audio.get(`mot:${w}`);
+        const pairs = analysis.words[w]?.pairs ?? [];
+        if (!file || !input.hasFile(file.file)) add("A01", `${lesson.id}/${w}`, `audio du mot manquant : ${pairs[0]?.[0] ?? w}`);
+        else if (!pairs.some(([, r]) => normalize(r) === normalize(file.reading))) add("A02", `${lesson.id}/${w}`, `audio lu « ${file.reading} », lecture absente de JMdict`);
+      }
+    }
     for (const g of plan.grammar) {
       if (!lesson.explanations.some((e) => e.grammar === g)) add("G03", lesson.id, `point annoncé mais jamais expliqué : ${g}`);
     }
@@ -171,6 +201,22 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
     if (!lessons.some((l) => l.id === id)) add("I01", id, "leçon publiée introuvable ou invalide");
   }
   return issues;
+}
+
+/** Chaque réplique à trouver renvoie à un exercice « jeu » dont la bonne réponse est bien la phrase dite ensuite. */
+function checkRoleplay(lesson: Lesson, add: Add) {
+  const used = new Set<string>();
+  for (const turn of lesson.roleplay) {
+    if (!("exercise" in turn)) continue;
+    used.add(turn.exercise);
+    const ex = lesson.exercises.find((e) => e.id === turn.exercise);
+    const said = lesson.sentences.find((s) => s.id === turn.sentence);
+    if (ex?.type !== "choice" || ex.part !== "jeu") add("I01", `${lesson.id}/${turn.exercise}`, "jeu de rôle : exercice à choix « jeu » introuvable");
+    else if (said && !ex.options.some((o) => o.correct && normalize(o.text) === normalize(textOf(said.seg)))) {
+      add("E05", `${lesson.id}/${ex.id}`, "la bonne réponse n'est pas la réplique jouée ensuite");
+    }
+  }
+  for (const e of lesson.exercises) if (e.part === "jeu" && !used.has(e.id)) add("I01", `${lesson.id}/${e.id}`, "réplique jamais jouée");
 }
 
 type Add = (code: string, where: string, message: string) => void;
@@ -222,7 +268,7 @@ function duplicates(input: Input, lessons: Lesson[], add: Add) {
   once("phrase", lessons.flatMap((l) => l.sentences.map((s) => s.id)));
   once("texte", lessons.flatMap((l) => l.sentences.map((s) => normalize(textOf(s.seg)))));
   once("exercice", lessons.flatMap((l) => l.exercises.map((e) => e.id)));
-  once("audio", input.audio.map((a) => a.sentence));
+  once("audio", input.audio.map((a) => a.id));
   once("mot du programme", input.programme.flatMap((l) => l.words));
   once("kanji du programme", input.programme.flatMap((l) => l.kanji));
 }

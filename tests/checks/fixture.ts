@@ -32,15 +32,19 @@ export function validLesson(): Lesson {
         seg: [{ t: "マリー", name: true }, { t: "さん" }, { t: "が" }, { t: "来ました", r: "きました", w: "1547720" }, { t: "。" }],
       },
     ],
-    dialogue: [{ speaker: "A", voice: "a", sentence: "s-gakusei" }, { speaker: "B", voice: "b", sentence: "s-atta" }],
-    explanations: [{ grammar: "potentiel", body: "Corps.", trap: "Piège.", register: "Registre." }],
+    dialogue: [{ speaker: "yuki", sentence: "s-gakusei" }, { speaker: "leo", sentence: "s-atta" }],
+    explanations: [{ grammar: "desu", title: "Titre", body: "Corps.", trap: "Piège.", register: "Registre.", examples: ["s-gakusei"], refs: ["https://example.org/"] }],
+    guided: { sentence: "s-gakusei", intro: "Intro.", steps: [{ upto: 2, text: "Thème." }, { upto: 4, text: "Fin." }] },
+    roleplay: [{ speaker: "yuki", sentence: "s-atta" }, { exercise: "e-jeu", speaker: "leo", sentence: "s-gakusei" }],
+    able: "Tu sais essayer.",
     exercises: [
       {
-        id: "e-choix", type: "choice", instruction: "Complète.", sentence: "s-gakusei",
+        id: "e-choix", part: "A", listen: false, because: "Raison.", type: "choice", instruction: "Complète.", sentence: "s-gakusei",
         options: [{ text: "です", correct: true }, { text: "ます", correct: false, why: "ます s'attache à un verbe." }],
       },
-      { id: "e-saisie", type: "input", instruction: "Traduis.", accepted: ["学生です", "私は学生です"], mistakes: [{ text: "学生ます", why: "ます s'attache à un verbe." }] },
-      { id: "e-ordre", type: "order", instruction: "Remets en ordre.", pieces: ["私", "は", "学生", "です"], accepted: [["私", "は", "学生", "です"]], mistakes: [{ order: ["学生", "は", "私", "です"], why: "Autre sens." }] },
+      { id: "e-saisie", part: "B", listen: false, because: "Raison.", type: "input", instruction: "Traduis.", accepted: ["学生です", "私は学生です"], mistakes: [{ text: "学生ます", why: "ます s'attache à un verbe." }] },
+      { id: "e-jeu", part: "jeu", listen: false, because: "Raison.", type: "choice", instruction: "Réponds.", options: [{ text: "私は学生です。", correct: true }, { text: "私は学生ます。", correct: false, why: "ます s'attache à un verbe." }] },
+      { id: "e-ordre", part: "A", listen: false, because: "Raison.", type: "order", instruction: "Remets en ordre.", pieces: ["私", "は", "学生", "です"], accepted: [["私", "は", "学生", "です"]], mistakes: [{ order: ["学生", "は", "私", "です"], why: "Autre sens." }] },
     ],
   };
 }
@@ -52,7 +56,7 @@ export function validInput(): Input {
     programme: [
       plan("L01", ["1311110", "1206900", "1579260", "1540170", "1198180", "1365850", "1554310", "1277450", "1547720"]),
       ...Array.from({ length: 37 }, (_, i) => plan(`L${String(i + 2).padStart(2, "0")}`, [])),
-      plan("L39", [], ["potentiel"]),
+      plan("L39", ["1473740"], ["desu"]),
       plan("L40", ["1358340"]),
       ...Array.from({ length: 20 }, (_, i) => plan(`L${i + 41}`, [])),
     ],
@@ -62,10 +66,14 @@ export function validInput(): Input {
       { sentence: "*", segment: "私", written: "わたし", sudachi: "わたくし", reason: "Lecture courante, admise par JMdict pour 私." },
       { sentence: "s-karai", segment: "辛い", written: "からい", sudachi: "つらい", reason: "Avec un plat, 辛い signifie « épicé » et se lit からい." },
     ],
-    audio: lesson.sentences.map((s) => ({ sentence: s.id, file: `${s.id}.opus`, reading: readingOf(s.seg), voice: "a" })),
+    audio: [
+      ...lesson.sentences.map((s) => ({ id: `phrase:${s.id}`, file: `${s.id}.mp3`, reading: readingOf(s.seg), voice: "a" })),
+      { id: "mot:1473740", file: "m.mp3", reading: "かう", voice: "a" },
+    ],
     tatoeba: new Map([["4702", ["mookeee", "何かしてみましょう。"]]]),
     hasFile: () => true,
     published: ["L39"],
+    speakers: ["yuki", "leo"],
     places: ["sanctuaire"],
   };
 }

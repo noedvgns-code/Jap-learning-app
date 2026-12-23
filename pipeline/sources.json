@@ -119,5 +119,45 @@
     "credit": "The Zen Project Authors",
     "version": "google/fonts main",
     "sha256": "fe24426b9c8b5523a0146a8235c8674eccf0493af354a53ec895c3596d9eb745"
+  },
+  "voix_moteur": {
+    "url": "https://github.com/VOICEVOX/voicevox_core/releases/download/0.17.1/voicevox_core-0.17.1-cp310-abi3-manylinux_2_34_x86_64.whl",
+    "file": "voicevox_core-0.17.1-cp310-abi3-manylinux_2_34_x86_64.whl",
+    "license": "MIT",
+    "license_url": "https://github.com/VOICEVOX/voicevox_core/blob/main/LICENSE",
+    "credit": "VOICEVOX",
+    "version": "0.17.1",
+    "sha256": "82f50527485c938381fb42c5959b0ae0decb8f6d6885ca8cf408ca0762f47013",
+    "volatile": true
+  },
+  "voix_onnx": {
+    "url": "https://github.com/VOICEVOX/onnxruntime-builder/releases/download/voicevox_onnxruntime-1.23.2/voicevox_onnxruntime-linux-x64-1.23.2.tgz",
+    "file": "voicevox_onnxruntime.tgz",
+    "license": "conditions de VOICEVOX ONNX Runtime",
+    "license_url": "https://github.com/VOICEVOX/onnxruntime-builder/releases",
+    "credit": "VOICEVOX",
+    "version": "1.23.2",
+    "sha256": "0860cfbd5a80201b1bf95cae13ca2db8dc01f32f5674cc8193146047a9212fdb",
+    "volatile": true
+  },
+  "voix_dictionnaire": {
+    "url": "https://github.com/r9y9/open_jtalk/releases/download/v1.11.1/open_jtalk_dic_utf_8-1.11.tar.gz",
+    "file": "open_jtalk_dic.tgz",
+    "license": "BSD modifiée",
+    "license_url": "https://open-jtalk.sourceforge.net/",
+    "credit": "HTS Working Group, Nagoya Institute of Technology",
+    "version": "1.11",
+    "sha256": "fe6ba0e43542cef98339abdffd903e062008ea170b04e7e2a35da805902f382a",
+    "volatile": true
+  },
+  "voix_nemo": {
+    "url": "https://raw.githubusercontent.com/VOICEVOX/voicevox_vvm/2c47eb0db00acf5a6dbcc3a6e887d726f9b04d5d/vvms/n0.vvm",
+    "file": "n0.vvm",
+    "license": "Conditions de VOICEVOX Nemo : usage libre avec le crédit « VOICEVOX Nemo » ; apprentissage automatique interdit",
+    "license_url": "https://voicevox.hiroshiba.jp/nemo/term/",
+    "credit": "VOICEVOX Nemo",
+    "version": "2c47eb0",
+    "sha256": "f9793559a0ecad1622c15e68674860d7d00ce2736cf02b3f46b083e989c74ec7",
+    "volatile": true
   }
 }
