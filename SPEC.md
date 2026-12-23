@@ -3,7 +3,7 @@
 Application d'apprentissage du japonais, de zéro jusqu'à pouvoir vivre et travailler trois mois au Japon.
 La demande d'origine est dans [`PROMPT.md`](PROMPT.md). Ce document la précise ; en cas de contradiction, `PROMPT.md` l'emporte, sauf pour les écarts listés au §2.
 
-**État : proposé, en attente d'accord.**
+**État : validé par l'utilisateur le 23 décembre 2026.** Programme de la V1 : la version qui fait foi est désormais `content/programme.txt` et `content/words-by-lesson.txt`.
 
 ## 1. Décisions prises ensemble
 
@@ -11,6 +11,8 @@ La demande d'origine est dans [`PROMPT.md`](PROMPT.md). Ce document la précise 
 |---|---|
 | Rythme | 20 à 30 min par jour. Une leçon = deux séances d'environ 12 min, étalées avec leurs mots sur environ 5 jours. |
 | Ordre | **Discuter d'abord.** Un seul fil : chaque module part d'une conversation réelle et apporte la grammaire N5 et N4 utile. |
+| Ampleur | **Le plus complet possible, tant que c'est organisé et clair.** Finir avant 2028 n'est pas un but : je vais aussi loin que je peux et je choisis ce qui m'inspire. |
+| Accès | Toutes les leçons et séries sont ouvertes. L'app conseille un ordre et signale les bases utiles, elle ne verrouille rien. |
 | Écriture | De mémoire : tous les kana et environ 100 kanji utiles. Les autres : tracé guidé à la découverte, puis lecture seule. |
 | Relecture par un natif | Aucun disponible. Conséquences au §5. |
 
@@ -21,12 +23,12 @@ Tout ce qui suit a été testé dans l'environnement cloud, pas supposé.
 1. **V1 et N3 ne tiennent pas tous les deux avant 2028.** La V1 représente environ 3 700 cartes de révision. À 25 min par jour, une simulation avec `ts-fsrs` (rétention visée 90 %) donne 300 jours pour tout introduire, avec une centaine de révisions par jour à la fin. La V2 (environ 4 650 cartes) en demanderait environ 380 de plus au même rythme. → **Proposition : en phase 7, produire les séries pratiques avant le N3.** Voyage, logement et santé serviront plus au stage que le N3.
 2. **L'analyseur se trompe parfois.** Sudachi lit 辛い料理 « tsurai » (pénible) au lieu de « karai » (épicé), et découpe mal 一日中. VOICEVOX fait la même erreur sur 辛い. → La lecture est écrite dans le contenu, puis comparée ; tout écart bloque jusqu'à examen (§5).
 3. **VOICEVOX fonctionne dans le cloud** : environ 0,7 s de calcul et 6 Ko par phrase courte. On peut lui imposer la lecture. Pas besoin de ton PC pour l'audio.
-4. **Le français est mieux couvert que prévu** : JMdict a une traduction française pour environ 99 % des mots des listes N5, N4 et N3. Mais il n'en a que 15 000 en tout. → Les mots **enseignés** seront tous en français. Dans le reste du dictionnaire, une entrée sans français reste en anglais, signalée comme telle : je ne génère pas 200 000 traductions que personne ne relira.
+4. **Le français est mieux couvert que prévu** : JMdict a une traduction française pour environ 99 % des mots des listes N5, N4 et N3. Mais il n'en a que 15 000 en tout. → Les mots **enseignés** sont tous en français. Pour les autres mots courants (environ 9 700 sans français), une traduction ou une courte explication sera ajoutée, signalée comme générée. Les termes rares ou techniques (environ 195 000) restent en anglais.
 5. **La grammaire n'a pas de base de données de référence**, contrairement aux mots et aux kanji. C'est le point le plus fragile du projet. Traitement au §5.
 6. **La licence de JMdict impose une mise à jour régulière** des données. → Un script et une tâche mensuelle automatique, soumis aux mêmes contrôles bloquants.
 7. **« Aucun distracteur n'est correct » ne se prouve pas par programme** pour toutes les phrases. → Contrôle automatique là où c'est possible, plus une résolution à l'aveugle (§5).
 
-### Écarts proposés avec `PROMPT.md`
+### Écarts acceptés avec `PROMPT.md`
 
 - Séries pratiques avant le N3 (point 1).
 - Dictionnaire hors leçons parfois en anglais (point 4).
@@ -166,11 +168,11 @@ Direction : l'album au crayon gras décrit dans `PROMPT.md`. L'image d'exemple n
 
 ## 8. Programme
 
-Volumes prévus : **60 leçons V1, 162 points de grammaire, 300 kanji, environ 1 500 mots**, plus 9 séances de kana. V2 : 36 leçons de N3, 144 points de grammaire, et 24 leçons en séries.
+Volumes prévus : **60 leçons V1, 162 points de grammaire, 300 kanji, 1 653 mots**, plus 9 séances de kana. V2 : 36 leçons de N3, 144 points de grammaire, et 86 leçons en 28 séries.
 
-- **Kanji de la V1** : les 284 des anciens niveaux 4 et 3 du JLPT selon KANJIDIC2, plus 16 choisis pour leur utilité (番 号 予 約 階 付 押 閉 最 初 内 当 変 席 温 部). Chacun est affecté à une seule leçon, vérifié par script. Les 100 à écrire de mémoire seront choisis en phase 1.
-- **Mots** : les listes N5 et N4 comptent 1 324 entrées ; s'y ajoutent environ 180 mots de conversation. La répartition exacte par leçon se fera en phase 1, par script, contre JMdict : environ 25 par leçon.
-- **Grammaire** : les intitulés ci-dessous viennent de ma connaissance du japonais. **Ils n'ont pas encore passé les contrôles du §5** et peuvent changer de place en phase 1.
+- **Kanji de la V1** : les 284 des anciens niveaux 4 et 3 du JLPT selon KANJIDIC2, plus 16 choisis pour leur utilité (番 号 予 約 階 付 押 閉 最 初 内 当 変 席 温 部). Chacun est affecté à une seule leçon, vérifié par script. Les 100 à écrire de mémoire sont dans `content/kanji-to-write.txt`.
+- **Mots** : 1 653, soit les listes N5 et N4 (moins 19 mots disparus ou remplacés, comme le télégramme) et environ 380 mots de conversation et de vie pratique. Répartis par thème, 16 à 35 par leçon, dans `content/words-by-lesson.txt`.
+- **Grammaire** : 155 des 162 points ont un détecteur, essayé sur 115 061 phrases de natifs : toutes ces formes y sont attestées. Les 7 autres (réactions, registre, vocabulaire) ne se repèrent pas à une forme. Les explications restent à écrire et à relire.
 - Un test de placement permet de sauter les kana et les modules déjà acquis.
 
 ### Kana
@@ -421,42 +423,83 @@ Lecture : **titre** (lieu), situation, grammaire, kanji.
   - Grammaire : 〜てよかった ; 〜ことにする ; relier un récit : ところで・だから・それに
   - Kanji : 森 林 洗 池 験
 
-### V2, séries pratiques
+### V2, séries thématiques
 
-À produire en premier en phase 7. Chaque série se fait dans n'importe quel ordre une fois le module indiqué terminé.
+28 séries, 86 leçons, produites avant le N3 et dans l'ordre des trois groupes. Le module entre parenthèses est la base conseillée, pas un verrou.
 
-#### Série Voyage (3 leçons, après M6)
+#### Essentiel : pour vivre sur place
+
+- **Achats et konbini** (3 leçons, après M2)
+- **Restaurant** (3 leçons, après M4)
+- **Voyage et trains** (4 leçons, après M6)
+- **Logement** (4 leçons, après M6)
+- **Santé** (3 leçons, après M6)
+- **Démarches : mairie, banque, poste, forfait mobile** (4 leçons, après M6)
+- **Téléphone et messages** (3 leçons, après M6)
+- **Travail et stage** (4 leçons, après M7)
+- **Séismes, typhons et urgences** (2 leçons, après M6)
+- **Lire les panneaux et les notices** (3 leçons, après M4)
+
+#### Utile : pour se sentir à l'aise
+
+- **Se faire des amis et sortir** (4 leçons, après M5)
+- **Vie étudiante et laboratoire** (3 leçons, après M5)
+- **Cuisiner à la maison** (3 leçons, après M4)
+- **Coiffeur, laverie et services** (2 leçons, après M6)
+- **Onomatopées du quotidien** (3 leçons, après M5)
+- **Hôtel et keigo d'accueil** (8 leçons, après M9)
+
+#### Envie : par curiosité ou par plaisir
+
+- **Musique et karaoké** (2 leçons, après M3)
+- **Cinéma, anime et manga** (3 leçons, après M5)
+- **Jeux et jeux vidéo** (2 leçons, après M5)
+- **Sport** (2 leçons, après M3)
+- **Nature et randonnée** (3 leçons, après M6)
+- **Onsen et sentō** (2 leçons, après M5)
+- **Fêtes et saisons** (4 leçons, après M5)
+- **Temples, châteaux et histoire** (3 leçons, après M7)
+- **Artisanat et thé** (2 leçons, après M7)
+- **Parler du Kansai** (2 leçons, après M10)
+- **Expressions et proverbes** (3 leçons, après M10)
+- **Haïku et textes courts** (2 leçons, après M10)
+
+#### Détail déjà prévu
+
+Premières ébauches, à compléter pour atteindre les volumes ci-dessus.
+
+##### Série Voyage (3 leçons, après M6)
 
 - **V1 · Acheter un billet et réserver un siège** : guichet, carte de transport, trains rapides
 - **V2 · Au comptoir d'information** : horaires, objets perdus, consignes
 - **V3 · Imprévu** : train en retard, correspondance ratée, météo
 
-#### Série Restaurant (3 leçons, après M4)
+##### Série Restaurant (3 leçons, après M4)
 
 - **R1 · Entrer, être placé, commander** : machines à tickets, menus, recommandations
 - **R2 · Goûts et allergies** : décrire une saveur, demander sans un ingrédient
 - **R3 · Payer et partir** : additions séparées, remercier le cuisinier
 
-#### Série Logement (4 leçons, après M6)
+##### Série Logement (4 leçons, après M6)
 
 - **L1 · Visiter et choisir** : surface, loyer, frais, règles
 - **L2 · Emménager** : voisins, clés, poubelles
 - **L3 · Panne et bruit** : signaler, demander, s'excuser
 - **L4 · Démarches de quartier** : mairie, colis, banque
 
-#### Série Santé (3 leçons, après M6)
+##### Série Santé (3 leçons, après M6)
 
 - **S1 · À l'accueil d'une clinique** : questionnaire, assurance, premier rendez-vous
 - **S2 · Décrire ce qui ne va pas** : douleurs, durée, intensité
 - **S3 · Ordonnance et pharmacie** : posologie, effets, urgence
 
-#### Série Travail et stage (3 leçons, après M7)
+##### Série Travail et stage (3 leçons, après M7)
 
 - **T1 · Premier jour** : saluer, se présenter, retenir les noms
 - **T2 · Demander et rendre compte** : consignes, délais, retards, erreurs
 - **T3 · Sortie entre collègues** : registre mélangé, toasts, refuser un verre
 
-#### Série Hôtel (8 leçons, après M9)
+##### Série Hôtel (8 leçons, après M9)
 
 - **H1 · Accueillir** : formules d'accueil et salutations
 - **H2 · Vérifier une réservation** : nom, dates, orthographe

@@ -1,0 +1,24 @@
+{
+  "name": "jap-learning-app",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "sources": "python3 pipeline/fetch.py",
+    "verifier": "tsx checks/run.ts",
+    "types": "tsc --noEmit",
+    "test": "vitest run",
+    "test:pipeline": ".venv/bin/pytest -q tests/pipeline"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

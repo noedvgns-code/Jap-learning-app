@@ -1,0 +1,208 @@
+/**
+ * Contrôles bloquants. Une leçon ne sort que si la liste rendue est vide.
+ * Chaque code a au moins une erreur volontaire dans tests/checks/.
+ */
+import { EVERYWHERE, Lesson, type Exercise, type Segment } from "../schema/content.ts";
+import { hasKanji, matchesWord, normalize, readingOf, textOf, toHiragana } from "./japanese.ts";
+import type { Analyse, Input, Issue, Token } from "./types.ts";
+
+/** Réponses souvent justes toutes les deux : l'énoncé doit dire ce qui tranche. */
+const INTERCHANGEABLE = [
+  ["は", "が"], ["に", "へ"], ["から", "ので"], ["けど", "が"], ["と", "や"], ["に", "で"],
+  ["たら", "ば"], ["なら", "たら"], ["と", "たら"], ["みたい", "よう"], ["あげる", "くれる"],
+];
+
+/** Noms qui ne servent qu'à construire une forme (ことがある, つもり, ほうがいい…). */
+const FORMAL_NOUNS = new Set(["こと", "事", "もの", "つもり", "はず", "ほう", "方", "ため", "とき", "時", "前", "後", "あと", "間"]);
+const isFormal = (t: Token) => t.pos.includes("非自立可能") || t.pos.includes("助動詞語幹") || FORMAL_NOUNS.has(t.dict);
+
+export function runChecks(input: Input, analyse: Analyse): Issue[] {
+  const issues: Issue[] = [];
+  const add = (code: string, where: string, message: string) => issues.push({ code, where, message });
+
+  const lessons: Lesson[] = [];
+  for (const [i, raw] of input.lessons.entries()) {
+    const r = Lesson.safeParse(raw);
+    if (r.success) lessons.push(r.data);
+    else {
+      const id = (raw as { id?: unknown } | null)?.id;
+      for (const e of r.error.issues) add("S01", String(id ?? `leçon n° ${i + 1}`), `${e.path.join(".")} : ${e.message}`);
+    }
+  }
+
+  duplicates(input, lessons, add);
+
+  const rank = new Map(input.programme.map((l, i) => [l.id, i]));
+  const grammar = new Map(input.grammar.map((g) => [g.id, g]));
+  const wordLesson = new Map(input.programme.flatMap((l) => l.words.map((w) => [w, l.id] as const)));
+  const analysis = analyse({
+    sentences: lessons.flatMap((l) => l.sentences.map((s) => ({ id: s.id, text: textOf(s.seg) }))),
+    words: [...new Set(lessons.flatMap((l) => l.sentences.flatMap((s) => s.seg.flatMap((g) => g.w ?? []))))],
+  });
+  const usedExceptions = new Set<number>();
+  const audio = new Map(input.audio.map((a) => [a.sentence, a]));
+
+  for (const lesson of lessons) {
+    const here = rank.get(lesson.id);
+    const plan = here === undefined ? undefined : input.programme[here];
+    if (here === undefined || !plan) {
+      add("I01", lesson.id, "leçon absente du programme");
+      continue;
+    }
+    const isKnown = (at: string | undefined) => at !== undefined && (rank.get(at) ?? Infinity) <= here;
+    const published = input.published.includes(lesson.id);
+    if (!input.places.includes(lesson.place)) add("I01", lesson.id, `décor inconnu : ${lesson.place}`);
+
+    for (const s of lesson.sentences) {
+      const at = `${lesson.id}/${s.id}`;
+      const a = analysis.sentences[s.id]!;
+
+      if (s.origin.type === "tatoeba") {
+        const src = input.tatoeba.get(s.origin.id);
+        if (!src) add("I03", at, `phrase Tatoeba ${s.origin.id} absente des phrases de natifs`);
+        else if (src[0] !== s.origin.author) add("I03", at, `auteur crédité ${s.origin.author}, source : ${src[0]}`);
+        else if (normalize(src[1]) !== normalize(textOf(s.seg))) add("I03", at, `texte différent de la source : ${src[1]}`);
+      }
+
+      let pos = 0;
+      for (const seg of s.seg) {
+        const [begin, end] = [pos, pos + seg.t.length];
+        pos = end;
+        checkSegment(seg, begin, end, a.tokens, at);
+      }
+
+      // Grammaire : une forme encore inconnue n'est tolérée que dans un ensemble déjà appris (お願いします).
+      const learned = a.grammar.filter((h) => isKnown(grammar.get(h.id)?.lesson));
+      for (const h of a.grammar) {
+        const lessonOf = grammar.get(h.id)?.lesson;
+        if (isKnown(lessonOf) || learned.some((k) => h.tokens.every((x) => k.tokens.includes(x)))) continue;
+        add("G01", at, `grammaire pas encore vue : ${grammar.get(h.id)?.title ?? h.id} (${lessonOf})`);
+      }
+      for (const g of s.shows) {
+        const point = grammar.get(g);
+        if (!point) add("I01", at, `point de grammaire inconnu : ${g}`);
+        else if (point.detect.length > 0 && !a.grammar.some((h) => h.id === g)) add("G02", at, `n'illustre pas « ${point.title} »`);
+      }
+
+      if (published) {
+        if (s.review !== "ok") add("R01", at, `phrase publiée sans relecture (${s.review})`);
+        const file = audio.get(s.id);
+        if (!file || !input.hasFile(file.file)) add("A01", at, "audio manquant");
+        else if (normalize(file.reading) !== normalize(readingOf(s.seg))) {
+          add("A02", at, `audio lu « ${file.reading} », texte lu « ${readingOf(s.seg)} »`);
+        }
+      }
+    }
+
+    function checkSegment(seg: Segment, begin: number, end: number, tokens: Token[], at: string) {
+      const sid = at.slice(at.indexOf("/") + 1);
+      const inside = tokens.filter((t) => t.begin >= begin && t.end <= end);
+      const aligned = inside.reduce((n, t) => n + t.surface.length, 0) === seg.t.length;
+
+      if (hasKanji(seg.t) && !seg.r) add("F02", at, `kanji sans lecture : ${seg.t}`);
+      if (!aligned) add("F03", at, `« ${seg.t} » coupe un mot en deux selon l'analyse`);
+      else if (seg.r && hasKanji(seg.t)) {
+        const sudachi = inside.map((t) => t.reading).join("");
+        if (normalize(sudachi) !== normalize(seg.r)) {
+          const k = input.exceptions.findIndex(
+            (x) => (x.sentence === sid || x.sentence === EVERYWHERE) && x.segment === seg.t && x.written === seg.r && x.sudachi === sudachi,
+          );
+          if (k >= 0) usedExceptions.add(k);
+          else add("F01", at, `${seg.t} : lecture écrite ${seg.r}, analyse ${sudachi}`);
+        }
+      }
+
+      if (seg.name) return;
+      if (seg.w) {
+        const word = analysis.words[seg.w];
+        if (!word) add("M01", at, `${seg.t} : ${seg.w} n'existe pas dans JMdict`);
+        else if (!matchesWord(seg, inside, word.pairs)) {
+          add("M02", at, `${seg.t} (${seg.r ?? toHiragana(seg.t)}) n'est pas une forme de ${word.pairs[0]?.[0]} « ${word.gloss} »`);
+        }
+        if (!isKnown(wordLesson.get(seg.w))) add("V01", at, `mot pas encore vu : ${seg.t} (${wordLesson.get(seg.w) ?? "hors programme"})`);
+      } else {
+        const inForm = new Set(
+          analysis.sentences[sid]!.grammar.filter((h) => isKnown(grammar.get(h.id)?.lesson)).flatMap((h) => h.literal),
+        );
+        const orphan = inside.find(
+          (t) => t.content && !/^[0-9０-９]+$/.test(t.surface) && !(inForm.has(t.begin) && isFormal(t)),
+        );
+        if (orphan) add("V02", at, `mot sans fiche : ${orphan.surface}`);
+      }
+    }
+
+    const ids = new Set(lesson.sentences.map((s) => s.id));
+    for (const l of lesson.dialogue) if (!ids.has(l.sentence)) add("I01", lesson.id, `dialogue : phrase inconnue ${l.sentence}`);
+    for (const e of lesson.explanations) if (!grammar.has(e.grammar)) add("I01", lesson.id, `explication : point inconnu ${e.grammar}`);
+    for (const g of plan.grammar) {
+      if (!lesson.explanations.some((e) => e.grammar === g)) add("G03", lesson.id, `point annoncé mais jamais expliqué : ${g}`);
+    }
+    for (const ex of lesson.exercises) {
+      const at = `${lesson.id}/${ex.id}`;
+      if (ex.sentence && !ids.has(ex.sentence)) add("I01", at, `phrase inconnue : ${ex.sentence}`);
+      checkExercise(ex, at, add);
+    }
+  }
+
+  for (const [k, x] of input.exceptions.entries()) {
+    if (!usedExceptions.has(k) && x.sentence !== EVERYWHERE) add("X01", x.sentence, `exception de lecture inutile pour ${x.segment}`);
+  }
+  for (const id of input.published) {
+    if (!lessons.some((l) => l.id === id)) add("I01", id, "leçon publiée introuvable ou invalide");
+  }
+  return issues;
+}
+
+type Add = (code: string, where: string, message: string) => void;
+
+function checkExercise(ex: Exercise, at: string, add: Add) {
+  if (ex.type === "choice") {
+    const right = ex.options.filter((o) => o.correct);
+    const wrong = ex.options.filter((o) => !o.correct);
+    if (right.length === 0) add("E01", at, "aucune bonne réponse");
+    if (wrong.length === 0) add("E01", at, "aucune mauvaise réponse, l'exercice ne demande rien");
+    const seen = new Set<string>();
+    for (const o of ex.options) {
+      const n = normalize(o.text);
+      if (seen.has(n)) add("E02", at, `réponse en double : ${o.text}`);
+      seen.add(n);
+    }
+    for (const o of wrong) {
+      if (!o.why) add("E03", at, `mauvaise réponse sans explication : ${o.text}`);
+      const twin = right.find((r) => INTERCHANGEABLE.some((p) => p.includes(r.text) && p.includes(o.text) && r.text !== o.text));
+      if (twin && !ex.context) add("E04", at, `« ${o.text} » peut souvent remplacer « ${twin.text} » : préciser le contexte`);
+    }
+    return;
+  }
+  if (ex.accepted.length === 0) add("E01", at, "aucune réponse acceptée");
+  const key = (v: string | string[]) => normalize(typeof v === "string" ? v : v.join(""));
+  const accepted = new Set(ex.accepted.map(key));
+  if (accepted.size < ex.accepted.length) add("E02", at, "deux réponses acceptées identiques");
+  for (const m of ex.mistakes) {
+    const value = "text" in m ? m.text : m.order;
+    if (accepted.has(key(value))) add("E02", at, `« ${[value].flat().join("")} » est à la fois juste et fausse`);
+  }
+  if (ex.type === "order") {
+    const want = [...ex.pieces].sort().join("|");
+    for (const o of [...ex.accepted, ...ex.mistakes.map((m) => m.order)]) {
+      if ([...o].sort().join("|") !== want) add("E05", at, `« ${o.join(" ")} » n'utilise pas exactement les morceaux donnés`);
+    }
+  }
+}
+
+function duplicates(input: Input, lessons: Lesson[], add: Add) {
+  const once = (kind: string, ids: string[]) => {
+    const seen = new Set<string>();
+    for (const id of ids) {
+      if (seen.has(id)) add("I02", id, `${kind} en double`);
+      seen.add(id);
+    }
+  };
+  once("leçon", lessons.map((l) => l.id));
+  once("phrase", lessons.flatMap((l) => l.sentences.map((s) => s.id)));
+  once("texte", lessons.flatMap((l) => l.sentences.map((s) => normalize(textOf(s.seg)))));
+  once("exercice", lessons.flatMap((l) => l.exercises.map((e) => e.id)));
+  once("audio", input.audio.map((a) => a.sentence));
+  once("mot du programme", input.programme.flatMap((l) => l.words));
+  once("kanji du programme", input.programme.flatMap((l) => l.kanji));
+}

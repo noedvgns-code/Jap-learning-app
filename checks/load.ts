@@ -1,0 +1,49 @@
+/** Lecture du contenu et appel de l'analyseur Python. */
+import { execFileSync } from "node:child_process";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { join } from "node:path";
+import { gunzipSync } from "node:zlib";
+import { z } from "zod";
+import { AudioEntry, GrammarPoint, ProgrammeLesson, ReadingException } from "../schema/content.ts";
+import type { Analyse, Analysis, Input } from "./types.ts";
+
+export const ROOT = join(import.meta.dirname, "..");
+const read = (path: string): unknown => JSON.parse(readFileSync(join(ROOT, path), "utf8"));
+const readOr = (path: string, fallback: unknown) => (existsSync(join(ROOT, path)) ? read(path) : fallback);
+
+export const loadGrammar = () => z.array(GrammarPoint).parse(read("content/grammar.json"));
+
+function loadTatoeba() {
+  const rows = gunzipSync(readFileSync(join(ROOT, "data/natives.tsv.gz"))).toString("utf8").trimEnd().split("\n");
+  return new Map(rows.map((r) => {
+    const [id = "", author = "", text = ""] = r.split("\t");
+    return [id, [author, text]] as [string, [string, string]];
+  }));
+}
+
+export function loadContent(): Input {
+  const dir = join(ROOT, "content/lessons");
+  const files = existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".json")).sort() : [];
+  const decors = join(ROOT, "decors");
+  return {
+    lessons: files.map((f) => read(`content/lessons/${f}`)),
+    programme: z.array(ProgrammeLesson).parse(read("content/programme.json")),
+    grammar: loadGrammar(),
+    exceptions: z.array(ReadingException).parse(readOr("content/reading-exceptions.json", [])),
+    audio: z.array(AudioEntry).parse(readOr("content/audio.json", [])),
+    tatoeba: loadTatoeba(),
+    hasFile: (p) => existsSync(join(ROOT, "audio", p)),
+    published: z.array(z.string()).parse(readOr("content/published.json", [])),
+    places: existsSync(decors) ? readdirSync(decors) : [],
+  };
+}
+
+export const analyse: Analyse = (req) => {
+  const python = join(ROOT, ".venv/bin/python");
+  const out = execFileSync(existsSync(python) ? python : "python3", [join(ROOT, "pipeline/analyse.py")], {
+    input: JSON.stringify(req),
+    encoding: "utf8",
+    maxBuffer: 1 << 28,
+  });
+  return JSON.parse(out) as Analysis;
+};

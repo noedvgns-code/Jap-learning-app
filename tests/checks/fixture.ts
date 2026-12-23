@@ -1,0 +1,70 @@
+/** Mini-programme et leçon valides, réservés aux tests. Ce n'est pas du contenu de l'app. */
+import type { Lesson } from "../../schema/content.ts";
+import type { Input } from "../../checks/types.ts";
+import { loadGrammar } from "../../checks/load.ts";
+import { readingOf } from "../../checks/japanese.ts";
+
+const plan = (id: string, words: string[], grammar: string[] = [], kanji: string[] = []) => ({
+  id, module: "M1", title: id, place: "sanctuaire", situation: "essai", words, grammar, kanji,
+});
+
+export function validLesson(): Lesson {
+  return {
+    id: "L39",
+    title: "Essai",
+    place: "sanctuaire",
+    goal: "Vérifier les contrôles",
+    sentences: [
+      {
+        id: "s-gakusei", fr: "Je suis étudiant.", register: "poli", origin: { type: "generated" }, shows: ["desu"], review: "ok",
+        seg: [{ t: "私", r: "わたし", w: "1311110" }, { t: "は" }, { t: "学生", r: "がくせい", w: "1206900" }, { t: "です" }, { t: "。" }],
+      },
+      {
+        id: "s-atta", fr: "Hier, j'ai vu un ami.", register: "familier", origin: { type: "generated" }, shows: ["ta-familier"], review: "ok",
+        seg: [{ t: "昨日", r: "きのう", w: "1579260" }, { t: "、" }, { t: "友達", r: "ともだち", w: "1540170" }, { t: "に" }, { t: "会った", r: "あった", w: "1198180" }, { t: "。" }],
+      },
+      {
+        id: "s-karai", fr: "J'aime les plats épicés.", register: "poli", origin: { type: "generated" }, shows: ["ga-suki"], review: "ok",
+        seg: [{ t: "辛い", r: "からい", w: "1365850" }, { t: "料理", r: "りょうり", w: "1554310" }, { t: "が" }, { t: "好き", r: "すき", w: "1277450" }, { t: "です" }, { t: "。" }],
+      },
+      {
+        id: "s-kita", fr: "Marie est venue.", register: "poli", origin: { type: "generated" }, shows: [], review: "ok",
+        seg: [{ t: "マリー", name: true }, { t: "さん" }, { t: "が" }, { t: "来ました", r: "きました", w: "1547720" }, { t: "。" }],
+      },
+    ],
+    dialogue: [{ speaker: "A", voice: "a", sentence: "s-gakusei" }, { speaker: "B", voice: "b", sentence: "s-atta" }],
+    explanations: [{ grammar: "potentiel", body: "Corps.", trap: "Piège.", register: "Registre." }],
+    exercises: [
+      {
+        id: "e-choix", type: "choice", instruction: "Complète.", sentence: "s-gakusei",
+        options: [{ text: "です", correct: true }, { text: "ます", correct: false, why: "ます s'attache à un verbe." }],
+      },
+      { id: "e-saisie", type: "input", instruction: "Traduis.", accepted: ["学生です", "私は学生です"], mistakes: [{ text: "学生ます", why: "ます s'attache à un verbe." }] },
+      { id: "e-ordre", type: "order", instruction: "Remets en ordre.", pieces: ["私", "は", "学生", "です"], accepted: [["私", "は", "学生", "です"]], mistakes: [{ order: ["学生", "は", "私", "です"], why: "Autre sens." }] },
+    ],
+  };
+}
+
+export function validInput(): Input {
+  const lesson = validLesson();
+  return {
+    lessons: [lesson],
+    programme: [
+      plan("L01", ["1311110", "1206900", "1579260", "1540170", "1198180", "1365850", "1554310", "1277450", "1547720"]),
+      ...Array.from({ length: 37 }, (_, i) => plan(`L${String(i + 2).padStart(2, "0")}`, [])),
+      plan("L39", [], ["potentiel"]),
+      plan("L40", ["1358340"]),
+      ...Array.from({ length: 20 }, (_, i) => plan(`L${i + 41}`, [])),
+    ],
+    grammar: loadGrammar(),
+    exceptions: [
+      { sentence: "*", segment: "私", written: "わたし", sudachi: "わたくし", reason: "Lecture courante, admise par JMdict pour 私." },
+      { sentence: "s-karai", segment: "辛い", written: "からい", sudachi: "つらい", reason: "Avec un plat, 辛い signifie « épicé » et se lit からい." },
+    ],
+    audio: lesson.sentences.map((s) => ({ sentence: s.id, file: `${s.id}.opus`, reading: readingOf(s.seg), voice: "a" })),
+    tatoeba: new Map([["4702", ["mookeee", "何かしてみましょう。"]]]),
+    hasFile: () => true,
+    published: ["L39"],
+    places: ["sanctuaire"],
+  };
+}

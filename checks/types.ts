@@ -1,0 +1,50 @@
+import type { AudioEntry, GrammarPoint, ProgrammeLesson, ReadingException } from "../schema/content.ts";
+
+export interface Issue {
+  code: string;
+  where: string;
+  message: string;
+}
+
+export interface Token {
+  surface: string;
+  dict: string;
+  reading: string;
+  pos: string;
+  begin: number;
+  end: number;
+  /** Vrai pour un mot de vocabulaire, faux pour une particule ou un auxiliaire. */
+  content: boolean;
+}
+
+/** Forme de grammaire trouvée ; les mots sont repérés par leur position dans la phrase. */
+export interface Hit {
+  id: string;
+  tokens: number[];
+  /** Mots qui font partie de la forme elle-même : です dans « nom + です ». */
+  literal: number[];
+}
+
+export interface Analysis {
+  sentences: Record<string, { tokens: Token[]; grammar: Hit[] }>;
+  words: Record<string, { pairs: [string, string][]; gloss: string }>;
+}
+
+export interface Input {
+  /** Leçons telles que lues sur le disque, pas encore validées. */
+  lessons: unknown[];
+  programme: ProgrammeLesson[];
+  grammar: GrammarPoint[];
+  exceptions: ReadingException[];
+  audio: AudioEntry[];
+  /** Phrases de natifs importées : identifiant → [auteur, texte]. */
+  tatoeba: Map<string, [string, string]>;
+  /** Vrai si le fichier audio existe. */
+  hasFile: (path: string) => boolean;
+  /** Leçons publiées dans l'app. */
+  published: string[];
+  /** Lieux qui ont un décor. */
+  places: string[];
+}
+
+export type Analyse = (req: { sentences: { id: string; text: string }[]; words: string[] }) => Analysis;

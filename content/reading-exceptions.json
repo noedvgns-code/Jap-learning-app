@@ -1,0 +1,23 @@
+[
+  {
+    "sentence": "*",
+    "segment": "私",
+    "written": "わたし",
+    "sudachi": "わたくし",
+    "reason": "Sudachi donne toujours la lecture formelle. わたし est la lecture courante, admise par JMdict pour 私."
+  },
+  {
+    "sentence": "*",
+    "segment": "日本",
+    "written": "にほん",
+    "sudachi": "にっぽん",
+    "reason": "Deux lectures du même nom ; にほん est la plus courante à l'oral."
+  },
+  {
+    "sentence": "*",
+    "segment": "明日",
+    "written": "あした",
+    "sudachi": "あす",
+    "reason": "Deux lectures du même mot ; あした est la plus courante à l'oral."
+  }
+]

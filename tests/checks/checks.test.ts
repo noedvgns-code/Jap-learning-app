@@ -1,0 +1,94 @@
+import { beforeAll, describe, expect, it } from "vitest";
+import { runChecks } from "../../checks/checks.ts";
+import { analyse } from "../../checks/load.ts";
+import type { Analysis, Input } from "../../checks/types.ts";
+import type { Lesson } from "../../schema/content.ts";
+import { validInput } from "./fixture.ts";
+
+type Edit = (lesson: Lesson, input: Input) => void;
+const sentence = (l: Lesson, id: string) => l.sentences.find((s) => s.id === id)!;
+const seg = (l: Lesson, id: string, i: number) => sentence(l, id).seg[i]!;
+const exercise = <T extends string>(l: Lesson, type: T) => l.exercises.find((e) => e.type === type) as Extract<Lesson["exercises"][number], { type: T }>;
+
+/** [ce qui est faux, code attendu, erreur introduite] */
+const ERRORS: [string, string, Edit][] = [
+  ["champ obligatoire absent", "S01", (l) => { delete (l as Partial<Lesson>).goal; }],
+  ["champ inventé", "S01", (l) => { (l as unknown as Record<string, unknown>)["note"] = "x"; }],
+  ["mot absent de JMdict", "M01", (l) => { seg(l, "s-gakusei", 2).w = "9999999"; }],
+  ["mot de JMdict inventé", "M01", (l) => { seg(l, "s-gakusei", 2).w = "1000001"; }],
+  ["mot relié à la mauvaise entrée", "M02", (l) => { seg(l, "s-gakusei", 2).w = "1554310"; }],
+  ["verbe conjugué relié à un autre verbe", "M02", (l) => { seg(l, "s-atta", 4).w = "1547720"; }],
+  ["lecture inventée", "F01", (l) => { seg(l, "s-gakusei", 2).r = "がくしょう"; }],
+  ["lecture inventée, aussi refusée par JMdict", "M02", (l) => { seg(l, "s-gakusei", 2).r = "がくしょう"; }],
+  ["homographe sans exception motivée", "F01", (_, i) => { i.exceptions.pop(); }],
+  ["mauvaise lecture d'un homographe", "M02", (l) => { seg(l, "s-karai", 0).r = "つらい"; }],
+  ["kanji sans lecture", "F02", (l) => { delete seg(l, "s-gakusei", 0).r; }],
+  ["découpage au milieu d'un mot", "F03", (l) => { sentence(l, "s-gakusei").seg.splice(2, 1, { t: "学", r: "がく", w: "1206900" }, { t: "生", r: "せい" }); }],
+  ["mot enseigné plus tard", "V01", (l) => { sentence(l, "s-gakusei").seg.splice(2, 1, { t: "食べ物", r: "たべもの", w: "1358340" }); }],
+  ["mot sans fiche", "V02", (l) => { delete seg(l, "s-gakusei", 2).w; }],
+  ["grammaire enseignée plus tard", "G01", (l) => { sentence(l, "s-atta").seg.splice(4, 1, { t: "会わされた", r: "あわされた", w: "1198180" }); }],
+  ["phrase qui n'illustre pas le point annoncé", "G02", (l) => { sentence(l, "s-gakusei").shows = ["tari-tari"]; }],
+  ["point annoncé jamais expliqué", "G03", (l) => { l.explanations = []; }],
+  ["choix sans bonne réponse", "E01", (l) => { exercise(l, "choice").options[0]!.correct = false; }],
+  ["choix sans mauvaise réponse", "E01", (l) => { exercise(l, "choice").options[1]!.correct = true; }],
+  ["saisie sans réponse acceptée", "E01", (l) => { exercise(l, "input").accepted = []; }],
+  ["distracteur identique à la réponse en kana", "E02", (l) => { exercise(l, "choice").options[1]!.text = "デス"; }],
+  ["erreur listée qui est aussi une bonne réponse", "E02", (l) => { exercise(l, "input").mistakes[0]!.text = "学生です。"; }],
+  ["mauvaise réponse sans explication", "E03", (l) => { delete exercise(l, "choice").options[1]!.why; }],
+  ["particules interchangeables sans contexte", "E04", (l) => { const o = exercise(l, "choice").options; o[0]!.text = "は"; o[1]!.text = "が"; }],
+  ["ordre avec un morceau manquant", "E05", (l) => { exercise(l, "order").accepted[0]!.pop(); }],
+  ["audio manquant", "A01", (_, i) => { i.audio.pop(); }],
+  ["fichier audio absent du disque", "A01", (_, i) => { i.hasFile = () => false; }],
+  ["audio qui prononce autre chose", "A02", (_, i) => { i.audio[2]!.reading = "つらいりょうりがすきです。"; }],
+  ["dialogue vers une phrase inexistante", "I01", (l) => { l.dialogue[0]!.sentence = "s-inconnue"; }],
+  ["exercice vers une phrase inexistante", "I01", (l) => { exercise(l, "choice").sentence = "s-inconnue"; }],
+  ["décor inexistant", "I01", (l) => { l.place = "lune"; }],
+  ["leçon hors programme", "I01", (l, i) => { l.id = "Z99"; i.published = []; }],
+  ["leçon publiée introuvable", "I01", (_, i) => { i.published.push("L40"); }],
+  ["même phrase écrite deux fois", "I02", (l) => { l.sentences.push({ ...structuredClone(sentence(l, "s-atta")), id: "s-copie" }); }],
+  ["identifiant de phrase réutilisé", "I02", (l) => { l.sentences.push(structuredClone(sentence(l, "s-atta"))); }],
+  ["mot enseigné dans deux leçons", "I02", (_, i) => { i.programme[1]!.words.push("1311110"); }],
+  ["phrase Tatoeba inventée", "I03", (l) => { sentence(l, "s-atta").origin = { type: "tatoeba", id: "1", author: "x" }; }],
+  ["mauvais auteur crédité", "I03", (l) => { sentence(l, "s-atta").origin = { type: "tatoeba", id: "4702", author: "x" }; }],
+  ["phrase Tatoeba modifiée", "I03", (l) => { sentence(l, "s-atta").origin = { type: "tatoeba", id: "4702", author: "mookeee" }; }],
+  ["phrase publiée sans relecture", "R01", (l) => { sentence(l, "s-atta").review = "pending"; }],
+  ["phrase rejetée mais publiée", "R01", (l) => { sentence(l, "s-atta").review = "rejected"; }],
+  ["exception qui ne sert plus", "X01", (_, i) => { i.exceptions.push({ ...i.exceptions[1]!, sentence: "s-atta" }); }],
+];
+
+const build = (edit: Edit) => {
+  const input = validInput();
+  edit(input.lessons[0] as Lesson, input);
+  return input;
+};
+const inputs = [() => {}, ...ERRORS.map((e) => e[2])].map(build);
+let codes: string[][];
+
+beforeAll(() => {
+  // Charger l'analyseur prend plusieurs secondes : un seul appel pour tous les cas.
+  const requests: { sentences: { id: string; text: string }[]; words: string[] }[] = [];
+  const empty = { get: () => ({ tokens: [], grammar: [] }) };
+  for (const input of inputs) {
+    runChecks(input, (req) => {
+      requests.push(req);
+      return { sentences: new Proxy({}, empty), words: {} };
+    });
+  }
+  const all = analyse({
+    sentences: requests.flatMap((r, i) => r.sentences.map((s) => ({ id: `${i}:${s.id}`, text: s.text }))),
+    words: [...new Set(requests.flatMap((r) => r.words))],
+  });
+  codes = inputs.map((input, i) => {
+    const sentences: Analysis["sentences"] = {};
+    for (const s of requests[i]!.sentences) sentences[s.id] = all.sentences[`${i}:${s.id}`]!;
+    return runChecks(input, () => ({ sentences, words: all.words })).map((x) => `${x.code} ${x.where} ${x.message}`);
+  });
+}, 60_000);
+
+it("une leçon juste passe sans aucun problème", () => expect(codes[0]).toEqual([]));
+
+describe("chaque erreur volontaire est attrapée", () => {
+  it.each(ERRORS.map(([label, code], i) => [label, code, i + 1] as const))("%s → %s", (_, code, i) => {
+    expect(codes[i]!.map((c) => c.slice(0, 3))).toContain(code);
+  });
+});

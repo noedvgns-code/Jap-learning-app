@@ -1,0 +1,114 @@
+{
+  "jmdict_en": {
+    "url": "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261221203755/jmdict-examples-eng-3.6.2%2B20261221203755.json.zip",
+    "file": "jmdict-en.zip",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://www.edrdg.org/edrdg/licence.html",
+    "credit": "Electronic Dictionary Research and Development Group (EDRDG)",
+    "version": "2026-12-21",
+    "sha256": "984e0af9579e6523272e10025dcb56544f294025fcd0421890a79315809fc1f0"
+  },
+  "jmdict_common": {
+    "url": "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261221203755/jmdict-eng-common-3.6.2%2B20261221203755.json.zip",
+    "file": "jmdict-common.zip",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://www.edrdg.org/edrdg/licence.html",
+    "credit": "Electronic Dictionary Research and Development Group (EDRDG)",
+    "version": "2026-12-21",
+    "sha256": "74edd55f6802bdec2d32c54b780746399fcfbac75881cb7f9c24725b79c5cca0"
+  },
+  "jmdict_fr": {
+    "url": "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261221203755/jmdict-fre-3.6.2%2B20261221203755.json.zip",
+    "file": "jmdict-fr.zip",
+    "license": "droits séparés de JMdict ; traductions dérivées d'EDICT, diffusées par l'EDRDG, sans licence écrite retrouvée",
+    "license_url": "https://www.edrdg.org/wwwjdic/wwwjdicinf.html",
+    "credit": "Jean-Marc Desperrier (Dictionnaire français-japonais) et projet d'internationalisation de JMdict",
+    "version": "2026-12-21",
+    "sha256": "d670948450d1859bc34c7f69596244d69f5b358ba9af9f0a81c0688726f987cb"
+  },
+  "kanjidic": {
+    "url": "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261221203755/kanjidic2-all-3.6.2%2B20261221203755.json.zip",
+    "file": "kanjidic.zip",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://www.edrdg.org/edrdg/licence.html",
+    "credit": "Electronic Dictionary Research and Development Group (EDRDG)",
+    "version": "2026-12-21",
+    "sha256": "3798f9b76e0a34b63e619189b94d7c95d429cf311294a86d43e995ca32b292f5"
+  },
+  "kanjivg": {
+    "url": "https://codeload.github.com/KanjiVG/kanjivg/tar.gz/refs/tags/r20260714",
+    "file": "kanjivg.tgz",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "KanjiVG, Ulrich Apel",
+    "version": "r20260714",
+    "sha256": "6a81219ef18a573b839695e81bd98c998ce81f3b4df5660f1421528c8e23f829"
+  },
+  "tatoeba_jpn": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/jpn/jpn_sentences_detailed.tsv.bz2",
+    "file": "tatoeba-jpn.tsv.bz2",
+    "license": "CC BY 2.0 FR",
+    "license_url": "https://tatoeba.org/en/downloads",
+    "credit": "Contributeurs de Tatoeba (auteur indiqué pour chaque phrase)",
+    "version": "2026-12-19",
+    "sha256": "4b4079757844ea2512d8bca1ee2348a8ba01f46cc1a7432b105c5349b4794c04",
+    "volatile": true
+  },
+  "tatoeba_fra": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/fra/fra_sentences_detailed.tsv.bz2",
+    "file": "tatoeba-fra.tsv.bz2",
+    "license": "CC BY 2.0 FR",
+    "license_url": "https://tatoeba.org/en/downloads",
+    "credit": "Contributeurs de Tatoeba (auteur indiqué pour chaque phrase)",
+    "version": "2026-12-19",
+    "sha256": "d353c3f11199300d199045209b666648e39888022772602ec9c8d37697947558",
+    "volatile": true
+  },
+  "tatoeba_links": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/jpn/jpn-fra_links.tsv.bz2",
+    "file": "tatoeba-links.tsv.bz2",
+    "license": "CC BY 2.0 FR",
+    "license_url": "https://tatoeba.org/en/downloads",
+    "credit": "Contributeurs de Tatoeba (auteur indiqué pour chaque phrase)",
+    "version": "2026-12-19",
+    "sha256": "71d8074950ef5f89def73cfd92990de34632e75ecb09453d7a2040b4db3b520f",
+    "volatile": true
+  },
+  "tatoeba_users": {
+    "url": "https://downloads.tatoeba.org/exports/user_languages.tar.bz2",
+    "file": "tatoeba-users.tar.bz2",
+    "license": "CC BY 2.0 FR",
+    "license_url": "https://tatoeba.org/en/downloads",
+    "credit": "Contributeurs de Tatoeba (auteur indiqué pour chaque phrase)",
+    "version": "2026-12-19",
+    "sha256": "9a2c91ef863fe6eb6ff7fc8d7a16af8e6984aa03b3b252f9a972cee9df2ac2d3",
+    "volatile": true
+  },
+  "jlpt_n5": {
+    "url": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/b062d4e38c4bdd0950ae1d4ec55f04b176182e03/original_data/n5.csv",
+    "file": "jlpt-n5.csv",
+    "license": "CC BY",
+    "license_url": "http://www.tanos.co.uk/jlpt/",
+    "credit": "Jonathan Waller, JLPT Resources ; correspondances JMdict par stephenmk",
+    "version": "b062d4e38c",
+    "sha256": "07dc6f197b51cc076c65c3c9f23218d10c2b67f76545f5c1c4d9e3750495533a"
+  },
+  "jlpt_n4": {
+    "url": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/b062d4e38c4bdd0950ae1d4ec55f04b176182e03/original_data/n4.csv",
+    "file": "jlpt-n4.csv",
+    "license": "CC BY",
+    "license_url": "http://www.tanos.co.uk/jlpt/",
+    "credit": "Jonathan Waller, JLPT Resources ; correspondances JMdict par stephenmk",
+    "version": "b062d4e38c",
+    "sha256": "a14dcc7fdc02259b22331a486c6ff66df74c16472c8aeb5a0ebe7e5fa8ee8eb4"
+  },
+  "jlpt_n3": {
+    "url": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/b062d4e38c4bdd0950ae1d4ec55f04b176182e03/original_data/n3.csv",
+    "file": "jlpt-n3.csv",
+    "license": "CC BY",
+    "license_url": "http://www.tanos.co.uk/jlpt/",
+    "credit": "Jonathan Waller, JLPT Resources ; correspondances JMdict par stephenmk",
+    "version": "b062d4e38c",
+    "sha256": "bd4d68c59cfee861351e1bdf9d99818e434392201eabbed4d3657225fe53a3ac"
+  }
+}

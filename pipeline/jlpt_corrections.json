@@ -1,0 +1,66 @@
+{
+  "あの": [
+    "1000420",
+    "La liste pointe vers l'interjection « euh » ; le mot visé est « ce… là-bas »."
+  ],
+  "あれ": [
+    "1000580",
+    "Pointait vers l'interjection « tiens ? »."
+  ],
+  "これ": [
+    "1628530",
+    "Pointait vers l'interjection « hé ! »."
+  ],
+  "それ": [
+    "1006970",
+    "Pointait vers l'interjection « allez ! »."
+  ],
+  "コップ": [
+    "1050390",
+    "Pointait vers « flic » ; le mot visé est le verre à boire."
+  ],
+  "だんだん": [
+    "1597350",
+    "Pointait vers un « merci » dialectal ; le mot visé est « peu à peu »."
+  ],
+  "ボタン": [
+    "1123880",
+    "Pointait vers la pivoine."
+  ],
+  "マッチ": [
+    "1128430",
+    "Pointait vers « match sportif » ; le mot visé est l'allumette."
+  ],
+  "こと": [
+    "1313580",
+    "Pointait vers une particule d'ordre."
+  ],
+  "もし": [
+    "1012500",
+    "Pointait vers « excusez-moi » ; le mot visé est « si »."
+  ],
+  "しかる": [
+    null,
+    "La liste donne « un certain », sens rare et littéraire. 叱る (gronder) y figure à part, au bon identifiant."
+  ],
+  "しばしば": [
+    "1005580",
+    "Pointait vers « en clignant des yeux »."
+  ],
+  "やや": [
+    "1570120",
+    "Pointait vers l'interjection « oh là là »."
+  ],
+  "おや": [
+    "1365040",
+    "Doublon en kana de 親 qui pointait vers l'interjection « oh ! »."
+  ],
+  "ド": [
+    null,
+    "La liste donne « enfant, serviteur, bêtise » pour un préfixe familier : entrée inexploitable."
+  ],
+  "そう": [
+    "2137720",
+    "Pointait vers l'auxiliaire « avoir l'air » ; le mot visé est « ainsi »."
+  ]
+}
