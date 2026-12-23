@@ -37,7 +37,7 @@ export function loadContent(): Input {
     tatoeba: loadTatoeba(),
     hasFile: (p) => existsSync(join(ROOT, "audio", p)),
     published: z.array(z.string()).parse(readOr("content/published.json", [])),
-    places: existsSync(decors) ? readdirSync(decors) : [],
+    places: readdirSync(decors).filter((d) => existsSync(join(decors, d, "scene.ts"))),
   };
 }
 

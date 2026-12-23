@@ -1,0 +1,17 @@
+import { Plan } from "./plan.ts";
+
+export const FORMATS = { portrait: { w: 1080, h: 1920 }, paysage: { w: 1800, h: 1200 } } as const;
+export type Format = keyof typeof FORMATS;
+
+/** Les quatre plans, du fond vers l'avant. */
+export const PLANS = ["ciel", "lointain", "sujet", "avant"] as const;
+export type Plans = Record<(typeof PLANS)[number], Plan>;
+
+export interface Scene {
+  dessine: (p: Plans, f: Format) => void;
+}
+
+export function nouveauxPlans(f: Format): Plans {
+  const { w, h } = FORMATS[f];
+  return Object.fromEntries(PLANS.map((n, i) => [n, new Plan(w, h, i + 1)])) as Plans;
+}

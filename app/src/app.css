@@ -1,0 +1,62 @@
+/* Couleurs de l'interface, prises dans la boîte de crayons des décors. */
+:root {
+  --papier: #fffdf6;
+  --papier-2: #f1ede0;
+  --encre: #2b2a4a;
+  --encre-2: #5c5a78;
+  --trait: #d5cfbe;
+  --accent: #bf3a24;
+  --sur-accent: #fffdf6;
+  --juste: #1f6e47;
+  --juste-fond: #dcf0dc;
+  --faux: #a8321f;
+  --faux-fond: #fbe3da;
+  --mot: #3a5aa3;
+  --fr: "Alegreya Sans", system-ui, sans-serif;
+  --ja: "Klee One", "Hiragino Maru Gothic ProN", "Noto Sans JP", sans-serif;
+  color: var(--encre);
+  font: 400 1.125rem/1.45 var(--fr);
+  -webkit-text-size-adjust: 100%;
+}
+/* La nuit, le papier s'éteint : une feuille blanche éblouirait. */
+.nuit {
+  --papier: #252b5c;
+  --papier-2: #323a74;
+  --encre: #f8f3e3;
+  --encre-2: #c3c5e4;
+  --trait: #4a5294;
+  --accent: #ffd35f;
+  --sur-accent: #232a63;
+  --juste: #8fe8b8;
+  --juste-fond: #27495c;
+  --faux: #ffb3a0;
+  --faux-fond: #55305c;
+  --mot: #a9c8ff;
+  color: var(--encre);
+}
+@media (min-width: 700px) { :root { font-size: 18px; } body { font-size: 1.125rem; } }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #30345f; overscroll-behavior: none; }
+h1, h2, h3, p, ol, ul, dl, dd { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid var(--mot); outline-offset: 2px; border-radius: 4px; }
+.ja { font-family: var(--ja); font-weight: 600; }
+.discret { color: var(--encre-2); }
+
+.bouton {
+  min-height: 48px; padding: 10px 22px; font-weight: 700; text-align: center;
+  background: var(--accent); color: var(--sur-accent);
+  border-radius: 15px 19px 16px 21px / 18px 15px 20px 16px;
+}
+.bouton.second { background: var(--papier-2); color: var(--encre); }
+.bouton:active { transform: translateY(1px); }
+
+/* Bord de papier friable, tracé avec le même crayon que les décors. */
+.bord::before {
+  content: ""; position: absolute; left: 0; right: 0; top: -21px; height: 22px;
+  background: var(--papier);
+  -webkit-mask: var(--bord) 0 0 / 880px 22px repeat-x; mask: var(--bord) 0 0 / 880px 22px repeat-x;
+}
+@media (prefers-reduced-motion: reduce) { @media (min-width: 700px) { :root { font-size: 18px; } body { font-size: 1.125rem; } }
+*, *::before, *::after { animation: none !important; transition: none !important; } }

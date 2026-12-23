@@ -10,7 +10,7 @@ import sources_io as src
 from fetch import ROOT
 
 DATA = ROOT / "data"
-# Traductions faites pour le projet, depuis l'anglais, quand JMdict n'a pas de français
+# Traductions faites pour le projet, depuis l'anglais, quand JMdict n'a pas de français ou qu'il trompe
 FRENCH = json.loads((ROOT / "content" / "french.json").read_text("utf-8"))
 MAX_SENTENCE = 40
 KANA = [chr(c) for c in (*range(0x3041, 0x3097), *range(0x30A1, 0x30FB), 0x30FC)]
@@ -28,7 +28,7 @@ def forms(entry: dict) -> tuple[list[str], list[str]]:
 def word(entry: dict, level: str | None) -> dict:
     kanji, kana = forms(entry)
     fr, source = src.jmdict_fr().get(entry["id"], []), "jmdict"
-    if not fr and entry["id"] in FRENCH:
+    if entry["id"] in FRENCH:
         fr, source = [FRENCH[entry["id"]]], "generated"
     return {
         "id": entry["id"],

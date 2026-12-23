@@ -8,17 +8,28 @@
   "scripts": {
     "sources": "python3 pipeline/fetch.py",
     "verifier": "tsx checks/run.ts",
-    "types": "tsc --noEmit",
+    "types": "tsc --noEmit && svelte-check --tsconfig app/tsconfig.json --fail-on-warnings",
     "test": "vitest run",
-    "test:pipeline": ".venv/bin/pytest -q tests/pipeline"
+    "test:pipeline": ".venv/bin/pytest -q tests/pipeline",
+    "dev": "vite",
+    "build": "vite build",
+    "decors": "tsx decors/rendu.ts"
   },
   "dependencies": {
+    "@fontsource/alegreya-sans": "^5.3.1",
+    "@fontsource/klee-one": "^5.3.2",
+    "svelte": "^5.63.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@sveltejs/ts-content-mapper": "^0.2.2",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@types/node": "^26.6.12",
+    "svelte-check": "^4.8.2",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2",
+    "vite": "^8.4.5",
     "vitest": "^5.1.2"
   }
 }

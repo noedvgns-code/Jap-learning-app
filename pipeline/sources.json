@@ -110,5 +110,14 @@
     "credit": "Jonathan Waller, JLPT Resources ; correspondances JMdict par stephenmk",
     "version": "b062d4e38c",
     "sha256": "bd4d68c59cfee861351e1bdf9d99818e434392201eabbed4d3657225fe53a3ac"
+  },
+  "font_enseignes": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/zenmarugothic/ZenMaruGothic-Bold.ttf",
+    "file": "zen-maru-gothic-bold.ttf",
+    "license": "SIL Open Font License 1.1",
+    "license_url": "https://openfontlicense.org/",
+    "credit": "The Zen Project Authors",
+    "version": "google/fonts main",
+    "sha256": "fe24426b9c8b5523a0146a8235c8674eccf0493af354a53ec895c3596d9eb745"
   }
 }

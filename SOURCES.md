@@ -12,6 +12,9 @@ Versions exactes, adresses et empreintes : [`pipeline/sources.json`](pipeline/so
 | [Tatoeba](https://tatoeba.org) | phrases | CC BY 2.0 FR | auteur de chaque phrase, conservé dans les données |
 | [JLPT Resources](http://www.tanos.co.uk/jlpt/), avec les [correspondances de stephenmk](https://github.com/stephenmk/yomitan-jlpt-vocab) | estimation du niveau | CC BY ; correspondances CC BY-SA 4.0 | Jonathan Waller ; stephenmk |
 | [Sudachi](https://github.com/WorksApplications/SudachiPy) et son dictionnaire | contrôle du contenu, non distribué | Apache 2.0 | Works Applications |
+| [Zen Maru Gothic](https://github.com/googlefonts/zen-marugothic) | enseignes des décors | SIL OFL 1.1 | The Zen Project Authors |
+| [Klee One](https://github.com/fontworks-fonts/Klee) | japonais de l'interface, tracé proche de l'écriture à la main | SIL OFL 1.1 | The Klee Project Authors |
+| [Alegreya Sans](https://github.com/huertatipografica/Alegreya-Sans) | français de l'interface | SIL OFL 1.1 | The Alegreya Sans Project Authors |
 
 Le contenu de ce projet dérivé de ces sources est publié en **CC BY-SA 4.0**.
 

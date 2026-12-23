@@ -1,0 +1,205 @@
+{
+ "id": "L01",
+ "title": "Enchanté",
+ "place": "sanctuaire",
+ "goal": "Te présenter à quelqu'un que tu rencontres pour la première fois.",
+ "sentences": [
+  {
+   "id": "l01-yuki",
+   "seg": [
+    {
+     "t": "はじめまして",
+     "w": "1625780"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "ゆき",
+     "name": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Enchantée. Je m'appelle Yuki.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "desu"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l01-leo",
+   "seg": [
+    {
+     "t": "はじめまして",
+     "w": "1625780"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "学生",
+     "r": "がくせい",
+     "w": "1206900"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Enchanté. Je m'appelle Léo. Je suis étudiant.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "desu"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l01-douzo",
+   "seg": [
+    {
+     "t": "どうぞ",
+     "w": "1189130"
+    },
+    {
+     "t": "よろしくお願いします",
+     "r": "よろしくおねがいします",
+     "w": "2133750"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ravi de faire ta connaissance.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "10918370",
+    "author": "small_snow"
+   },
+   "shows": [
+    "hajimemashite"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l01-kochira",
+   "seg": [
+    {
+     "t": "こちらこそ",
+     "w": "1004510"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "よろしくお願いします",
+     "r": "よろしくおねがいします",
+     "w": "2133750"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Moi de même, ravie.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "11021619",
+    "author": "small_snow"
+   },
+   "shows": [
+    "hajimemashite"
+   ],
+   "review": "pending"
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": "Yuki",
+   "voice": "a",
+   "sentence": "l01-yuki"
+  },
+  {
+   "speaker": "Léo",
+   "voice": "b",
+   "sentence": "l01-leo"
+  },
+  {
+   "speaker": "Léo",
+   "voice": "b",
+   "sentence": "l01-douzo"
+  },
+  {
+   "speaker": "Yuki",
+   "voice": "a",
+   "sentence": "l01-kochira"
+  }
+ ],
+ "explanations": [
+  {
+   "grammar": "desu",
+   "body": "Pour dire qui tu es, pose un nom et ajoute です. C'est une façon polie de présenter quelque chose : « je suis… », « c'est… ». Rien dans la phrase ne dit « je » : la situation suffit.",
+   "trap": "En français, impossible d'oublier « je ». En japonais, répéter 私は à chaque phrase sonne lourd. Dis-le seulement si on risque de ne pas comprendre de qui tu parles.",
+   "register": "Entre amis proches, です disparaît le plus souvent. Avec quelqu'un que tu rencontres, garde-le."
+  },
+  {
+   "grammar": "san",
+   "body": "さん s'ajoute au nom de la personne à qui tu parles, ou dont tu parles.",
+   "trap": "Jamais après ton propre nom.",
+   "register": "C'est le choix sûr avec presque tout le monde."
+  },
+  {
+   "grammar": "hajimemashite",
+   "body": "はじめまして se dit une seule fois, à la première rencontre. よろしくお願いします clôt la présentation : tu demandes à l'autre de bien t'accueillir.",
+   "trap": "Aucune des deux formules ne se traduit mot à mot. Apprends-les entières, avec leur moment.",
+   "register": "Les deux sont polies."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l01-e1",
+   "type": "choice",
+   "instruction": "Léo donne son nom à quelqu'un qu'il ne connaît pas. Que dit-il ?",
+   "options": [
+    {
+     "text": "レオさんです。",
+     "correct": false,
+     "why": "さん marque le respect envers les autres. On ne l'ajoute jamais à son propre nom."
+    },
+    {
+     "text": "レオです。",
+     "correct": true
+    },
+    {
+     "text": "レオます。",
+     "correct": false,
+     "why": "ます s'attache à un verbe. レオ est un nom, il lui faut です."
+    }
+   ]
+  }
+ ]
+}

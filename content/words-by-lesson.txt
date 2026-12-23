@@ -2,7 +2,7 @@
 # écriture/lecture quand l'écriture seule est ambiguë.
 # HORS : mots des listes JLPT volontairement non enseignés (objets disparus, termes remplacés, variantes d'un mot déjà vu).
 # GRAMMAIRE : mots des listes traités comme points de grammaire et non comme vocabulaire.
-L01 私/わたし 名前 人/ひと はい いいえ どうぞ どうも 先生 学生 友達 初めて 皆さん 挨拶/あいさつ 初めまして よろしくお願いします おはよう こんにちは こんばんは さようなら ありがとう すみません ごめんなさい 日本 学校 貴方
+L01 私/わたし 名前 人/ひと はい いいえ どうぞ どうも 先生 学生 友達 初めて 皆さん 挨拶/あいさつ 初めまして よろしくお願いします おはよう こんにちは こんばんは さようなら ありがとう すみません ごめんなさい 日本 学校 貴方 こちらこそ
 L02 国 外国 外国人 英語 言葉 どこ 来る 話す 分かる 少し ちょっと 町 田舎 アメリカ アジア アフリカ 西洋 フランス フランス語 日本語 出身 ヨーロッパ 世界 上手 億
 L03 大学 会社 仕事 大学生 高校 高校生 小学校 中学校 留学生 店員 医者 公務員 警官 社長 会社員 生徒 勉強 研究 専門 アルバイト インターン 先輩 後輩 では じゃ 医学 数学 パート 研究室 学部
 L04 これ それ あれ どれ 彼の/あの この その どの 何/なに 何/なん 物 一 二 三 四 五 魚 本 鞄 傘 鍵 財布 時計 眼鏡 椅子/いす 机

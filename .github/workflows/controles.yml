@@ -25,3 +25,4 @@ jobs:
       - run: python -m pytest -q tests/pipeline
       - run: npm test
       - run: npm run verifier
+      - run: npm run build
