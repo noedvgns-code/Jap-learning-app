@@ -1,15 +1,19 @@
 # Avancement
 
-**Phase 2 (pilote) en cours. Arrêt prévu : l'utilisateur choisit une mise en page.** Phases 0 et 1 validées et fusionnées dans `main`.
+**Phase 2 (pilote) : leçon 1 complète, relue et publiée. Arrêt prévu : l'utilisateur l'essaie et donne ou non son accord.** Rien n'est produit en série avant. Phases 0 et 1 validées et fusionnées dans `main`.
 
 ## Phase 2, état
 
-- **Décors** : sanctuaire de jour et Tokyo la nuit, dessinés en code (`npm run decors`), 4 plans, portrait et paysage, 261 à 286 Ko chacun. Feuilles ou pluie animées, coupées si « moins de mouvement » est réglé.
-- **Maquettes** (`app/`) : Album, Scène, Cahier, sur le même début de leçon 1. Furigana réglables, fiche au toucher, une question avec explication. Son : voix de l'appareil, provisoire.
-- **Leçon 1** : 4 phrases, brouillon **non publié** (`review: pending`). La leçon complète viendra après le choix.
-- **Site** : `.github/workflows/pages.yml` publie depuis `main`. Il faut d'abord choisir « GitHub Actions » dans Settings > Pages du dépôt : l'API est refusée depuis la machine cloud.
+- **Leçon 1** : 11 phrases, 7 répliques, 3 explications, 15 exercices, exemple guidé, jeu de rôle. Relue deux fois par un agent indépendant, remarques appliquées. Aucun natif ne l'a relue.
+- **Parcours** : scène, récap, exemple guidé, entraînement ; puis écoute, écriture, jeu de rôle, bilan. Scène pour ce qui se vit, Album pour ce qui se relit.
+- **Écrans** : accueil, révisions (FSRS, reconnaissance et production séparées), écriture libre, mots, réglages (furigana, lumière, export et import, signalements, crédits). Table des 46 hiragana et 46 katakana partout.
+- **Audio** : 91 fichiers VOICEVOX Nemo, lecture imposée et contrôlée. **Aucun humain n'a vérifié l'intonation.**
+- **Hors ligne** : service worker ; la leçon s'ouvre sans réseau, images et voix comprises.
+- **Décors** : sanctuaire de jour et Tokyo la nuit, dessinés en code (`npm run decors`), 4 plans, portrait et paysage, 261 à 286 Ko chacun. Seul le sanctuaire sert dans la leçon 1.
+- **Tests** : unitaires (`npm test`), parcours sur téléphone et iPad simulés (`npm run build`, puis `npm run parcours`). Pas d'essai sur de vrais appareils.
+- **Site** : `.github/workflows/pages.yml` publie depuis `main`.
 
-Après le choix : supprimer les deux autres maquettes et la barre d'essai, puis finir la leçon (audio VOICEVOX, exercices, stylet, fiches, révisions, hors ligne).
+Pour travailler sur une leçon non publiée : `BROUILLONS=1 npm run build`. Après un changement de texte : `npm run police`, sinon un test échoue.
 
 ## Fait en phase 1
 
@@ -58,4 +62,3 @@ Après le choix : supprimer les deux autres maquettes et la barre d'essai, puis 
 
 - Licence écrite des traductions françaises de JMdict : non trouvée (voir `SOURCES.md`).
 - Fiabilité de Kanjium pour l'accent de hauteur.
-- Conditions des voix VOICEVOX, à lire avant de les choisir.
