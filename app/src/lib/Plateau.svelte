@@ -28,6 +28,9 @@
   .gens { --h: min(38dvh, 74vw); display: flex; justify-content: space-around; align-items: flex-end; flex: 0 1 var(--h); min-height: 0; padding: 0 2%; }
   .gens.trois { --h: min(33dvh, 54vw); }
   .gens img { height: 100%; min-width: 0; object-fit: contain; object-position: 50% 100%; transition: transform 0.25s ease; transform-origin: 50% 100%; }
+  /* Trop peu de place : mieux vaut personne que des personnages minuscules. */
+  .gens { container-type: size; }
+  @container (max-height: 100px) { .gens img { visibility: hidden; } }
   .retrait { transform: scale(0.9); }
   .bulle { flex: none; position: relative; z-index: 1; margin: 0 14px 26px; background: var(--papier); padding: 10px 18px 14px; border-radius: 26px 30px 24px 32px / 30px 24px 32px 26px; animation: vient 0.22s ease-out; }
   .bulle::after { content: ""; position: absolute; left: clamp(24px, calc(var(--x) - 17px), calc(100% - 58px)); bottom: -21px; width: 34px; height: 24px; background: var(--papier); clip-path: path("M0 0 H34 C26 8 20 16 12 24 C13 14 9 6 0 0 Z"); }
