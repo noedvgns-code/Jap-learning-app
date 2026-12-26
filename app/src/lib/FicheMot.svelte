@@ -38,7 +38,9 @@
   {/if}
   <p class="discret source">{f.fr_source === "generated" ? "Traduction faite pour l'app" : "Traduction : JMdict"}{f.level ? `. Niveau estimé : ${f.level}` : ""}.</p>
   {#if suivi}<button class="lien" onclick={() => etat.note({ k: "retire", cible: `mot:${mot}` })}>Ne plus réviser ce mot</button>
-  {:else}<button class="bouton" onclick={() => etat.note({ k: "ajoute", lecon: route.morceaux[1] ?? "", mot })}>Ajouter à mes mots</button>{/if}
+  {:else}<button class="bouton" onclick={() => etat.note({ k: "ajoute", lecon: route.morceaux[1] ?? "", mot })}>Ajouter à mes mots</button>
+    {#if etat.enCours.has(mot)}<p class="discret">En apprentissage. «&nbsp;Ajouter&nbsp;» le passe tout de suite dans tes révisions.</p>
+    {:else}<button class="lien" onclick={() => etat.note({ k: "decouvre", mot })}>L'apprendre d'abord avec des exercices</button>{/if}{/if}
 </Fenetre>
 
 <style>

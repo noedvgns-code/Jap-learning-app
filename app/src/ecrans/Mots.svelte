@@ -1,5 +1,5 @@
 <script lang="ts">
-  /** Chercher un mot dans tout JMdict. Champ vide : les mots que l'élève apprend. */
+  /** Chercher un mot dans tout JMdict. Champ vide : réviser, apprendre, et la liste de ses mots. */
   import { State } from "ts-fsrs";
   import Barre from "../lib/Barre.svelte";
   import { connus, dico, ecrit, fiches } from "../lib/contenu.ts";
@@ -7,14 +7,21 @@
   import Ecouter from "../lib/Ecouter.svelte";
   import { etat, ui } from "../lib/etat.svelte.ts";
   import { charge, dejaGarde, recherche, tape } from "../lib/recherche.svelte.ts";
+  import Icone from "../lib/Icone.svelte";
   import { duree } from "../lib/revisions.ts";
+  import { va } from "../lib/route.svelte.ts";
 
-  const mots = $derived([...etat.appris].filter((b) => b.startsWith("mot:")).map((b) => fiches[b.slice(4)]!));
+  const TETE = 40;
+  let tout = $state(false);
+  const mots = $derived([...etat.enCours.keys(), ...etat.mots].map((m) => fiches[m]!));
+  const file = $derived(etat.file(Date.now(), true));
+  const dus = $derived(file.dues.length + file.nouvelles.length);
   const cherche = $derived(recherche.tape.trim() !== "");
   const mega = Math.round(dico.reste.octets / 1e6);
   charge("courants");
   dejaGarde().then((oui) => { if (oui) charge("reste"); });
   function ou(id: string) {
+    if (etat.enCours.has(id)) return "en apprentissage";
     const c = etat.cartes.get(`mot:${id}:lire`);
     return !c ? "pas encore vu" : c.state === State.Review ? `connu, revient dans ${duree(Math.max(0, c.due.getTime() - Date.now()))}` : "en cours";
   }
@@ -48,10 +55,20 @@
       {:else if recherche.reste === "encours"}<p class="discret" role="status">Chargement des mots rares.</p>{/if}
       <p class="discret source">Dictionnaire JMdict. Quand la traduction française manque, le sens est donné en anglais.</p>
     {/if}
-  {:else if mots.length}
+  {:else}
+    <ul class="faire">
+      {#if etat.mots.length}
+        <li><button onclick={() => va("revisions/mots")}><strong>Réviser au bon moment</strong><span>{#if dus}{dus} {dus > 1 ? "cartes" : "carte"} à revoir, juste avant l'oubli{:else}Rien pour l'instant{#if file.prochaine}, prochaine carte dans {duree(Math.max(0, file.prochaine - Date.now()))}{/if}{/if}</span><Icone nom="droite" taille={20} /></button></li>
+        <li><button onclick={() => va("mots/hasard")}><strong>Test au hasard</strong><span>Des questions sur les {etat.mots.length} mots que tu as déjà</span><Icone nom="droite" taille={20} /></button></li>
+      {/if}
+      {#if etat.enCours.size}<li><button onclick={() => va("mots/serie")}><strong>Continuer l'apprentissage</strong><span>{etat.enCours.size} {etat.enCours.size > 1 ? "mots en cours" : "mot en cours"}</span><Icone nom="droite" taille={20} /></button></li>{/if}
+      <li><button onclick={() => va("mots/apprendre")}><strong>Apprendre de nouveaux mots</strong><span>Par thème, en dehors des leçons</span><Icone nom="droite" taille={20} /></button></li>
+    </ul>
     <h2>Mes mots</h2>
-    <ul>{#each mots as m (m.id)}<li><button class="mot" onclick={() => (ui.mot = m.id)}><span class="ja" lang="ja">{ecrit(m)}</span>{#if ecrit(m) !== m.kana[0]}<small class="ja" lang="ja">{m.kana[0]}</small>{/if}<span class="sens">{m.fr[0]}</span><span class="discret ou">{ou(m.id)}</span></button><Ecouter id={`mot:${m.id}`} quoi="le mot" /></li>{/each}</ul>
-  {:else}<p>Cherche un mot en français, en lettres latines ou en japonais. Tes propres mots arrivent ici à la fin de la première séance d'une leçon.</p>{/if}
+    {#if !mots.length}<p>Ils arrivent ici tout seuls à la fin de la première séance d'une leçon, ou quand tu apprends une série.</p>{/if}
+    <ul>{#each tout ? mots : mots.slice(0, TETE) as m (m.id)}<li><button class="mot" onclick={() => (ui.mot = m.id)}><span class="ja" lang="ja">{ecrit(m)}</span>{#if ecrit(m) !== m.kana[0]}<small class="ja" lang="ja">{m.kana[0]}</small>{/if}<span class="sens">{m.fr[0]}</span><span class="discret ou">{ou(m.id)}</span></button><Ecouter id={`mot:${m.id}`} quoi="le mot" /></li>{/each}</ul>
+    {#if !tout && mots.length > TETE}<button class="bouton second" onclick={() => (tout = true)}>Voir les {mots.length} mots</button>{/if}
+  {/if}
 </main>
 
 <style>
@@ -59,6 +76,8 @@
   main > :global(*) { max-width: 620px; margin-inline: auto; }
   search { display: block; margin-bottom: 14px; }
   h2 { font-size: 1.3rem; margin-top: 18px; }
+  .faire button { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; width: 100%; min-height: 66px; padding: 8px 0; grid-column: 1 / -1; }
+  .faire strong { font-size: 1.2rem; line-height: 1.25; color: var(--mot); } .faire span { grid-row: 2; color: var(--encre-2); line-height: 1.3; } .faire :global(svg) { grid-column: 2; grid-row: 1 / 3; color: var(--encre-2); }
   main > .bouton { display: block; margin-block: 16px; }
   li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; border-bottom: 2px dotted var(--trait); }
   .mot { display: flex; flex-wrap: wrap; column-gap: 10px; align-items: baseline; padding: 10px 0; overflow-wrap: anywhere; }

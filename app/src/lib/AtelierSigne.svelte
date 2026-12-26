@@ -36,7 +36,7 @@
 <style>
   .atelier { display: grid; justify-items: center; gap: 6px; }
   .entete { display: grid; justify-items: center; gap: 6px; }
-  @media (max-height: 700px) { .atelier { gap: 2px; } .entete { display: flex; align-items: center; gap: 20px; } .mode { margin-bottom: 0; } }
+  @media (max-height: 700px) { .atelier { gap: 2px; } .entete { display: flex; align-items: center; gap: 6px 20px; } .mots { flex-wrap: wrap; min-width: 0; } .mode { margin-bottom: 0; } }
   /* Téléphone couché : la zone à gauche, tout le reste à droite. */
   @media (max-height: 520px) {
     .atelier { grid-template-columns: auto minmax(0, 17em); justify-content: center; column-gap: 26px; align-content: start; }

@@ -3,16 +3,18 @@
  * Le sommaire est là dès l'ouverture. Les paquets des leçons s'ajoutent à la demande : voir chargement.svelte.ts.
  */
 import type { Lesson, Sentence } from "../../../schema/content.ts";
-import type { Fiche, Kanji, Paquet, PaquetTest } from "../../../schema/paquet.ts";
+import type { Fiche, Kanji, Paquet, PaquetTest, Vocabulaire } from "../../../schema/paquet.ts";
 import { sommaire } from "virtual:contenu";
 
-export type { Apercu, Fiche, Kanji, Paquet, PaquetTest, Plan, Sommaire } from "../../../schema/paquet.ts";
+export type { Apercu, Fiche, Kanji, Paquet, PaquetTest, Plan, Sommaire, Theme, Vocabulaire } from "../../../schema/paquet.ts";
 
-export const { dico, lecons, modules, tests, lieux, personnages, aEcrire } = sommaire;
-export const connus = new Set([...sommaire.ajoutables, ...lecons.flatMap((l) => l.bases.flatMap((b) => (b.startsWith("mot:") ? [b.slice(4)] : [])))]);
+export const { dico, lecons, modules, tests, themes, lieux, personnages, aEcrire, kana: kanas } = sommaire;
+export const connus = new Set([...sommaire.ajoutables, ...themes.flatMap((t) => t.mots), ...lecons.flatMap((l) => l.bases.flatMap((b) => (b.startsWith("mot:") ? [b.slice(4)] : [])))]);
 
 export const paquets = new Map<string, Paquet>();
 export const paquetsTests = new Map<string, PaquetTest>();
+/** Thème, nature et exemple de chaque mot de vocabulaire. */
+export const infos: Vocabulaire["mots"] = {};
 export const fiches: Record<string, Fiche> = {};
 export const kanji: Record<string, Kanji> = {};
 export const traces: Record<string, string[]> = { ...sommaire.traces };
@@ -21,7 +23,15 @@ export const phrases = new Map<string, Sentence>();
 /** Points de grammaire, avec la leçon qui les explique. */
 export const points = new Map<string, Lesson["explanations"][number] & { lecon: Lesson }>();
 
-export function ajoute(p: Paquet | PaquetTest) {
+export function ajoute(p: Paquet | PaquetTest | Vocabulaire) {
+  if ("mots" in p) {
+    Object.assign(infos, p.mots);
+    // La fiche d'une leçon porte une note en plus : elle passe toujours devant.
+    for (const [id, f] of Object.entries(p.fiches)) fiches[id] ??= f;
+    Object.assign(audio, p.audio);
+    for (const s of p.phrases) phrases.set(s.id, s);
+    return;
+  }
   if ("test" in p) {
     paquetsTests.set(p.test.id, p);
     Object.assign(audio, p.audio);
@@ -42,8 +52,11 @@ export const texteDe = (s: Sentence) => s.seg.map((x) => x.t).join("");
 export const ecrit = (f: Fiche) => (f.usually_kana || !f.kanji.length ? f.kana[0]! : f.kanji[0]!);
 export const estKanji = (c: string) => /[\u4e00-\u9fff]/.test(c);
 
-/** Exemples pris dans les leçons : les phrases d'un test restent inédites. */
-export const exemplesDe = (mot: string) => [...paquets.values()].flatMap((p) => p.lecon.sentences).filter((s) => s.seg.some((x) => x.w === mot));
+/** Exemples pris dans les leçons, puis dans le vocabulaire : les phrases d'un test restent inédites. */
+export const exemplesDe = (mot: string) => {
+  const e = phrases.get(infos[mot]?.exemple ?? "");
+  return [...[...paquets.values()].flatMap((p) => p.lecon.sentences).filter((s) => s.seg.some((x) => x.w === mot)), ...(e ? [e] : [])];
+};
 
 const portraits = import.meta.glob<string>("../../../decors/interface/*.webp", { eager: true, query: "?url", import: "default" });
 export const portrait = (nom: string) => portraits[`../../../decors/interface/${nom}.webp`]!;

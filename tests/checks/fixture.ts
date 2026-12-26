@@ -54,6 +54,9 @@ export function validInput(): Input {
   return {
     lessons: [lesson],
     tests: [],
+    vocabulary: [],
+    kana: { sessions: [], lookalikes: [] },
+    themes: ["gens"],
     programme: [
       plan("L01", ["1311110", "1206900", "1579260", "1540170", "1198180", "1365850", "1554310", "1277450", "1547720"]),
       ...Array.from({ length: 37 }, (_, i) => plan(`L${String(i + 2).padStart(2, "0")}`, [])),

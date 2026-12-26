@@ -1,0 +1,1383 @@
+{
+ "id": "L14",
+ "title": "Il fait chaud, non ?",
+ "place": "rue-de-quartier",
+ "goal": "Parler du temps qu'il fait avec une voisine : répondre, donner son avis et relancer.",
+ "able": "Tu sais répondre à une remarque sur le temps, dire qu'il fait chaud ou froid ou que ce n'est pas le cas, et relancer.",
+ "sentences": [
+  {
+   "id": "l14-d1",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "こんにちは",
+     "w": "1289400"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "今日",
+     "r": "きょう",
+     "w": "1579110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "暑い",
+     "r": "あつい",
+     "w": "1343460"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Bonjour, Léo. Il fait chaud aujourd'hui, n'est-ce pas ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "adj-i",
+    "ne"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l14-d2",
+   "seg": [
+    {
+     "t": "こんにちは",
+     "w": "1289400"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "本当に",
+     "r": "ほんとうに",
+     "w": "1611580"
+    },
+    {
+     "t": "暑い",
+     "r": "あつい",
+     "w": "1343460"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Bonjour. Oui, vraiment, quelle chaleur !",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "adj-i",
+    "ne"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l14-d3",
+   "seg": [
+    {
+     "t": "フランス",
+     "w": "1652680"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "夏",
+     "r": "なつ",
+     "w": "1191320"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "蒸し暑い",
+     "r": "むしあつい",
+     "w": "1356870"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "En France aussi, l'été est lourd ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "adj-i"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l14-d4",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "蒸し暑く",
+     "r": "むしあつく",
+     "w": "1356870"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "夜",
+     "r": "よる",
+     "w": "1536350"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "涼しい",
+     "r": "すずしい",
+     "w": "1554370"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non, il n'est pas lourd. La nuit, il fait frais, vous savez.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "adj-i-negatif",
+    "adj-i",
+    "yo"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l14-d5",
+   "seg": [
+    {
+     "t": "へえ",
+     "w": "2019590"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ah, vous avez de la chance.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "adj-i",
+    "ne"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l14-d6",
+   "seg": [
+    {
+     "t": "明日",
+     "r": "あした",
+     "w": "1584660"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "暑い",
+     "r": "あつい",
+     "w": "1343460"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il fera chaud demain aussi ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "adj-i"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l14-d7",
+   "seg": [
+    {
+     "t": "天気予報",
+     "r": "てんきよほう",
+     "w": "1438770"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "明日",
+     "r": "あした",
+     "w": "1584660"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "雨",
+     "r": "あめ",
+     "w": "1171900"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "D'après la météo, il va pleuvoir demain.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "yo"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l14-d8",
+   "seg": [
+    {
+     "t": "雨",
+     "r": "あめ",
+     "w": "1171900"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "傘",
+     "r": "かさ",
+     "w": "1301940"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "いります",
+     "w": "1546640"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "De la pluie ? Alors il faudra un parapluie.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ne"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l14-tenki",
+   "seg": [
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "天気",
+     "r": "てんき",
+     "w": "1438690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il fait beau, n'est-ce pas ?",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "229331",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "adj-i",
+    "ne"
+   ],
+   "review": "ok",
+   "speaker": "sato"
+  },
+  {
+   "id": "l14-kyou",
+   "seg": [
+    {
+     "t": "きょう",
+     "w": "1579110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "寒く",
+     "r": "さむく",
+     "w": "1210360"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Aujourd'hui, il ne fait pas froid.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "10901764",
+    "author": "small_snow"
+   },
+   "shows": [
+    "adj-i-negatif"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l14-q1",
+   "seg": [
+    {
+     "t": "寒い",
+     "r": "さむい",
+     "w": "1210360"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il fait froid, n'est-ce pas ?",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "11041816",
+    "author": "small_snow"
+   },
+   "shows": [
+    "adj-i",
+    "ne"
+   ],
+   "review": "ok",
+   "speaker": "sato"
+  },
+  {
+   "id": "l14-r1",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "本当に",
+     "r": "ほんとうに",
+     "w": "1611580"
+    },
+    {
+     "t": "寒い",
+     "r": "さむい",
+     "w": "1210360"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, il fait vraiment froid.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "adj-i",
+    "ne"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l14-q2",
+   "seg": [
+    {
+     "t": "フランス",
+     "w": "1652680"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "冬",
+     "r": "ふゆ",
+     "w": "1446070"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "寒い",
+     "r": "さむい",
+     "w": "1210360"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "En France aussi, l'hiver est froid ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "adj-i"
+   ],
+   "review": "ok",
+   "speaker": "sato"
+  },
+  {
+   "id": "l14-r2",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "寒い",
+     "r": "さむい",
+     "w": "1210360"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "雪",
+     "r": "ゆき",
+     "w": "1386500"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "降ります",
+     "r": "ふります",
+     "w": "1282790"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, il fait froid. Et il neige, vous savez.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "adj-i",
+    "yo"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l14-q3",
+   "seg": [
+    {
+     "t": "へえ",
+     "w": "2019590"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "雪",
+     "r": "ゆき",
+     "w": "1386500"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "天気予報",
+     "r": "てんきよほう",
+     "w": "1438770"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "明日",
+     "r": "あした",
+     "w": "1584660"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "晴れ",
+     "r": "はれ",
+     "w": "1376460"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oh, de la neige ? D'après la météo, il va faire beau demain.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "yo"
+   ],
+   "review": "ok",
+   "speaker": "sato"
+  },
+  {
+   "id": "l14-r3",
+   "seg": [
+    {
+     "t": "晴れ",
+     "r": "はれ",
+     "w": "1376460"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Du beau temps ? Tant mieux.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "adj-i",
+    "ne"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": "sato",
+   "sentence": "l14-d1"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l14-d2"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l14-d3"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l14-d4"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l14-d5"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l14-d6"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l14-d7"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l14-d8"
+  }
+ ],
+ "explanations": [
+  {
+   "grammar": "adj-i",
+   "title": "Les adjectifs en い",
+   "body": "Beaucoup d'adjectifs finissent par い : {暑|あつ}い, {寒|さむ}い, {涼|すず}しい, {暖|あたた}かい, いい. Devant un nom, on les pose directement, sans rien entre les deux : いい天気, « un beau temps ». À la fin de la phrase, on ajoute です : {暑|あつ}いです, « il fait chaud ». Ici, です sert à rendre la phrase polie : l'idée d'« être » est déjà dans l'adjectif. Pour le temps, pas de sujet à traduire : {暑|あつ}いですね suffit. À une remarque de ce genre, on répond d'ordinaire en la reprenant : そうですね, ou {本当|ほんとう}に{暑|あつ}いですね.",
+   "trap": "Pas de な devant le nom : な va avec les adjectifs de la leçon précédente, pas avec ceux en い. {暑|あつ}い désigne la chaleur de l'air ; une boisson brûlante se dit avec le même son mais un autre kanji. De même, {寒|さむ}い sert pour le temps et pour toi qui as froid, pas pour de l'eau froide.",
+   "register": "Sans です, {暑|あつ}いね est familier. Avec une voisine, garde です. ね invite l'autre à être d'accord : c'est le ton de ces petites conversations.",
+   "examples": [
+    "l14-d1",
+    "l14-tenki",
+    "l14-d2"
+   ],
+   "refs": [
+    "https://www.tofugu.com/japanese-grammar/i-adjective/",
+    "https://guidetojapanese.org/learn/grammar/adjectives"
+   ]
+  },
+  {
+   "grammar": "adj-i-negatif",
+   "title": "La négation : 〜くないです",
+   "body": "Enlève le い final et ajoute くないです : {寒|さむ}い donne {寒|さむ}くないです, « il ne fait pas froid » ; {暑|あつ}い donne {暑|あつ}くないです. Tu entendras aussi くありません, un peu plus soigné : {寒|さむ}くありません. Un cas à part : いい, « bon », se transforme à partir de sa variante よい. Sa négation est よくないです.",
+   "trap": "じゃないです, que tu as appris, va avec les noms et les adjectifs en な, pas avec ceux en い : {暑|あつ}くないです, pas {暑|あつ}いじゃないです. Tu entendras {暑|あつ}いじゃないですか, mais cela veut dire « mais il fait chaud ! », pas le contraire. Et « いくないです » n'est pas correct : c'est よくないです.",
+   "register": "くないです est la forme polie courante dans la conversation. Un non tout sec peut refroidir l'échange : on nie, puis on ajoute quelque chose, comme Léo : いいえ、{蒸|む}し{暑|あつ}くないです。{夜|よる}は{涼|すず}しいですよ。",
+   "examples": [
+    "l14-d4",
+    "l14-kyou"
+   ],
+   "refs": [
+    "https://www.tofugu.com/japanese-grammar/i-adjective/",
+    "https://imabi.org/adjectives-ii-yoi-ii-%e8%89%af%e3%81%84/"
+   ]
+  }
+ ],
+ "guided": {
+  "sentence": "l14-d7",
+  "intro": "Tu es Mme Satō. Léo demande s'il fera chaud demain : réponds avec ce que dit la météo.",
+  "steps": [
+   {
+    "upto": 4,
+    "text": "天気予報では : « d'après la météo ». で puis は, et une courte pause."
+   },
+   {
+    "upto": 6,
+    "text": "明日は : « demain », comme thème."
+   },
+   {
+    "upto": 8,
+    "text": "雨です : « c'est la pluie », un nom suivi de です."
+   },
+   {
+    "upto": 10,
+    "text": "よ : tu lui apprends quelque chose qu'il ne sait pas."
+   }
+  ]
+ },
+ "roleplay": [
+  {
+   "speaker": "sato",
+   "sentence": "l14-q1"
+  },
+  {
+   "exercise": "l14-r1",
+   "speaker": "leo",
+   "sentence": "l14-r1"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l14-q2"
+  },
+  {
+   "exercise": "l14-r2",
+   "speaker": "leo",
+   "sentence": "l14-r2"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l14-q3"
+  },
+  {
+   "exercise": "l14-r3",
+   "speaker": "leo",
+   "sentence": "l14-r3"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l14-e1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Dis à ta voisine, poliment, qu'il fait chaud aujourd'hui.",
+   "because": "{暑|あつ}い, puis です et ね.",
+   "options": [
+    {
+     "text": "今日は{暑|あつ}いだね。",
+     "correct": false,
+     "why": "On ne met pas だ juste après un adjectif en い pour finir la phrase. Poliment, c'est です."
+    },
+    {
+     "text": "今日は{暑|あつ}いなですね。",
+     "correct": false,
+     "why": "な va avec les adjectifs en な. {暑|あつ}い finit par い et se passe de な."
+    },
+    {
+     "text": "今日は暑いですね。",
+     "correct": true
+    },
+    {
+     "text": "今日は{暑|あつ}いますね。",
+     "correct": false,
+     "why": "ます s'ajoute à un verbe. Après un adjectif en い, la politesse passe par です."
+    }
+   ]
+  },
+  {
+   "id": "l14-e2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Dis qu'il ne fait pas froid.",
+   "because": "On enlève い et on ajoute くないです.",
+   "options": [
+    {
+     "text": "{寒|さむ}いじゃないです。",
+     "correct": false,
+     "why": "じゃないです va avec les noms et les adjectifs en な."
+    },
+    {
+     "text": "寒くないです。",
+     "correct": true
+    },
+    {
+     "text": "{寒|さむ}いくないです。",
+     "correct": false,
+     "why": "Le い final tombe avant くないです."
+    },
+    {
+     "text": "{寒|さむ}いです。",
+     "correct": false,
+     "why": "Sans négation, tu dis qu'il fait froid."
+    }
+   ]
+  },
+  {
+   "id": "l14-e3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Complète 「いい＿ですね。」, « il fait beau, n'est-ce pas ? ».",
+   "because": "いい se place directement devant 天気.",
+   "options": [
+    {
+     "text": "天気",
+     "correct": true
+    },
+    {
+     "text": "な天気",
+     "correct": false,
+     "why": "いい finit par い : pas de な devant le nom."
+    },
+    {
+     "text": "の天気",
+     "correct": false,
+     "why": "Un adjectif en い se colle au nom, sans の."
+    }
+   ]
+  },
+  {
+   "id": "l14-e4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Mme Satō te dit : 今日は{暑|あつ}いですね。 Tu es d'accord. Que réponds-tu ?",
+   "because": "そうですね approuve, et {本当|ほんとう}に renchérit.",
+   "options": [
+    {
+     "text": "そうですか。",
+     "correct": false,
+     "why": "Cela prend acte d'une nouvelle, « ah bon ». Or tu as chaud aussi."
+    },
+    {
+     "text": "そうですね。本当に暑いですね。",
+     "correct": true
+    },
+    {
+     "text": "いいえ、{暑|あつ}くないです。",
+     "correct": false,
+     "why": "Tu la contredis, alors que tu es d'accord."
+    }
+   ]
+  },
+  {
+   "id": "l14-e5",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Au téléphone, Yuki te demande : 天気はいいですか。 Chez toi, il ne fait pas beau. Réponds.",
+   "because": "La négation de いい est よくないです.",
+   "options": [
+    {
+     "text": "いいえ、いいじゃないです。",
+     "correct": false,
+     "why": "じゃないです ne va pas avec un adjectif en い."
+    },
+    {
+     "text": "いいえ、いくないです。",
+     "correct": false,
+     "why": "Cette forme n'existe pas dans la langue standard : いい se transforme à partir de よい."
+    },
+    {
+     "text": "いいえ、いいくないです。",
+     "correct": false,
+     "why": "Le い ne reste pas : et いい part de よい."
+    },
+    {
+     "text": "いいえ、よくないです。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l14-e6",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Léo. Que dit-il de l'été en France ?",
+   "because": "{蒸|む}し{暑|あつ}くないです : « il n'est pas lourd ». Puis {夜|よる}は{涼|すず}しいです : « la nuit, il fait frais ».",
+   "sentence": "l14-d4",
+   "listen": true,
+   "options": [
+    {
+     "text": "Il n'est pas lourd, et les nuits sont fraîches.",
+     "correct": true
+    },
+    {
+     "text": "Il est lourd, même la nuit.",
+     "correct": false,
+     "why": "Tu as entendu くないです, une négation, puis {涼|すず}しい pour la nuit : frais."
+    },
+    {
+     "text": "Il n'est pas lourd, mais les nuits sont chaudes.",
+     "correct": false,
+     "why": "Pour la nuit, tu as entendu {涼|すず}しい, frais, et non {暑|あつ}い."
+    }
+   ]
+  },
+  {
+   "id": "l14-e7",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Mme Satō. Quel temps annonce-t-on pour demain ?",
+   "because": "{明日|あした}は{雨|あめ}です : demain, il pleut.",
+   "sentence": "l14-d7",
+   "listen": true,
+   "options": [
+    {
+     "text": "Il fera beau.",
+     "correct": false,
+     "why": "Tu as entendu {雨|あめ}, la pluie, et non {晴|は}れ."
+    },
+    {
+     "text": "Il neigera.",
+     "correct": false,
+     "why": "La neige se dit {雪|ゆき} ; tu as entendu {雨|あめ}."
+    },
+    {
+     "text": "Il pleuvra.",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l14-e8",
+   "part": "B",
+   "type": "order",
+   "instruction": "Annonce que, d'après la météo, demain il pleut. Dans l'ordre de base, la phrase finit par ce qu'on annonce.",
+   "because": "天気予報では dit la source, 明日は le moment, et 雨です ferme la phrase.",
+   "pieces": [
+    "{雨|あめ}です",
+    "{明日|あした}は",
+    "{天気予報|てんきよほう}では"
+   ],
+   "accepted": [
+    [
+     "{天気予報|てんきよほう}では",
+     "{明日|あした}は",
+     "{雨|あめ}です"
+    ],
+    [
+     "{明日|あした}は",
+     "{天気予報|てんきよほう}では",
+     "{雨|あめ}です"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "{雨|あめ}です",
+      "{明日|あした}は",
+      "{天気予報|てんきよほう}では"
+     ],
+     "why": "雨です termine la phrase : il ne peut pas l'ouvrir."
+    }
+   ]
+  },
+  {
+   "id": "l14-e9",
+   "part": "B",
+   "type": "order",
+   "instruction": "Dis à ta voisine : « il fait vraiment froid aujourd'hui, n'est-ce pas ? », dans l'ordre de base.",
+   "because": "{本当|ほんとう}に se place avant {寒|さむ}い, ou en tête ; ね ferme la phrase.",
+   "pieces": [
+    "ね",
+    "{寒|さむ}いです",
+    "{今日|きょう}は",
+    "{本当|ほんとう}に"
+   ],
+   "accepted": [
+    [
+     "{今日|きょう}は",
+     "{本当|ほんとう}に",
+     "{寒|さむ}いです",
+     "ね"
+    ],
+    [
+     "{本当|ほんとう}に",
+     "{今日|きょう}は",
+     "{寒|さむ}いです",
+     "ね"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "{今日|きょう}は",
+      "{本当|ほんとう}に",
+      "ね",
+      "{寒|さむ}いです"
+     ],
+     "why": "Ici, ね ferme la phrase, après です."
+    },
+    {
+     "order": [
+      "{寒|さむ}いです",
+      "ね",
+      "{今日|きょう}は",
+      "{本当|ほんとう}に"
+     ],
+     "why": "L'adjectif et です ferment la phrase : le moment et {本当|ほんとう}に viennent avant."
+    }
+   ]
+  },
+  {
+   "id": "l14-e10",
+   "part": "B",
+   "type": "input",
+   "instruction": "Écoute et écris ce que tu entends.",
+   "because": "きょうは{寒|さむ}くないです : « aujourd'hui, il ne fait pas froid ».",
+   "sentence": "l14-kyou",
+   "listen": true,
+   "accepted": [
+    "きょうは寒くないです",
+    "今日は寒くないです",
+    "きょうはさむくないです",
+    "今日はさむくないです"
+   ],
+   "mistakes": [
+    {
+     "text": "きょうは寒いです",
+     "why": "Écoute la fin : くないです, c'est une négation."
+    },
+    {
+     "text": "きょうは寒いじゃないです",
+     "why": "Un adjectif en い se nie avec くないです."
+    }
+   ]
+  },
+  {
+   "id": "l14-e11",
+   "part": "B",
+   "type": "input",
+   "instruction": "Mme Satō te demande : {寒|さむ}いですか。 Toi, tu n'as pas froid. Réponds-lui poliment que non, avec {寒|さむ}い.",
+   "because": "いいえ, puis 寒くないです : la négation de {寒|さむ}い.",
+   "accepted": [
+    "いいえ、寒くないです",
+    "いいえ、寒くないですよ",
+    "いいえ、さむくないです",
+    "いいえ、さむくないですよ",
+    "いいえ、寒くありません",
+    "いいえ、寒くありませんよ",
+    "いいえ、さむくありません",
+    "いいえ、さむくありませんよ",
+    "いいえ、私は寒くないです",
+    "いいえ、私は寒くないですよ",
+    "いいえ、私はさむくないです",
+    "いいえ、私はさむくないですよ",
+    "いいえ、私は寒くありません",
+    "いいえ、私は寒くありませんよ",
+    "いいえ、私はさむくありません",
+    "いいえ、私はさむくありませんよ",
+    "いいえ、わたしは寒くないです",
+    "いいえ、わたしは寒くないですよ",
+    "いいえ、わたしはさむくないです",
+    "いいえ、わたしはさむくないですよ",
+    "いいえ、わたしは寒くありません",
+    "いいえ、わたしは寒くありませんよ",
+    "いいえ、わたしはさむくありません",
+    "いいえ、わたしはさむくありませんよ",
+    "寒くないです",
+    "寒くないですよ",
+    "さむくないです",
+    "さむくないですよ",
+    "寒くありません",
+    "寒くありませんよ",
+    "さむくありません",
+    "さむくありませんよ",
+    "私は寒くないです",
+    "私は寒くないですよ",
+    "私はさむくないです",
+    "私はさむくないですよ",
+    "私は寒くありません",
+    "私は寒くありませんよ",
+    "私はさむくありません",
+    "私はさむくありませんよ",
+    "わたしは寒くないです",
+    "わたしは寒くないですよ",
+    "わたしはさむくないです",
+    "わたしはさむくないですよ",
+    "わたしは寒くありません",
+    "わたしは寒くありませんよ",
+    "わたしはさむくありません",
+    "わたしはさむくありませんよ",
+    "いいえ、そんなに寒くないです",
+    "いいえ、そんなにさむくないです",
+    "いいえ、そんなに寒くないですよ",
+    "いいえ、そんなにさむくないですよ",
+    "いいえ、今日は寒くないです",
+    "いいえ、今日はさむくないです",
+    "いいえ、今日は寒くないですよ",
+    "いいえ、今日はさむくないですよ",
+    "いいえ、きょうは寒くないです",
+    "いいえ、きょうはさむくないです",
+    "いいえ、きょうは寒くないですよ",
+    "いいえ、きょうはさむくないですよ",
+    "そんなに寒くないです",
+    "そんなにさむくないです",
+    "そんなに寒くないですよ",
+    "そんなにさむくないですよ",
+    "今日は寒くないです",
+    "今日はさむくないです",
+    "今日は寒くないですよ",
+    "今日はさむくないですよ",
+    "きょうは寒くないです",
+    "きょうはさむくないです",
+    "きょうは寒くないですよ",
+    "きょうはさむくないですよ",
+    "いいえ、僕は寒くないです",
+    "いいえ、僕は寒くないですよ",
+    "いいえ、僕はさむくないです",
+    "いいえ、僕はさむくないですよ",
+    "いいえ、僕は寒くありません",
+    "いいえ、僕は寒くありませんよ",
+    "いいえ、僕はさむくありません",
+    "いいえ、僕はさむくありませんよ",
+    "いいえ、ぼくは寒くないです",
+    "いいえ、ぼくは寒くないですよ",
+    "いいえ、ぼくはさむくないです",
+    "いいえ、ぼくはさむくないですよ",
+    "いいえ、ぼくは寒くありません",
+    "いいえ、ぼくは寒くありませんよ",
+    "いいえ、ぼくはさむくありません",
+    "いいえ、ぼくはさむくありませんよ",
+    "僕は寒くないです",
+    "僕は寒くないですよ",
+    "僕はさむくないです",
+    "僕はさむくないですよ",
+    "僕は寒くありません",
+    "僕は寒くありませんよ",
+    "僕はさむくありません",
+    "僕はさむくありませんよ",
+    "ぼくは寒くないです",
+    "ぼくは寒くないですよ",
+    "ぼくはさむくないです",
+    "ぼくはさむくないですよ",
+    "ぼくは寒くありません",
+    "ぼくは寒くありませんよ",
+    "ぼくはさむくありません",
+    "ぼくはさむくありませんよ"
+   ],
+   "mistakes": [
+    {
+     "text": "寒いじゃないです",
+     "why": "Un adjectif en い se nie avec くないです."
+    },
+    {
+     "text": "寒いくないです",
+     "why": "Le い final tombe avant くないです."
+    },
+    {
+     "text": "いいえ、寒いです",
+     "why": "Après いいえ, il faut dire la négation : くないです."
+    }
+   ]
+  },
+  {
+   "id": "l14-e12",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Un soir, après une journée chaude, l'air est enfin agréablement frais. Que dis-tu ?",
+   "because": "{涼|すず}しい : frais, et c'est agréable.",
+   "options": [
+    {
+     "text": "{今夜|こんや}は{寒|さむ}いですね。",
+     "correct": false,
+     "why": "{寒|さむ}い, c'est le froid qui gêne, pas la fraîcheur agréable."
+    },
+    {
+     "text": "{今夜|こんや}は{暖|あたた}かいですね。",
+     "correct": false,
+     "why": "{暖|あたた}かい, c'est une douceur tiède, pas la fraîcheur."
+    },
+    {
+     "text": "今夜は涼しいですね。",
+     "correct": true
+    },
+    {
+     "text": "{今夜|こんや}は{蒸|む}し{暑|あつ}いですね。",
+     "correct": false,
+     "why": "{蒸|む}し{暑|あつ}い veut dire lourd et humide, le contraire."
+    }
+   ]
+  },
+  {
+   "id": "l14-r1",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Un matin d'hiver, Mme Satō te dit qu'il fait froid. Tu es d'accord : réponds.",
+   "because": "ええ approuve, 本当に renchérit, ね partage l'avis.",
+   "sentence": "l14-r1",
+   "options": [
+    {
+     "text": "いいえ、{本当|ほんとう}に{寒|さむ}いですね。",
+     "correct": false,
+     "why": "いいえ contredit, puis tu dis la même chose qu'elle : ça ne tient pas."
+    },
+    {
+     "text": "ええ、本当に寒いですね。",
+     "correct": true
+    },
+    {
+     "text": "ええ、{本当|ほんとう}に{暑|あつ}いですね。",
+     "correct": false,
+     "why": "{暑|あつ}い veut dire chaud."
+    },
+    {
+     "text": "ええ、{寒|さむ}くないですね。",
+     "correct": false,
+     "why": "ええ approuve, puis tu dis qu'il ne fait pas froid."
+    }
+   ]
+  },
+  {
+   "id": "l14-r2",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Chez toi, l'hiver est froid et il neige. Réponds à sa question.",
+   "because": "寒いです répond, 雪が降ります ajoute la neige, よ donne l'information.",
+   "sentence": "l14-r2",
+   "options": [
+    {
+     "text": "いいえ、{寒|さむ}くないです。{雪|ゆき}が{降|ふ}りますよ。",
+     "correct": false,
+     "why": "Tu dis qu'il ne fait pas froid, or l'hiver est froid chez toi."
+    },
+    {
+     "text": "ええ、{寒|さむ}いです。{雨|あめ}が{降|ふ}りますよ。",
+     "correct": false,
+     "why": "雨 est la pluie : on te fait parler de la neige."
+    },
+    {
+     "text": "ええ、寒いです。雪が降りますよ。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l14-r3",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Elle t'annonce du beau temps pour demain. Réjouis-toi.",
+   "because": "晴れですか reprend la nouvelle, いいですね la salue.",
+   "sentence": "l14-r3",
+   "options": [
+    {
+     "text": "{雨|あめ}ですか。いいですね。",
+     "correct": false,
+     "why": "Elle a dit {晴|は}れ, le beau temps, et non {雨|あめ}."
+    },
+    {
+     "text": "晴れですか。いいですね。",
+     "correct": true
+    },
+    {
+     "text": "{晴|は}れですか。よくないですね。",
+     "correct": false,
+     "why": "Tu dis que c'est une mauvaise nouvelle."
+    },
+    {
+     "text": "{晴|は}れですか。いいじゃないです。",
+     "correct": false,
+     "why": "いい finit par い : じゃないです ne va pas avec lui."
+    }
+   ]
+  }
+ ]
+}

@@ -59,6 +59,8 @@ def found(text):
     ("食事の前に手を洗う。", "mae-ato"),
     ("店の前に猫がいます。", "positions"),
     ("買い物に行く。", "ni-iku"),
+    ("私は映画が好きです。", "ga-suki"),
+    ("象は鼻が長い。", "wa-ga"),
 ])
 def test_reconnait(text, gid):
     assert gid in found(text)
@@ -77,6 +79,8 @@ def test_reconnait(text, gid):
     ("家から駅まで歩く。", "kara-cause"),
     ("歌いながら歩く。", "te-forme"),
     ("昨日、友達と話しました。", "te-forme"),
+    ("私は映画が好きです。", "wa-ga"),
+    ("私は宿題が嫌いです。", "wa-ga"),
 ])
 def test_ignore_les_faux_amis(text, gid):
     assert gid not in found(text)

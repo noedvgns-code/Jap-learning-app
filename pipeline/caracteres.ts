@@ -6,6 +6,14 @@ const ROOT = join(import.meta.dirname, "..");
 const read = (f: string) => readFileSync(join(ROOT, f), "utf8");
 const JAPONAIS = /[\u3000-\u30ff\u3400-\u9fff\uf900-\ufaff\uff00-\uffef々〆0-9]/gu;
 
+/** Signes du vocabulaire hors des leçons : dans un second fichier, demandé seulement quand l'un d'eux s'affiche. */
+export function caracteresEnPlus(): Set<string> {
+  const base = caracteres(), voc = JSON.parse(read("content/vocabulaire.json")) as { id: string; review: string }[];
+  const ids = new Set(voc.filter((v) => v.review !== "rejected").map((v) => v.id));
+  const texte = JSON.stringify([voc, (JSON.parse(read("data/words.json")) as { id: string; kanji: string[]; kana: string[]; fr: string[] }[]).filter((w) => ids.has(w.id)).map((w) => [w.kanji, w.kana, w.fr])]);
+  return new Set((texte.match(JAPONAIS) ?? []).filter((c) => !base.has(c)));
+}
+
 export function caracteres(): Set<string> {
   const lessons = readdirSync(join(ROOT, "content/lessons")).filter((f) => f.endsWith(".json"));
   const programme = JSON.parse(read("content/programme.json")) as { id: string; words: string[]; kanji?: string[] }[];

@@ -1,13 +1,11 @@
 <script lang="ts">
   import { etat, ui } from "./etat.svelte.ts";
   import Fenetre from "./Fenetre.svelte";
-  import { enKatakana, HIRAGANA, KATAKANA } from "./kana.ts";
+  import { HIRAGANA, KATAKANA, voixKana } from "./kana.ts";
   import { joue, prepare, son } from "./son.svelte.ts";
 
   let onglet = $state<"hiragana" | "katakana">("hiragana");
-  /** Les voix sont enregistrées une fois : ア et あ se prononcent pareil. */
-  const voix = new Map(HIRAGANA.flat().flatMap(([k]) => (k ? [[k, `kana:${k}`], [enKatakana(k), `kana:${k}`]] as [string, string][] : [])));
-  prepare([...new Set(voix.values())]);
+  prepare(HIRAGANA.flat().flatMap(([k]) => (k ? [voixKana(k)] : [])));
 </script>
 
 <Fenetre titre="Table des kana" ferme={() => (ui.kana = false)} large>
@@ -20,7 +18,7 @@
         <h2>{nom === "hiragana" ? "Hiragana" : "Katakana"}</h2>
         <div class="grille">
           {#each lignes as l}{#each l as [k, s]}
-            {#if k}<button class={{ actif: son.en === voix.get(k) }} onclick={() => joue(voix.get(k)!)}><span class="ja" lang="ja">{k}</span>{#if etat.reglages.romaji}<small>{s}</small>{/if}</button>{:else}<span></span>{/if}
+            {#if k}<button class={{ actif: son.en === voixKana(k) }} onclick={() => joue(voixKana(k))}><span class="ja" lang="ja">{k}</span>{#if etat.reglages.romaji}<small>{s}</small>{/if}</button>{:else}<span></span>{/if}
           {/each}{/each}
         </div>
       </section>

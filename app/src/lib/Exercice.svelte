@@ -117,14 +117,7 @@
 <style>
   .exercice { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .consigne { font-weight: 500; font-size: 1.25rem; line-height: 1.5; }
-  .options { display: grid; gap: 9px; }
-  .option { width: 100%; min-height: 54px; padding: 8px 18px; font-size: 1.2rem; line-height: 1.7; background: var(--papier-2); border-radius: 14px 18px 15px 20px / 17px 14px 19px 15px; }
-  .option :global(.ja) { font-size: 1.12em; }
   .choisie { outline: 3px solid var(--mot); outline-offset: -3px; }
-  .option:disabled { cursor: default; }
-  .option.juste { background: var(--juste-fond); color: var(--juste); }
-  .option.faux { background: var(--faux-fond); color: var(--faux); }
-  .option :global(rt) { color: inherit; }
   .ecoute { display: flex; flex-wrap: wrap; gap: 10px; }
   .ecoute .bouton { display: flex; align-items: center; gap: 8px; }
   .ligne { min-height: 66px; padding: 6px 4px; display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; border-bottom: 2px solid var(--trait); }

@@ -103,5 +103,9 @@
     "written": "なに",
     "sudachi": "なん",
     "reason": "Devant を, 何 se lit なに : なにをしますか. なん s'emploie devant です et les compteurs."
-  }
+  },
+ {"sentence": "l16-shuumatsu", "segment": "何", "written": "なに", "sudachi": "なん", "reason": "Devant を, 何 se lit なに : なにをしましたか. なん s'emploie devant です et les compteurs."},
+ {"sentence": "l16-doyoubi-nani", "segment": "何", "written": "なに", "sudachi": "なん", "reason": "Devant を, 何 se lit なに : なにをしましたか. なん s'emploie devant です et les compteurs."},
+ {"sentence": "l18-niku-naka", "segment": "何", "written": "なに", "sudachi": "なん", "reason": "Devant が, 何 se lit なに : なにがいちばんすきですか. なん s'emploie devant です et les compteurs."},
+ {"sentence": "*", "segment": "鶏肉", "written": "とりにく", "sudachi": "けいにく", "reason": "JMdict 1253020 donne とりにく en premier : lecture courante à la maison et au magasin. けいにく est surtout un terme de commerce."}
 ]

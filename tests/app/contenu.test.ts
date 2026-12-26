@@ -1,11 +1,13 @@
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { expect, it } from "vitest";
-import { caracteres } from "../../pipeline/caracteres.ts";
+import { caracteres, caracteresEnPlus } from "../../pipeline/caracteres.ts";
 import { assemble } from "../../vite.config.ts";
 
 it("la police contient tous les caractères affichés (sinon : npm run police)", () => {
   const police = new Set(readFileSync("app/src/polices/klee.txt", "utf8"));
   expect([...caracteres()].filter((c) => !police.has(c))).toEqual([]);
+  const plus = new Set(readFileSync("app/src/polices/klee-mots.txt", "utf8"));
+  expect([...caracteresEnPlus()].filter((c) => !plus.has(c) && !police.has(c))).toEqual([]);
 });
 
 const { sommaire, paquets, tests } = assemble(true);

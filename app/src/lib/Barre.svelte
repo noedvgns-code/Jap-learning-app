@@ -4,14 +4,15 @@
   import Fenetre from "./Fenetre.svelte";
   import Icone from "./Icone.svelte";
   /** Une seule barre partout : accueil, où l'on est, table des kana. */
-  let { titre, lecon, etape }: { titre: string; lecon?: string; etape?: Etape } = $props();
+  let { titre, lecon, etape, retour }: { /** Page au-dessus, quand ce n'est pas l'accueil. */ retour?: { vers: string; nom: string }; titre: string; lecon?: string; etape?: Etape } = $props();
   let plan = $state(false);
   const n = $derived(ETAPES.findIndex((e) => e.id === etape));
   $effect(() => { document.title = titre === "Japonais" ? titre : `${titre}, Japonais`; });
 </script>
 
 <header class="barre">
-  <button class="rond" onclick={() => va("")} aria-label="Accueil"><Icone nom="maison" /></button>
+  {#if retour}<button class="rond" onclick={() => va(retour.vers)} aria-label={retour.nom}><Icone nom="gauche" /></button>
+  {:else}<button class="rond" onclick={() => va("")} aria-label="Accueil"><Icone nom="maison" /></button>{/if}
   {#if etape}<h1><button class="titre" onclick={() => (plan = true)} aria-haspopup="dialog"><span>{titre}</span><small>{n + 1} sur {ETAPES.length}</small></button></h1>
   {:else}<h1 class="titre">{titre}</h1>{/if}
   <button class="kana" onclick={() => (ui.kana = true)} aria-haspopup="dialog" aria-label="Table des kana"><span class="ja" lang="ja">あア</span></button>

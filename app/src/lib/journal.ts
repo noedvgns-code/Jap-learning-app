@@ -12,6 +12,14 @@ export const Evenement = z.discriminatedUnion("k", [
   z.object({ ...commun, k: z.literal("apprend"), lecon: z.string() }),
   /** Mot ramassé dans un décor. */
   z.object({ ...commun, k: z.literal("ajoute"), lecon: z.string(), mot: z.string() }),
+  /** Mot présenté hors d'une leçon : il entre en apprentissage. */
+  z.object({ ...commun, k: z.literal("decouvre"), mot: z.string() }),
+  /** Réponse à une question sur un mot, en apprentissage ou dans un test au hasard. */
+  z.object({ ...commun, k: z.literal("essai"), mot: z.string(), palier: z.enum(["sens", "oreille", "retour", "memoire"]), juste: z.boolean() }),
+  /** Mot assez travaillé, ou déjà connu : il rejoint les révisions, comme un mot de leçon déjà reconnu. */
+  z.object({ ...commun, k: z.literal("acquis"), mot: z.string() }),
+  /** Kana lu, ou écrit de mémoire, dans une séance : il rejoint les révisions. */
+  z.object({ ...commun, k: z.literal("signe"), signe: z.string(), sens: z.enum(["lire", "ecrire"]) }),
   z.object({ ...commun, k: z.literal("revue"), carte: z.string(), note: z.number().int().min(1).max(4) }),
   z.object({ ...commun, k: z.literal("exercice"), exercice: z.string(), juste: z.boolean() }),
   /** Remarque sur une phrase, à montrer à un natif. */

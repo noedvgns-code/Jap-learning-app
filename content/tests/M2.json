@@ -1,0 +1,1658 @@
+{
+ "id": "M2",
+ "place": "konbini",
+ "sentences": [
+  {
+   "id": "m2-zenbu",
+   "seg": [
+    {
+     "t": "全部",
+     "r": "ぜんぶ",
+     "w": "1396130"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "3000",
+     "r": "さんぜん"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "w": "1175570"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ça fait 3 000 yens en tout.",
+   "register": "poli",
+   "speaker": "mori",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "m2-ocha",
+   "seg": [
+    {
+     "t": "お茶",
+     "r": "おちゃ",
+     "w": "1002430"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "いります",
+     "w": "1546640"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Tu veux du thé ?",
+   "register": "poli",
+   "speaker": "yuki",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "caisse"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "m2-tom",
+   "seg": [
+    {
+     "t": "トム",
+     "name": true
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "9時",
+     "r": "くじ"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "5時",
+     "r": "ごじ"
+    },
+    {
+     "t": "まで"
+    },
+    {
+     "t": "働きます",
+     "r": "はたらきます",
+     "w": "1451150"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Tom travaille de 9 heures à 5 heures.",
+   "register": "poli",
+   "speaker": "ken",
+   "origin": {
+    "type": "tatoeba",
+    "id": "4267389",
+    "author": "e4zh1nmcz"
+   },
+   "shows": [
+    "kara-made",
+    "masu"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "m2-mise",
+   "seg": [
+    {
+     "t": "店",
+     "r": "みせ",
+     "w": "1582120"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "何時",
+     "r": "なんじ",
+     "w": "1188770"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "閉まります",
+     "r": "しまります",
+     "w": "1436560"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "La boutique ferme à quelle heure ?",
+   "register": "poli",
+   "speaker": "leo",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "masu"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "m2-gaikoku",
+   "seg": [
+    {
+     "t": "来年",
+     "r": "らいねん",
+     "w": "1548220"
+    },
+    {
+     "t": "外国",
+     "r": "がいこく",
+     "w": "1203620"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "L'année prochaine, je vais à l'étranger.",
+   "register": "poli",
+   "speaker": "yuki",
+   "origin": {
+    "type": "tatoeba",
+    "id": "152388",
+    "author": "KK_kaku_"
+   },
+   "shows": [
+    "ni-he-direction",
+    "masu"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "m2-asagohan",
+   "seg": [
+    {
+     "t": "今日",
+     "r": "きょう",
+     "w": "1579110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "朝ごはん",
+     "r": "あさごはん",
+     "w": "1586330"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "食べません",
+     "r": "たべません",
+     "w": "1358280"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Aujourd'hui, je n'ai pas pris de petit déjeuner.",
+   "register": "poli",
+   "speaker": "ken",
+   "origin": {
+    "type": "tatoeba",
+    "id": "11005081",
+    "author": "KK_kaku_"
+   },
+   "shows": [
+    "mashita-masen",
+    "wo-objet"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "m2-kaban",
+   "seg": [
+    {
+     "t": "本",
+     "r": "ほん",
+     "w": "1522150"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "かばん",
+     "w": "1208910"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "w": "1423310"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Le livre est dans le sac.",
+   "register": "poli",
+   "speaker": "yuki",
+   "origin": {
+    "type": "tatoeba",
+    "id": "10901752",
+    "author": "small_snow"
+   },
+   "shows": [
+    "positions"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "m2-mon",
+   "seg": [
+    {
+     "t": "家",
+     "r": "いえ",
+     "w": "1191730"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "門",
+     "r": "もん",
+     "w": "1584800"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "w": "1392580"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "います",
+     "w": "1577980"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il y a un chat devant le portail de la maison.",
+   "register": "poli",
+   "speaker": "yuki",
+   "origin": {
+    "type": "tatoeba",
+    "id": "11003497",
+    "author": "small_snow"
+   },
+   "shows": [
+    "arimasu-imasu",
+    "positions"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "m2-aruku",
+   "seg": [
+    {
+     "t": "駅",
+     "r": "えき",
+     "w": "1175140"
+    },
+    {
+     "t": "まで"
+    },
+    {
+     "t": "一緒",
+     "r": "いっしょ",
+     "w": "1163400"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "歩きません",
+     "r": "あるきません",
+     "w": "1514320"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "fr": "Et si on allait à pied jusqu'à la gare, tous les deux ?",
+   "register": "poli",
+   "speaker": "yuki",
+   "origin": {
+    "type": "tatoeba",
+    "id": "3502092",
+    "author": "tommy_san"
+   },
+   "shows": [
+    "masen-ka"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "m2-taxi",
+   "seg": [
+    {
+     "t": "タクシー",
+     "w": "1076190"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "家",
+     "r": "いえ",
+     "w": "1191730"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "帰りましょう",
+     "r": "かえりましょう",
+     "w": "1221270"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Rentrons à la maison en taxi.",
+   "register": "poli",
+   "speaker": "leo",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "de-moyen",
+    "mashou",
+    "ni-he-direction"
+   ],
+   "review": "ok"
+  }
+ ],
+ "questions": [
+  {
+   "lesson": "L07",
+   "exercise": {
+    "id": "m2-q01",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Chez Mme Mori, tu as choisi plusieurs choses. Écoute : quel prix t'annonce-t-elle ?",
+    "sentence": "m2-zenbu",
+    "listen": true,
+    "because": "{全部|ぜんぶ}で veut dire « en tout » : {全部|ぜんぶ}, « tout », suivi de で. Puis さんぜんえん, 3 000 yens. Après さん, {千|せん} se prononce ぜん.",
+    "options": [
+     {
+      "text": "300 yens en tout.",
+      "correct": false,
+      "why": "Trois cents se dit さんびゃく. Tu as entendu さんぜん, trois mille."
+     },
+     {
+      "text": "3 000 yens en tout.",
+      "correct": true
+     },
+     {
+      "text": "3 000 yens pièce.",
+      "correct": false,
+      "why": "Le montant est bon, mais {全部|ぜんぶ}で veut dire « en tout », pas « chacun »."
+     },
+     {
+      "text": "300 yens pièce.",
+      "correct": false,
+      "why": "Deux erreurs : さんぜん, c'est trois mille et non trois cents, et {全部|ぜんぶ}で veut dire « en tout »."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L07",
+   "exercise": {
+    "id": "m2-q02",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Tu achètes un bento à la caisse de Yuki. Écoute : que te demande-t-elle ?",
+    "sentence": "m2-ocha",
+    "listen": true,
+    "because": "お{茶|ちゃ}、いりますか : « tu veux du thé ? » C'est la même question que pour le sac, avec un autre mot.",
+    "options": [
+     {
+      "text": "Si tu veux un sac.",
+      "correct": false,
+      "why": "Le sac se dit ふくろ. Tu as entendu おちゃ, le thé."
+     },
+     {
+      "text": "Si elle doit réchauffer ton bento.",
+      "correct": false,
+      "why": "Pour réchauffer, tu aurais entendu あたためますか."
+     },
+     {
+      "text": "Si tu veux du thé.",
+      "correct": true
+     },
+     {
+      "text": "Si tu veux des baguettes.",
+      "correct": false,
+      "why": "Les baguettes se disent はし. Tu as entendu おちゃ, le thé."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L07",
+   "exercise": {
+    "id": "m2-q03",
+    "part": "B",
+    "type": "input",
+    "instruction": "À la caisse, tu as déjà demandé un bento. Demande aussi un café, avec も et ください.",
+    "because": "も, « aussi », prend la place de を : コーヒーもください.",
+    "accepted": [
+     "コーヒーもください",
+     "コーヒーも下さい",
+     "コーヒーもお願いします",
+     "コーヒーもおねがいします",
+     "コーヒーも一つください",
+     "コーヒーも一つ下さい",
+     "コーヒーも一つお願いします",
+     "コーヒーも一つおねがいします",
+     "コーヒーもひとつください",
+     "コーヒーもひとつ下さい",
+     "コーヒーもひとつお願いします",
+     "コーヒーもひとつおねがいします",
+     "すみません、コーヒーもください",
+     "すみません、コーヒーも下さい",
+     "すみません、コーヒーもお願いします",
+     "すみません、コーヒーもおねがいします",
+     "すみません、コーヒーも一つください",
+     "すみません、コーヒーも一つ下さい",
+     "すみません、コーヒーも一つお願いします",
+     "すみません、コーヒーも一つおねがいします",
+     "すみません、コーヒーもひとつください",
+     "すみません、コーヒーもひとつ下さい",
+     "すみません、コーヒーもひとつお願いします",
+     "すみません、コーヒーもひとつおねがいします",
+     "じゃあ、コーヒーもください",
+     "じゃあ、コーヒーも下さい",
+     "じゃあ、コーヒーもお願いします",
+     "じゃあ、コーヒーもおねがいします",
+     "じゃあ、コーヒーも一つください",
+     "じゃあ、コーヒーも一つ下さい",
+     "じゃあ、コーヒーも一つお願いします",
+     "じゃあ、コーヒーも一つおねがいします",
+     "じゃあ、コーヒーもひとつください",
+     "じゃあ、コーヒーもひとつ下さい",
+     "じゃあ、コーヒーもひとつお願いします",
+     "じゃあ、コーヒーもひとつおねがいします",
+     "じゃ、コーヒーもください",
+     "じゃ、コーヒーも下さい",
+     "じゃ、コーヒーもお願いします",
+     "じゃ、コーヒーもおねがいします",
+     "じゃ、コーヒーも一つください",
+     "じゃ、コーヒーも一つ下さい",
+     "じゃ、コーヒーも一つお願いします",
+     "じゃ、コーヒーも一つおねがいします",
+     "じゃ、コーヒーもひとつください",
+     "じゃ、コーヒーもひとつ下さい",
+     "じゃ、コーヒーもひとつお願いします",
+     "じゃ、コーヒーもひとつおねがいします",
+     "あと、コーヒーもください",
+     "あと、コーヒーも下さい",
+     "あと、コーヒーもお願いします",
+     "あと、コーヒーもおねがいします",
+     "あと、コーヒーも一つください",
+     "あと、コーヒーも一つ下さい",
+     "あと、コーヒーも一つお願いします",
+     "あと、コーヒーも一つおねがいします",
+     "あと、コーヒーもひとつください",
+     "あと、コーヒーもひとつ下さい",
+     "あと、コーヒーもひとつお願いします",
+     "あと、コーヒーもひとつおねがいします",
+     "コーヒーも一杯ください",
+     "コーヒーも1つください",
+     "コーヒーも一杯下さい",
+     "コーヒーも1つ下さい",
+     "コーヒーも一杯お願いします",
+     "コーヒーも1つお願いします",
+     "コーヒーも一杯おねがいします",
+     "コーヒーも1つおねがいします",
+     "すみません、コーヒーも一杯ください",
+     "すみません、コーヒーも1つください",
+     "すみません、コーヒーも一杯下さい",
+     "すみません、コーヒーも1つ下さい",
+     "すみません、コーヒーも一杯お願いします",
+     "すみません、コーヒーも1つお願いします",
+     "すみません、コーヒーも一杯おねがいします",
+     "すみません、コーヒーも1つおねがいします",
+     "じゃあ、コーヒーも一杯ください",
+     "じゃあ、コーヒーも1つください",
+     "じゃあ、コーヒーも一杯下さい",
+     "じゃあ、コーヒーも1つ下さい",
+     "じゃあ、コーヒーも一杯お願いします",
+     "じゃあ、コーヒーも1つお願いします",
+     "じゃあ、コーヒーも一杯おねがいします",
+     "じゃあ、コーヒーも1つおねがいします",
+     "じゃ、コーヒーも一杯ください",
+     "じゃ、コーヒーも1つください",
+     "じゃ、コーヒーも一杯下さい",
+     "じゃ、コーヒーも1つ下さい",
+     "じゃ、コーヒーも一杯お願いします",
+     "じゃ、コーヒーも1つお願いします",
+     "じゃ、コーヒーも一杯おねがいします",
+     "じゃ、コーヒーも1つおねがいします",
+     "あと、コーヒーも一杯ください",
+     "あと、コーヒーも1つください",
+     "あと、コーヒーも一杯下さい",
+     "あと、コーヒーも1つ下さい",
+     "あと、コーヒーも一杯お願いします",
+     "あと、コーヒーも1つお願いします",
+     "あと、コーヒーも一杯おねがいします",
+     "あと、コーヒーも1つおねがいします",
+     "コーヒーもいっぱいください",
+     "コーヒーもいっぱい下さい",
+     "コーヒーもいっぱいお願いします",
+     "コーヒーもいっぱいおねがいします",
+     "すみません、コーヒーもいっぱいください",
+     "すみません、コーヒーもいっぱい下さい",
+     "すみません、コーヒーもいっぱいお願いします",
+     "すみません、コーヒーもいっぱいおねがいします",
+     "じゃあ、コーヒーもいっぱいください",
+     "じゃあ、コーヒーもいっぱい下さい",
+     "じゃあ、コーヒーもいっぱいお願いします",
+     "じゃあ、コーヒーもいっぱいおねがいします",
+     "じゃ、コーヒーもいっぱいください",
+     "じゃ、コーヒーもいっぱい下さい",
+     "じゃ、コーヒーもいっぱいお願いします",
+     "じゃ、コーヒーもいっぱいおねがいします",
+     "あと、コーヒーもいっぱいください",
+     "あと、コーヒーもいっぱい下さい",
+     "あと、コーヒーもいっぱいお願いします",
+     "あと、コーヒーもいっぱいおねがいします"
+    ],
+    "mistakes": [
+     {
+      "text": "コーヒーをください",
+      "why": "La demande est juste, mais elle ne dit pas « aussi ». Pour ajouter une chose, c'est も."
+     },
+     {
+      "text": "コーヒーもをください",
+      "why": "も prend la place de を : les deux ne se suivent pas ainsi."
+     },
+     {
+      "text": "コーヒーはください",
+      "why": "は met le café à part au lieu de l'ajouter. Pour « aussi », c'est も."
+     },
+     {
+      "text": "コーヒーもいくらですか",
+      "why": "Tu demandes le prix du café, pas le café."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L08",
+   "exercise": {
+    "id": "m2-q04",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Ken te parle des horaires de travail de Tom. Écoute : quelles sont ses heures ?",
+    "sentence": "m2-tom",
+    "listen": true,
+    "because": "くじから, « à partir de neuf heures », ごじまで, « jusqu'à cinq heures ».",
+    "options": [
+     {
+      "text": "De 5 heures à 9 heures.",
+      "correct": false,
+      "why": "Le début est suivi de から : c'est くじ. まで suit ごじ, la fin."
+     },
+     {
+      "text": "De 9 heures à 1 heure.",
+      "correct": false,
+      "why": "Une heure se dit いちじ. Tu as entendu ごじ, cinq heures."
+     },
+     {
+      "text": "De 7 heures à 5 heures.",
+      "correct": false,
+      "why": "Sept heures se dit しちじ. Tu as entendu くじ, neuf heures."
+     },
+     {
+      "text": "De 9 heures à 5 heures.",
+      "correct": true
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L08",
+   "exercise": {
+    "id": "m2-q05",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Sur le quai, l'horloge marque 4:10. Yuki te demande : {今|いま}、{何時|なんじ}ですか。 Réponds-lui.",
+    "because": "Devant {時|じ}, quatre se lit よ. Dix minutes se dit じゅっぷん : {分|ふん} devient ぷん.",
+    "options": [
+     {
+      "text": "よんじじゅっぷんです。",
+      "correct": false,
+      "why": "Les minutes sont justes, mais devant {時|じ}, quatre se lit よ, et non よん."
+     },
+     {
+      "text": "よじじゅうふんです。",
+      "correct": false,
+      "why": "L'heure est juste, mais dix minutes se dit じゅっぷん."
+     },
+     {
+      "text": "よじじゅっぷんです。",
+      "correct": true
+     },
+     {
+      "text": "よんじじゅうふんです。",
+      "correct": false,
+      "why": "Devant {時|じ}, quatre se lit よ, et dix minutes se dit じゅっぷん."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L08",
+   "exercise": {
+    "id": "m2-q06",
+    "part": "B",
+    "type": "order",
+    "instruction": "Avec Yuki, devant une boutique : demande-lui à quelle heure la boutique ferme. Commence par la boutique.",
+    "sentence": "m2-mise",
+    "because": "{店|みせ}は dit de quoi tu parles, {何時|なんじ}に demande le moment, puis le verbe et か.",
+    "pieces": [
+     "閉まります",
+     "に",
+     "店",
+     "か",
+     "何時",
+     "は"
+    ],
+    "accepted": [
+     [
+      "店",
+      "は",
+      "何時",
+      "に",
+      "閉まります",
+      "か"
+     ]
+    ],
+    "mistakes": [
+     {
+      "order": [
+       "店",
+       "に",
+       "何時",
+       "は",
+       "閉まります",
+       "か"
+      ],
+      "why": "Les particules sont échangées : は suit la boutique, dont tu parles, et に suit l'heure."
+     },
+     {
+      "order": [
+       "何時",
+       "に",
+       "店",
+       "は",
+       "閉まります",
+       "か"
+      ],
+      "why": "La question peut se dire ainsi, mais on te demandait de commencer par la boutique."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L09",
+   "exercise": {
+    "id": "m2-q07",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Ken t'appelle un soir. Dis-lui que tu vas te coucher, là, maintenant.",
+    "because": "La forme en ます dit aussi ce qu'on va faire : これから{寝|ね}ます. {寝|ね}る perd son る avant ます.",
+    "options": [
+     {
+      "text": "これから{起|お}きます。",
+      "correct": false,
+      "why": "{起|お}きます veut dire « je me lève ». Se coucher, c'est {寝|ね}ます."
+     },
+     {
+      "text": "これから{寝|ね}ました。",
+      "correct": false,
+      "why": "ました dit un passé. Il ne va pas avec これから, « à partir de maintenant »."
+     },
+     {
+      "text": "これから{寝|ね}るます。",
+      "correct": false,
+      "why": "ます ne s'ajoute pas à la forme du dictionnaire : il faut d'abord enlever る."
+     },
+     {
+      "text": "これから{寝|ね}ます。",
+      "correct": true
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L09",
+   "exercise": {
+    "id": "m2-q08",
+    "part": "B",
+    "type": "order",
+    "instruction": "Yuki explique à M. Tanaka que l'année prochaine, elle ira à l'étranger. Reconstitue sa phrase.",
+    "sentence": "m2-gaikoku",
+    "because": "{来年|らいねん} dit quand, sans particule ; {外国|がいこく}へ dit où ; le verbe ferme la phrase.",
+    "pieces": [
+     "へ",
+     "行きます",
+     "来年",
+     "外国"
+    ],
+    "accepted": [
+     [
+      "来年",
+      "外国",
+      "へ",
+      "行きます"
+     ],
+     [
+      "外国",
+      "へ",
+      "来年",
+      "行きます"
+     ]
+    ],
+    "mistakes": [
+     {
+      "order": [
+       "来年",
+       "へ",
+       "外国",
+       "行きます"
+      ],
+      "why": "へ suit le lieu où l'on va : {外国|がいこく}へ. {来年|らいねん} se passe de particule."
+     },
+     {
+      "order": [
+       "外国",
+       "来年",
+       "へ",
+       "行きます"
+      ],
+      "why": "へ doit suivre directement le lieu, {外国|がいこく}, et non le moment."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L09",
+   "exercise": {
+    "id": "m2-q09",
+    "part": "B",
+    "type": "input",
+    "instruction": "Ken te demande : {毎晩|まいばん}、{何|なに}を{飲|の}みますか。 Tu bois du thé noir. Réponds avec une phrase complète, verbe compris.",
+    "because": "La boisson, puis を, puis {飲|の}みます. Le thé noir se dit {紅茶|こうちゃ}.",
+    "accepted": [
+     "紅茶を飲みます",
+     "紅茶をのみます",
+     "こうちゃを飲みます",
+     "こうちゃをのみます",
+     "毎晩紅茶を飲みます",
+     "毎晩紅茶をのみます",
+     "毎晩こうちゃを飲みます",
+     "毎晩こうちゃをのみます",
+     "まいばん紅茶を飲みます",
+     "まいばん紅茶をのみます",
+     "まいばんこうちゃを飲みます",
+     "まいばんこうちゃをのみます",
+     "いつも紅茶を飲みます",
+     "いつも紅茶をのみます",
+     "いつもこうちゃを飲みます",
+     "いつもこうちゃをのみます",
+     "夜は紅茶を飲みます",
+     "夜は紅茶をのみます",
+     "夜はこうちゃを飲みます",
+     "夜はこうちゃをのみます",
+     "晩は紅茶を飲みます",
+     "晩は紅茶をのみます",
+     "晩はこうちゃを飲みます",
+     "晩はこうちゃをのみます",
+     "私は紅茶を飲みます",
+     "私は紅茶をのみます",
+     "私はこうちゃを飲みます",
+     "私はこうちゃをのみます",
+     "私は毎晩紅茶を飲みます",
+     "私は毎晩紅茶をのみます",
+     "私は毎晩こうちゃを飲みます",
+     "私は毎晩こうちゃをのみます",
+     "私はまいばん紅茶を飲みます",
+     "私はまいばん紅茶をのみます",
+     "私はまいばんこうちゃを飲みます",
+     "私はまいばんこうちゃをのみます",
+     "私はいつも紅茶を飲みます",
+     "私はいつも紅茶をのみます",
+     "私はいつもこうちゃを飲みます",
+     "私はいつもこうちゃをのみます",
+     "私は夜は紅茶を飲みます",
+     "私は夜は紅茶をのみます",
+     "私は夜はこうちゃを飲みます",
+     "私は夜はこうちゃをのみます",
+     "私は晩は紅茶を飲みます",
+     "私は晩は紅茶をのみます",
+     "私は晩はこうちゃを飲みます",
+     "私は晩はこうちゃをのみます",
+     "わたしは紅茶を飲みます",
+     "わたしは紅茶をのみます",
+     "わたしはこうちゃを飲みます",
+     "わたしはこうちゃをのみます",
+     "わたしは毎晩紅茶を飲みます",
+     "わたしは毎晩紅茶をのみます",
+     "わたしは毎晩こうちゃを飲みます",
+     "わたしは毎晩こうちゃをのみます",
+     "わたしはまいばん紅茶を飲みます",
+     "わたしはまいばん紅茶をのみます",
+     "わたしはまいばんこうちゃを飲みます",
+     "わたしはまいばんこうちゃをのみます",
+     "わたしはいつも紅茶を飲みます",
+     "わたしはいつも紅茶をのみます",
+     "わたしはいつもこうちゃを飲みます",
+     "わたしはいつもこうちゃをのみます",
+     "わたしは夜は紅茶を飲みます",
+     "わたしは夜は紅茶をのみます",
+     "わたしは夜はこうちゃを飲みます",
+     "わたしは夜はこうちゃをのみます",
+     "わたしは晩は紅茶を飲みます",
+     "わたしは晩は紅茶をのみます",
+     "わたしは晩はこうちゃを飲みます",
+     "わたしは晩はこうちゃをのみます",
+     "僕は紅茶を飲みます",
+     "僕は紅茶をのみます",
+     "僕はこうちゃを飲みます",
+     "僕はこうちゃをのみます",
+     "僕は毎晩紅茶を飲みます",
+     "僕は毎晩紅茶をのみます",
+     "僕は毎晩こうちゃを飲みます",
+     "僕は毎晩こうちゃをのみます",
+     "僕はまいばん紅茶を飲みます",
+     "僕はまいばん紅茶をのみます",
+     "僕はまいばんこうちゃを飲みます",
+     "僕はまいばんこうちゃをのみます",
+     "僕はいつも紅茶を飲みます",
+     "僕はいつも紅茶をのみます",
+     "僕はいつもこうちゃを飲みます",
+     "僕はいつもこうちゃをのみます",
+     "僕は夜は紅茶を飲みます",
+     "僕は夜は紅茶をのみます",
+     "僕は夜はこうちゃを飲みます",
+     "僕は夜はこうちゃをのみます",
+     "僕は晩は紅茶を飲みます",
+     "僕は晩は紅茶をのみます",
+     "僕は晩はこうちゃを飲みます",
+     "僕は晩はこうちゃをのみます",
+     "ぼくは紅茶を飲みます",
+     "ぼくは紅茶をのみます",
+     "ぼくはこうちゃを飲みます",
+     "ぼくはこうちゃをのみます",
+     "ぼくは毎晩紅茶を飲みます",
+     "ぼくは毎晩紅茶をのみます",
+     "ぼくは毎晩こうちゃを飲みます",
+     "ぼくは毎晩こうちゃをのみます",
+     "ぼくはまいばん紅茶を飲みます",
+     "ぼくはまいばん紅茶をのみます",
+     "ぼくはまいばんこうちゃを飲みます",
+     "ぼくはまいばんこうちゃをのみます",
+     "ぼくはいつも紅茶を飲みます",
+     "ぼくはいつも紅茶をのみます",
+     "ぼくはいつもこうちゃを飲みます",
+     "ぼくはいつもこうちゃをのみます",
+     "ぼくは夜は紅茶を飲みます",
+     "ぼくは夜は紅茶をのみます",
+     "ぼくは夜はこうちゃを飲みます",
+     "ぼくは夜はこうちゃをのみます",
+     "ぼくは晩は紅茶を飲みます",
+     "ぼくは晩は紅茶をのみます",
+     "ぼくは晩はこうちゃを飲みます",
+     "ぼくは晩はこうちゃをのみます",
+     "毎晩私は紅茶を飲みます",
+     "毎晩私はこうちゃをのみます",
+     "まいばんわたしは紅茶を飲みます",
+     "まいばんわたしはこうちゃをのみます",
+     "毎晩僕は紅茶を飲みます",
+     "毎晩僕はこうちゃをのみます",
+     "紅茶を毎晩飲みます",
+     "紅茶を毎晩のみます",
+     "紅茶をまいばん飲みます",
+     "紅茶をまいばんのみます",
+     "こうちゃを毎晩飲みます",
+     "こうちゃを毎晩のみます",
+     "こうちゃをまいばん飲みます",
+     "こうちゃをまいばんのみます",
+     "私は紅茶を毎晩飲みます",
+     "私は紅茶を毎晩のみます",
+     "私は紅茶をまいばん飲みます",
+     "私は紅茶をまいばんのみます",
+     "私はこうちゃを毎晩飲みます",
+     "私はこうちゃを毎晩のみます",
+     "私はこうちゃをまいばん飲みます",
+     "私はこうちゃをまいばんのみます",
+     "わたしは紅茶を毎晩飲みます",
+     "わたしは紅茶を毎晩のみます",
+     "わたしは紅茶をまいばん飲みます",
+     "わたしは紅茶をまいばんのみます",
+     "わたしはこうちゃを毎晩飲みます",
+     "わたしはこうちゃを毎晩のみます",
+     "わたしはこうちゃをまいばん飲みます",
+     "わたしはこうちゃをまいばんのみます",
+     "僕は紅茶を毎晩飲みます",
+     "僕は紅茶を毎晩のみます",
+     "僕は紅茶をまいばん飲みます",
+     "僕は紅茶をまいばんのみます",
+     "僕はこうちゃを毎晩飲みます",
+     "僕はこうちゃを毎晩のみます",
+     "僕はこうちゃをまいばん飲みます",
+     "僕はこうちゃをまいばんのみます",
+     "ぼくは紅茶を毎晩飲みます",
+     "ぼくは紅茶を毎晩のみます",
+     "ぼくは紅茶をまいばん飲みます",
+     "ぼくは紅茶をまいばんのみます",
+     "ぼくはこうちゃを毎晩飲みます",
+     "ぼくはこうちゃを毎晩のみます",
+     "ぼくはこうちゃをまいばん飲みます",
+     "ぼくはこうちゃをまいばんのみます",
+     "紅茶を飲みますよ",
+     "こうちゃをのみますよ",
+     "毎晩紅茶を飲みますよ",
+     "毎晩こうちゃをのみますよ"
+    ],
+    "mistakes": [
+     {
+      "text": "お茶を飲みます",
+      "why": "お{茶|ちゃ} seul fait penser au thé japonais. Le thé noir se dit {紅茶|こうちゃ}."
+     },
+     {
+      "text": "紅茶を食べます",
+      "why": "{食|た}べます, c'est manger. Pour une boisson : {飲|の}みます."
+     },
+     {
+      "text": "紅茶に飲みます",
+      "why": "に ne marque pas ce qu'on boit. C'est を."
+     },
+     {
+      "text": "紅茶です",
+      "why": "Cette réponse courte se dit, mais on te demandait une phrase avec le verbe."
+     },
+     {
+      "text": "紅茶は毎晩飲みます",
+      "why": "La phrase est juste, mais は fait du thé le sujet de conversation. On te demande ce que tu bois : la réponse se marque avec を."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L10",
+   "exercise": {
+    "id": "m2-q10",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Ken te parle de sa matinée. Écoute : que te dit-il ?",
+    "sentence": "m2-asagohan",
+    "listen": true,
+    "because": "{食|た}べませんでした est la négation au passé : aujourd'hui, il n'a pas pris de petit déjeuner.",
+    "options": [
+     {
+      "text": "Il ne prend jamais de petit déjeuner.",
+      "correct": false,
+      "why": "Une habitude se dirait {食|た}べません. Tu as entendu ませんでした, avec « aujourd'hui »."
+     },
+     {
+      "text": "Aujourd'hui, il n'a pas pris de petit déjeuner.",
+      "correct": true
+     },
+     {
+      "text": "Aujourd'hui, il a pris son petit déjeuner.",
+      "correct": false,
+      "why": "La fin est négative : ませんでした."
+     },
+     {
+      "text": "Hier soir, il n'a pas dîné.",
+      "correct": false,
+      "why": "Tu as entendu きょう, aujourd'hui, et あさごはん, le petit déjeuner."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L10",
+   "exercise": {
+    "id": "m2-q11",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Yuki te demande : {昨日|きのう}は{何|なに}をしましたか。 Tu as fait tes devoirs à la maison. Que réponds-tu ?",
+    "because": "Le lieu où l'on agit prend で, et « hier » demande le passé : しました.",
+    "options": [
+     {
+      "text": "{家|いえ}に{宿題|しゅくだい}をしました。",
+      "correct": false,
+      "why": "La maison est le lieu de l'action, pas le but d'un trajet : で."
+     },
+     {
+      "text": "{家|いえ}で{宿題|しゅくだい}をします。",
+      "correct": false,
+      "why": "します ne dit pas le passé. La question porte sur hier."
+     },
+     {
+      "text": "{家|いえ}に{宿題|しゅくだい}をします。",
+      "correct": false,
+      "why": "Le lieu de l'action prend で, et pour hier il faut しました."
+     },
+     {
+      "text": "{家|いえ}で{宿題|しゅくだい}をしました。",
+      "correct": true
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L10",
+   "exercise": {
+    "id": "m2-q12",
+    "part": "B",
+    "type": "input",
+    "instruction": "Mme Satō te demande : {明日|あした}も{働|はたら}きますか。 Non, demain tu ne travailles pas. Réponds poliment avec ce verbe, en commençant par « non ».",
+    "because": "ません sert aussi pour ce qu'on ne fera pas : いいえ、{働|はたら}きません.",
+    "accepted": [
+     "いいえ、働きません",
+     "いいえ、はたらきません",
+     "いいえ、働かないです",
+     "いいえ、はたらかないです",
+     "いいえ、働かないんです",
+     "いいえ、明日は働きません",
+     "いいえ、明日ははたらきません",
+     "いいえ、明日は働かないです",
+     "いいえ、明日ははたらかないです",
+     "いいえ、明日は働かないんです",
+     "いいえ、あしたは働きません",
+     "いいえ、あしたははたらきません",
+     "いいえ、あしたは働かないです",
+     "いいえ、あしたははたらかないです",
+     "いいえ、あしたは働かないんです",
+     "いいえ、明日働きません",
+     "いいえ、明日はたらきません",
+     "いいえ、明日働かないです",
+     "いいえ、明日はたらかないです",
+     "いいえ、明日働かないんです",
+     "いいえ、あした働きません",
+     "いいえ、あしたはたらきません",
+     "いいえ、あした働かないです",
+     "いいえ、あしたはたらかないです",
+     "いいえ、あした働かないんです",
+     "いいえ、私は働きません",
+     "いいえ、私ははたらきません",
+     "いいえ、私は働かないです",
+     "いいえ、私ははたらかないです",
+     "いいえ、私は働かないんです",
+     "いいえ、私は明日は働きません",
+     "いいえ、私は明日ははたらきません",
+     "いいえ、私は明日は働かないです",
+     "いいえ、私は明日ははたらかないです",
+     "いいえ、私は明日は働かないんです",
+     "いいえ、私はあしたは働きません",
+     "いいえ、私はあしたははたらきません",
+     "いいえ、私はあしたは働かないです",
+     "いいえ、私はあしたははたらかないです",
+     "いいえ、私はあしたは働かないんです",
+     "いいえ、私は明日働きません",
+     "いいえ、私は明日はたらきません",
+     "いいえ、私は明日働かないです",
+     "いいえ、私は明日はたらかないです",
+     "いいえ、私は明日働かないんです",
+     "いいえ、私はあした働きません",
+     "いいえ、私はあしたはたらきません",
+     "いいえ、私はあした働かないです",
+     "いいえ、私はあしたはたらかないです",
+     "いいえ、私はあした働かないんです",
+     "いいえ、わたしは働きません",
+     "いいえ、わたしははたらきません",
+     "いいえ、わたしは働かないです",
+     "いいえ、わたしははたらかないです",
+     "いいえ、わたしは働かないんです",
+     "いいえ、わたしは明日は働きません",
+     "いいえ、わたしは明日ははたらきません",
+     "いいえ、わたしは明日は働かないです",
+     "いいえ、わたしは明日ははたらかないです",
+     "いいえ、わたしは明日は働かないんです",
+     "いいえ、わたしはあしたは働きません",
+     "いいえ、わたしはあしたははたらきません",
+     "いいえ、わたしはあしたは働かないです",
+     "いいえ、わたしはあしたははたらかないです",
+     "いいえ、わたしはあしたは働かないんです",
+     "いいえ、わたしは明日働きません",
+     "いいえ、わたしは明日はたらきません",
+     "いいえ、わたしは明日働かないです",
+     "いいえ、わたしは明日はたらかないです",
+     "いいえ、わたしは明日働かないんです",
+     "いいえ、わたしはあした働きません",
+     "いいえ、わたしはあしたはたらきません",
+     "いいえ、わたしはあした働かないです",
+     "いいえ、わたしはあしたはたらかないです",
+     "いいえ、わたしはあした働かないんです",
+     "いいえ、僕は働きません",
+     "いいえ、僕ははたらきません",
+     "いいえ、僕は働かないです",
+     "いいえ、僕ははたらかないです",
+     "いいえ、僕は働かないんです",
+     "いいえ、僕は明日は働きません",
+     "いいえ、僕は明日ははたらきません",
+     "いいえ、僕は明日は働かないです",
+     "いいえ、僕は明日ははたらかないです",
+     "いいえ、僕は明日は働かないんです",
+     "いいえ、僕はあしたは働きません",
+     "いいえ、僕はあしたははたらきません",
+     "いいえ、僕はあしたは働かないです",
+     "いいえ、僕はあしたははたらかないです",
+     "いいえ、僕はあしたは働かないんです",
+     "いいえ、僕は明日働きません",
+     "いいえ、僕は明日はたらきません",
+     "いいえ、僕は明日働かないです",
+     "いいえ、僕は明日はたらかないです",
+     "いいえ、僕は明日働かないんです",
+     "いいえ、僕はあした働きません",
+     "いいえ、僕はあしたはたらきません",
+     "いいえ、僕はあした働かないです",
+     "いいえ、僕はあしたはたらかないです",
+     "いいえ、僕はあした働かないんです",
+     "いいえ、ぼくは働きません",
+     "いいえ、ぼくははたらきません",
+     "いいえ、ぼくは働かないです",
+     "いいえ、ぼくははたらかないです",
+     "いいえ、ぼくは働かないんです",
+     "いいえ、ぼくは明日は働きません",
+     "いいえ、ぼくは明日ははたらきません",
+     "いいえ、ぼくは明日は働かないです",
+     "いいえ、ぼくは明日ははたらかないです",
+     "いいえ、ぼくは明日は働かないんです",
+     "いいえ、ぼくはあしたは働きません",
+     "いいえ、ぼくはあしたははたらきません",
+     "いいえ、ぼくはあしたは働かないです",
+     "いいえ、ぼくはあしたははたらかないです",
+     "いいえ、ぼくはあしたは働かないんです",
+     "いいえ、ぼくは明日働きません",
+     "いいえ、ぼくは明日はたらきません",
+     "いいえ、ぼくは明日働かないです",
+     "いいえ、ぼくは明日はたらかないです",
+     "いいえ、ぼくは明日働かないんです",
+     "いいえ、ぼくはあした働きません",
+     "いいえ、ぼくはあしたはたらきません",
+     "いいえ、ぼくはあした働かないです",
+     "いいえ、ぼくはあしたはたらかないです",
+     "いいえ、ぼくはあした働かないんです",
+     "いえ、働きません",
+     "いえ、はたらきません",
+     "いえ、働かないです",
+     "いえ、はたらかないです",
+     "いえ、働かないんです",
+     "いえ、明日は働きません",
+     "いえ、明日ははたらきません",
+     "いえ、明日は働かないです",
+     "いえ、明日ははたらかないです",
+     "いえ、明日は働かないんです",
+     "いえ、あしたは働きません",
+     "いえ、あしたははたらきません",
+     "いえ、あしたは働かないです",
+     "いえ、あしたははたらかないです",
+     "いえ、あしたは働かないんです",
+     "いえ、明日働きません",
+     "いえ、明日はたらきません",
+     "いえ、明日働かないです",
+     "いえ、明日はたらかないです",
+     "いえ、明日働かないんです",
+     "いえ、あした働きません",
+     "いえ、あしたはたらきません",
+     "いえ、あした働かないです",
+     "いえ、あしたはたらかないです",
+     "いえ、あした働かないんです",
+     "いえ、私は働きません",
+     "いえ、私ははたらきません",
+     "いえ、私は働かないです",
+     "いえ、私ははたらかないです",
+     "いえ、私は働かないんです",
+     "いえ、私は明日は働きません",
+     "いえ、私は明日ははたらきません",
+     "いえ、私は明日は働かないです",
+     "いえ、私は明日ははたらかないです",
+     "いえ、私は明日は働かないんです",
+     "いえ、私はあしたは働きません",
+     "いえ、私はあしたははたらきません",
+     "いえ、私はあしたは働かないです",
+     "いえ、私はあしたははたらかないです",
+     "いえ、私はあしたは働かないんです",
+     "いえ、私は明日働きません",
+     "いえ、私は明日はたらきません",
+     "いえ、私は明日働かないです",
+     "いえ、私は明日はたらかないです",
+     "いえ、私は明日働かないんです",
+     "いえ、私はあした働きません",
+     "いえ、私はあしたはたらきません",
+     "いえ、私はあした働かないです",
+     "いえ、私はあしたはたらかないです",
+     "いえ、私はあした働かないんです",
+     "いえ、わたしは働きません",
+     "いえ、わたしははたらきません",
+     "いえ、わたしは働かないです",
+     "いえ、わたしははたらかないです",
+     "いえ、わたしは働かないんです",
+     "いえ、わたしは明日は働きません",
+     "いえ、わたしは明日ははたらきません",
+     "いえ、わたしは明日は働かないです",
+     "いえ、わたしは明日ははたらかないです",
+     "いえ、わたしは明日は働かないんです",
+     "いえ、わたしはあしたは働きません",
+     "いえ、わたしはあしたははたらきません",
+     "いえ、わたしはあしたは働かないです",
+     "いえ、わたしはあしたははたらかないです",
+     "いえ、わたしはあしたは働かないんです",
+     "いえ、わたしは明日働きません",
+     "いえ、わたしは明日はたらきません",
+     "いえ、わたしは明日働かないです",
+     "いえ、わたしは明日はたらかないです",
+     "いえ、わたしは明日働かないんです",
+     "いえ、わたしはあした働きません",
+     "いえ、わたしはあしたはたらきません",
+     "いえ、わたしはあした働かないです",
+     "いえ、わたしはあしたはたらかないです",
+     "いえ、わたしはあした働かないんです",
+     "いえ、僕は働きません",
+     "いえ、僕ははたらきません",
+     "いえ、僕は働かないです",
+     "いえ、僕ははたらかないです",
+     "いえ、僕は働かないんです",
+     "いえ、僕は明日は働きません",
+     "いえ、僕は明日ははたらきません",
+     "いえ、僕は明日は働かないです",
+     "いえ、僕は明日ははたらかないです",
+     "いえ、僕は明日は働かないんです",
+     "いえ、僕はあしたは働きません",
+     "いえ、僕はあしたははたらきません",
+     "いえ、僕はあしたは働かないです",
+     "いえ、僕はあしたははたらかないです",
+     "いえ、僕はあしたは働かないんです",
+     "いえ、僕は明日働きません",
+     "いえ、僕は明日はたらきません",
+     "いえ、僕は明日働かないです",
+     "いえ、僕は明日はたらかないです",
+     "いえ、僕は明日働かないんです",
+     "いえ、僕はあした働きません",
+     "いえ、僕はあしたはたらきません",
+     "いえ、僕はあした働かないです",
+     "いえ、僕はあしたはたらかないです",
+     "いえ、僕はあした働かないんです",
+     "いえ、ぼくは働きません",
+     "いえ、ぼくははたらきません",
+     "いえ、ぼくは働かないです",
+     "いえ、ぼくははたらかないです",
+     "いえ、ぼくは働かないんです",
+     "いえ、ぼくは明日は働きません",
+     "いえ、ぼくは明日ははたらきません",
+     "いえ、ぼくは明日は働かないです",
+     "いえ、ぼくは明日ははたらかないです",
+     "いえ、ぼくは明日は働かないんです",
+     "いえ、ぼくはあしたは働きません",
+     "いえ、ぼくはあしたははたらきません",
+     "いえ、ぼくはあしたは働かないです",
+     "いえ、ぼくはあしたははたらかないです",
+     "いえ、ぼくはあしたは働かないんです",
+     "いえ、ぼくは明日働きません",
+     "いえ、ぼくは明日はたらきません",
+     "いえ、ぼくは明日働かないです",
+     "いえ、ぼくは明日はたらかないです",
+     "いえ、ぼくは明日働かないんです",
+     "いえ、ぼくはあした働きません",
+     "いえ、ぼくはあしたはたらきません",
+     "いえ、ぼくはあした働かないです",
+     "いえ、ぼくはあしたはたらかないです",
+     "いえ、ぼくはあした働かないんです",
+     "いいえ、働きませんよ",
+     "いいえ、明日は働きませんよ",
+     "いえ、働きませんよ",
+     "いえ、明日は働きませんよ"
+    ],
+    "mistakes": [
+     {
+      "text": "いいえ、明日も働きません",
+      "why": "も dit « demain non plus », comme si tu ne travaillais pas aujourd'hui. Ici, c'est は : « demain, non »."
+     },
+     {
+      "text": "いいえ、働きませんでした",
+      "why": "ませんでした est un passé. La question porte sur demain."
+     },
+     {
+      "text": "いいえ、働きます",
+      "why": "{働|はたら}きます affirme que tu travailleras, ce qui contredit いいえ."
+     },
+     {
+      "text": "はい、働きません",
+      "why": "La question est « travaillez-vous ? » : pour dire non, commence par いいえ."
+     },
+     {
+      "text": "いいえ、働くません",
+      "why": "ません ne s'ajoute pas à la forme du dictionnaire : {働|はたら}く devient {働|はたら}き."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L11",
+   "exercise": {
+    "id": "m2-q13",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Tu cherches quelque chose. Écoute Yuki : que te dit-elle ?",
+    "sentence": "m2-kaban",
+    "listen": true,
+    "because": "{本|ほん}は dit de quoi elle parle ; かばんの{中|なか}, « l'intérieur du sac ».",
+    "options": [
+     {
+      "text": "La clé est dans le sac.",
+      "correct": false,
+      "why": "La clé se dit かぎ. Tu as entendu ほん, le livre."
+     },
+     {
+      "text": "Le livre est sous le sac.",
+      "correct": false,
+      "why": "« Sous » se dit した. Tu as entendu なか, l'intérieur."
+     },
+     {
+      "text": "Le livre est dans le sac.",
+      "correct": true
+     },
+     {
+      "text": "Le livre est sur le bureau.",
+      "correct": false,
+      "why": "« Sur le bureau » se dirait つくえのうえ. Tu as entendu かばんのなか."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L11",
+   "exercise": {
+    "id": "m2-q14",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Tu remarques un vélo derrière la voiture. Signale-le à Yuki avec une phrase en « il y a ».",
+    "because": "Le repère ({車|くるま}), の, la position ({後ろ|うしろ}), に ; puis le vélo avec が, et あります parce que c'est une chose.",
+    "options": [
+     {
+      "text": "{車|くるま}の{後ろ|うしろ}に{自転車|じてんしゃ}がいます。",
+      "correct": false,
+      "why": "Un vélo est une chose : あります. います sert pour les personnes et les animaux."
+     },
+     {
+      "text": "{車|くるま}の{前|まえ}に{自転車|じてんしゃ}があります。",
+      "correct": false,
+      "why": "{前|まえ} veut dire « devant ». Derrière se dit {後ろ|うしろ}."
+     },
+     {
+      "text": "{車|くるま}の{後ろ|うしろ}に{自転車|じてんしゃ}があります。",
+      "correct": true
+     },
+     {
+      "text": "{自転車|じてんしゃ}の{後ろ|うしろ}に{車|くるま}があります。",
+      "correct": false,
+      "why": "C'est l'inverse : « il y a une voiture derrière le vélo »."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L11",
+   "exercise": {
+    "id": "m2-q15",
+    "part": "B",
+    "type": "order",
+    "instruction": "Fais remarquer à Yuki qu'il y a un chat devant le portail de la maison. Commence par le lieu.",
+    "sentence": "m2-mon",
+    "because": "{家|いえ}の{門|もん}, le portail de la maison, puis の{前|まえ}に ; ensuite le chat avec が, et います.",
+    "pieces": [
+     "が",
+     "前",
+     "家",
+     "います",
+     "猫",
+     "の",
+     "門",
+     "に",
+     "の"
+    ],
+    "accepted": [
+     [
+      "家",
+      "の",
+      "門",
+      "の",
+      "前",
+      "に",
+      "猫",
+      "が",
+      "います"
+     ]
+    ],
+    "mistakes": [
+     {
+      "order": [
+       "門",
+       "の",
+       "家",
+       "の",
+       "前",
+       "に",
+       "猫",
+       "が",
+       "います"
+      ],
+      "why": "Cela parle de « la maison du portail ». Le portail de la maison, c'est {家|いえ}の{門|もん} : le nom principal vient après の."
+     },
+     {
+      "order": [
+       "猫",
+       "の",
+       "前",
+       "に",
+       "家",
+       "の",
+       "門",
+       "が",
+       "います"
+      ],
+      "why": "C'est l'inverse : le portail serait devant le chat, et un portail ne prend pas います."
+     },
+     {
+      "order": [
+       "猫",
+       "が",
+       "家",
+       "の",
+       "門",
+       "の",
+       "前",
+       "に",
+       "います"
+      ],
+      "why": "La phrase est correcte, mais on te demandait de commencer par le lieu."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L12",
+   "exercise": {
+    "id": "m2-q16",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Yuki te pose une question à la sortie des cours. Écoute : que fait-elle ?",
+    "sentence": "m2-aruku",
+    "listen": true,
+    "because": "{歩|ある}きませんか est une invitation ; {駅|えき}まで, « jusqu'à la gare » ; {一緒|いっしょ}に, « ensemble ».",
+    "options": [
+     {
+      "text": "Elle te demande si vous avez marché ensemble jusqu'à la gare.",
+      "correct": false,
+      "why": "Le passé se dirait ましたか. Tu as entendu ませんか, qui invite."
+     },
+     {
+      "text": "Elle te propose de prendre le bus ensemble jusqu'à la gare.",
+      "correct": false,
+      "why": "Tu as entendu あるきませんか : il s'agit de marcher."
+     },
+     {
+      "text": "Elle t'annonce qu'elle ne marchera pas avec toi jusqu'à la gare.",
+      "correct": false,
+      "why": "La phrase finit par か : c'est une invitation, pas un refus."
+     },
+     {
+      "text": "Elle te propose d'aller à pied avec elle jusqu'à la gare.",
+      "correct": true
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L12",
+   "exercise": {
+    "id": "m2-q17",
+    "part": "B",
+    "type": "order",
+    "instruction": "Il est tard. Propose à Yuki que vous rentriez chez vous en taxi : dis aussi « à la maison ».",
+    "sentence": "m2-taxi",
+    "because": "タクシーで dit le moyen, {家|いえ}へ dit où l'on va, et {帰|かえ}りましょう propose. L'ordre des deux premiers groupes est libre.",
+    "pieces": [
+     "へ",
+     "帰りましょう",
+     "タクシー",
+     "家",
+     "で"
+    ],
+    "accepted": [
+     [
+      "タクシー",
+      "で",
+      "家",
+      "へ",
+      "帰りましょう"
+     ],
+     [
+      "家",
+      "へ",
+      "タクシー",
+      "で",
+      "帰りましょう"
+     ]
+    ],
+    "mistakes": [
+     {
+      "order": [
+       "タクシー",
+       "へ",
+       "家",
+       "で",
+       "帰りましょう"
+      ],
+      "why": "Les particules sont échangées : で suit le moyen de transport, へ suit l'endroit où l'on va."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L12",
+   "exercise": {
+    "id": "m2-q18",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Propose à Yuki d'aller en ville avec toi, en métro.",
+    "because": "{地下鉄|ちかてつ}で dit le moyen, {町|まち}へ la destination, et ませんか invite.",
+    "options": [
+     {
+      "text": "{一緒|いっしょ}に{町|まち}で{地下鉄|ちかてつ}へ{行|い}きませんか。",
+      "correct": false,
+      "why": "Les particules sont échangées : で suit le moyen, {地下鉄|ちかてつ}, et へ la destination, {町|まち}."
+     },
+     {
+      "text": "{一緒|いっしょ}に{地下鉄|ちかてつ}で{町|まち}へ{行|い}きませんでしたか。",
+      "correct": false,
+      "why": "ませんでしたか porte sur le passé : « vous n'y êtes pas allés ? »."
+     },
+     {
+      "text": "{一緒|いっしょ}に{地下鉄|ちかてつ}で{町|まち}へ{行|い}きませんか。",
+      "correct": true
+     },
+     {
+      "text": "{一緒|いっしょ}に{地下鉄|ちかてつ}で{町|まち}へ{行|い}きません。",
+      "correct": false,
+      "why": "Sans か et avec un point, c'est un constat : « je n'y vais pas avec toi »."
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -3,6 +3,7 @@ import "@fontsource/alegreya-sans/latin-500.css";
 import "@fontsource/alegreya-sans/latin-700.css";
 import "@fontsource/alegreya-sans/latin-ext-400.css";
 import "./app.css";
+import "./polices/klee-mots.css";
 import { mount } from "svelte";
 import App from "./App.svelte";
 import { etat } from "./lib/etat.svelte.ts";

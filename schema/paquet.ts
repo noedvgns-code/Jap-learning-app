@@ -1,5 +1,5 @@
 /** Ce que la construction remet à l'app : un sommaire, et un paquet par leçon. */
-import type { Lesson, ModuleTest, Place, Speaker } from "./content.ts";
+import type { Kana, Lesson, ModuleTest, Place, Sentence, Speaker } from "./content.ts";
 import type { Lexique } from "./lectures.ts";
 
 export interface Fiche { id: string; kanji: string[]; kana: string[]; usually_kana: boolean; fr: string[]; fr_source: "jmdict" | "generated" | null; level: string | null; note?: string }
@@ -12,6 +12,10 @@ export interface Sommaire {
   dico: Record<"courants" | "reste", { v: string; octets: number }>;
   lecons: Apercu[];
   modules: Module[];
+  /** Vocabulaire par thème : les mots dans l'ordre où les leçons les amènent. */
+  themes: Theme[];
+  /** Séances de kana relues, et ce qui distingue les signes voisins. */
+  kana: Kana;
   /** Tests de module : la leçon que vérifie chaque question. */
   tests: Record<string, { place: string; questions: Record<string, string> }>;
   lieux: Record<string, Place>;
@@ -30,5 +34,13 @@ export interface Paquet {
   traces: Record<string, string[]>;
   audio: Record<string, string>;
   lexique: Lexique;
+}
+export interface Theme { id: string; titre: string; mots: string[] }
+/** Tout le vocabulaire hors des leçons : fiches, exemples de natifs et voix. */
+export interface Vocabulaire {
+  mots: Record<string, { theme: string; nature: "verbe" | "adjectif" | "autre"; exemple?: string }>;
+  fiches: Record<string, Fiche>;
+  phrases: Sentence[];
+  audio: Record<string, string>;
 }
 export interface PaquetTest { test: ModuleTest; audio: Record<string, string>; lexique: Lexique }

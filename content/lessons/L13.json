@@ -1,0 +1,1473 @@
+{
+ "id": "L13",
+ "title": "Qu'est-ce que tu aimes ?",
+ "place": "librairie",
+ "goal": "Parler de musique, de films et de lecture : dire ce qu'on aime et demander à l'autre.",
+ "able": "Tu sais dire ce que tu aimes ou n'aimes pas, demander quel genre de chose l'autre préfère, et rebondir.",
+ "sentences": [
+  {
+   "id": "l13-d1",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "漫画",
+     "r": "まんが",
+     "w": "1526920"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo, tu aimes les mangas ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ga-suki"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l13-d2",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "大好き",
+     "r": "だいすき",
+     "w": "1413660"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "特に",
+     "r": "とくに",
+     "w": "1454670"
+    },
+    {
+     "t": "歴史",
+     "r": "れきし",
+     "w": "1558050"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "漫画",
+     "r": "まんが",
+     "w": "1526920"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, j'adore. J'aime surtout les mangas d'histoire.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ga-suki"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l13-d3",
+   "seg": [
+    {
+     "t": "へえ",
+     "w": "2019590"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "歴史",
+     "r": "れきし",
+     "w": "1558050"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "漫画",
+     "r": "まんが",
+     "w": "1526920"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "小説",
+     "r": "しょうせつ",
+     "w": "1348430"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ah, l'histoire ? Moi aussi, j'aime les mangas. Et les romans aussi.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ga-suki"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l13-d4",
+   "seg": [
+    {
+     "t": "どんな",
+     "w": "1009330"
+    },
+    {
+     "t": "小説",
+     "r": "しょうせつ",
+     "w": "1348430"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Quel genre de romans tu aimes ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "donna",
+    "ga-suki"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l13-d5",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "日本",
+     "r": "にほん",
+     "w": "1582710"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "小説",
+     "r": "しょうせつ",
+     "w": "1348430"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "音楽",
+     "r": "おんがく",
+     "w": "1183720"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Moi, j'aime les romans japonais. Et toi, Léo, tu aimes la musique ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ga-suki"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l13-d6",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "静か",
+     "r": "しずか",
+     "w": "1381820"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "音楽",
+     "r": "おんがく",
+     "w": "1183720"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "映画",
+     "r": "えいが",
+     "w": "1173720"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "大好き",
+     "r": "だいすき",
+     "w": "1413660"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, j'aime la musique calme. Et j'adore aussi le cinéma.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "adj-na",
+    "ga-suki"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l13-d7",
+   "seg": [
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "w": "1464900"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "一緒",
+     "r": "いっしょ",
+     "w": "1163400"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "映画",
+     "r": "えいが",
+     "w": "1173720"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "見ません",
+     "r": "みません",
+     "w": "1259290"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Alors, ça te dit qu'on regarde un film ensemble dimanche ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "l13-d8",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "ぜひ",
+     "w": "1374530"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, avec plaisir.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "l13-eiga",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "映画",
+     "r": "えいが",
+     "w": "1173720"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "J'aime le cinéma.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "158373",
+    "author": "tommy_san"
+   },
+   "shows": [
+    "ga-suki"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l13-shukudai",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "宿題",
+     "r": "しゅくだい",
+     "w": "1337270"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "嫌い",
+     "r": "きらい",
+     "w": "1257240"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je n'aime pas les devoirs.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "155998",
+    "author": "tommy_san"
+   },
+   "shows": [
+    "ga-suki"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l13-shumi",
+   "seg": [
+    {
+     "t": "趣味",
+     "r": "しゅみ",
+     "w": "1329000"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "w": "2846738"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "C'est quoi, tes loisirs ?",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "148465",
+    "author": "tommy__san"
+   },
+   "shows": [],
+   "review": "ok",
+   "speaker": "yuki"
+  },
+  {
+   "id": "l13-r1",
+   "seg": [
+    {
+     "t": "映画",
+     "r": "えいが",
+     "w": "1173720"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "音楽",
+     "r": "おんがく",
+     "w": "1183720"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Le cinéma et la musique.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l13-ongaku",
+   "seg": [
+    {
+     "t": "どんな",
+     "w": "1009330"
+    },
+    {
+     "t": "音楽",
+     "r": "おんがく",
+     "w": "1183720"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "fr": "Quel genre de musique tu aimes ?",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "4270205",
+    "author": "e4zh1nmcz"
+   },
+   "shows": [
+    "donna",
+    "ga-suki"
+   ],
+   "review": "ok",
+   "speaker": "yuki"
+  },
+  {
+   "id": "l13-r2",
+   "seg": [
+    {
+     "t": "いろいろ",
+     "w": "1587850"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "音楽",
+     "r": "おんがく",
+     "w": "1183720"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "特に",
+     "r": "とくに",
+     "w": "1454670"
+    },
+    {
+     "t": "ピアノ",
+     "w": "1106400"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "J'aime toutes sortes de musiques. Surtout le piano.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "adj-na",
+    "ga-suki"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l13-q3",
+   "seg": [
+    {
+     "t": "そう",
+     "w": "2137720"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "スポーツ",
+     "w": "1073210"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je vois. Et le sport, tu aimes aussi ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok",
+   "speaker": "yuki"
+  },
+  {
+   "id": "l13-r3",
+   "seg": [
+    {
+     "t": "テニス",
+     "w": "1080000"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "サッカー",
+     "w": "1056700"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "ちょっと",
+     "w": "1163940"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Le tennis, oui. Le foot, pas trop…",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ga-suki"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": "yuki",
+   "sentence": "l13-d1"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l13-d2"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l13-d3"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l13-d4"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l13-d5"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l13-d6"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l13-d7"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l13-d8"
+  }
+ ],
+ "explanations": [
+  {
+   "grammar": "ga-suki",
+   "title": "Dire ce qu'on aime : 〜が好きです",
+   "body": "La chose aimée prend が, puis viennent 好き et です : 映画が好きです, « j'aime les films ». 好き n'est pas un verbe : c'est un adjectif. La phrase ressemble plus à « les films me plaisent » qu'à « j'aime les films ». La personne qui aime, si on la précise, prend d'ordinaire は : 私は映画が好きです. Le plus souvent on ne la dit pas. 大好き veut dire « adorer », 嫌い « ne pas aimer », avec la même construction : 宿題が嫌いです. Pour répondre, la chose peut disparaître : はい、大好きです. Quand on oppose ou qu'on met un sujet sur la table, は prend la place de が : テニスは好きです, « le tennis, ça, j'aime ». La négation est celle que tu connais : 好きじゃないです.",
+   "trap": "Le français dit « aimer quelque chose » et pousse à mettre を : ici, c'est が. Tu verras parfois を好き, surtout à propos d'une personne et dans d'autres tournures, mais 映画が好きです est la forme à employer. Pas de ます non plus : 好きです.",
+   "register": "嫌いです est net, parfois dur. Pour dire sans vexer qu'une chose ne te tente pas, on laisse souvent la phrase en suspens, comme au refus d'une invitation : サッカーはちょっと……. Devant ce qui plaît à l'autre, c'est plus doux que 嫌い.",
+   "examples": [
+    "l13-eiga",
+    "l13-d5",
+    "l13-shukudai",
+    "l13-d2"
+   ],
+   "refs": [
+    "https://www.tofugu.com/japanese-grammar/particle-ga/",
+    "https://guidetojapanese.org/learn/grammar/adjectives"
+   ]
+  },
+  {
+   "grammar": "adj-na",
+   "title": "Les adjectifs en な",
+   "body": "Certains adjectifs se collent au nom avec な : {静|しず}かな音楽, « de la musique calme », 好きなスポーツ, « un sport que j'aime ». À la fin de la phrase, な disparaît et です le remplace : この町は{静|しず}かです, « cette ville est calme ». On les appelle « adjectifs en な » à cause de cette forme devant le nom. いろいろ suit le même modèle : いろいろな音楽, « toutes sortes de musiques ».",
+   "trap": "Entre l'adjectif et le nom, il faut な : {静|しず}かな町, et non {静|しず}かの町. Quand il précise un nom, l'adjectif se met devant lui : {静|しず}かな音楽. En français, il vient souvent après. Attention à 嫌い : il finit par い, mais c'est un adjectif en な, 嫌いな歌. Tu comprendras l'intérêt de cette remarque à la leçon suivante.",
+   "register": "な ne change pas avec la politesse. C'est です, à la fin, qui rend la phrase polie.",
+   "examples": [
+    "l13-d6",
+    "l13-r2"
+   ],
+   "refs": [
+    "https://www.tofugu.com/japanese-grammar/na-adjective/",
+    "https://guidetojapanese.org/learn/grammar/adjectives"
+   ]
+  },
+  {
+   "grammar": "donna",
+   "title": "Quel genre de… ? : どんな",
+   "body": "どんな se place devant un nom et demande à quoi ressemble la chose, de quel genre elle est : どんな音楽が好きですか, « quel genre de musique tu aimes ? ». La réponse décrit : {静|しず}かな音楽, {日本|にほん}の小説, {歴史|れきし}の漫画. Il appartient à la même famille que こんな, そんな et あんな, que tu as déjà rencontrés.",
+   "trap": "どんな se place d'ordinaire devant un nom, et ne prend pas の : どんな本, pas どんなの本. Ne le confonds pas avec どの, qui fait choisir parmi des choses précises, sous les yeux ou déjà citées.",
+   "register": "どんな convient dans une conversation polie comme entre amis.",
+   "examples": [
+    "l13-d4",
+    "l13-ongaku"
+   ],
+   "refs": [
+    "https://www.tofugu.com/japanese-grammar/konna-sonna-anna-donna/"
+   ]
+  }
+ ],
+ "guided": {
+  "sentence": "l13-d6",
+  "intro": "Tu es Léo. Yuki te demande si tu aimes la musique : précise laquelle, puis ajoute le cinéma.",
+  "steps": [
+   {
+    "upto": 2,
+    "text": "はい : tu réponds d'abord oui."
+   },
+   {
+    "upto": 4,
+    "text": "{静|しず}かな : « calme ». Le な relie l'adjectif au nom qui arrive."
+   },
+   {
+    "upto": 5,
+    "text": "Le nom vient après : 音楽, la musique."
+   },
+   {
+    "upto": 8,
+    "text": "La chose aimée prend が, puis 好きです."
+   },
+   {
+    "upto": 11,
+    "text": "映画も : « les films aussi »."
+   },
+   {
+    "upto": 14,
+    "text": "大好きです : « j'adore »."
+   }
+  ]
+ },
+ "roleplay": [
+  {
+   "speaker": "yuki",
+   "sentence": "l13-shumi"
+  },
+  {
+   "exercise": "l13-r1",
+   "speaker": "leo",
+   "sentence": "l13-r1"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l13-ongaku"
+  },
+  {
+   "exercise": "l13-r2",
+   "speaker": "leo",
+   "sentence": "l13-r2"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l13-q3"
+  },
+  {
+   "exercise": "l13-r3",
+   "speaker": "leo",
+   "sentence": "l13-r3"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l13-e1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Dis à Yuki que tu aimes les films.",
+   "because": "La chose aimée prend が, et 好き se termine par です.",
+   "options": [
+    {
+     "text": "映画を好きです。",
+     "correct": false,
+     "why": "Le français « aimer quelque chose » pousse à mettre を. Avec 好きです, ce qu'on aime prend が."
+    },
+    {
+     "text": "映画が好きです。",
+     "correct": true
+    },
+    {
+     "text": "映画が好きます。",
+     "correct": false,
+     "why": "好き s'emploie ici comme un adjectif : il se termine par です, pas par ます."
+    },
+    {
+     "text": "映画の好きです。",
+     "correct": false,
+     "why": "Ici, devant 好きです, la chose aimée prend が, pas の."
+    }
+   ]
+  },
+  {
+   "id": "l13-e2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu veux savoir quel genre de musique Yuki aime. Demande-le.",
+   "because": "どんな se place directement devant le nom.",
+   "options": [
+    {
+     "text": "どんなの音楽が好きですか。",
+     "correct": false,
+     "why": "Pas de の après どんな : il se colle au nom."
+    },
+    {
+     "text": "音楽がどんな好きですか。",
+     "correct": false,
+     "why": "どんな doit précéder le nom sur lequel il porte, ici 音楽."
+    },
+    {
+     "text": "どんな音楽が好きですか。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l13-e3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Complète 「{静|しず}か＿音楽」, « de la musique calme ».",
+   "because": "{静|しず}か est un adjectif en な : な devant le nom.",
+   "options": [
+    {
+     "text": "の",
+     "correct": false,
+     "why": "の relie deux noms. {静|しず}か est un adjectif en な."
+    },
+    {
+     "text": "な",
+     "correct": true
+    },
+    {
+     "text": "だ",
+     "correct": false,
+     "why": "だ termine une phrase familière ; devant un nom, il faut な."
+    }
+   ]
+  },
+  {
+   "id": "l13-e4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Dis que tu n'aimes pas les devoirs.",
+   "because": "嫌い se construit comme 好き : la chose prend が.",
+   "options": [
+    {
+     "text": "宿題が嫌いです。",
+     "correct": true
+    },
+    {
+     "text": "宿題が嫌いなです。",
+     "correct": false,
+     "why": "Devant です, on enlève な : 宿題が嫌いです."
+    },
+    {
+     "text": "宿題が嫌いじゃないです。",
+     "correct": false,
+     "why": "Cela veut dire « je ne déteste pas les devoirs », le contraire."
+    },
+    {
+     "text": "宿題が好きです。",
+     "correct": false,
+     "why": "Tu dis que tu aimes les devoirs."
+    }
+   ]
+  },
+  {
+   "id": "l13-e5",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Yuki te demande : 音楽は好きですか。 Tu adores ça. Réponds.",
+   "because": "はい, puis 大好きです : la chose n'a pas besoin d'être répétée.",
+   "options": [
+    {
+     "text": "いいえ、好きじゃないです。",
+     "correct": false,
+     "why": "Tu réponds que tu n'aimes pas."
+    },
+    {
+     "text": "はい、大好きます。",
+     "correct": false,
+     "why": "大好き ne se conjugue pas avec ます : 大好きです."
+    },
+    {
+     "text": "はい、大好きです。",
+     "correct": true
+    },
+    {
+     "text": "はい、大好きなです。",
+     "correct": false,
+     "why": "Devant です, な disparaît : 大好きです."
+    }
+   ]
+  },
+  {
+   "id": "l13-e6",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Léo. Qu'est-ce qu'il aime surtout ?",
+   "because": "特に{歴史|れきし}の漫画 : « surtout les mangas d'histoire ».",
+   "sentence": "l13-d2",
+   "listen": true,
+   "options": [
+    {
+     "text": "Les romans d'histoire.",
+     "correct": false,
+     "why": "Tu as entendu 漫画, les mangas, et non 小説, les romans."
+    },
+    {
+     "text": "Les mangas d'histoire.",
+     "correct": true
+    },
+    {
+     "text": "Les films d'histoire.",
+     "correct": false,
+     "why": "Il parle de 漫画, les mangas, et non de 映画, les films."
+    }
+   ]
+  },
+  {
+   "id": "l13-e7",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Léo. Qu'est-ce qu'il dit aimer ?",
+   "because": "{静|しず}かな音楽 : la musique calme ; 映画も : les films aussi.",
+   "sentence": "l13-d6",
+   "listen": true,
+   "options": [
+    {
+     "text": "La musique calme, et il adore aussi les films.",
+     "correct": true
+    },
+    {
+     "text": "La musique calme, mais pas les films.",
+     "correct": false,
+     "why": "Il dit 映画も大好きです : les films aussi, il les adore."
+    },
+    {
+     "text": "Les films calmes, et il adore aussi la musique.",
+     "correct": false,
+     "why": "{静|しず}かな est placé devant 音楽 : c'est la musique qui est calme."
+    }
+   ]
+  },
+  {
+   "id": "l13-e8",
+   "part": "B",
+   "type": "order",
+   "instruction": "Dis : « le tennis est un sport que j'aime ». Dans l'ordre de base, en commençant par le tennis.",
+   "because": "私の puis 好きな se placent devant スポーツ.",
+   "pieces": [
+    "好きな",
+    "テニスは",
+    "スポーツです",
+    "私の"
+   ],
+   "accepted": [
+    [
+     "テニスは",
+     "私の",
+     "好きな",
+     "スポーツです"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "テニスは",
+      "私の",
+      "スポーツです",
+      "好きな"
+     ],
+     "why": "好きな se met devant le nom, et です ferme la phrase."
+    },
+    {
+     "order": [
+      "私の",
+      "テニスは",
+      "好きな",
+      "スポーツです"
+     ],
+     "why": "私の porte sur le sport : il ne peut pas être séparé de ce qui le suit par テニスは."
+    }
+   ]
+  },
+  {
+   "id": "l13-e9",
+   "part": "B",
+   "type": "order",
+   "instruction": "Dis que tu aimes surtout les mangas d'histoire, dans l'ordre de base.",
+   "because": "{歴史|れきし}の précise 漫画 ; 好きです ferme la phrase. 特に peut ouvrir la phrase ou précéder 好き.",
+   "pieces": [
+    "漫画が",
+    "特に",
+    "好きです",
+    "{歴史|れきし}の"
+   ],
+   "accepted": [
+    [
+     "特に",
+     "{歴史|れきし}の",
+     "漫画が",
+     "好きです"
+    ],
+    [
+     "{歴史|れきし}の",
+     "漫画が",
+     "特に",
+     "好きです"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "特に",
+      "漫画が",
+      "{歴史|れきし}の",
+      "好きです"
+     ],
+     "why": "{歴史|れきし}の doit se trouver devant 漫画, le nom qu'il précise."
+    },
+    {
+     "order": [
+      "好きです",
+      "特に",
+      "{歴史|れきし}の",
+      "漫画が"
+     ],
+     "why": "好きです se place à la fin de la phrase."
+    }
+   ]
+  },
+  {
+   "id": "l13-e10",
+   "part": "B",
+   "type": "input",
+   "instruction": "Écoute et écris ce que tu entends.",
+   "because": "どんな音楽が好きですか : « quel genre de musique tu aimes ? ».",
+   "sentence": "l13-ongaku",
+   "listen": true,
+   "accepted": [
+    "どんな音楽が好きですか",
+    "どんなおんがくがすきですか",
+    "どんな音楽がすきですか",
+    "どんなおんがくが好きですか"
+   ],
+   "mistakes": [
+    {
+     "text": "どんな音楽を好きですか",
+     "why": "Avec 好き, la chose aimée prend が."
+    },
+    {
+     "text": "どの音楽が好きですか",
+     "why": "Tu as entendu どんな, « quel genre de », et non どの."
+    }
+   ]
+  },
+  {
+   "id": "l13-e11",
+   "part": "B",
+   "type": "input",
+   "instruction": "Yuki te demande ce que tu aimes. Réponds, avec 好き, que tu aimes les films.",
+   "because": "映画が好きです : la chose aimée, が, puis 好きです.",
+   "accepted": [
+    "映画が好きです",
+    "映画がすきです",
+    "映画が大好きです",
+    "映画がだいすきです",
+    "映画は好きです",
+    "映画はすきです",
+    "映画は大好きです",
+    "映画はだいすきです",
+    "えいがが好きです",
+    "えいががすきです",
+    "えいがが大好きです",
+    "えいががだいすきです",
+    "えいがは好きです",
+    "えいがはすきです",
+    "えいがは大好きです",
+    "えいがはだいすきです",
+    "私は映画が好きです",
+    "私は映画がすきです",
+    "私は映画が大好きです",
+    "私は映画がだいすきです",
+    "私は映画は好きです",
+    "私は映画はすきです",
+    "私は映画は大好きです",
+    "私は映画はだいすきです",
+    "私はえいがが好きです",
+    "私はえいががすきです",
+    "私はえいがが大好きです",
+    "私はえいががだいすきです",
+    "私はえいがは好きです",
+    "私はえいがはすきです",
+    "私はえいがは大好きです",
+    "私はえいがはだいすきです",
+    "わたしは映画が好きです",
+    "わたしは映画がすきです",
+    "わたしは映画が大好きです",
+    "わたしは映画がだいすきです",
+    "わたしは映画は好きです",
+    "わたしは映画はすきです",
+    "わたしは映画は大好きです",
+    "わたしは映画はだいすきです",
+    "わたしはえいがが好きです",
+    "わたしはえいががすきです",
+    "わたしはえいがが大好きです",
+    "わたしはえいががだいすきです",
+    "わたしはえいがは好きです",
+    "わたしはえいがはすきです",
+    "わたしはえいがは大好きです",
+    "わたしはえいがはだいすきです",
+    "僕は映画が好きです",
+    "僕は映画がすきです",
+    "僕は映画が大好きです",
+    "僕は映画がだいすきです",
+    "僕は映画は好きです",
+    "僕は映画はすきです",
+    "僕は映画は大好きです",
+    "僕は映画はだいすきです",
+    "僕はえいがが好きです",
+    "僕はえいががすきです",
+    "僕はえいがが大好きです",
+    "僕はえいががだいすきです",
+    "僕はえいがは好きです",
+    "僕はえいがはすきです",
+    "僕はえいがは大好きです",
+    "僕はえいがはだいすきです",
+    "ぼくは映画が好きです",
+    "ぼくは映画がすきです",
+    "ぼくは映画が大好きです",
+    "ぼくは映画がだいすきです",
+    "ぼくは映画は好きです",
+    "ぼくは映画はすきです",
+    "ぼくは映画は大好きです",
+    "ぼくは映画はだいすきです",
+    "ぼくはえいがが好きです",
+    "ぼくはえいががすきです",
+    "ぼくはえいがが大好きです",
+    "ぼくはえいががだいすきです",
+    "ぼくはえいがは好きです",
+    "ぼくはえいがはすきです",
+    "ぼくはえいがは大好きです",
+    "ぼくはえいがはだいすきです"
+   ],
+   "mistakes": [
+    {
+     "text": "映画を好きです",
+     "why": "Avec 好きです, ce qu'on aime prend が."
+    },
+    {
+     "text": "映画が好きます",
+     "why": "好き se termine par です, pas par ます."
+    }
+   ]
+  },
+  {
+   "id": "l13-e12",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Yuki te demande : どんな映画が好きですか。 Quelle réponse convient ?",
+   "because": "どんな attend une description du genre : アニメの映画.",
+   "options": [
+    {
+     "text": "はい、好きです。",
+     "correct": false,
+     "why": "La question n'est pas « oui ou non » : どんな demande quel genre."
+    },
+    {
+     "text": "映画館へ行きます。",
+     "correct": false,
+     "why": "Cela dit « je vais au cinéma » : tu ne dis pas quels films tu aimes."
+    },
+    {
+     "text": "アニメの映画が好きです。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l13-r1",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Yuki te demande tes loisirs. Ce sont le cinéma et la musique. Réponds.",
+   "because": "と relie les deux noms : « le cinéma et la musique ».",
+   "sentence": "l13-r1",
+   "options": [
+    {
+     "text": "映画の音楽です。",
+     "correct": false,
+     "why": "Cela veut dire « la musique de film » : un seul loisir."
+    },
+    {
+     "text": "映画と音楽です。",
+     "correct": true
+    },
+    {
+     "text": "映画も音楽です。",
+     "correct": false,
+     "why": "Cela veut dire « les films aussi, c'est de la musique »."
+    }
+   ]
+  },
+  {
+   "id": "l13-r2",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Tu aimes toutes sortes de musiques, et surtout le piano. Réponds à Yuki.",
+   "because": "いろいろな devant le nom, puis 特に pour dire « surtout ».",
+   "sentence": "l13-r2",
+   "options": [
+    {
+     "text": "いろいろな音楽が好きです。特にピアノが好きです。",
+     "correct": true
+    },
+    {
+     "text": "どんな音楽が好きです。特にピアノが好きです。",
+     "correct": false,
+     "why": "どんな sert à poser une question : il ne veut pas dire « toutes sortes de »."
+    },
+    {
+     "text": "いろいろな音楽を好きです。特にピアノを好きです。",
+     "correct": false,
+     "why": "Avec 好きです, ce qu'on aime prend が."
+    },
+    {
+     "text": "いろいろな音楽が好きですか。特にピアノが好きですか。",
+     "correct": false,
+     "why": "Avec か, tu interroges Yuki au lieu de lui répondre."
+    }
+   ]
+  },
+  {
+   "id": "l13-r3",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Tu aimes le tennis. Le football, pas tellement. Dis-le à Yuki sans être brusque.",
+   "because": "は oppose les deux sports, et ちょっと…… évite un non trop net.",
+   "sentence": "l13-r3",
+   "options": [
+    {
+     "text": "サッカーは好きです。テニスはちょっと……。",
+     "correct": false,
+     "why": "Tu as inversé les deux : c'est le tennis que tu aimes."
+    },
+    {
+     "text": "テニスは好きです。サッカーはちょっと……。",
+     "correct": true
+    },
+    {
+     "text": "テニスは好きです。サッカーも好きです。",
+     "correct": false,
+     "why": "Tu dis que tu aimes aussi le football."
+    },
+    {
+     "text": "テニスはちょっと……。サッカーは嫌いです。",
+     "correct": false,
+     "why": "Tu rejettes les deux sports, alors que tu aimes le tennis."
+    }
+   ]
+  }
+ ]
+}

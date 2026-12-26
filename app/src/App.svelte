@@ -3,12 +3,17 @@
   import Accueil from "./ecrans/Accueil.svelte";
   import Ecoute from "./ecrans/Ecoute.svelte";
   import EcritureLibre from "./ecrans/EcritureLibre.svelte";
+  import Kana from "./ecrans/Kana.svelte";
+  import SeanceKana from "./ecrans/SeanceKana.svelte";
   import Lecon from "./ecrans/Lecon.svelte";
+  import Hasard from "./ecrans/Hasard.svelte";
   import Mots from "./ecrans/Mots.svelte";
   import Reglages from "./ecrans/Reglages.svelte";
   import Revisions from "./ecrans/Revisions.svelte";
+  import Serie from "./ecrans/Serie.svelte";
+  import Themes from "./ecrans/Themes.svelte";
   import { charge, chargeTout, panne, paquet, pret } from "./lib/chargement.svelte.ts";
-  import { fiches, lecons, phrases, tests } from "./lib/contenu.ts";
+  import { fiches, kanas, lecons, phrases, tests } from "./lib/contenu.ts";
   import Barre from "./lib/Barre.svelte";
   import { etat, ui } from "./lib/etat.svelte.ts";
   import FicheMot from "./lib/FicheMot.svelte";
@@ -22,7 +27,7 @@
   const demande = $derived(ecran === "lecon" ? lecons.find((l) => l.id === a)?.id : undefined);
   const lecon = $derived(demande ? paquet(demande)?.lecon : undefined);
   /** Les autres pages piochent dans toutes les leçons. */
-  const attend = $derived(demande ? !lecon : ["revisions", "ecriture", "ecoute", "mots", "reglages", "test"].includes(ecran ?? "") && !pret());
+  const attend = $derived(demande ? !lecon : ["revisions", "kana", "ecriture", "ecoute", "mots", "reglages", "test"].includes(ecran ?? "") && !pret());
   const cherche = () => (demande ? charge(demande) : chargeTout()).catch(() => {});
   $effect(() => { if (attend) cherche(); });
   const etape = $derived<Etape>(ETAPES.find((e) => e.id === b)?.id ?? "scene");
@@ -45,10 +50,15 @@
   {#if etat.sansMemoire}<p class="alerte" role="alert">Ce navigateur ne garde pas tes progrès. Quitte la navigation privée ou libère de la place.</p>{/if}
   {#if attend}<Barre titre="Japonais" /><main class="attente"><p role="status">{panne.oui ? "La suite n'a pas pu être chargée. Vérifie ta connexion." : "Chargement…"}</p>{#if panne.oui}<button class="bouton" onclick={cherche}>Réessayer</button>{/if}</main>
   {:else if lecon}{#key lecon.id}<Lecon {lecon} {etape} />{/key}
-  {:else if ecran === "revisions"}<Revisions />
+  {:else if ecran === "revisions"}<Revisions mots={a === "mots"} />
+  {:else if ecran === "kana" && kanas.sessions.some((s) => s.id === a)}{#key a}<SeanceKana id={a!} />{/key}
+  {:else if ecran === "kana"}<Kana />
   {:else if ecran === "ecriture"}<EcritureLibre signe={a} />
   {:else if ecran === "ecoute"}<Ecoute />
   {:else if ecran === "test" && a && tests[a]}{#key a}<Test id={a} />{/key}
+  {:else if ecran === "mots" && a === "apprendre"}<Themes theme={b} />
+  {:else if ecran === "mots" && a === "serie"}{#key b}<Serie theme={b} />{/key}
+  {:else if ecran === "mots" && a === "hasard"}<Hasard />
   {:else if ecran === "mots"}<Mots />
   {:else if ecran === "reglages"}<Reglages />
   {:else}<Accueil />{/if}

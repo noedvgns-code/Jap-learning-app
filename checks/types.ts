@@ -35,6 +35,10 @@ export interface Input {
   lessons: unknown[];
   /** Tests de module, dans le même état. */
   tests: unknown[];
+  /** Mots hors des leçons, dans le même état, et thèmes admis. */
+  vocabulary: unknown[];
+  kana: unknown;
+  themes: string[];
   programme: ProgrammeLesson[];
   grammar: GrammarPoint[];
   particles: Particle[];
@@ -43,7 +47,7 @@ export interface Input {
   /** Phrases de natifs importées : identifiant → [auteur, texte]. */
   tatoeba: Map<string, [string, string]>;
   /** Écritures et lectures des mots du programme, et notes affichées dans leurs fiches, par leçon. */
-  mots: Map<string, { kanji: string[]; kana: string[]; usually_kana: boolean }>;
+  mots: Map<string, { kanji: string[]; kana: string[]; usually_kana: boolean; fr?: string[] }>;
   notes: Record<string, Record<string, string>>;
   /** Vrai si le fichier audio existe. */
   hasFile: (path: string) => boolean;

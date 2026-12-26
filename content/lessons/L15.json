@@ -1,0 +1,1318 @@
+{
+ "id": "L15",
+ "title": "C'était comment ?",
+ "place": "plage",
+ "goal": "Raconter un voyage passé et dire ce qu'on en a pensé, puis demander son avis à l'autre.",
+ "able": "Tu sais demander comment c'était, et répondre au passé : dire que tu as passé un bon moment, que c'était beau, qu'il a plu ou que c'était dur.",
+ "sentences": [
+  {
+   "id": "l15-d1",
+   "seg": [
+    {
+     "t": "きれい",
+     "w": "1591900"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "海",
+     "r": "うみ",
+     "w": "1201190"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Elle est belle, cette mer.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ne"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l15-d2",
+   "seg": [
+    {
+     "t": "そう",
+     "w": "2137720"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "本当に",
+     "r": "ほんとうに",
+     "w": "1611580"
+    },
+    {
+     "t": "きれい",
+     "w": "1591900"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, elle est vraiment belle.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ne"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l15-d3",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "先週",
+     "r": "せんしゅう",
+     "w": "1387870"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "旅行",
+     "r": "りょこう",
+     "w": "1553170"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どう",
+     "w": "1008910"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo, c'était comment, votre voyage de la semaine dernière ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "dou-deshita-ka"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l15-d4",
+   "seg": [
+    {
+     "t": "とても",
+     "w": "1008630"
+    },
+    {
+     "t": "楽しかった",
+     "r": "たのしかった",
+     "w": "1207240"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "山",
+     "r": "やま",
+     "w": "1302680"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "行きました",
+     "r": "いきました",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "J'ai passé un très bon moment. Je suis allé à la montagne.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "adj-i-passe"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l15-d5",
+   "seg": [
+    {
+     "t": "山",
+     "r": "やま",
+     "w": "1302680"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "天気",
+     "r": "てんき",
+     "w": "1438690"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "よかった",
+     "w": "1605820"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "La montagne ? Quelle chance. Il faisait beau ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "adj-i-passe"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l15-d6",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "雨",
+     "r": "あめ",
+     "w": "1171900"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "w": "1348870"
+    },
+    {
+     "t": "寒かった",
+     "r": "さむかった",
+     "w": "1210360"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non, il a plu. Il faisait un peu froid.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "na-nom-passe",
+    "adj-i-passe"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l15-d7",
+   "seg": [
+    {
+     "t": "それ",
+     "w": "1006970"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "大変",
+     "r": "たいへん",
+     "w": "1415000"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ça n'a pas dû être facile.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "na-nom-passe",
+    "ne"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l15-d8",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "大丈夫",
+     "r": "だいじょうぶ",
+     "w": "1414150"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "景色",
+     "r": "けしき",
+     "w": "1250870"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "素晴らしかった",
+     "r": "すばらしかった",
+     "w": "1397300"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "これ",
+     "w": "1628530"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "湖",
+     "r": "みずうみ",
+     "w": "1267280"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "写真",
+     "r": "しゃしん",
+     "w": "1321900"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non, ça a été. La vue était magnifique, vous savez. Voici une photo du lac.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "na-nom-passe",
+    "adj-i-passe",
+    "yo"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l15-d9",
+   "seg": [
+    {
+     "t": "素敵",
+     "r": "すてき",
+     "w": "1397350"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "写真",
+     "r": "しゃしん",
+     "w": "1321900"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Quelle belle photo !",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ne"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l15-q1",
+   "seg": [
+    {
+     "t": "旅行",
+     "r": "りょこう",
+     "w": "1553170"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どう",
+     "w": "1008910"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "fr": "Alors, ce voyage, c'était comment ?",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "4270214",
+    "author": "tommy_san"
+   },
+   "shows": [
+    "dou-deshita-ka"
+   ],
+   "review": "ok",
+   "speaker": "ken"
+  },
+  {
+   "id": "l15-r1",
+   "seg": [
+    {
+     "t": "とても",
+     "w": "1008630"
+    },
+    {
+     "t": "楽しかった",
+     "r": "たのしかった",
+     "w": "1207240"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "J'ai passé un très bon moment.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "200632",
+    "author": "small_snow"
+   },
+   "shows": [
+    "adj-i-passe"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l15-q2",
+   "seg": [
+    {
+     "t": "どこ",
+     "w": "1577140"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "行きました",
+     "r": "いきました",
+     "w": "1578850"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Où êtes-vous allé ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok",
+   "speaker": "ken"
+  },
+  {
+   "id": "l15-r2",
+   "seg": [
+    {
+     "t": "島",
+     "r": "しま",
+     "w": "1446760"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "行きました",
+     "r": "いきました",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "海",
+     "r": "うみ",
+     "w": "1201190"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "本当に",
+     "r": "ほんとうに",
+     "w": "1611580"
+    },
+    {
+     "t": "きれい",
+     "w": "1591900"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je suis allé sur une île. La mer était vraiment belle.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "na-nom-passe"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l15-q3",
+   "seg": [
+    {
+     "t": "天気",
+     "r": "てんき",
+     "w": "1438690"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どう",
+     "w": "1008910"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Et le temps, c'était comment ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "dou-deshita-ka"
+   ],
+   "review": "ok",
+   "speaker": "ken"
+  },
+  {
+   "id": "l15-r3",
+   "seg": [
+    {
+     "t": "とても",
+     "w": "1008630"
+    },
+    {
+     "t": "暑かった",
+     "r": "あつかった",
+     "w": "1343460"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "毎日",
+     "r": "まいにち",
+     "w": "1524720"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "海",
+     "r": "うみ",
+     "w": "1201190"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "泳ぎました",
+     "r": "およぎました",
+     "w": "1174340"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il faisait très chaud. J'ai nagé dans la mer tous les jours.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "adj-i-passe"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l15-sugoi",
+   "seg": [
+    {
+     "t": "昨日",
+     "r": "きのう",
+     "w": "1579260"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "すごい",
+     "w": "1374550"
+    },
+    {
+     "t": "雨",
+     "r": "あめ",
+     "w": "1171900"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Hier, il a plu énormément.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "8585629",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "na-nom-passe"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": "ken",
+   "sentence": "l15-d1"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l15-d2"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l15-d3"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l15-d4"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l15-d5"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l15-d6"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l15-d7"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l15-d8"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l15-d9"
+  }
+ ],
+ "explanations": [
+  {
+   "grammar": "adj-i-passe",
+   "title": "Le passé des adjectifs en い : 〜かったです",
+   "body": "Enlève le い final et ajoute かった, puis です : {楽|たの}しい donne {楽|たの}しかったです, « j'ai passé un bon moment » ; {寒|さむ}い donne {寒|さむ}かったです. C'est l'adjectif qui passe au passé ; です ne bouge pas. いい part de sa variante よい, comme à la négation : よかったです. よかったです sert aussi à dire « tant mieux ».",
+   "trap": "Ne mets pas です au passé : « {暑|あつ}いでした » est incorrect, on dit {暑|あつ}かったです. Et pas de « いかったです » : c'est よかったです.",
+   "register": "Sans です, {楽|たの}しかった est familier. Avec Ken, pour l'instant, garde です.",
+   "examples": [
+    "l15-d4",
+    "l15-d6",
+    "l15-r1",
+    "l15-r3"
+   ],
+   "refs": [
+    "https://www.tofugu.com/japanese-grammar/i-adjective/",
+    "https://imabi.org/adjectives-ii-yoi-ii-%e8%89%af%e3%81%84/"
+   ]
+  },
+  {
+   "grammar": "na-nom-passe",
+   "title": "Le passé avec un nom ou un adjectif en な : 〜でした",
+   "body": "Après un nom ou un adjectif en な, c'est です qui passe au passé : でした. きれいです devient きれいでした, « c'était beau » ; {雨|あめ}です devient {雨|あめ}でした, « c'était la pluie », donc « il a plu ». De même : {大変|たいへん}でした, « c'était dur ». Le な disparaît, comme au présent devant です.",
+   "trap": "きれい finit par い, mais c'est un adjectif en な : きれいでした, pas « きれかったです ». Et n'applique pas でした aux adjectifs en い : {楽|たの}しかったです, pas « {楽|たの}しいでした ».",
+   "register": "でした est poli. それは{大変|たいへん}でしたね compatit avec l'autre : une réaction très courante.",
+   "examples": [
+    "l15-d6",
+    "l15-d7",
+    "l15-r2",
+    "l15-sugoi"
+   ],
+   "refs": [
+    "https://www.tofugu.com/japanese-grammar/deshita/",
+    "https://www.tofugu.com/japanese-grammar/na-adjective/"
+   ]
+  },
+  {
+   "grammar": "dou-deshita-ka",
+   "title": "Demander un avis : どうでしたか",
+   "body": "どう veut dire « comment ». Mets le sujet avec は, puis どうでしたか : {旅行|りょこう}はどうでしたか, « le voyage, c'était comment ? ». On répond avec un adjectif ou un nom au passé : {楽|たの}しかったです, きれいでした. Pour quelque chose de présent, c'est どうですか. どうですか sert aussi à proposer : コーヒーはどうですか, « un café ? ».",
+   "trap": "Ne confonds pas avec どんな, qui se place d'ordinaire devant un nom. « C'était comment ? » se dit どうでしたか, sans nom après どう.",
+   "register": "Poli. Entre proches, on raccourcit souvent : どうだった, que tu verras plus tard.",
+   "examples": [
+    "l15-d3",
+    "l15-q1",
+    "l15-q3"
+   ],
+   "refs": [
+    "https://imabi.org/interrogatives-ii/",
+    "https://www.tofugu.com/japanese-grammar/deshita/"
+   ]
+  }
+ ],
+ "guided": {
+  "sentence": "l15-d6",
+  "intro": "Tu es Léo. Ken demande s'il faisait beau : dis que non, il a plu, et qu'il faisait un peu froid.",
+  "steps": [
+   {
+    "upto": 2,
+    "text": "いいえ : non."
+   },
+   {
+    "upto": 4,
+    "text": "{雨|あめ}でした : un nom, donc でした."
+   },
+   {
+    "upto": 6,
+    "text": "{少|すこ}し : « un peu »."
+   },
+   {
+    "upto": 9,
+    "text": "{寒|さむ}い devient {寒|さむ}かった, puis です."
+   }
+  ]
+ },
+ "roleplay": [
+  {
+   "speaker": "ken",
+   "sentence": "l15-q1"
+  },
+  {
+   "exercise": "l15-j1",
+   "speaker": "leo",
+   "sentence": "l15-r1"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l15-q2"
+  },
+  {
+   "exercise": "l15-j2",
+   "speaker": "leo",
+   "sentence": "l15-r2"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l15-q3"
+  },
+  {
+   "exercise": "l15-j3",
+   "speaker": "leo",
+   "sentence": "l15-r3"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "l15-e1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Ton voyage est terminé. Dis que tu y as passé un bon moment.",
+   "because": "On enlève い, on ajoute かった, puis です.",
+   "options": [
+    {
+     "text": "{楽|たの}しいでした。",
+     "correct": false,
+     "why": "Avec un adjectif en い, c'est l'adjectif qui passe au passé, pas です."
+    },
+    {
+     "text": "{楽|たの}しいです。",
+     "correct": false,
+     "why": "C'est le présent : tu parles comme si le moment durait encore."
+    },
+    {
+     "text": "楽しかったです。",
+     "correct": true
+    },
+    {
+     "text": "{楽|たの}しくないです。",
+     "correct": false,
+     "why": "C'est une négation, au présent : tu dis que tu ne t'amuses pas."
+    }
+   ]
+  },
+  {
+   "id": "l15-e2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu parles d'un jardin vu hier. Dis : « c'était beau ».",
+   "because": "きれい est un adjectif en な : でした.",
+   "options": [
+    {
+     "text": "きれかったです。",
+     "correct": false,
+     "why": "きれい finit par い, mais c'est un adjectif en な : il ne perd pas son い."
+    },
+    {
+     "text": "きれいでした。",
+     "correct": true
+    },
+    {
+     "text": "きれいかったです。",
+     "correct": false,
+     "why": "きれい est un adjectif en な : il ne prend pas かった."
+    },
+    {
+     "text": "きれいです。",
+     "correct": false,
+     "why": "C'est le présent : « c'est beau »."
+    }
+   ]
+  },
+  {
+   "id": "l15-e3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Demande à Ken comment était son voyage.",
+   "because": "Le sujet avec は, puis どうでしたか.",
+   "options": [
+    {
+     "text": "{旅行|りょこう}はどうですか。",
+     "correct": false,
+     "why": "どうですか porte sur le présent ; le voyage est fini."
+    },
+    {
+     "text": "{旅行|りょこう}はどうでしたね。",
+     "correct": false,
+     "why": "Pour poser la question, il faut か à la fin, et non ね."
+    },
+    {
+     "text": "旅行はどうでしたか。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l15-e4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Complète 「{天気|てんき}は＿です。」, « il faisait beau ».",
+   "because": "いい devient よかった au passé.",
+   "options": [
+    {
+     "text": "いかった",
+     "correct": false,
+     "why": "いい part de よい pour se conjuguer."
+    },
+    {
+     "text": "よかった",
+     "correct": true
+    },
+    {
+     "text": "いいでした",
+     "correct": false,
+     "why": "いい est un adjectif en い : pas de でした."
+    },
+    {
+     "text": "いい",
+     "correct": false,
+     "why": "いいです dit que le temps est beau maintenant."
+    }
+   ]
+  },
+  {
+   "id": "l15-e5",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Dis : « hier, il a plu », avec le nom {雨|あめ}.",
+   "because": "Après un nom, です devient でした.",
+   "options": [
+    {
+     "text": "昨日は雨でした。",
+     "correct": true
+    },
+    {
+     "text": "{昨日|きのう}は{雨|あめ}かったです。",
+     "correct": false,
+     "why": "{雨|あめ} est un nom : il ne prend pas かった."
+    },
+    {
+     "text": "{昨日|きのう}は{雨|あめ}です。",
+     "correct": false,
+     "why": "Avec {昨日|きのう}, il faut le passé : でした."
+    },
+    {
+     "text": "{昨日|きのう}は{雨|あめ}ました。",
+     "correct": false,
+     "why": "ました s'ajoute à un verbe, pas à un nom."
+    }
+   ]
+  },
+  {
+   "id": "l15-e6",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Léo. Qu'a-t-il pensé de son voyage, et où est-il allé ?",
+   "because": "{楽|たの}しかったです, puis {山|やま}へ{行|い}きました.",
+   "sentence": "l15-d4",
+   "listen": true,
+   "options": [
+    {
+     "text": "Il a passé un très bon moment ; il est allé à la mer.",
+     "correct": false,
+     "why": "Tu as entendu {山|やま}, la montagne, et non {海|うみ}."
+    },
+    {
+     "text": "Il a passé un très bon moment ; il est allé à la montagne.",
+     "correct": true
+    },
+    {
+     "text": "Il s'est ennuyé ; il est allé à la montagne.",
+     "correct": false,
+     "why": "Il dit {楽|たの}しかった, « j'ai passé un bon moment ». « Ennuyeux » se dirait つまらなかった."
+    }
+   ]
+  },
+  {
+   "id": "l15-e7",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Léo. Quel temps a-t-il fait ?",
+   "because": "{雨|あめ}でした et {寒|さむ}かった : de la pluie, et un peu froid.",
+   "sentence": "l15-d6",
+   "listen": true,
+   "options": [
+    {
+     "text": "Il a plu et il faisait un peu chaud.",
+     "correct": false,
+     "why": "Tu as entendu {寒|さむ}かった, « froid »."
+    },
+    {
+     "text": "Il a neigé et il faisait un peu froid.",
+     "correct": false,
+     "why": "Tu as entendu {雨|あめ}, la pluie, et non {雪|ゆき}."
+    },
+    {
+     "text": "Il a plu et il faisait un peu froid.",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l15-e8",
+   "part": "B",
+   "type": "order",
+   "instruction": "Dis que la vue du lac était magnifique. Dans l'ordre de base, en commençant par le lac.",
+   "because": "{湖|みずうみ}の précise {景色|けしき} ; le passé est sur l'adjectif, et です reste à la fin.",
+   "pieces": [
+    "です",
+    "{景色|けしき}は",
+    "{素晴|すば}らしかった",
+    "{湖|みずうみ}の"
+   ],
+   "accepted": [
+    [
+     "{湖|みずうみ}の",
+     "{景色|けしき}は",
+     "{素晴|すば}らしかった",
+     "です"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "{湖|みずうみ}の",
+      "{景色|けしき}は",
+      "です",
+      "{素晴|すば}らしかった"
+     ],
+     "why": "です vient après l'adjectif et ferme la phrase."
+    },
+    {
+     "order": [
+      "{素晴|すば}らしかった",
+      "{湖|みずうみ}の",
+      "{景色|けしき}は",
+      "です"
+     ],
+     "why": "L'adjectif qui conclut la phrase se place après le sujet, pas avant."
+    }
+   ]
+  },
+  {
+   "id": "l15-e9",
+   "part": "B",
+   "type": "order",
+   "instruction": "Demande à quelqu'un comment était son voyage de la semaine dernière. Dans l'ordre de base, en commençant par « la semaine dernière ».",
+   "because": "{先週|せんしゅう}の précise {旅行|りょこう}, puis どう et でしたか.",
+   "pieces": [
+    "でしたか",
+    "{旅行|りょこう}は",
+    "どう",
+    "{先週|せんしゅう}の"
+   ],
+   "accepted": [
+    [
+     "{先週|せんしゅう}の",
+     "{旅行|りょこう}は",
+     "どう",
+     "でしたか"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "{先週|せんしゅう}の",
+      "{旅行|りょこう}は",
+      "でしたか",
+      "どう"
+     ],
+     "why": "どう se place avant でしたか."
+    },
+    {
+     "order": [
+      "{先週|せんしゅう}の",
+      "どう",
+      "{旅行|りょこう}は",
+      "でしたか"
+     ],
+     "why": "Le sujet avec は vient d'abord, puis どうでしたか."
+    }
+   ]
+  },
+  {
+   "id": "l15-e10",
+   "part": "B",
+   "type": "input",
+   "instruction": "Écoute et écris ce que tu entends.",
+   "because": "{昨日|きのう}はすごい{雨|あめ}でした : « hier, il a plu énormément ».",
+   "sentence": "l15-sugoi",
+   "listen": true,
+   "accepted": [
+    "昨日はすごい雨でした",
+    "きのうはすごいあめでした",
+    "昨日は凄い雨でした",
+    "きのうは凄い雨でした",
+    "昨日はすごいあめでした",
+    "きのうはすごい雨でした"
+   ],
+   "mistakes": [
+    {
+     "text": "昨日はすごい雨です",
+     "why": "Écoute la fin : でした, c'est du passé."
+    },
+    {
+     "text": "昨日はすごい雨かったです",
+     "why": "雨 est un nom : son passé se fait avec でした."
+    }
+   ]
+  },
+  {
+   "id": "l15-e11",
+   "part": "B",
+   "type": "input",
+   "instruction": "Ken te demande : {旅行|りょこう}はどうでしたか。 Réponds, avec {楽|たの}しい, que tu as passé un très bon moment.",
+   "because": "{楽|たの}しい passe au passé : {楽|たの}しかった, puis です.",
+   "accepted": [
+    "とても楽しかったです",
+    "とてもたのしかったです",
+    "本当に楽しかったです",
+    "ほんとうにたのしかったです",
+    "本当にたのしかったです",
+    "ほんとうに楽しかったです",
+    "旅行はとても楽しかったです",
+    "りょこうはとてもたのしかったです",
+    "すごく楽しかったです",
+    "すごくたのしかったです",
+    "旅行は本当に楽しかったです",
+    "りょこうはほんとうにたのしかったです",
+    "旅行はほんとうに楽しかったです",
+    "りょこうは本当にたのしかったです",
+    "旅行は本当にたのしかったです",
+    "りょこうはほんとうに楽しかったです"
+   ],
+   "mistakes": [
+    {
+     "text": "とても楽しいでした",
+     "why": "L'adjectif passe au passé : 楽しかったです."
+    },
+    {
+     "text": "とても楽しいです",
+     "why": "C'est le présent ; le voyage est fini."
+    },
+    {
+     "text": "楽しいかったです",
+     "why": "Le い final tombe avant かった."
+    }
+   ]
+  },
+  {
+   "id": "l15-e12",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Une amie te dit : {映画|えいが}はつまらなかったです。 Qu'a-t-elle pensé du film ?",
+   "because": "つまらない : ennuyeux ; かった le met au passé.",
+   "options": [
+    {
+     "text": "Elle l'a trouvé intéressant.",
+     "correct": false,
+     "why": "« Intéressant » se dit {面白|おもしろ}かったです."
+    },
+    {
+     "text": "Elle va le trouver ennuyeux.",
+     "correct": false,
+     "why": "かった marque le passé : elle l'a déjà vu."
+    },
+    {
+     "text": "Elle l'a trouvé ennuyeux.",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l15-j1",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Ken te demande comment était ton voyage. Tu y as passé un très bon moment. Réponds.",
+   "because": "{楽|たの}しかったです : l'adjectif porte le passé.",
+   "sentence": "l15-r1",
+   "options": [
+    {
+     "text": "とても{楽|たの}しいでした。",
+     "correct": false,
+     "why": "C'est l'adjectif qui passe au passé : {楽|たの}しかったです."
+    },
+    {
+     "text": "とても楽しかったです。",
+     "correct": true
+    },
+    {
+     "text": "とても{楽|たの}しいです。",
+     "correct": false,
+     "why": "C'est le présent, alors que le voyage est fini."
+    },
+    {
+     "text": "とてもつまらなかったです。",
+     "correct": false,
+     "why": "Tu dis que c'était très ennuyeux."
+    }
+   ]
+  },
+  {
+   "id": "l15-j2",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Tu es allé sur une île, et la mer était magnifique à voir. Dis-le.",
+   "because": "{行|い}きました au passé, puis きれいでした.",
+   "sentence": "l15-r2",
+   "options": [
+    {
+     "text": "島へ行きました。海が本当にきれいでした。",
+     "correct": true
+    },
+    {
+     "text": "{島|しま}へ{行|い}きます。{海|うみ}が{本当|ほんとう}にきれいです。",
+     "correct": false,
+     "why": "Tu parles au présent : on croirait que tu n'es pas encore parti."
+    },
+    {
+     "text": "{島|しま}へ{行|い}きました。{海|うみ}が{本当|ほんとう}にきれかったです。",
+     "correct": false,
+     "why": "きれい est un adjectif en な : きれいでした."
+    },
+    {
+     "text": "{山|やま}へ{行|い}きました。{川|かわ}が{本当|ほんとう}にきれいでした。",
+     "correct": false,
+     "why": "Tu parles d'une montagne et d'une rivière, pas d'une île ni de la mer."
+    }
+   ]
+  },
+  {
+   "id": "l15-j3",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Il faisait très chaud et tu as nagé dans la mer chaque jour. Réponds à Ken.",
+   "because": "{暑|あつ}かったです pour le temps, {泳|およ}ぎました pour ce que tu as fait.",
+   "sentence": "l15-r3",
+   "options": [
+    {
+     "text": "とても{暑|あつ}いでした。{毎日|まいにち}、{海|うみ}で{泳|およ}ぎました。",
+     "correct": false,
+     "why": "{暑|あつ}い passe au passé sur l'adjectif : {暑|あつ}かったです."
+    },
+    {
+     "text": "とても{暑|あつ}かったです。{毎日|まいにち}、{海|うみ}で{泳|およ}ぎます。",
+     "correct": false,
+     "why": "{泳|およ}ぎます dit une habitude ou un projet ; il faut {泳|およ}ぎました."
+    },
+    {
+     "text": "とても暑かったです。毎日、海で泳ぎました。",
+     "correct": true
+    }
+   ]
+  }
+ ]
+}

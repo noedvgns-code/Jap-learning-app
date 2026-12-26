@@ -55,6 +55,15 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .bouton.second { background: var(--papier-2); color: var(--encre); }
 .bouton:active { transform: translateY(1px); }
 
+/* Réponses à choisir : leçons, tests et mots. */
+.options { display: grid; gap: 9px; }
+.option { width: 100%; min-height: 54px; padding: 8px 18px; font-size: 1.2rem; line-height: 1.7; background: var(--papier-2); border-radius: 14px 18px 15px 20px / 17px 14px 19px 15px; }
+.option .ja { font-size: 1.12em; }
+.option:disabled { cursor: default; }
+.option.juste { background: var(--juste-fond); color: var(--juste); }
+.option.faux { background: var(--faux-fond); color: var(--faux); }
+.option rt { color: inherit; }
+
 /* Bord de papier friable, tracé avec le même crayon que les décors. */
 .bord::before {
   content: ""; position: absolute; left: 0; right: 0; top: -21px; height: 22px;

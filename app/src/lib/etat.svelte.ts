@@ -4,6 +4,7 @@ import { aEcrire, connus, lecons } from "./contenu.ts";
 import { fusionne, Sauvegarde, type Evenement } from "./journal.ts";
 import { aFaire, carte, rejoue } from "./revisions.ts";
 import { State } from "ts-fsrs";
+import { entrainement } from "./vocabulaire.ts";
 
 export type Lectures = "toujours" | "inconnus" | "jamais";
 export interface Reglages { lectures: Lectures; lumiere: "auto" | "jour" | "nuit"; romaji: boolean; parJour: number; retention: number }
@@ -29,12 +30,15 @@ class Etat {
     const out = new Set<string>();
     for (const e of this.journal) {
       if (e.k === "apprend") for (const b of basesDe(e.lecon)) out.add(b);
-      else if (e.k === "ajoute" && connus.has(e.mot)) out.add(`mot:${e.mot}`);
+      else if ((e.k === "ajoute" || e.k === "acquis") && connus.has(e.mot)) out.add(`mot:${e.mot}`);
+      else if (e.k === "signe") out.add(`kana:${e.signe}`);
       else if (e.k === "retire") out.delete(e.cible);
     }
     return out;
   });
-  aRevoir = $derived([...this.appris].flatMap((b) => (b.startsWith("kanji:") ? [carte(b, "lire"), ...(aEcrire.includes(b.slice(6)) ? [carte(b, "ecrire")] : [])] : [carte(b, "lire"), carte(b, "dire")])));
+  aRevoir = $derived([...this.appris].flatMap((b) => (b.startsWith("kana:") ? [carte(b, "lire"), carte(b, "ecrire")].filter((c) => this.cartes.has(c)) : b.startsWith("kanji:") ? [carte(b, "lire"), ...(aEcrire.includes(b.slice(6)) ? [carte(b, "ecrire")] : [])] : [carte(b, "lire"), carte(b, "dire")])));
+  /** Mots en apprentissage hors des leçons, avec leur palier. Une leçon a pu les prendre entre-temps. */
+  enCours = $derived(new Map([...entrainement(this.journal)].filter(([m]) => connus.has(m) && !this.appris.has(`mot:${m}`))));
   etapes = $derived(new Set(this.journal.flatMap((e) => (e.k === "etape" ? [`${e.lecon}/${e.etape}`] : []))));
   signalements = $derived.by(() => {
     const ote = new Set(this.journal.flatMap((e) => (e.k === "retire" ? [e.cible] : [])));
@@ -42,7 +46,9 @@ class Etat {
   });
 
   connu = (mot: string) => this.cartes.get(`mot:${mot}:lire`)?.state === State.Review;
-  file = (maintenant: number) => aFaire(this.aRevoir, this.cartes, this.journal, maintenant, this.options);
+  /** Tous les mots entrés dans les révisions, du plus ancien au plus récent. */
+  mots = $derived([...this.appris].flatMap((b) => (b.startsWith("mot:") ? [b.slice(4)] : [])));
+  file = (maintenant: number, mots = false) => aFaire(mots ? this.aRevoir.filter((c) => c.startsWith("mot:")) : this.aRevoir, this.cartes, this.journal, maintenant, this.options);
 
   async ouvre() {
     try {

@@ -1,6 +1,6 @@
 /** Garde les images et les voix d'une leçon sur l'appareil. L'app elle-même est gardée par le service worker. */
 import { chargeTout } from "./chargement.svelte.ts";
-import { audio, decor, lecons, paquets, paquetsTests, PLANS } from "./contenu.ts";
+import { audio, decor, infos, lecons, paquets, paquetsTests, PLANS } from "./contenu.ts";
 import { urlSon } from "./son.svelte.ts";
 
 const CACHE = "lecons";
@@ -54,7 +54,9 @@ export async function inventaire() {
   if (!("caches" in globalThis)) return;
   await chargeTout();
   const c = await caches.open(CACHE), la = new Set((await c.keys()).map((r) => r.url));
-  const utiles = new Set([...lecons.flatMap((l) => fichiers(l.id)), ...[...paquetsTests.keys()].flatMap(fichiersTest)]);
+  const utiles = new Set([...lecons.flatMap((l) => fichiers(l.id)), ...[...paquetsTests.keys()].flatMap(fichiersTest),
+    // Les voix du vocabulaire ne sont gardées que si l'élève les a déjà entendues.
+    ...Object.entries(infos).flatMap(([m, i]) => [`mot:${m}`, `phrase:${i.exemple}`]).flatMap((s) => urlSon(s) ?? [])]);
   await Promise.all([...la].filter((u) => !utiles.has(u)).map((u) => c.delete(u)));
   await installee();
   for (const l of lecons) if (horsLigne[l.id] !== "encours") horsLigne[l.id] = fichiers(l.id).every((u) => la.has(u)) ? "oui" : "non";

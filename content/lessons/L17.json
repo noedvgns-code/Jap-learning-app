@@ -1,0 +1,1531 @@
+{
+ "id": "L17",
+ "title": "Pourquoi ?",
+ "place": "salon-de-the",
+ "goal": "Expliquer un choix et demander une raison.",
+ "sentences": [
+  {
+   "id": "l17-hima",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "暇",
+     "r": "ひま",
+     "w": "1577280"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo, tu es libre samedi ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l17-sakubun",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "日本語",
+     "r": "にほんご",
+     "w": "1464530"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "作文",
+     "r": "さくぶん",
+     "w": "1297960"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "あります",
+     "w": "1296400"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "ちょっと",
+     "w": "1163940"
+    },
+    {
+     "t": "忙しい",
+     "r": "いそがしい",
+     "w": "1519290"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Désolé, j'ai une rédaction de japonais, alors samedi je suis un peu pris.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kara-cause"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l17-nichiyoubi",
+   "seg": [
+    {
+     "t": "そう",
+     "w": "2137720"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "w": "1464900"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "一緒",
+     "r": "いっしょ",
+     "w": "1163400"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "カラオケ",
+     "w": "1038660"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "行きません",
+     "r": "いきません",
+     "w": "1578850"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ah bon. Et dimanche ? On va au karaoké ensemble ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l17-amari",
+   "seg": [
+    {
+     "t": "カラオケ",
+     "w": "1038660"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "あまり",
+     "w": "1584930"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Le karaoké, pas trop…",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l17-doushite",
+   "seg": [
+    {
+     "t": "どうして",
+     "w": "1466940"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Pourquoi ?",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "10911485",
+    "author": "small_snow"
+   },
+   "shows": [
+    "doushite"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l17-uta",
+   "seg": [
+    {
+     "t": "歌",
+     "r": "うた",
+     "w": "1193180"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "全然",
+     "r": "ぜんぜん",
+     "w": "1395620"
+    },
+    {
+     "t": "上手",
+     "r": "じょうず",
+     "w": "1353320"
+    },
+    {
+     "t": "じゃないです"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Parce que je ne chante pas bien du tout.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kara-cause",
+    "amari-zenzen"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l17-daijoubu",
+   "seg": [
+    {
+     "t": "大丈夫",
+     "r": "だいじょうぶ",
+     "w": "1414150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "上手",
+     "r": "じょうず",
+     "w": "1353320"
+    },
+    {
+     "t": "じゃないです"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "でも",
+     "w": "1008460"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "楽しい",
+     "r": "たのしい",
+     "w": "1207240"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ce n'est pas grave. Moi non plus, je ne chante pas bien. Mais c'est amusant, tu sais.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l17-ikimasu",
+   "seg": [
+    {
+     "t": "わかりました",
+     "w": "1606560"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "D'accord. Alors, je viens.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l17-satou",
+   "seg": [
+    {
+     "t": "砂糖",
+     "r": "さとう",
+     "w": "1291600"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "いります",
+     "w": "1546640"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Tu veux du sucre ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l17-iranai",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "大丈夫",
+     "r": "だいじょうぶ",
+     "w": "1414150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "あまり",
+     "w": "1584930"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "じゃないです"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non, ça ira, merci. Je n'aime pas tellement ça.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kara-cause",
+    "amari-zenzen"
+   ],
+   "review": "pending",
+   "speaker": "leo"
+  },
+  {
+   "id": "l17-nomimasen",
+   "seg": [
+    {
+     "t": "そう",
+     "w": "2137720"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "コーヒー",
+     "w": "1049180"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "あまり",
+     "w": "1584930"
+    },
+    {
+     "t": "飲みません",
+     "r": "のみません",
+     "w": "1169870"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ah bon. Moi, je ne bois pas beaucoup de café.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "amari-zenzen"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l17-sore-wa",
+   "seg": [
+    {
+     "t": "それ",
+     "w": "1006970"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どうして",
+     "w": "1466940"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Pourquoi ça ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "doushite"
+   ],
+   "review": "pending",
+   "speaker": "leo"
+  },
+  {
+   "id": "l17-ocha",
+   "seg": [
+    {
+     "t": "お茶",
+     "r": "おちゃ",
+     "w": "1002430"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "大好き",
+     "r": "だいすき",
+     "w": "1413660"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "この",
+     "w": "1582920"
+    },
+    {
+     "t": "お菓子",
+     "r": "おかし",
+     "w": "1001710"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "食べません",
+     "r": "たべません",
+     "w": "1358280"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Parce que j'adore le thé. Léo, tu ne veux pas de ces friandises ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kara-cause"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l17-osokatta",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "今",
+     "r": "いま",
+     "w": "1288850"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "ちょっと",
+     "w": "1163940"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "昼ご飯",
+     "r": "ひるごはん",
+     "w": "1602340"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "遅かった",
+     "r": "おそかった",
+     "w": "1421970"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Désolé, là, pas maintenant… J'ai déjeuné tard.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kara-cause"
+   ],
+   "review": "pending",
+   "speaker": "leo"
+  },
+  {
+   "id": "l17-wakarimasen",
+   "seg": [
+    {
+     "t": "全然",
+     "r": "ぜんぜん",
+     "w": "1395620"
+    },
+    {
+     "t": "わかりません",
+     "w": "1606560"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je ne comprends pas du tout.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "140787",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "amari-zenzen"
+   ],
+   "review": "pending",
+   "speaker": "leo"
+  },
+  {
+   "id": "l17-furansugo",
+   "seg": [
+    {
+     "t": "フランス語",
+     "r": "ふらんすご",
+     "w": "1111590"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "あまり",
+     "w": "1584930"
+    },
+    {
+     "t": "話しません",
+     "r": "はなしません",
+     "w": "1562350"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "En français, je ne parle pas beaucoup.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "196985",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "amari-zenzen"
+   ],
+   "review": "pending",
+   "speaker": "yuki"
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": "yuki",
+   "sentence": "l17-hima"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l17-sakubun"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l17-nichiyoubi"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l17-amari"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l17-doushite"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l17-uta"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l17-daijoubu"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l17-ikimasu"
+  }
+ ],
+ "explanations": [
+  {
+   "grammar": "kara-cause",
+   "title": "Donner une raison : 〜から",
+   "body": "から se place juste après la raison. La raison vient d'abord, puis から, puis ce qu'elle explique : {忙|いそが}しいですから、{行|い}きません, « comme je suis occupé, je n'y vais pas ». La conséquence peut aussi être dite avant, la raison arrivant dans une seconde phrase : {行|い}きません。{忙|いそが}しいですから. Pour l'instant, garde です ou ます devant から : ありますから, {忙|いそが}しいですから, {好|す}きですから, {上手|じょうず}じゃないですから. Tu entendras aussi des formes plus courtes. Pour répondre à どうしてですか, la raison suivie de から suffit.",
+   "trap": "« Parce que » ouvre la raison en français ; から la ferme. On ne commence donc pas la raison par から. Ne confonds pas non plus avec le から de « depuis, de la part de » : après un nom seul, c'est ce sens-là ({友達|ともだち}から, « de la part d'un ami »). Pour « parce que c'est un ami », il faut です : {友達|ともだち}ですから.",
+   "register": "ですから et ますから sont polis. から met la raison en avant ; quand on s'excuse, les Japonais préfèrent souvent une tournure plus douce, que tu verras plus tard. En tête de phrase, « c'est pourquoi » se dit ですから, poli, ou だから, entre proches ; dit sèchement, だから peut vouloir dire « je te l'ai déjà dit ».",
+   "examples": [
+    "l17-sakubun",
+    "l17-uta",
+    "l17-osokatta"
+   ],
+   "refs": [
+    "https://www.tofugu.com/japanese-grammar/particle-kara/",
+    "https://imabi.org/because-%e3%81%8b%e3%82%89-%e3%81%ae%e3%81%a7-%e3%81%ae%e3%81%a0/",
+    "https://guidetojapanese.org/learn/grammar/compound"
+   ]
+  },
+  {
+   "grammar": "doushite",
+   "title": "Demander la raison : どうして",
+   "body": "どうして demande « pourquoi ? ». Quand la question porte sur ce qui vient d'être dit, どうしてですか suffit, comme chez Yuki. Tu peux ajouter それは devant, pour désigner ce que l'autre vient de dire : それはどうしてですか. La réponse est la raison, suivie de から. なぜ a le même sens ; on le choisit plutôt pour une question posée de façon neutre, et on le rencontre à l'écrit.",
+   "trap": "Ne colle pas simplement どうして devant une phrase en ます. Une question complète, comme « pourquoi n'y vas-tu pas ? », demande d'ordinaire une tournure que tu verras plus tard. Pour l'instant, laisse l'autre parler, puis demande どうしてですか.",
+   "register": "どうしてですか est poli. どうして tout seul, sans ですか, convient entre proches. Surveille le ton : どうして porte facilement de l'émotion. Répété, ou à propos d'un retard ou d'un oubli, il peut sonner comme un reproche. Un そうですか avant, et une voix douce, l'adoucissent.",
+   "examples": [
+    "l17-doushite",
+    "l17-sore-wa"
+   ],
+   "refs": [
+    "https://imabi.org/why/"
+   ]
+  },
+  {
+   "grammar": "amari-zenzen",
+   "title": "Pas très, pas du tout : あまり・全然",
+   "body": "Avec une forme négative, あまり veut dire « pas très, pas beaucoup, pas souvent », et {全然|ぜんぜん} « pas du tout ». Ils se placent devant ce qu'ils nuancent : あまり{話|はな}しません, « je ne parle pas beaucoup » ; {全然|ぜんぜん}わかりません, « je ne comprends pas du tout » ; {全然|ぜんぜん}{上手|じょうず}じゃないです. Dans la conversation, on peut même s'arrêter avant le verbe : カラオケは、あまり……, « le karaoké, pas trop… ».",
+   "trap": "あまり ne veut pas dire « un peu » : {少|すこ}しわかります, « je comprends un peu », mais あまりわかりません, « je ne comprends pas très bien ». Sans négation, あまり tire vers « trop », un autre emploi. Et tu entendras {全然|ぜんぜん}{大丈夫|だいじょうぶ}です sans négation : très courant à l'oral, « aucun souci ». La règle « {全然|ぜんぜん} avec une négation » est donc simplifiée.",
+   "register": "あまり adoucit : あまり{好|す}きじゃないです est une façon polie de dire qu'on n'aime pas. {全然|ぜんぜん}{好|す}きじゃないです est très net ; évite-le à propos de ce que l'autre aime ou t'offre. À l'oral, あまり devient souvent あんまり.",
+   "examples": [
+    "l17-wakarimasen",
+    "l17-furansugo",
+    "l17-nomimasen",
+    "l17-uta"
+   ],
+   "refs": [
+    "https://www.tofugu.com/japanese-grammar/amarinai/",
+    "https://guidetojapanese.org/learn/grammar/compound"
+   ]
+  }
+ ],
+ "guided": {
+  "sentence": "l17-uta",
+  "intro": "Yuki te demande pourquoi le karaoké ne te tente pas. Explique-lui que tu ne chantes pas bien du tout. On construit la phrase morceau par morceau.",
+  "steps": [
+   {
+    "upto": 2,
+    "text": "歌が : « le chant ». が marque ce en quoi on est doué ou non."
+   },
+   {
+    "upto": 3,
+    "text": "{全然|ぜんぜん} annonce une négation forte : « pas du tout »."
+   },
+   {
+    "upto": 5,
+    "text": "{上手|じょうず}じゃないです : « n'est pas doué ». C'est la négation polie d'un adjectif en な."
+   },
+   {
+    "upto": 7,
+    "text": "から ferme la raison : « parce que… ». Il se met à la fin, jamais au début."
+   }
+  ]
+ },
+ "roleplay": [
+  {
+   "speaker": "yuki",
+   "sentence": "l17-satou"
+  },
+  {
+   "exercise": "l17-r1",
+   "speaker": "leo",
+   "sentence": "l17-iranai"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l17-nomimasen"
+  },
+  {
+   "exercise": "l17-r2",
+   "speaker": "leo",
+   "sentence": "l17-sore-wa"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l17-ocha"
+  },
+  {
+   "exercise": "l17-r3",
+   "speaker": "leo",
+   "sentence": "l17-osokatta"
+  }
+ ],
+ "able": "Tu sais demander pourquoi, donner une raison et nuancer avec « pas très » ou « pas du tout ».",
+ "exercises": [
+  {
+   "id": "l17-e1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Dis : « Comme je suis occupé, je n'y vais pas. »",
+   "because": "La raison d'abord, {忙|いそが}しいです, puis から, puis la conséquence.",
+   "options": [
+    {
+     "text": "行きませんから、忙しいです。",
+     "correct": false,
+     "why": "Le sens est retourné : « comme je n'y vais pas, je suis occupé »."
+    },
+    {
+     "text": "から忙しいです、行きません。",
+     "correct": false,
+     "why": "C'est l'ordre du français. から se place après la raison, jamais devant."
+    },
+    {
+     "text": "忙しいですから、行きません。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l17-e2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Yuki te dit : 土曜日のパーティーには{行|い}きません。 Demande-lui poliment pourquoi.",
+   "because": "どうしてですか demande la raison de ce qui vient d'être dit.",
+   "options": [
+    {
+     "text": "どうしてですか。",
+     "correct": true
+    },
+    {
+     "text": "いつですか。",
+     "correct": false,
+     "why": "いつ demande « quand ». Elle a déjà dit samedi."
+    },
+    {
+     "text": "どこですか。",
+     "correct": false,
+     "why": "どこ demande « où », pas la raison."
+    }
+   ]
+  },
+  {
+   "id": "l17-e3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Dis : « Je ne lis pas beaucoup de mangas. »",
+   "because": "あまり avec une négation : « pas beaucoup ».",
+   "options": [
+    {
+     "text": "漫画は{全然|ぜんぜん}{読|よ}みません。",
+     "correct": false,
+     "why": "La phrase est juste, mais dit « je ne lis pas du tout de mangas »."
+    },
+    {
+     "text": "漫画はあまり{読|よ}みません。",
+     "correct": true
+    },
+    {
+     "text": "漫画はあまり{読|よ}みます。",
+     "correct": false,
+     "why": "Dans ce sens, あまり demande une négation : {読|よ}みません."
+    }
+   ]
+  },
+  {
+   "id": "l17-e4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Yuki te montre un texte. Dis : « Je ne comprends pas du tout. »",
+   "because": "{全然|ぜんぜん} avec une négation : « pas du tout ».",
+   "options": [
+    {
+     "text": "あまりわかりません。",
+     "correct": false,
+     "why": "La phrase est juste, mais dit « je ne comprends pas très bien »."
+    },
+    {
+     "text": "{少|すこ}しわかります。",
+     "correct": false,
+     "why": "Cela dit le contraire : « je comprends un peu »."
+    },
+    {
+     "text": "{全然|ぜんぜん}わかりません。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l17-e5",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Yuki te demande pourquoi tu aides Ken. Réponds : « Parce que c'est un ami. »",
+   "because": "Après un nom, « parce que » demande です avant から.",
+   "options": [
+    {
+     "text": "友達ですから。",
+     "correct": true
+    },
+    {
+     "text": "友達から。",
+     "correct": false,
+     "why": "Sans です, から veut dire « de la part d'un ami »."
+    },
+    {
+     "text": "から友達です。",
+     "correct": false,
+     "why": "から ne se met pas devant la raison, contrairement à « parce que »."
+    }
+   ]
+  },
+  {
+   "id": "l17-e6",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Léo. Pourquoi est-il pris samedi ?",
+   "because": "La raison vient en premier, fermée par から : {作文|さくぶん}がありますから.",
+   "sentence": "l17-sakubun",
+   "listen": true,
+   "options": [
+    {
+     "text": "Il a son job.",
+     "correct": false,
+     "why": "Le job se dirait アルバイト. Tu as entendu {作文|さくぶん}."
+    },
+    {
+     "text": "Il a une rédaction à faire.",
+     "correct": true
+    },
+    {
+     "text": "Il a un livre à lire.",
+     "correct": false,
+     "why": "Un livre se dit {本|ほん}. Tu as entendu {作文|さくぶん}, « rédaction »."
+    }
+   ]
+  },
+  {
+   "id": "l17-e7",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Léo. Que dit-il ?",
+   "because": "{全然|ぜんぜん}{上手|じょうず}じゃないです : pas doué du tout ; から en fait une raison.",
+   "sentence": "l17-uta",
+   "listen": true,
+   "options": [
+    {
+     "text": "Qu'il ne chante pas très bien.",
+     "correct": false,
+     "why": "« Pas très » serait あまり. Tu as entendu {全然|ぜんぜん}."
+    },
+    {
+     "text": "Qu'il n'aime pas du tout les chansons.",
+     "correct": false,
+     "why": "Il parle d'adresse, {上手|じょうず}, et non de goût."
+    },
+    {
+     "text": "Qu'il ne chante pas bien du tout.",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l17-e8",
+   "part": "B",
+   "type": "order",
+   "instruction": "Explique à Yuki : « Comme je suis occupé, je ne vais pas au karaoké. » Commence par la raison.",
+   "because": "{忙|いそが}しいです, puis から juste après, puis la conséquence.",
+   "pieces": [
+    "行きません",
+    "から、",
+    "カラオケに",
+    "{忙|いそが}しいです"
+   ],
+   "accepted": [
+    [
+     "{忙|いそが}しいです",
+     "から、",
+     "カラオケに",
+     "行きません"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "から、",
+      "{忙|いそが}しいです",
+      "カラオケに",
+      "行きません"
+     ],
+     "why": "C'est l'ordre du français. から vient après {忙|いそが}しいです."
+    },
+    {
+     "order": [
+      "カラオケに",
+      "行きません",
+      "から、",
+      "{忙|いそが}しいです"
+     ],
+     "why": "Cela dit : « comme je ne vais pas au karaoké, je suis occupé »."
+    }
+   ]
+  },
+  {
+   "id": "l17-e9",
+   "part": "B",
+   "type": "order",
+   "instruction": "Dis à Yuki : « Je ne mange pas beaucoup de sucreries. » Remets les morceaux dans l'ordre de base.",
+   "because": "Le thème avec は, puis あまり devant le verbe à la forme négative.",
+   "pieces": [
+    "{食|た}べません",
+    "あまり",
+    "お{菓子|かし}は"
+   ],
+   "accepted": [
+    [
+     "お{菓子|かし}は",
+     "あまり",
+     "{食|た}べません"
+    ],
+    [
+     "あまり",
+     "お{菓子|かし}は",
+     "{食|た}べません"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "お{菓子|かし}は",
+      "{食|た}べません",
+      "あまり"
+     ],
+     "why": "あまり se place devant ce qu'il nuance, ici le verbe."
+    }
+   ]
+  },
+  {
+   "id": "l17-e10",
+   "part": "B",
+   "type": "input",
+   "instruction": "Écoute et écris ce que tu entends.",
+   "because": "フランス{語|ご}では : « en français ». Puis あまり avec 話しません.",
+   "sentence": "l17-furansugo",
+   "listen": true,
+   "accepted": [
+    "フランス語ではあまり話しません",
+    "フランス語ではあまりはなしません",
+    "ふらんすごではあまり話しません",
+    "ふらんすごではあまりはなしません"
+   ],
+   "mistakes": [
+    {
+     "text": "フランス語ではあまり話します",
+     "why": "あまり demande ici la forme négative. Écoute la fin : {話|はな}しません."
+    },
+    {
+     "text": "フランス語ではあまり話せません",
+     "why": "Tu as écrit « je n'arrive pas bien à parler ». La phrase dit {話|はな}しません."
+    }
+   ]
+  },
+  {
+   "id": "l17-e11",
+   "part": "B",
+   "type": "input",
+   "instruction": "Yuki vient de dire qu'elle boit peu de café. Demande-lui poliment pourquoi.",
+   "because": "どうしてですか, ou それはどうしてですか.",
+   "accepted": [
+    "どうしてですか",
+    "なぜですか",
+    "何故ですか",
+    "なんでですか",
+    "何でですか",
+    "それはどうしてですか",
+    "それはなぜですか",
+    "それは何故ですか",
+    "それはなんでですか",
+    "それは何でですか",
+    "そうですか。どうしてですか",
+    "そうですか。なぜですか",
+    "そうですか。何故ですか",
+    "そうですか。なんでですか",
+    "そうですか。何でですか",
+    "そうですか。それはどうしてですか",
+    "そうですか。それはなぜですか",
+    "そうですか。それは何故ですか",
+    "そうですか。それはなんでですか",
+    "そうですか。それは何でですか"
+   ],
+   "mistakes": [
+    {
+     "text": "どうして",
+     "why": "Seul, どうして convient entre proches. Avec Yuki, qui te parle poliment, ajoute ですか."
+    },
+    {
+     "text": "どうしてからですか",
+     "why": "から appartient à la réponse, pas à la question."
+    }
+   ]
+  },
+  {
+   "id": "l17-e12",
+   "part": "B",
+   "type": "input",
+   "instruction": "Yuki te demande pourquoi tu ne prends pas de café. Réponds poliment : « Parce que je n'aime pas beaucoup ça. »",
+   "because": "あまり{好|す}きじゃないです, puis から à la fin.",
+   "accepted": [
+    "あまり好きじゃないですから",
+    "あまり好きではないですから",
+    "あまり好きじゃありませんから",
+    "あまり好きではありませんから",
+    "あまりすきじゃないですから",
+    "あまりすきではないですから",
+    "あまりすきじゃありませんから",
+    "あまりすきではありませんから",
+    "あんまり好きじゃないですから",
+    "あんまり好きではないですから",
+    "あんまり好きじゃありませんから",
+    "あんまり好きではありませんから",
+    "あんまりすきじゃないですから",
+    "あんまりすきではないですから",
+    "あんまりすきじゃありませんから",
+    "あんまりすきではありませんから",
+    "私はあまり好きじゃないですから",
+    "私はあまり好きではないですから",
+    "私はあまり好きじゃありませんから",
+    "私はあまり好きではありませんから",
+    "私はあまりすきじゃないですから",
+    "私はあまりすきではないですから",
+    "私はあまりすきじゃありませんから",
+    "私はあまりすきではありませんから",
+    "私はあんまり好きじゃないですから",
+    "私はあんまり好きではないですから",
+    "私はあんまり好きじゃありませんから",
+    "私はあんまり好きではありませんから",
+    "私はあんまりすきじゃないですから",
+    "私はあんまりすきではないですから",
+    "私はあんまりすきじゃありませんから",
+    "私はあんまりすきではありませんから",
+    "わたしはあまり好きじゃないですから",
+    "わたしはあまり好きではないですから",
+    "わたしはあまり好きじゃありませんから",
+    "わたしはあまり好きではありませんから",
+    "わたしはあまりすきじゃないですから",
+    "わたしはあまりすきではないですから",
+    "わたしはあまりすきじゃありませんから",
+    "わたしはあまりすきではありませんから",
+    "わたしはあんまり好きじゃないですから",
+    "わたしはあんまり好きではないですから",
+    "わたしはあんまり好きじゃありませんから",
+    "わたしはあんまり好きではありませんから",
+    "わたしはあんまりすきじゃないですから",
+    "わたしはあんまりすきではないですから",
+    "わたしはあんまりすきじゃありませんから",
+    "わたしはあんまりすきではありませんから",
+    "コーヒーはあまり好きじゃないですから",
+    "コーヒーはあまり好きではないですから",
+    "コーヒーはあまり好きじゃありませんから",
+    "コーヒーはあまり好きではありませんから",
+    "コーヒーはあまりすきじゃないですから",
+    "コーヒーはあまりすきではないですから",
+    "コーヒーはあまりすきじゃありませんから",
+    "コーヒーはあまりすきではありませんから",
+    "コーヒーはあんまり好きじゃないですから",
+    "コーヒーはあんまり好きではないですから",
+    "コーヒーはあんまり好きじゃありませんから",
+    "コーヒーはあんまり好きではありませんから",
+    "コーヒーはあんまりすきじゃないですから",
+    "コーヒーはあんまりすきではないですから",
+    "コーヒーはあんまりすきじゃありませんから",
+    "コーヒーはあんまりすきではありませんから",
+    "コーヒーがあまり好きじゃないですから",
+    "コーヒーがあまり好きではないですから",
+    "コーヒーがあまり好きじゃありませんから",
+    "コーヒーがあまり好きではありませんから",
+    "コーヒーがあまりすきじゃないですから",
+    "コーヒーがあまりすきではないですから",
+    "コーヒーがあまりすきじゃありませんから",
+    "コーヒーがあまりすきではありませんから",
+    "コーヒーがあんまり好きじゃないですから",
+    "コーヒーがあんまり好きではないですから",
+    "コーヒーがあんまり好きじゃありませんから",
+    "コーヒーがあんまり好きではありませんから",
+    "コーヒーがあんまりすきじゃないですから",
+    "コーヒーがあんまりすきではないですから",
+    "コーヒーがあんまりすきじゃありませんから",
+    "コーヒーがあんまりすきではありませんから",
+    "あまり好きじゃないからです",
+    "あまり好きではないからです",
+    "あまりすきじゃないからです",
+    "あまりすきではないからです",
+    "あんまり好きじゃないからです",
+    "あんまり好きではないからです",
+    "あんまりすきじゃないからです",
+    "あんまりすきではないからです",
+    "コーヒーはあまり好きじゃないからです",
+    "コーヒーはあまり好きではないからです",
+    "コーヒーはあまりすきじゃないからです",
+    "コーヒーはあまりすきではないからです",
+    "コーヒーはあんまり好きじゃないからです",
+    "コーヒーはあんまり好きではないからです",
+    "コーヒーはあんまりすきじゃないからです",
+    "コーヒーはあんまりすきではないからです",
+    "コーヒーがあまり好きじゃないからです",
+    "コーヒーがあまり好きではないからです",
+    "コーヒーがあまりすきじゃないからです",
+    "コーヒーがあまりすきではないからです",
+    "コーヒーがあんまり好きじゃないからです",
+    "コーヒーがあんまり好きではないからです",
+    "コーヒーがあんまりすきじゃないからです",
+    "コーヒーがあんまりすきではないからです",
+    "私はコーヒーがあまり好きじゃないですから",
+    "私はコーヒーがあまり好きではないですから",
+    "私はコーヒーがあまり好きじゃありませんから",
+    "私はコーヒーがあまり好きではありませんから",
+    "私はコーヒーがあまりすきじゃないですから",
+    "私はコーヒーがあまりすきではないですから",
+    "私はコーヒーがあまりすきじゃありませんから",
+    "私はコーヒーがあまりすきではありませんから",
+    "私はコーヒーがあんまり好きじゃないですから",
+    "私はコーヒーがあんまり好きではないですから",
+    "私はコーヒーがあんまり好きじゃありませんから",
+    "私はコーヒーがあんまり好きではありませんから",
+    "私はコーヒーがあんまりすきじゃないですから",
+    "私はコーヒーがあんまりすきではないですから",
+    "私はコーヒーがあんまりすきじゃありませんから",
+    "私はコーヒーがあんまりすきではありませんから",
+    "私はコーヒーはあまり好きじゃないですから",
+    "私はコーヒーはあまり好きではないですから",
+    "私はコーヒーはあまり好きじゃありませんから",
+    "私はコーヒーはあまり好きではありませんから",
+    "私はコーヒーはあまりすきじゃないですから",
+    "私はコーヒーはあまりすきではないですから",
+    "私はコーヒーはあまりすきじゃありませんから",
+    "私はコーヒーはあまりすきではありませんから",
+    "私はコーヒーはあんまり好きじゃないですから",
+    "私はコーヒーはあんまり好きではないですから",
+    "私はコーヒーはあんまり好きじゃありませんから",
+    "私はコーヒーはあんまり好きではありませんから",
+    "私はコーヒーはあんまりすきじゃないですから",
+    "私はコーヒーはあんまりすきではないですから",
+    "私はコーヒーはあんまりすきじゃありませんから",
+    "私はコーヒーはあんまりすきではありませんから",
+    "わたしはコーヒーがあまり好きじゃないですから",
+    "わたしはコーヒーがあまり好きではないですから",
+    "わたしはコーヒーがあまり好きじゃありませんから",
+    "わたしはコーヒーがあまり好きではありませんから",
+    "わたしはコーヒーがあまりすきじゃないですから",
+    "わたしはコーヒーがあまりすきではないですから",
+    "わたしはコーヒーがあまりすきじゃありませんから",
+    "わたしはコーヒーがあまりすきではありませんから",
+    "わたしはコーヒーがあんまり好きじゃないですから",
+    "わたしはコーヒーがあんまり好きではないですから",
+    "わたしはコーヒーがあんまり好きじゃありませんから",
+    "わたしはコーヒーがあんまり好きではありませんから",
+    "わたしはコーヒーがあんまりすきじゃないですから",
+    "わたしはコーヒーがあんまりすきではないですから",
+    "わたしはコーヒーがあんまりすきじゃありませんから",
+    "わたしはコーヒーがあんまりすきではありませんから",
+    "わたしはコーヒーはあまり好きじゃないですから",
+    "わたしはコーヒーはあまり好きではないですから",
+    "わたしはコーヒーはあまり好きじゃありませんから",
+    "わたしはコーヒーはあまり好きではありませんから",
+    "わたしはコーヒーはあまりすきじゃないですから",
+    "わたしはコーヒーはあまりすきではないですから",
+    "わたしはコーヒーはあまりすきじゃありませんから",
+    "わたしはコーヒーはあまりすきではありませんから",
+    "わたしはコーヒーはあんまり好きじゃないですから",
+    "わたしはコーヒーはあんまり好きではないですから",
+    "わたしはコーヒーはあんまり好きじゃありませんから",
+    "わたしはコーヒーはあんまり好きではありませんから",
+    "わたしはコーヒーはあんまりすきじゃないですから",
+    "わたしはコーヒーはあんまりすきではないですから",
+    "わたしはコーヒーはあんまりすきじゃありませんから",
+    "わたしはコーヒーはあんまりすきではありませんから",
+    "僕はコーヒーがあまり好きじゃないですから",
+    "僕はコーヒーがあまり好きではないですから",
+    "僕はコーヒーがあまり好きじゃありませんから",
+    "僕はコーヒーがあまり好きではありませんから",
+    "僕はコーヒーがあまりすきじゃないですから",
+    "僕はコーヒーがあまりすきではないですから",
+    "僕はコーヒーがあまりすきじゃありませんから",
+    "僕はコーヒーがあまりすきではありませんから",
+    "僕はコーヒーがあんまり好きじゃないですから",
+    "僕はコーヒーがあんまり好きではないですから",
+    "僕はコーヒーがあんまり好きじゃありませんから",
+    "僕はコーヒーがあんまり好きではありませんから",
+    "僕はコーヒーがあんまりすきじゃないですから",
+    "僕はコーヒーがあんまりすきではないですから",
+    "僕はコーヒーがあんまりすきじゃありませんから",
+    "僕はコーヒーがあんまりすきではありませんから",
+    "僕はコーヒーはあまり好きじゃないですから",
+    "僕はコーヒーはあまり好きではないですから",
+    "僕はコーヒーはあまり好きじゃありませんから",
+    "僕はコーヒーはあまり好きではありませんから",
+    "僕はコーヒーはあまりすきじゃないですから",
+    "僕はコーヒーはあまりすきではないですから",
+    "僕はコーヒーはあまりすきじゃありませんから",
+    "僕はコーヒーはあまりすきではありませんから",
+    "僕はコーヒーはあんまり好きじゃないですから",
+    "僕はコーヒーはあんまり好きではないですから",
+    "僕はコーヒーはあんまり好きじゃありませんから",
+    "僕はコーヒーはあんまり好きではありませんから",
+    "僕はコーヒーはあんまりすきじゃないですから",
+    "僕はコーヒーはあんまりすきではないですから",
+    "僕はコーヒーはあんまりすきじゃありませんから",
+    "僕はコーヒーはあんまりすきではありませんから",
+    "ぼくはコーヒーがあまり好きじゃないですから",
+    "ぼくはコーヒーがあまり好きではないですから",
+    "ぼくはコーヒーがあまり好きじゃありませんから",
+    "ぼくはコーヒーがあまり好きではありませんから",
+    "ぼくはコーヒーがあまりすきじゃないですから",
+    "ぼくはコーヒーがあまりすきではないですから",
+    "ぼくはコーヒーがあまりすきじゃありませんから",
+    "ぼくはコーヒーがあまりすきではありませんから",
+    "ぼくはコーヒーがあんまり好きじゃないですから",
+    "ぼくはコーヒーがあんまり好きではないですから",
+    "ぼくはコーヒーがあんまり好きじゃありませんから",
+    "ぼくはコーヒーがあんまり好きではありませんから",
+    "ぼくはコーヒーがあんまりすきじゃないですから",
+    "ぼくはコーヒーがあんまりすきではないですから",
+    "ぼくはコーヒーがあんまりすきじゃありませんから",
+    "ぼくはコーヒーがあんまりすきではありませんから",
+    "ぼくはコーヒーはあまり好きじゃないですから",
+    "ぼくはコーヒーはあまり好きではないですから",
+    "ぼくはコーヒーはあまり好きじゃありませんから",
+    "ぼくはコーヒーはあまり好きではありませんから",
+    "ぼくはコーヒーはあまりすきじゃないですから",
+    "ぼくはコーヒーはあまりすきではないですから",
+    "ぼくはコーヒーはあまりすきじゃありませんから",
+    "ぼくはコーヒーはあまりすきではありませんから",
+    "ぼくはコーヒーはあんまり好きじゃないですから",
+    "ぼくはコーヒーはあんまり好きではないですから",
+    "ぼくはコーヒーはあんまり好きじゃありませんから",
+    "ぼくはコーヒーはあんまり好きではありませんから",
+    "ぼくはコーヒーはあんまりすきじゃないですから",
+    "ぼくはコーヒーはあんまりすきではないですから",
+    "ぼくはコーヒーはあんまりすきじゃありませんから",
+    "ぼくはコーヒーはあんまりすきではありませんから"
+   ],
+   "mistakes": [
+    {
+     "text": "全然好きじゃないですから",
+     "why": "{全然|ぜんぜん} dit « pas du tout » : c'est plus fort que ce qu'on demande."
+    },
+    {
+     "text": "からあまり好きじゃないです",
+     "why": "から se place après la raison, pas devant."
+    },
+    {
+     "text": "あまり好きですから",
+     "why": "Sans négation, あまり ne veut pas dire « pas beaucoup »."
+    }
+   ]
+  },
+  {
+   "id": "l17-r1",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Ton café est servi, et Yuki te propose du sucre. Tu n'aimes pas trop ça : refuse et dis pourquoi.",
+   "because": "いいえ、大丈夫です refuse en douceur, et la raison se termine par から.",
+   "sentence": "l17-iranai",
+   "options": [
+    {
+     "text": "いいえ、大丈夫です。あまり好きじゃないですから。",
+     "correct": true
+    },
+    {
+     "text": "はい、ください。あまり好きじゃないですから。",
+     "correct": false,
+     "why": "はい、ください accepte le sucre, et la raison dit le contraire."
+    },
+    {
+     "text": "いいえ、大丈夫です。大好きですから。",
+     "correct": false,
+     "why": "La raison ne tient pas : {大好|だいす}き veut dire que tu adores ça."
+    }
+   ]
+  },
+  {
+   "id": "l17-r2",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Yuki dit qu'elle boit peu de café. Demande-lui pourquoi.",
+   "because": "それはどうしてですか : « pourquoi ça ? ».",
+   "sentence": "l17-sore-wa",
+   "options": [
+    {
+     "text": "それはいつですか。",
+     "correct": false,
+     "why": "いつ demande « quand », pas la raison."
+    },
+    {
+     "text": "それはどうしてですか。",
+     "correct": true
+    },
+    {
+     "text": "それはどこですか。",
+     "correct": false,
+     "why": "どこ demande « où »."
+    }
+   ]
+  },
+  {
+   "id": "l17-r3",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Yuki te propose une friandise. Tu as déjeuné tard : refuse en douceur et dis pourquoi.",
+   "because": "今はちょっと……, puis la raison avec から.",
+   "sentence": "l17-osokatta",
+   "options": [
+    {
+     "text": "いいえ、食べません。{嫌|きら}いですから。",
+     "correct": false,
+     "why": "Ce n'est pas la raison, et « je déteste ça » est blessant pour celle qui offre."
+    },
+    {
+     "text": "すみません、今はちょっと……。昼ご飯が{早|はや}かったですから。",
+     "correct": false,
+     "why": "{早|はや}かった dit que tu as déjeuné tôt. Tu as déjeuné tard."
+    },
+    {
+     "text": "すみません、今はちょっと……。昼ご飯が遅かったですから。",
+     "correct": true
+    }
+   ]
+  }
+ ]
+}

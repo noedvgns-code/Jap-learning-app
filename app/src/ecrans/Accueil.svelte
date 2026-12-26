@@ -1,7 +1,7 @@
 <script lang="ts">
   import Barre from "../lib/Barre.svelte";
   import { chargeTout } from "../lib/chargement.svelte.ts";
-  import { lecons, modules, tests, vignette, type Apercu } from "../lib/contenu.ts";
+  import { kanas, lecons, modules, tests, vignette, type Apercu } from "../lib/contenu.ts";
   import { etat } from "../lib/etat.svelte.ts";
   import Feuille from "../lib/Feuille.svelte";
   import { horsLigne } from "../lib/horsligne.svelte.ts";
@@ -71,6 +71,9 @@
       <section class="parcours">
         <h2>Toutes les leçons</h2>
         <p class="discret">Dans l'ordre, chaque leçon s'appuie sur les précédentes. Tu peux aussi ouvrir celle qui te plaît.</p>
+        {#if kanas.sessions.length}{const faits = $derived(kanas.sessions.filter((s) => s.groups.flat().every((k) => etat.appris.has(`kana:${k}`))).length)}
+          <button class="test" onclick={() => va("kana")}><Icone nom="crayon" /><span><strong>Lire et écrire les kana</strong><small>{faits ? `${faits} ${faits > 1 ? "séances faites" : "séance faite"} sur ${kanas.sessions.length}` : `${kanas.sessions.length} séances, à mener en parallèle des leçons`}</small></span></button>
+        {/if}
         {#each prets as m (m.id)}
           {const ouvert = $derived(deplie === m.id)}{const sait = $derived(m.lecons.filter(finie))}
           <article>

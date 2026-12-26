@@ -9,6 +9,7 @@ Un motif est une suite d'éléments séparés par des espaces :
   [サ変!一緒]      la même chose, sauf ce mot
   …               n'importe quelle suite de mots, sans changer de phrase
   ^               début de phrase
+  !好き/嫌い       le mot qui suit n'est aucun de ceux-là (ne consomme rien)
 """
 import json
 import re
@@ -55,6 +56,8 @@ def compile_element(spec: str):
         return None
     if spec == "^":
         return spec
+    if spec.startswith("!"):
+        return frozenset(spec[1:].split("/"))
     if spec.startswith("["):
         pos, _, form = spec[1:-1].partition(":")
         pos, _, sauf = pos.partition("!")
@@ -77,6 +80,8 @@ def match_at(pattern: list, tokens: list[Token], i: int) -> list[int] | None:
     head, rest = pattern[0], pattern[1:]
     if head == "^":
         return match_at(rest, tokens, i) if i == 0 or tokens[i - 1].surface in ENDS else None
+    if isinstance(head, frozenset):
+        return None if i < len(tokens) and tokens[i].dict in head else match_at(rest, tokens, i)
     if head is None:
         for j in range(i, len(tokens)):
             if tokens[j].surface in ENDS:

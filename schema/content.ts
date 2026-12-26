@@ -16,6 +16,40 @@ export const Segment = z.strictObject({
   name: z.literal(true).optional(),
 });
 
+/** Un mot de vocabulaire hors des leçons. Sa traduction est dans content/french.json ou JMdict, comme pour tous les mots. */
+export const VocabularyWord = z.strictObject({
+  id: wordId,
+  theme: slug,
+  /** Tournures utiles et nuances, avec leurs lectures : {疲|つか}れている. Jamais dans la traduction, qui sert de question. */
+  note: text.optional(),
+  /** Phrase d'un natif, recopiée telle quelle de Tatoeba. */
+  example: z.strictObject({ id: z.string().regex(/^\d+$/), author: text, seg: z.array(Segment).min(1), fr: text }).optional(),
+  /** Seul « ok » entre dans l'app. */
+  review: z.enum(["pending", "ok", "rejected"]),
+});
+export type VocabularyWord = z.infer<typeof VocabularyWord>;
+
+const kanaText = z.string().regex(/^[ぁ-ゖァ-ヺー]+$/);
+/** Une séance de kana : des groupes de signes, puis des mots qui ne demandent que les signes déjà vus. */
+export const KanaSession = z.strictObject({
+  id: z.string().regex(/^K\d$/),
+  title: text,
+  goal: text,
+  groups: z.array(z.array(kanaText.max(2)).min(3).max(6)).min(1),
+  words: z.array(wordId).min(8),
+  /** Deux mots qu'un seul signe sépare : on entend l'un des deux. */
+  pairs: z.array(z.tuple([wordId, wordId])),
+  rules: z.array(z.strictObject({ title: text, text })),
+  review: z.enum(["pending", "ok", "rejected"]),
+});
+export type KanaSession = z.infer<typeof KanaSession>;
+export const Kana = z.strictObject({
+  sessions: z.array(KanaSession),
+  /** Deux signes qui se ressemblent, et ce qui les distingue. */
+  lookalikes: z.array(z.strictObject({ signs: z.tuple([kanaText.length(1), kanaText.length(1)]), text })),
+});
+export type Kana = z.infer<typeof Kana>;
+
 export const Sentence = z.strictObject({
   id: slug,
   seg: z.array(Segment).min(1),

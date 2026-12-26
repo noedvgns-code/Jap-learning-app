@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { expect, test as base, type Page } from "@playwright/test";
-import type { Exercise, Lesson, ModuleTest } from "../../schema/content.ts";
+import type { Exercise, Kana, Lesson, ModuleTest } from "../../schema/content.ts";
 import { sansMarques } from "../../schema/lectures.ts";
 import { points } from "../../app/src/lib/traits.ts";
 
@@ -8,6 +8,8 @@ const lit = <T,>(f: string) => JSON.parse(readFileSync(f, "utf8")) as T;
 const lecon = lit<Lesson>("content/lessons/L01.json");
 /** Les leçons en ligne, ou toutes si l'app a été construite avec BROUILLONS=1. */
 const suivantes = (process.env.BROUILLONS ? readdirSync("content/lessons").map((f) => f.slice(0, 3)) : lit<string[]>("content/published.json")).filter((id) => id.startsWith("L")).filter((id) => id !== "L01").map((id) => lit<Lesson>(`content/lessons/${id}.json`));
+/** Les séances de kana sont visibles une fois relues, ou avec BROUILLONS=1. */
+const kana = !!process.env.BROUILLONS || lit<Kana>("content/kana.json").sessions.every((s) => s.review === "ok");
 const traces = new Map(JSON.parse(readFileSync("data/strokes.json", "utf8")) as [string, string[]][]);
 
 /** Toute erreur du navigateur fait échouer le parcours. */
@@ -263,8 +265,8 @@ test("explorer le décor : toucher un objet ouvre sa fiche et l'ajoute aux mots"
   await bouton(page, "Ajouter à mes mots").click();
   await bouton(page, "Fermer").click();
   await page.goto("#/mots");
-  await expect(page.locator("main li")).toHaveCount(1);
-  await expect(page.locator("main li")).toContainText("鳥居");
+  await expect(page.locator("main li .mot")).toHaveCount(1);
+  await expect(page.locator("main li .mot")).toContainText("鳥居");
 });
 
 test("chercher un mot : français, lettres latines, mots rares, puis sans connexion @affichage", async ({ page, context }) => {
@@ -295,6 +297,97 @@ test("chercher un mot : français, lettres latines, mots rares, puis sans connex
   await expect(page.getByRole("button", { name: /mots rares/ })).toHaveCount(0);
 });
 
+/** Répond à une question sur un mot ; `juste` faux : une mauvaise réponse exprès. */
+async function repondMot(p: Page, juste = true) {
+  // La suite a pris la place : la correction n'est plus là.
+  const parti = () => expect(p.locator(".retour p, .retour .solution")).toHaveCount(0);
+  const consigne = await p.locator(".consigne").innerText();
+  if (consigne.startsWith("Dis-le")) { await bouton(p, "Voir la réponse").click(); await bouton(p, juste ? "Je l'avais" : "Pas encore").click(); return parti(); }
+  const id = await p.locator(".question").getAttribute("data-mot");
+  const i = await p.locator(".option").evaluateAll((l, [id, juste]) => l.findIndex((e) => (e.getAttribute("data-mot") === id) === juste), [id, juste] as const);
+  await p.locator(".option").nth(i).click();
+  await expect(p.locator(".retour")).toContainText(juste ? "Oui." : "Non.");
+  if (!juste) await expect(p.locator(".retour")).toContainText("veut dire «");
+  await bouton(p, "Suite").click();
+  await parti();
+}
+
+test("apprendre des mots : découverte, entraînement, puis révisions et test au hasard", async ({ page }) => {
+  await page.goto("#/mots");
+  await expect(bouton(page, /Test au hasard/)).toHaveCount(0);
+  await bouton(page, /Apprendre de nouveaux mots/).click();
+  await bouton(page, /^Manger et boire/).click();
+  await bouton(page, "Apprendre 8 mots").click();
+  await expect(page.getByText("Mot 1 sur 8")).toBeVisible();
+  await expect(page.locator(".exemple .jp")).toBeVisible();
+  // Un mot déjà connu passe tout de suite dans les révisions, les autres s'apprennent.
+  await bouton(page, "Je le connais déjà").click();
+  for (let i = 2; i <= 8; i++) { await expect(page.getByText(`Mot ${i} sur 8`)).toBeVisible(); await bouton(page, i < 8 ? "Mot suivant" : "S'entraîner").click(); }
+  // Quitter au milieu ne perd rien.
+  await repondMot(page, false);
+  await repondMot(page);
+  await page.goto("#/mots");
+  await bouton(page, /Continuer l'apprentissage 7 mots en cours/).click();
+  for (let n = 0; n < 60 && !(await page.getByRole("heading", { name: /mots rejoignent tes révisions/ }).isVisible()); n++) await repondMot(page);
+  await expect(page.getByRole("heading", { name: "7 mots rejoignent tes révisions" })).toBeVisible();
+  await expect(page.getByText(/Premier retour dans \d jours?/)).toBeVisible();
+  await page.locator(".fin").getByRole("button", { name: "Retour aux mots" }).click();
+  await expect(page.getByText(/connu, revient dans/)).toHaveCount(8);
+  await expect(bouton(page, /Continuer l'apprentissage/)).toHaveCount(0);
+  // « Lire » est acquis : « dire » s'ouvre, dans la limite des nouveautés du jour.
+  await bouton(page, /Réviser au bon moment 8 cartes à revoir/).click();
+  await expect(page.getByText("8 cartes. Comment le dis-tu en japonais")).toBeVisible();
+  await page.goto("#/mots/hasard");
+  await bouton(page, /Tous mes mots 8 mots/).click();
+  await repondMot(page, false);
+  for (let i = 2; i <= 8; i++) { await expect(page.getByText(`Question ${i} sur 8`)).toBeVisible(); await repondMot(page); }
+  await expect(page.getByRole("heading", { name: "7 sur 8" })).toBeVisible();
+  await expect(page.getByText("Ce mot reviendra plus tôt dans tes révisions.")).toBeVisible();
+  await page.goto("#/mots");
+  await expect(page.getByText(/connu, revient dans/)).toHaveCount(7);
+});
+
+test("séance de kana : entendre, lire, écrire de mémoire, puis lire des mots et réviser", async ({ page }) => {
+  test.skip(!kana, "séances pas encore publiées");
+  test.setTimeout(90_000);
+  await page.goto("#/kana");
+  await bouton(page, /^あ et か/).click();
+  await bouton(page, "Commencer").click();
+  await expect(page.locator(".signes button")).toHaveCount(5);
+  await bouton(page, "S'entraîner").click();
+  let faux = false;
+  for (let n = 0; n < 60; n++) {
+    const carte = page.locator("[data-signe]");
+    if (!(await carte.count())) { if (await page.getByText("Groupe 2 sur 2").isVisible()) break; continue; }
+    const signe = (await carte.getAttribute("data-signe"))!, palier = await carte.getAttribute("data-palier");
+    if (palier === "0") {
+      const choix = page.locator(".signes button");
+      await expect(choix).toHaveCount(4);
+      if (!faux) {
+        faux = true;
+        await choix.filter({ hasNotText: signe }).first().click();
+        await expect(page.locator(".retour")).toContainText("Compare les deux sons.");
+        await expect(page.locator(".compare p")).toHaveCount(2);
+      } else await choix.filter({ hasText: signe }).click();
+      await bouton(page, "Suite").click();
+    } else if (palier === "1") { await bouton(page, "Vérifier").click(); await bouton(page, "Je l'avais").click(); }
+    else { await trace(page, signe); await expect(page.getByText("Juste, de mémoire.")).toBeVisible(); await bouton(page, "Suite").click(); }
+  }
+  await expect(page.getByText("Groupe 2 sur 2")).toBeVisible();
+  // Ce qui est su reste su : la séance reprend au groupe suivant.
+  await page.goto("#/kana");
+  await expect(bouton(page, /^あ et か/)).toContainText("5 sur 10");
+  await bouton(page, /^あ et か/).click();
+  await bouton(page, "Passer aux mots").click();
+  for (let i = 1; i <= 10; i++) { await expect(page.getByText(`Mot ${i} sur 10`)).toBeVisible(); await bouton(page, "Vérifier").click(); await bouton(page, i === 3 ? "Pas encore" : "Je l'ai lu").click(); }
+  await expect(page.getByRole("heading", { name: "9 mots lus sur 10" })).toBeVisible();
+  // Deux jours plus tard, les signes reviennent : lire et écrire.
+  await page.clock.setFixedTime(Date.now() + 3 * 864e5);
+  await page.goto("#/revisions");
+  await page.reload();
+  await expect(page.getByText(/^10 cartes\. (Comment se lit ce signe|Écoute, puis écris)/)).toBeVisible();
+});
+
 test("signaler une phrase, exporter, puis importer sur un autre appareil sans rien effacer", async ({ page, browser }) => {
   await page.goto("#/lecon/L01/bilan");
   await bouton(page, "Ajouter ces mots à mes révisions").click();
@@ -321,7 +414,7 @@ test("signaler une phrase, exporter, puis importer sur un autre appareil sans ri
   await autre.locator('input[type="file"]').setInputFiles({ name: "x.json", mimeType: "application/json", buffer: Buffer.from("{}") });
   await expect(autre.getByText("n'est pas une sauvegarde")).toBeVisible();
   await autre.goto(page.url().split("#")[0] + "#/mots");
-  await expect(autre.locator("main li")).toHaveCount(28);
+  await expect(autre.locator("main li .mot")).toHaveCount(28);
   await autre.close();
 });
 
@@ -348,7 +441,7 @@ for (const heure of ["12:00", "22:00"]) {
     await page.reload();
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     await expect.poll(() => page.evaluate(() => document.documentElement.classList.contains("nuit"))).toBe(heure === "22:00");
-    for (const h of ["", ...["scene", "recap", "guide", "entrainement", "ecoute", "ecriture", "jeu", "bilan"].map((e) => `lecon/L01/${e}`), "revisions", "ecriture", "ecriture/前", "mots", "reglages"]) {
+    for (const h of ["", ...["scene", "recap", "guide", "entrainement", "ecoute", "ecriture", "jeu", "bilan"].map((e) => `lecon/L01/${e}`), "revisions", "ecriture", "ecriture/前", "mots", "mots/apprendre", "mots/apprendre/manger", "mots/serie/manger", "mots/hasard", ...(kana ? ["kana", "kana/K5", "kana/K6"] : []), "reglages"]) {
       await page.goto(`#/${h}`);
       await page.waitForTimeout(60);
       expect(await dehors(page), h).toEqual([]);

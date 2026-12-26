@@ -10,12 +10,21 @@ export const decompose = (id: string) => {
   return { base: id.slice(0, i), sens: id.slice(i + 1) as Sens };
 };
 
+/** Carte ouverte par un entraînement réussi. */
+const entree = (e: Extract<Evenement, { k: "acquis" | "signe" }>) => (e.k === "signe" ? carte(`kana:${e.signe}`, e.sens) : carte(`mot:${e.mot}`, "lire"));
+
 export interface Options { retention: number; parJour: number }
 const moteur = (o: Options) => fsrs({ request_retention: o.retention, enable_fuzz: false });
 
 export function rejoue(journal: readonly Evenement[], o: Options): Map<string, Card> {
   const f = moteur(o), etats = new Map<string, Card>();
   for (const e of journal) {
+    if (e.k === "acquis" || e.k === "signe") {
+      // L'entraînement vaut deux « Bien » de suite : la carte revient dans quelques jours, pas dans dix minutes.
+      const c = entree(e), t = new Date(e.t);
+      if (!etats.has(c)) etats.set(c, f.next(f.next(createEmptyCard(t), t, 3).card, t, 3).card);
+      continue;
+    }
     if (e.k !== "revue") continue;
     const avant: Card = etats.get(e.carte) ?? createEmptyCard(new Date(e.t));
     etats.set(e.carte, f.next(avant, new Date(e.t), e.note as Grade).card);
@@ -40,6 +49,8 @@ export interface File { dues: string[]; nouvelles: string[]; prochaine: number |
 export function aFaire(cartes: readonly string[], etats: ReadonlyMap<string, Card>, journal: readonly Evenement[], maintenant: number, o: Options): File {
   const vues = new Set<string>(), aujourdHui = new Set<string>();
   for (const e of journal) {
+    // Un mot ou un kana appris à part a été choisi : il ne prend pas la place des nouveautés du jour.
+    if (e.k === "acquis" || e.k === "signe") vues.add(entree(e));
     if (e.k !== "revue" || vues.has(e.carte)) continue;
     vues.add(e.carte);
     if (jour(e.t) === jour(maintenant)) aujourdHui.add(e.carte);

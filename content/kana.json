@@ -1,0 +1,795 @@
+{
+ "sessions": [
+  {
+   "id": "K1",
+   "title": "あ et か",
+   "goal": "Lire et écrire tes dix premiers signes",
+   "groups": [
+    [
+     "あ",
+     "い",
+     "う",
+     "え",
+     "お"
+    ],
+    [
+     "か",
+     "き",
+     "く",
+     "け",
+     "こ"
+    ]
+   ],
+   "words": [
+    "1191730",
+    "1175140",
+    "1332650",
+    "1352130",
+    "1288810",
+    "1217730",
+    "1381390",
+    "1421700",
+    "1380440",
+    "2013900"
+   ],
+   "pairs": [],
+   "rules": [
+    {
+     "title": "Un signe, un temps",
+     "text": "Chaque kana dure le même temps. あおい se dit en trois temps égaux : あ, お, い."
+    }
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "K2",
+   "title": "さ et た",
+   "goal": "Lire les mots de la maison et de la ville",
+   "groups": [
+    [
+     "さ",
+     "し",
+     "す",
+     "せ",
+     "そ"
+    ],
+    [
+     "た",
+     "ち",
+     "つ",
+     "て",
+     "と"
+    ]
+   ],
+   "words": [
+    "1301940",
+    "1157070",
+    "1220210",
+    "1428280",
+    "1184140",
+    "1203250",
+    "1242130",
+    "1277450",
+    "1373860"
+   ],
+   "pairs": [],
+   "rules": [
+    {
+     "title": "Des sons qui sortent du rang",
+     "text": "Écoute bien し, ち et つ : la consonne n'est pas celle du reste de la ligne. Entre des consonnes comme k, s, t ou h, い et う s'entendent souvent à peine : すき, した."
+    }
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "K3",
+   "title": "な, は et ま",
+   "goal": "Lire des noms, des lieux, des animaux",
+   "groups": [
+    [
+     "な",
+     "に",
+     "ぬ",
+     "ね",
+     "の"
+    ],
+    [
+     "は",
+     "ひ",
+     "ふ",
+     "へ",
+     "ほ"
+    ],
+    [
+     "ま",
+     "み",
+     "む",
+     "め",
+     "も"
+    ]
+   ],
+   "words": [
+    "1531710",
+    "1580640",
+    "1010080",
+    "1592250",
+    "1603990",
+    "1467640",
+    "1578010",
+    "1582120",
+    "1454080",
+    "1194500",
+    "1191320"
+   ],
+   "pairs": [],
+   "rules": [
+    {
+     "title": "Un ふ sans f français",
+     "text": "Pour ふ, on souffle entre les deux lèvres, sans toucher les dents. Écoute et imite."
+    }
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "K4",
+   "title": "や, ら, わ et ん",
+   "goal": "Lire tous les hiragana simples",
+   "groups": [
+    [
+     "や",
+     "ゆ",
+     "よ"
+    ],
+    [
+     "ら",
+     "り",
+     "る",
+     "れ",
+     "ろ"
+    ],
+    [
+     "わ",
+     "を",
+     "ん"
+    ]
+   ],
+   "words": [
+    "1311110",
+    "1582710",
+    "1547720",
+    "1628530",
+    "1522150",
+    "1579470",
+    "1302680",
+    "1386500",
+    "1430250",
+    "1341000",
+    "1536350"
+   ],
+   "pairs": [],
+   "rules": [
+    {
+     "title": "Trois signes à part dans la phrase",
+     "text": "Placé après un mot pour dire de quoi on parle, は se lit わ. Placé après un lieu pour montrer la direction, へ se lit え. を ne sert que dans la phrase et se lit お."
+    },
+    {
+     "title": "Un ら sans r français",
+     "text": "La pointe de la langue touche une seule fois, très vite, juste derrière les dents du haut, comme le r simple de l'espagnol « pero ». Rien à voir avec le r français. Écoute et imite."
+    },
+    {
+     "title": "ん, un temps à lui seul",
+     "text": "ん dure un temps entier : にほん en compte trois. Sa consonne varie avec ce qui suit, et ce n'est pas notre « on » nasal. Écoute et imite."
+    }
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "K5",
+   "title": "が, ぱ, っ et les sons longs",
+   "goal": "Entendre et lire ce qui change un mot",
+   "groups": [
+    [
+     "が",
+     "ぎ",
+     "ぐ",
+     "げ",
+     "ご"
+    ],
+    [
+     "ざ",
+     "じ",
+     "ず",
+     "ぜ",
+     "ぞ"
+    ],
+    [
+     "だ",
+     "ぢ",
+     "づ",
+     "で",
+     "ど"
+    ],
+    [
+     "ば",
+     "び",
+     "ぶ",
+     "べ",
+     "ぼ"
+    ],
+    [
+     "ぱ",
+     "ぴ",
+     "ぷ",
+     "ぺ",
+     "ぽ"
+    ]
+   ],
+   "words": [
+    "1316140",
+    "1260490",
+    "1371260",
+    "1192150",
+    "1549140",
+    "1338850",
+    "1385170",
+    "1299400",
+    "1178590",
+    "1206730",
+    "1555480"
+   ],
+   "pairs": [
+    [
+     "2261500",
+     "1002330"
+    ],
+    [
+     "2261490",
+     "1002320"
+    ],
+    [
+     "1297110",
+     "1297510"
+    ],
+    [
+     "1430250",
+     "1432920"
+    ],
+    [
+     "1191730",
+     "1583250"
+    ],
+    [
+     "1288810",
+     "1283500"
+    ]
+   ],
+   "rules": [
+    {
+     "title": "Deux petits traits, un petit rond",
+     "text": "゛ change la consonne : か devient が, さ devient ざ, た devient だ, は devient ば. Le petit rond ゜ ne se met que sur la ligne de は : ぱ."
+    },
+    {
+     "title": "Deux paires au même son",
+     "text": "じ et ぢ se lisent pareil, ず et づ aussi. On écrit presque toujours じ et ず."
+    },
+    {
+     "title": "Le petit っ",
+     "text": "Il n'a pas de son à lui, mais il dure un temps. On bloque la consonne qui suit, comme dans きっぷ, ou on la fait durer, comme dans ざっし. さか est une pente, さっか un écrivain."
+    },
+    {
+     "title": "Les sons longs",
+     "text": "Une voyelle longue dure deux temps, et le mot change : おばさん est une tante, おばあさん une grand-mère. Pour a, i et u, on répète la voyelle : いいえ. Après un son en « o », c'est le plus souvent う, parfois お : こうこう, とおり. Après un son en « é », c'est le plus souvent い, parfois え : とけい, おねえさん."
+    }
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "K6",
+   "title": "きゃ, しゅ, ちょ…",
+   "goal": "Lire n'importe quel mot en hiragana",
+   "groups": [
+    [
+     "きゃ",
+     "きゅ",
+     "きょ",
+     "しゃ",
+     "しゅ",
+     "しょ"
+    ],
+    [
+     "ちゃ",
+     "ちゅ",
+     "ちょ",
+     "じゃ",
+     "じゅ",
+     "じょ"
+    ],
+    [
+     "にゃ",
+     "にゅ",
+     "にょ",
+     "ひゃ",
+     "ひゅ",
+     "ひょ"
+    ],
+    [
+     "みゃ",
+     "みゅ",
+     "みょ",
+     "りゃ",
+     "りゅ",
+     "りょ"
+    ],
+    [
+     "ぎゃ",
+     "ぎゅ",
+     "ぎょ",
+     "びゃ",
+     "びゅ",
+     "びょ"
+    ],
+    [
+     "ぴゃ",
+     "ぴゅ",
+     "ぴょ"
+    ]
+   ],
+   "words": [
+    "1002430",
+    "1579110",
+    "1321900",
+    "1488000",
+    "1553170",
+    "1443530",
+    "1329000",
+    "1490220",
+    "1226630",
+    "1163400",
+    "1231590"
+   ],
+   "pairs": [],
+   "rules": [
+    {
+     "title": "Deux signes, un seul temps",
+     "text": "Un petit ゃ, ゅ ou ょ se dit d'un coup avec le signe qui précède. きゃ dure un temps, きや en dure deux. La taille du signe change le mot."
+    }
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "K7",
+   "title": "ア, カ, サ et タ",
+   "goal": "Lire tes premiers mots venus d'ailleurs",
+   "groups": [
+    [
+     "ア",
+     "イ",
+     "ウ",
+     "エ",
+     "オ"
+    ],
+    [
+     "カ",
+     "キ",
+     "ク",
+     "ケ",
+     "コ"
+    ],
+    [
+     "サ",
+     "シ",
+     "ス",
+     "セ",
+     "ソ"
+    ],
+    [
+     "タ",
+     "チ",
+     "ツ",
+     "テ",
+     "ト"
+    ]
+   ],
+   "words": [
+    "1042820",
+    "1049000",
+    "1067470",
+    "1074270",
+    "1076190",
+    "1079760",
+    "1087820",
+    "1047860",
+    "1070280",
+    "1036400",
+    "1077330"
+   ],
+   "pairs": [],
+   "rules": [
+    {
+     "title": "À quoi sert le katakana",
+     "text": "Les mêmes sons que le hiragana, avec d'autres signes. On y écrit surtout les mots venus de langues étrangères et les noms étrangers, comme le tien."
+    },
+    {
+     "title": "Le trait ー",
+     "text": "Il allonge la voyelle qui précède. コート se dit en trois temps."
+    },
+    {
+     "title": "Les mêmes ゛ et ゜",
+     "text": "Ils marchent comme en hiragana : カ devient ガ, タ devient ダ. Le petit ッ marche comme っ : un temps à tenir."
+    }
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "K8",
+   "title": "ナ, ハ, マ, ヤ, ラ et ワ",
+   "goal": "Lire des pays, des lieux, des objets",
+   "groups": [
+    [
+     "ナ",
+     "ニ",
+     "ヌ",
+     "ネ",
+     "ノ"
+    ],
+    [
+     "ハ",
+     "ヒ",
+     "フ",
+     "ヘ",
+     "ホ"
+    ],
+    [
+     "マ",
+     "ミ",
+     "ム",
+     "メ",
+     "モ"
+    ],
+    [
+     "ヤ",
+     "ユ",
+     "ヨ"
+    ],
+    [
+     "ラ",
+     "リ",
+     "ル",
+     "レ",
+     "ロ"
+    ],
+    [
+     "ワ",
+     "ヲ",
+     "ン"
+    ]
+   ],
+   "words": [
+    "1652680",
+    "1149830",
+    "1084810",
+    "1122650",
+    "1103090",
+    "1080510",
+    "1098390",
+    "1038350",
+    "1106400",
+    "1145310",
+    "1115150"
+   ],
+   "pairs": [
+    [
+     "1106010",
+     "2796520"
+    ]
+   ],
+   "rules": [
+    {
+     "title": "゛ et ゜ sur la ligne de ハ",
+     "text": "Comme en hiragana : ハ devient バ avec ゛ et パ avec ゜."
+    },
+    {
+     "title": "Un trait de plus, un autre mot",
+     "text": "ビル est un immeuble, ビール une bière. Le trait ー compte pour un temps entier."
+    }
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "K9",
+   "title": "シャ, ティ, ファ…",
+   "goal": "Lire un menu et des enseignes",
+   "groups": [
+    [
+     "シャ",
+     "シュ",
+     "ショ",
+     "チャ",
+     "チュ",
+     "チョ"
+    ],
+    [
+     "ジャ",
+     "ジュ",
+     "ジョ",
+     "ティ",
+     "ディ",
+     "チェ"
+    ],
+    [
+     "ファ",
+     "フィ",
+     "フェ",
+     "フォ",
+     "ウィ",
+     "ウェ"
+    ]
+   ],
+   "words": [
+    "1061820",
+    "1065950",
+    "1077550",
+    "1100760",
+    "1110110",
+    "1119650",
+    "1050390",
+    "1056700",
+    "1061520",
+    "1091500",
+    "1058580"
+   ],
+   "pairs": [],
+   "rules": [
+    {
+     "title": "De petites voyelles pour des sons étrangers",
+     "text": "ァ, ィ, ェ et ォ, en petit, notent des sons que le japonais n'avait pas : ティ, ファ, フェ."
+    },
+    {
+     "title": "Les petits ャ, ュ et ョ",
+     "text": "Ils se combinent comme en hiragana : ニュ se lit にゅ, シャ se lit しゃ."
+    }
+   ],
+   "review": "ok"
+  }
+ ],
+ "lookalikes": [
+  {
+   "signs": [
+    "さ",
+    "ち"
+   ],
+   "text": "さ est bombé à gauche en bas. ち est bombé à droite, comme un 5."
+  },
+  {
+   "signs": [
+    "は",
+    "ほ"
+   ],
+   "text": "ほ a deux barres à droite, は une seule."
+  },
+  {
+   "signs": [
+    "は",
+    "け"
+   ],
+   "text": "は finit par une boucle, け non."
+  },
+  {
+   "signs": [
+    "ね",
+    "れ"
+   ],
+   "text": "ね finit par une boucle, れ s'échappe vers la droite."
+  },
+  {
+   "signs": [
+    "ね",
+    "わ"
+   ],
+   "text": "ね finit par une boucle, わ par un grand arc ouvert."
+  },
+  {
+   "signs": [
+    "れ",
+    "わ"
+   ],
+   "text": "れ s'échappe vers la droite, わ revient vers la gauche."
+  },
+  {
+   "signs": [
+    "る",
+    "ろ"
+   ],
+   "text": "る finit par une boucle, ろ non."
+  },
+  {
+   "signs": [
+    "め",
+    "ぬ"
+   ],
+   "text": "ぬ finit par une boucle, め non."
+  },
+  {
+   "signs": [
+    "あ",
+    "お"
+   ],
+   "text": "お a un petit trait détaché en haut à droite, あ non."
+  },
+  {
+   "signs": [
+    "い",
+    "り"
+   ],
+   "text": "Dans い, le trait de gauche est le plus long. Dans り, c'est celui de droite."
+  },
+  {
+   "signs": [
+    "い",
+    "こ"
+   ],
+   "text": "い a deux traits debout, こ deux traits couchés."
+  },
+  {
+   "signs": [
+    "き",
+    "さ"
+   ],
+   "text": "き a deux barres, さ une seule."
+  },
+  {
+   "signs": [
+    "く",
+    "へ"
+   ],
+   "text": "く s'ouvre vers la droite, へ vers le bas."
+  },
+  {
+   "signs": [
+    "つ",
+    "し"
+   ],
+   "text": "つ est couché et bombé à droite. し descend, puis remonte vers la droite."
+  },
+  {
+   "signs": [
+    "た",
+    "な"
+   ],
+   "text": "な finit par une boucle, た par deux petits traits couchés."
+  },
+  {
+   "signs": [
+    "ま",
+    "よ"
+   ],
+   "text": "ま a deux barres qui traversent, よ une seule, à droite."
+  },
+  {
+   "signs": [
+    "シ",
+    "ツ"
+   ],
+   "text": "シ : les deux petits traits sont l'un sous l'autre, à gauche ; le grand se trace de bas en haut. ツ : ils sont côte à côte, en haut ; le grand se trace de haut en bas."
+  },
+  {
+   "signs": [
+    "ソ",
+    "ン"
+   ],
+   "text": "ン : le petit trait est presque couché ; le grand part du bas à gauche et remonte. ソ : le petit trait est presque debout ; le grand part du haut à droite et descend."
+  },
+  {
+   "signs": [
+    "ツ",
+    "ソ"
+   ],
+   "text": "ツ a deux petits traits, ソ un seul."
+  },
+  {
+   "signs": [
+    "シ",
+    "ン"
+   ],
+   "text": "シ a deux petits traits, ン un seul."
+  },
+  {
+   "signs": [
+    "ク",
+    "ケ"
+   ],
+   "text": "ク s'écrit en deux traits, ケ en trois : sa barre dépasse à droite."
+  },
+  {
+   "signs": [
+    "ク",
+    "タ"
+   ],
+   "text": "タ a un trait de plus à l'intérieur."
+  },
+  {
+   "signs": [
+    "ウ",
+    "ワ"
+   ],
+   "text": "ウ a un petit trait au sommet, ワ non."
+  },
+  {
+   "signs": [
+    "フ",
+    "ワ"
+   ],
+   "text": "ワ a un petit trait à gauche, フ non."
+  },
+  {
+   "signs": [
+    "フ",
+    "ラ"
+   ],
+   "text": "ラ a une barre au-dessus, フ non."
+  },
+  {
+   "signs": [
+    "ヌ",
+    "ス"
+   ],
+   "text": "Dans ヌ, le petit trait traverse le grand. Dans ス, il en part sans le traverser."
+  },
+  {
+   "signs": [
+    "コ",
+    "ユ"
+   ],
+   "text": "Dans ユ, la barre du bas dépasse des deux côtés."
+  },
+  {
+   "signs": [
+    "コ",
+    "ロ"
+   ],
+   "text": "ロ est fermé à gauche, コ est ouvert."
+  },
+  {
+   "signs": [
+    "チ",
+    "テ"
+   ],
+   "text": "Dans チ, le trait debout traverse la barre. Dans テ, il part de la barre du bas sans la traverser."
+  },
+  {
+   "signs": [
+    "ア",
+    "マ"
+   ],
+   "text": "マ finit par un petit trait court, ア par un long trait qui descend à gauche."
+  },
+  {
+   "signs": [
+    "ル",
+    "レ"
+   ],
+   "text": "ル a deux traits, レ un seul."
+  },
+  {
+   "signs": [
+    "ナ",
+    "メ"
+   ],
+   "text": "ナ a une barre couchée, メ deux traits en biais."
+  },
+  {
+   "signs": [
+    "ノ",
+    "ソ"
+   ],
+   "text": "ソ a un petit trait de plus que ノ."
+  },
+  {
+   "signs": [
+    "ワ",
+    "ヲ"
+   ],
+   "text": "ワ a un petit trait debout à gauche et une seule barre. ヲ a deux barres et rien à gauche."
+  }
+ ]
+}

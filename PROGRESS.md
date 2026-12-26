@@ -10,6 +10,8 @@
 - **Dictée** (« Écouter ») : phrases des scènes déjà ouvertes, écart montré kana par kana, cause nommée (voyelle longue, っ, ん, particule). Puis répétition à voix haute : on s'enregistre et on compare à l'oreille, rien n'est gardé.
 - **Test de module** (`content/tests/M1.json`, écran `Test`) : 18 questions sur des phrases nouvelles, 3 par leçon. Une seule réponse, aucun corrigé en route ; à la fin, corrigé et leçons à revoir. Une réponse inconnue de l'app se tranche par l'élève (« J'avais juste »). Sert aussi à sauter des leçons connues.
 - **Dictionnaire** (écran « Mots ») : tout JMdict, 219 543 entrées. Les 22 685 mots courants (0,7 Mo) à l'ouverture, le reste (6,7 Mo) sur demande, gardés hors ligne. 15 417 entrées en français, les autres en anglais, signalé. Fichiers produits par `npm run dictionnaire`, à relancer après `build_data.py` quand `french.json` change.
+- **Vocabulaire hors leçons** (écran « Mots ») : 1 677 mots en 26 thèmes (`content/themes.json`, `content/vocabulaire.json`), 1 561 avec une phrase de natif. Séries de 8 : découverte (mot, sens, exemple, voix), puis quatre exercices par mot (sens, oreille, retrouver le mot, le dire de mémoire). Un mot réussi rejoint les révisions comme ceux des leçons. Aussi : « Réviser au bon moment » (FSRS, mots seulement) et « Test au hasard » (tous, derniers, « Ceux que j'oublie », par leçon) ; une erreur fait revenir le mot plus tôt.
+- **Produire du vocabulaire** : `pipeline/exemples.py candidats dossier`, choix des phrases par agents (`res*.jsonl`), relecture (`corr*.jsonl`), `pipeline/exemples.py integre dossier`, seconde relecture, puis `review: ok`. Le japonais ne reste jamais dans une traduction (elle sert de question) : il passe dans `note`.
 - **Moteur en place** : choix, réponse écrite, remise en ordre, compréhension orale, jeu de rôle, écriture au doigt, révisions FSRS, export et import.
 - **Moteur à faire** : tests de niveau et de placement, histoires i+1, jeux de rôle à embranchements, séances kana, sons proches, synchronisation.
 - **Décors** : 17 lieux dessinés sur 21 (en plus des 10 du départ : librairie, salon-de-the, plage, ruelle-izakaya, yatai, temple, festival), 4 plans, moins de 400 Ko par format.
@@ -58,6 +60,7 @@ Pour travailler sur une leçon non publiée : `BROUILLONS=1 npm run build`. Apr�
 | G01 à G04 | grammaire pas encore vue ; point non illustré ; point non expliqué ; mot grammatical non identifié |
 | E01 à E05 | pas de bonne réponse ; fausse réponse acceptable ou double ; explication absente ; particules interchangeables ; morceaux incohérents |
 | A01, A02, A04 | audio absent ; audio qui dit autre chose ; phrase dite par deux personnages |
+| W01 à W04 | vocabulaire : mot en double, inconnu ou sans traduction ; exemple qui ne contient pas le mot ; thème inconnu ; même phrase écrite de deux façons |
 | I01 à I03 | référence cassée ; doublon ; phrase Tatoeba modifiée ou mal créditée |
 | T01 | question hors du module ; moins de deux questions sur une leçon ; test publié avant ses leçons |
 | R01, X01 | contenu publié sans relecture ; exception devenue inutile |
