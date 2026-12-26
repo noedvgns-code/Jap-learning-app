@@ -140,7 +140,10 @@ const testsDeModule = existsSync("content/tests") ? readdirSync("content/tests")
 for (const id of testsDeModule) test(`test du module ${id} : tout se répond, une erreur envoie vers la bonne leçon`, async ({ page }) => {
   const t = lit<ModuleTest>(`content/tests/${id}.json`), [rate, ...bonnes] = t.questions;
   await page.goto("");
-  await page.getByRole("button", { name: /^Test du module/ }).click();
+  // Un seul module est déplié à la fois : on ouvre le sien.
+  const sien = page.locator(".parcours article").nth(testsDeModule.indexOf(id)), deplie = async () => { const titre = sien.locator("h3 button"); if ((await titre.getAttribute("aria-expanded")) === "false") await titre.click(); };
+  await deplie();
+  await sien.getByRole("button", { name: /^Test du module/ }).click();
   await bouton(page, "Commencer").click();
   // Une question ratée exprès, une saisie que l'app ne connaît pas, le reste juste. Rien n'est corrigé en route.
   const ex = rate!.exercise, faux = ex.type === "choice" ? ex.options.find((o) => !o.correct)! : null;
@@ -169,7 +172,8 @@ for (const id of testsDeModule) test(`test du module ${id} : tout se répond, un
   await page.getByRole("button", { name: /^Revoir/ }).click();
   expect(page.url()).toContain(`#/lecon/${rate!.lesson}/recap`);
   await page.goto("#/");
-  await expect(page.getByText(`Dernier résultat : ${bonnes.length} sur ${t.questions.length}`)).toBeVisible();
+  await deplie();
+  await expect(sien.getByText(`Dernier résultat : ${bonnes.length} sur ${t.questions.length}`)).toBeVisible();
 });
 
 test("un double appui sur « suite » n'enjambe pas une étape", async ({ page }) => {
@@ -357,8 +361,9 @@ test("séance de kana : entendre, lire, écrire de mémoire, puis lire des mots 
   await bouton(page, "S'entraîner").click();
   let faux = false;
   for (let n = 0; n < 60; n++) {
-    const carte = page.locator("[data-signe]");
-    if (!(await carte.count())) { if (await page.getByText("Groupe 2 sur 2").isVisible()) break; continue; }
+    const carte = page.locator(`[data-tour="${n}"]`);
+    await expect(carte.or(page.getByText("Groupe 2 sur 2"))).toBeVisible();
+    if (!(await carte.count())) break;
     const signe = (await carte.getAttribute("data-signe"))!, palier = await carte.getAttribute("data-palier");
     if (palier === "0") {
       const choix = page.locator(".signes button");

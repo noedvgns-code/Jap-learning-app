@@ -94,7 +94,7 @@
     <div class="pied"><button class="bouton" onclick={() => { phase = "exerce"; haut(); }}>S'entraîner</button></div>
   {:else if signe}
     {#key n}
-      <div class="haut" data-signe={signe} data-palier={palier}>
+      <div class="haut" data-tour={n} data-signe={signe} data-palier={palier}>
         <p class="discret">{groupe.length - enJeu.length} {groupe.length - enJeu.length > 1 ? "signes sus" : "signe su"} sur {groupe.length}</p>
         {#if palier === 0}
           <h2>Quel signe entends-tu&#8239;?</h2>
@@ -115,8 +115,8 @@
         {:else}
           <h2>Écoute, puis écris-le de mémoire, en {ecriture(signe)}</h2>
           <Ecouter id={voixKana(signe)} quoi="ce son" lent />
-          <Tracer {signe} modele={vu} fini={(e) => (choix = !vu && e === 0 ? "su" : "repris")} />
-          {#if choix}<p aria-live="polite">{#if choix === "su"}<strong class="oui">Juste, de mémoire.</strong>{:else}Tu y es arrivé avec de l'aide. Il reviendra dans un instant.{/if}</p>{/if}
+          <Tracer {signe} modele={false} fini={(e, montre) => (choix = e || montre ? "repris" : "su")} />
+          {#if choix}<p aria-live="polite">{#if choix === "su"}<strong class="oui">Juste, de mémoire.</strong>{:else}Tracé jusqu'au bout. Il reviendra dans un instant, pour l'écrire d'un coup.{/if}</p>{/if}
         {/if}
       </div>
       <div class="pied">
@@ -125,7 +125,7 @@
           {#if vu}<div class="deux"><button class="bouton second" onclick={() => repond(false)}>Pas encore</button><button class="bouton" onclick={() => repond(true)}>Je l'avais</button></div>
           {:else}<button class="bouton" onclick={() => { vu = true; joue(voixKana(signe)); }}>Vérifier</button>{/if}
         {:else if choix}<button class="bouton" onclick={() => { if (choix === "su") repond(true); else { derniers = [...derniers, signe].slice(-2); choix = null; vu = false; n++; } }}>Suite</button>
-        {:else}{#if !vu}<button class="bouton second" onclick={() => (vu = true)}>Montre-moi le modèle</button>{/if}<button class="lien" onclick={() => { paliers[signe] = 3; choix = null; vu = false; n++; }}>Passer l'écriture de ce signe</button>{/if}
+        {:else}<button class="lien" onclick={() => { paliers[signe] = 3; choix = null; vu = false; n++; }}>Passer l'écriture de ce signe</button>{/if}
       </div>
     {/key}
   {:else if q}

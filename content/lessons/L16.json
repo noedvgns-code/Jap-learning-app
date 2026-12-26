@@ -50,7 +50,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l16-karaoke",
@@ -122,7 +122,7 @@
    "shows": [
     "te-forme"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l16-ii-desu-ne",
@@ -167,7 +167,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l16-nichiyoubi",
@@ -246,7 +246,7 @@
     "sorekara",
     "ni-iku"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l16-youfuku",
@@ -324,7 +324,7 @@
     "te-forme",
     "ni-iku"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l16-sugoi",
@@ -370,7 +370,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l16-tabe-ni",
@@ -426,7 +426,7 @@
    "shows": [
     "ni-iku"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l16-uchi-ni",
@@ -503,7 +503,7 @@
    "shows": [
     "ni-iku"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l16-zehi",
@@ -534,7 +534,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l16-doyoubi-nani",
@@ -582,7 +582,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l16-hiru-made",
@@ -633,7 +633,7 @@
     "te-forme",
     "ni-iku"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -670,7 +670,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l16-souji",
@@ -739,7 +739,7 @@
     "sorekara",
     "ni-iku"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -792,7 +792,7 @@
    "shows": [
     "te-forme"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -841,7 +841,7 @@
    "shows": [
     "ni-iku"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "yuki"
   },
   {
@@ -887,7 +887,7 @@
    "shows": [
     "ni-iku"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "ken"
   }
  ],

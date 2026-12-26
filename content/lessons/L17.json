@@ -46,7 +46,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l17-sakubun",
@@ -116,7 +116,7 @@
    "shows": [
     "kara-cause"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l17-nichiyoubi",
@@ -185,7 +185,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l17-amari",
@@ -217,7 +217,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l17-doushite",
@@ -246,7 +246,7 @@
    "shows": [
     "doushite"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l17-uta",
@@ -288,7 +288,7 @@
     "kara-cause",
     "amari-zenzen"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l17-daijoubu",
@@ -351,7 +351,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l17-ikimasu",
@@ -385,7 +385,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l17-satou",
@@ -415,7 +415,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l17-iranai",
@@ -466,7 +466,7 @@
     "kara-cause",
     "amari-zenzen"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -521,7 +521,7 @@
    "shows": [
     "amari-zenzen"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l17-sore-wa",
@@ -555,7 +555,7 @@
    "shows": [
     "doushite"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -625,7 +625,7 @@
    "shows": [
     "kara-cause"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l17-osokatta",
@@ -686,7 +686,7 @@
    "shows": [
     "kara-cause"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -715,7 +715,7 @@
    "shows": [
     "amari-zenzen"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -755,7 +755,7 @@
    "shows": [
     "amari-zenzen"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "yuki"
   }
  ],

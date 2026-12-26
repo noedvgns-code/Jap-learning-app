@@ -1,9 +1,9 @@
 <script lang="ts">
-  /** Écrire un signe trait par trait. `modele` : le dessin reste visible en dessous. */
+  /** Écrire un signe trait par trait. `modele` : le dessin reste visible en dessous. `fini` dit aussi si le tracé a été montré. */
   import { traces } from "./contenu.ts";
   import { COTE, juge, points, rang, type Pt } from "./traits.ts";
 
-  let { signe, modele, fini }: { signe: string; modele: boolean; fini: (erreurs: number) => void } = $props();
+  let { signe, modele, fini }: { signe: string; modele: boolean; fini: (erreurs: number, montre: boolean) => void } = $props();
   const chemins = $derived(traces[signe]!);
   const modeles = $derived(chemins.map((d) => points(d)));
   let faits = $state(0);
@@ -15,9 +15,10 @@
   let svg: SVGSVGElement;
   let stylet = false;
   let minuterie = 0;
+  let aide = false;
 
   const recommence = () => { clearTimeout(minuterie); faits = erreurs = surCeTrait = 0; message = ""; dessin = []; montre = -1; };
-  $effect(() => { void signe; void modele; recommence(); return () => clearTimeout(minuterie); });
+  $effect(() => { void signe; void modele; aide = false; recommence(); return () => clearTimeout(minuterie); });
 
   const pt = (e: PointerEvent): Pt => { const r = svg.getBoundingClientRect(); return [((e.clientX - r.left) / r.width) * COTE, ((e.clientY - r.top) / r.height) * COTE]; };
   function pose(e: PointerEvent) {
@@ -39,7 +40,7 @@
     dessin = [];
     if (v.ok) {
       faits++; surCeTrait = 0; message = "";
-      if (faits === chemins.length) fini(erreurs);
+      if (faits === chemins.length) fini(erreurs, aide);
     } else {
       erreurs++; surCeTrait++; message = v.message;
       if (surCeTrait >= 2) montre = faits;
@@ -48,6 +49,7 @@
   /** Montre les traits l'un après l'autre. */
   function demontre(i = 0) {
     clearTimeout(minuterie);
+    aide = true;
     if (!i) recommence();
     montre = i < chemins.length ? i : -1;
     faits = Math.min(i, chemins.length);

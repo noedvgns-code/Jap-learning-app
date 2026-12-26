@@ -51,7 +51,7 @@
     "author": "bunbuku"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l18-koucha",
@@ -117,7 +117,7 @@
     "yori",
     "no-hou-ga"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l18-keeki",
@@ -177,7 +177,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l18-amai-dochira",
@@ -217,7 +217,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l18-amai-yori",
@@ -266,7 +266,7 @@
    "shows": [
     "yori"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l18-amai-mono",
@@ -340,7 +340,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l18-kudamono",
@@ -381,7 +381,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l18-budou",
@@ -460,7 +460,7 @@
    "shows": [
     "ichiban"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l18-mikan",
@@ -521,7 +521,7 @@
    "shows": [
     "ichiban"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l18-niku-sakana",
@@ -569,7 +569,7 @@
     "author": "tommy_san"
    },
    "shows": [],
-   "review": "pending",
+   "review": "ok",
    "speaker": "yuki"
   },
   {
@@ -619,7 +619,7 @@
     "yori",
     "no-hou-ga"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -703,7 +703,7 @@
    "shows": [
     "ichiban"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "yuki"
   },
   {
@@ -742,7 +742,7 @@
    "shows": [
     "ichiban"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -827,7 +827,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l18-ocha",
@@ -866,7 +866,7 @@
    "shows": [
     "no-hou-ga"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -918,7 +918,7 @@
     "yori",
     "no-hou-ga"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "yuki"
   }
  ],
