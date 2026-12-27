@@ -271,7 +271,7 @@ Lecture : **titre** (lieu), situation, grammaire, kanji.
 - **L19 · À l'izakaya** (ruelle d'izakaya). Commander pour deux, avec les quantités.
   - Grammaire : compteurs 〜つ・〜人・〜本 ; quantité placée avant le verbe ; や・など (liste ouverte)
   - Kanji : 料 理 味 飯 品
-- **L20 · Pouvez-vous… ?** (yatai). Demander un service et remercier.
+- **L20 · Un petit service** (yatai). Demander un service et remercier.
   - Grammaire : 〜てください ; すみません・ありがとうございます (nuances) ; もう一度
   - Kanji : 手 口 目 耳 足
 - **L21 · Je peux ?** (temple de montagne). Demander une permission, comprendre une interdiction.

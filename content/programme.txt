@@ -22,7 +22,7 @@ Pourquoi ?|salon de thé|Expliquer un choix et demander une raison.|〜から (c
 Café ou thé ?|salon de thé|Comparer et choisir.|A は B より ; 〜のほうが ; いちばん|茶 肉 魚 野 菜
 #M4|Manger et demander|commander, demander un service, comprendre un refus poli
 À l'izakaya|ruelle d'izakaya|Commander pour deux, avec les quantités.|compteurs 〜つ・〜人・〜本 ; quantité placée avant le verbe ; や・など (liste ouverte)|料 理 味 飯 品
-Pouvez-vous… ?|yatai|Demander un service et remercier.|〜てください ; すみません・ありがとうございます (nuances) ; もう一度|手 口 目 耳 足
+Un petit service|yatai|Demander un service et remercier.|〜てください ; すみません・ありがとうございます (nuances) ; もう一度|手 口 目 耳 足
 Je peux ?|temple de montagne|Demander une permission, comprendre une interdiction.|〜てもいいですか ; 〜てはいけません|入 立 待 持 使
 Où habites-tu ?|rue de quartier|Dire où je vis et ce que je suis en train de faire.|〜ている (action en cours) ; 〜ている (état) ; まだ・もう|住 所 家 知 仕
 J'ai envie de…|festival d'été|Exprimer une envie ou un projet.|〜たい ; 〜がほしい ; 〜つもり|思 作 牛 鳥 色

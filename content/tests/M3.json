@@ -1,0 +1,3084 @@
+{
+ "id": "M3",
+ "place": "librairie",
+ "sentences": [
+  {
+   "id": "m3-zasshi",
+   "seg": [
+    {
+     "t": "雑誌",
+     "r": "ざっし",
+     "w": "1299400"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "新聞",
+     "r": "しんぶん",
+     "w": "1362360"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "ちょっと",
+     "w": "1163940"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Les magazines, j'aime bien. Les journaux, pas trop…",
+   "register": "poli",
+   "speaker": "ken",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ga-suki"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m3-kuni-uta",
+   "seg": [
+    {
+     "t": "いろいろ",
+     "w": "1587850"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "国",
+     "r": "くに",
+     "w": "1592250"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "歌",
+     "r": "うた",
+     "w": "1193180"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "J'aime les chansons de toutes sortes de pays.",
+   "register": "poli",
+   "speaker": "leo",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ga-suki",
+    "adj-na"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m3-donna-hon",
+   "seg": [
+    {
+     "t": "どんな",
+     "w": "1009330"
+    },
+    {
+     "t": "本",
+     "r": "ほん",
+     "w": "1522150"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "fr": "Quel genre de livres aimez-vous ?",
+   "register": "poli",
+   "speaker": "leo",
+   "origin": {
+    "type": "tatoeba",
+    "id": "11069523",
+    "author": "small_snow"
+   },
+   "shows": [
+    "donna",
+    "ga-suki"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m3-atatakai",
+   "seg": [
+    {
+     "t": "今日",
+     "r": "きょう",
+     "w": "1579110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "暖かい",
+     "r": "あたたかい",
+     "w": "1586420"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il fait doux aujourd'hui, n'est-ce pas ?",
+   "register": "poli",
+   "speaker": "sato",
+   "origin": {
+    "type": "tatoeba",
+    "id": "171546",
+    "author": "tommy_san"
+   },
+   "shows": [
+    "adj-i"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m3-ashita-yuki",
+   "seg": [
+    {
+     "t": "明日",
+     "r": "あした",
+     "w": "1584660"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "雪",
+     "r": "ゆき",
+     "w": "1386500"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "降ります",
+     "r": "ふります",
+     "w": "1282790"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Demain, il va neiger, tu sais.",
+   "register": "poli",
+   "speaker": "leo",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "m3-hotel",
+   "seg": [
+    {
+     "t": "ホテル",
+     "w": "1122650"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "静か",
+     "r": "しずか",
+     "w": "1381820"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "でも",
+     "w": "1008460"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "天気",
+     "r": "てんき",
+     "w": "1438690"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "曇り",
+     "r": "くもり",
+     "w": "1592340"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "L'hôtel était calme. Mais le temps était couvert.",
+   "register": "poli",
+   "speaker": "ken",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "na-nom-passe"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m3-natsuyasumi",
+   "seg": [
+    {
+     "t": "夏休み",
+     "r": "なつやすみ",
+     "w": "1191420"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どう",
+     "w": "1008910"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Comment se sont passées vos vacances d'été ?",
+   "register": "poli",
+   "speaker": "leo",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "dou-deshita-ka"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m3-yuube",
+   "seg": [
+    {
+     "t": "ゆうべ",
+     "w": "1542640"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "晩ご飯",
+     "r": "ばんごはん",
+     "w": "1601340"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "食べて",
+     "r": "たべて",
+     "w": "1358280"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "シャワー",
+     "w": "1061820"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "浴びて",
+     "r": "あびて",
+     "w": "1547450"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "寝ました",
+     "r": "ねました",
+     "w": "1360010"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Hier soir, j'ai dîné, j'ai pris une douche et je me suis couchée.",
+   "register": "poli",
+   "speaker": "yuki",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "te-forme"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m3-oyoide",
+   "seg": [
+    {
+     "t": "海",
+     "r": "うみ",
+     "w": "1201190"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "泳いで",
+     "r": "およいで",
+     "w": "1174340"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "それから",
+     "w": "1006980"
+    },
+    {
+     "t": "昼ご飯",
+     "r": "ひるごはん",
+     "w": "1602340"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "食べました",
+     "r": "たべました",
+     "w": "1358280"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "J'ai nagé dans la mer, et ensuite j'ai déjeuné.",
+   "register": "poli",
+   "speaker": "leo",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "te-forme"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m3-shashin",
+   "seg": [
+    {
+     "t": "公園",
+     "r": "こうえん",
+     "w": "1273270"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "写真",
+     "r": "しゃしん",
+     "w": "1321900"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "撮り",
+     "r": "とり",
+     "w": "1298790"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je vais au parc prendre des photos.",
+   "register": "poli",
+   "speaker": "leo",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ni-iku"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m3-kaimono",
+   "seg": [
+    {
+     "t": "今日",
+     "r": "きょう",
+     "w": "1579110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "買い物",
+     "r": "かいもの",
+     "w": "1589730"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "明日",
+     "r": "あした",
+     "w": "1584660"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "雨",
+     "r": "あめ",
+     "w": "1171900"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Aujourd'hui, je vais faire des courses. C'est qu'il va pleuvoir demain.",
+   "register": "poli",
+   "speaker": "sato",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "kara-cause"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m3-konshuu",
+   "seg": [
+    {
+     "t": "先週",
+     "r": "せんしゅう",
+     "w": "1387870"
+    },
+    {
+     "t": "より"
+    },
+    {
+     "t": "今週",
+     "r": "こんしゅう",
+     "w": "1289220"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "方",
+     "r": "ほう",
+     "w": "1516930"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "忙しい",
+     "r": "いそがしい",
+     "w": "1519290"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je suis plus occupé cette semaine que la semaine dernière.",
+   "register": "poli",
+   "speaker": "ken",
+   "origin": {
+    "type": "tatoeba",
+    "id": "12982182",
+    "author": "small_snow"
+   },
+   "shows": [
+    "yori",
+    "no-hou-ga"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m3-soccer",
+   "seg": [
+    {
+     "t": "スポーツ",
+     "w": "1073210"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "w": "1423310"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "サッカー",
+     "w": "1056700"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "一番",
+     "r": "いちばん",
+     "w": "1165970"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "De tous les sports, c'est le football que je préfère.",
+   "register": "poli",
+   "speaker": "leo",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ichiban"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "m3-umi-yama",
+   "seg": [
+    {
+     "t": "海",
+     "r": "うみ",
+     "w": "1201190"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "山",
+     "r": "やま",
+     "w": "1302680"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "どちら",
+     "w": "1189360"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "La mer ou la montagne, qu'est-ce que vous préférez ?",
+   "register": "poli",
+   "speaker": "leo",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ga-suki"
+   ],
+   "review": "pending"
+  }
+ ],
+ "questions": [
+  {
+   "lesson": "L13",
+   "exercise": {
+    "id": "m3-q01",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Au rayon presse de la librairie, Ken te parle de ses goûts. Écoute : que te dit-il ?",
+    "sentence": "m3-zasshi",
+    "listen": true,
+    "because": "は oppose les deux choses. {雑誌|ざっし}は{好|す}きです : « les magazines, j'aime bien ». {新聞|しんぶん}はちょっと…… : « les journaux, pas trop ». La phrase reste en suspens, ce qui évite le mot {嫌|きら}い, plus net.",
+    "options": [
+     {
+      "text": "Il aime les magazines, mais pas trop les journaux.",
+      "correct": true
+     },
+     {
+      "text": "Il aime les journaux, mais pas trop les magazines.",
+      "correct": false,
+      "why": "Les deux sont inversés. Ce qu'il dit aimer, avec すきです, ce sont les magazines, ざっし. Les journaux, しんぶん, sont suivis de ちょっと."
+     },
+     {
+      "text": "Il aime les magazines, et il aime aussi un peu les journaux.",
+      "correct": false,
+      "why": "Ici, ちょっと ne veut pas dire « j'aime un peu ». Laissée en suspens après は, la phrase dit que la chose ne lui plaît pas trop."
+     },
+     {
+      "text": "Il aime les journaux, et il aime aussi un peu les magazines.",
+      "correct": false,
+      "why": "Ce qu'il aime, ce sont les magazines, ざっし. Les journaux, しんぶん, sont suivis de ちょっと……, « pas trop »."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L13",
+   "exercise": {
+    "id": "m3-q02",
+    "part": "B",
+    "type": "order",
+    "instruction": "Mme Satō te parle musique. Dis-lui que tu aimes les chansons de toutes sortes de pays, dans l'ordre de base.",
+    "sentence": "m3-kuni-uta",
+    "because": "La chose aimée, {歌|うた}, prend が, puis vient {好|す}きです. Devant elle, いろいろな{国|くに}の dit de quelles chansons il s'agit : « de toutes sortes de pays ». な relie いろいろ au nom {国|くに}.",
+    "pieces": [
+     "{国|くに}",
+     "が",
+     "な",
+     "{歌|うた}",
+     "{好|す}きです",
+     "いろいろ",
+     "の"
+    ],
+    "accepted": [
+     [
+      "いろいろ",
+      "な",
+      "{国|くに}",
+      "の",
+      "{歌|うた}",
+      "が",
+      "{好|す}きです"
+     ]
+    ],
+    "mistakes": [
+     {
+      "order": [
+       "{国|くに}",
+       "の",
+       "いろいろ",
+       "な",
+       "{歌|うた}",
+       "が",
+       "{好|す}きです"
+      ],
+      "why": "La phrase est correcte, mais elle veut dire « j'aime toutes sortes de chansons du pays ». Pour parler de plusieurs pays, いろいろな se place devant {国|くに}."
+     },
+     {
+      "order": [
+       "いろいろ",
+       "な",
+       "{歌|うた}",
+       "の",
+       "{国|くに}",
+       "が",
+       "{好|す}きです"
+      ],
+      "why": "Le nom principal vient après の. Ici, tu dis que tu aimes des pays, ceux qui ont toutes sortes de chansons, et non les chansons."
+     },
+     {
+      "order": [
+       "{国|くに}",
+       "の",
+       "{歌|うた}",
+       "が",
+       "いろいろ",
+       "な",
+       "{好|す}きです"
+      ],
+      "why": "な relie いろいろ au nom qu'il précise. Devant {好|す}きです, il n'y a pas de nom à préciser."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L13",
+   "exercise": {
+    "id": "m3-q03",
+    "part": "B",
+    "type": "input",
+    "instruction": "À la librairie, tu croises Mme Satō, qui tient un livre. Demande-lui, avec {好|す}き, quel genre de livres elle aime.",
+    "sentence": "m3-donna-hon",
+    "because": "どんな se place devant le nom : どんな{本|ほん}, « quel genre de livre ». La chose aimée prend が, puis {好|す}きですか.",
+    "accepted": [
+     "どんな本が好きですか",
+     "どんな本がすきですか",
+     "どんな本がお好きですか",
+     "どんな本がおすきですか",
+     "どんな本が好きなんですか",
+     "どんな本がすきなんですか",
+     "どんなほんが好きですか",
+     "どんなほんがすきですか",
+     "どんなほんがお好きですか",
+     "どんなほんがおすきですか",
+     "どんなほんが好きなんですか",
+     "どんなほんがすきなんですか",
+     "佐藤さんはどんな本が好きですか",
+     "佐藤さんはどんな本がすきですか",
+     "佐藤さんはどんな本がお好きですか",
+     "佐藤さんはどんな本がおすきですか",
+     "佐藤さんはどんな本が好きなんですか",
+     "佐藤さんはどんな本がすきなんですか",
+     "佐藤さんはどんなほんが好きですか",
+     "佐藤さんはどんなほんがすきですか",
+     "佐藤さんはどんなほんがお好きですか",
+     "佐藤さんはどんなほんがおすきですか",
+     "佐藤さんはどんなほんが好きなんですか",
+     "佐藤さんはどんなほんがすきなんですか",
+     "さとうさんはどんな本が好きですか",
+     "さとうさんはどんな本がすきですか",
+     "さとうさんはどんな本がお好きですか",
+     "さとうさんはどんな本がおすきですか",
+     "さとうさんはどんな本が好きなんですか",
+     "さとうさんはどんな本がすきなんですか",
+     "さとうさんはどんなほんが好きですか",
+     "さとうさんはどんなほんがすきですか",
+     "さとうさんはどんなほんがお好きですか",
+     "さとうさんはどんなほんがおすきですか",
+     "さとうさんはどんなほんが好きなんですか",
+     "さとうさんはどんなほんがすきなんですか",
+     "すみません、どんな本が好きですか",
+     "すみません、どんな本がすきですか",
+     "すみません、どんな本がお好きですか",
+     "すみません、どんな本がおすきですか",
+     "すみません、どんな本が好きなんですか",
+     "すみません、どんな本がすきなんですか",
+     "すみません、どんなほんが好きですか",
+     "すみません、どんなほんがすきですか",
+     "すみません、どんなほんがお好きですか",
+     "すみません、どんなほんがおすきですか",
+     "すみません、どんなほんが好きなんですか",
+     "すみません、どんなほんがすきなんですか",
+     "こんにちは。どんな本が好きですか",
+     "こんにちは。どんな本がすきですか",
+     "こんにちは。どんな本がお好きですか",
+     "こんにちは。どんな本がおすきですか",
+     "こんにちは。どんな本が好きなんですか",
+     "こんにちは。どんな本がすきなんですか",
+     "こんにちは。どんなほんが好きですか",
+     "こんにちは。どんなほんがすきですか",
+     "こんにちは。どんなほんがお好きですか",
+     "こんにちは。どんなほんがおすきですか",
+     "こんにちは。どんなほんが好きなんですか",
+     "こんにちは。どんなほんがすきなんですか",
+     "佐藤さん、どんな本が好きですか",
+     "佐藤さん、どんな本がすきですか",
+     "佐藤さん、どんな本がお好きですか",
+     "佐藤さん、どんな本がおすきですか",
+     "佐藤さん、どんな本が好きなんですか",
+     "佐藤さん、どんな本がすきなんですか",
+     "佐藤さん、どんなほんが好きですか",
+     "佐藤さん、どんなほんがすきですか",
+     "佐藤さん、どんなほんがお好きですか",
+     "佐藤さん、どんなほんがおすきですか",
+     "佐藤さん、どんなほんが好きなんですか",
+     "佐藤さん、どんなほんがすきなんですか",
+     "さとうさん、どんな本が好きですか",
+     "さとうさん、どんな本がすきですか",
+     "さとうさん、どんな本がお好きですか",
+     "さとうさん、どんな本がおすきですか",
+     "さとうさん、どんな本が好きなんですか",
+     "さとうさん、どんな本がすきなんですか",
+     "さとうさん、どんなほんが好きですか",
+     "さとうさん、どんなほんがすきですか",
+     "さとうさん、どんなほんがお好きですか",
+     "さとうさん、どんなほんがおすきですか",
+     "さとうさん、どんなほんが好きなんですか",
+     "さとうさん、どんなほんがすきなんですか",
+     "本はどんなのが好きですか",
+     "本はどんなのがすきですか",
+     "本はどんなのがお好きですか",
+     "ほんはどんなのが好きですか",
+     "ほんはどんなのがすきですか",
+     "ほんはどんなのがお好きですか",
+     "どういう本が好きですか",
+     "どういう本がすきですか",
+     "どういう本がお好きですか",
+     "どんな種類の本が好きですか",
+     "どんな種類の本がすきですか",
+     "どんな種類の本がお好きですか",
+     "なんの本が好きですか",
+     "なんの本がすきですか",
+     "なんの本がお好きですか",
+     "何の本が好きですか",
+     "何の本がすきですか",
+     "何の本がお好きですか"
+    ],
+    "mistakes": [
+     {
+      "text": "どんなの本が好きですか",
+      "why": "どんな se place directement devant le nom, sans の."
+     },
+     {
+      "text": "どんな本を好きですか",
+      "why": "{好|す}き est un adjectif, pas un verbe : ce qu'on aime prend が."
+     },
+     {
+      "text": "どの本が好きですか",
+      "why": "どの fait choisir parmi des livres précis : « lequel de ces livres ? ». Pour le genre, c'est どんな."
+     },
+     {
+      "text": "どんな本が好きです",
+      "why": "Sans か, ce n'est pas présenté comme une question."
+     },
+     {
+      "text": "本が好きですか",
+      "why": "Tu lui demandes si elle aime les livres, pas quel genre de livres."
+     },
+     {
+      "text": "あなたはどんな本が好きですか",
+      "why": "Tu connais son nom : on évite あなた. Dis {佐藤|さとう}さんは, ou rien."
+     },
+     {
+      "text": "どんな本を読みますか",
+      "why": "La question est juste, « quel genre de livres lisez-vous ? », mais on te demandait {好|す}き."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L14",
+   "exercise": {
+    "id": "m3-q04",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Devant la librairie, Mme Satō te parle du temps. Écoute : que dit-elle ?",
+    "sentence": "m3-atatakai",
+    "listen": true,
+    "because": "{暖|あたた}かい dit une douceur agréable, et {今日|きょう} veut dire « aujourd'hui ». ですね invite à être d'accord.",
+    "options": [
+     {
+      "text": "Il fait doux aujourd'hui.",
+      "correct": true
+     },
+     {
+      "text": "Il fait très chaud aujourd'hui.",
+      "correct": false,
+      "why": "La chaleur qui accable se dit あつい. Tu as entendu あたたかい, une douceur agréable."
+     },
+     {
+      "text": "Il fera doux demain.",
+      "correct": false,
+      "why": "Tu as entendu きょう, aujourd'hui. Demain se dit あした."
+     },
+     {
+      "text": "Il fera très chaud demain.",
+      "correct": false,
+      "why": "Tu as entendu きょう, aujourd'hui, et あたたかい, doux. « Demain » se dit あした, et la forte chaleur あつい."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L14",
+   "exercise": {
+    "id": "m3-q05",
+    "part": "B",
+    "type": "input",
+    "instruction": "C'est l'été. Mme Satō te demande : お{部屋|へや}は{涼|すず}しいですか。 Non, il ne fait pas frais dans ta chambre. Réponds poliment avec {涼|すず}しい.",
+    "because": "{涼|すず}しい est un adjectif en い : enlève le い final et ajoute くないです, ce qui donne {涼|すず}しくないです. On peut commencer par いいえ.",
+    "accepted": [
+     "涼しくないです",
+     "すずしくないです",
+     "涼しくありません",
+     "すずしくありません",
+     "あまり涼しくないです",
+     "あまりすずしくないです",
+     "あまり涼しくありません",
+     "全然涼しくないです",
+     "ぜんぜんすずしくないです",
+     "部屋は涼しくないです",
+     "部屋はすずしくないです",
+     "部屋は涼しくありません",
+     "部屋はすずしくありません",
+     "部屋はあまり涼しくないです",
+     "部屋はあまりすずしくないです",
+     "部屋はあまり涼しくありません",
+     "部屋は全然涼しくないです",
+     "部屋はぜんぜんすずしくないです",
+     "へやは涼しくないです",
+     "へやはすずしくないです",
+     "へやは涼しくありません",
+     "へやはすずしくありません",
+     "へやはあまり涼しくないです",
+     "へやはあまりすずしくないです",
+     "へやはあまり涼しくありません",
+     "へやは全然涼しくないです",
+     "へやはぜんぜんすずしくないです",
+     "私の部屋は涼しくないです",
+     "私の部屋はすずしくないです",
+     "私の部屋は涼しくありません",
+     "私の部屋はすずしくありません",
+     "私の部屋はあまり涼しくないです",
+     "私の部屋はあまりすずしくないです",
+     "私の部屋はあまり涼しくありません",
+     "私の部屋は全然涼しくないです",
+     "私の部屋はぜんぜんすずしくないです",
+     "わたしのへやは涼しくないです",
+     "わたしのへやはすずしくないです",
+     "わたしのへやは涼しくありません",
+     "わたしのへやはすずしくありません",
+     "わたしのへやはあまり涼しくないです",
+     "わたしのへやはあまりすずしくないです",
+     "わたしのへやはあまり涼しくありません",
+     "わたしのへやは全然涼しくないです",
+     "わたしのへやはぜんぜんすずしくないです",
+     "いいえ、涼しくないです",
+     "いいえ、すずしくないです",
+     "いいえ、涼しくありません",
+     "いいえ、すずしくありません",
+     "いいえ、あまり涼しくないです",
+     "いいえ、あまりすずしくないです",
+     "いいえ、あまり涼しくありません",
+     "いいえ、全然涼しくないです",
+     "いいえ、ぜんぜんすずしくないです",
+     "いいえ、部屋は涼しくないです",
+     "いいえ、部屋はすずしくないです",
+     "いいえ、部屋は涼しくありません",
+     "いいえ、部屋はすずしくありません",
+     "いいえ、部屋はあまり涼しくないです",
+     "いいえ、部屋はあまりすずしくないです",
+     "いいえ、部屋はあまり涼しくありません",
+     "いいえ、部屋は全然涼しくないです",
+     "いいえ、部屋はぜんぜんすずしくないです",
+     "いいえ、へやは涼しくないです",
+     "いいえ、へやはすずしくないです",
+     "いいえ、へやは涼しくありません",
+     "いいえ、へやはすずしくありません",
+     "いいえ、へやはあまり涼しくないです",
+     "いいえ、へやはあまりすずしくないです",
+     "いいえ、へやはあまり涼しくありません",
+     "いいえ、へやは全然涼しくないです",
+     "いいえ、へやはぜんぜんすずしくないです",
+     "いいえ、私の部屋は涼しくないです",
+     "いいえ、私の部屋はすずしくないです",
+     "いいえ、私の部屋は涼しくありません",
+     "いいえ、私の部屋はすずしくありません",
+     "いいえ、私の部屋はあまり涼しくないです",
+     "いいえ、私の部屋はあまりすずしくないです",
+     "いいえ、私の部屋はあまり涼しくありません",
+     "いいえ、私の部屋は全然涼しくないです",
+     "いいえ、私の部屋はぜんぜんすずしくないです",
+     "いいえ、わたしのへやは涼しくないです",
+     "いいえ、わたしのへやはすずしくないです",
+     "いいえ、わたしのへやは涼しくありません",
+     "いいえ、わたしのへやはすずしくありません",
+     "いいえ、わたしのへやはあまり涼しくないです",
+     "いいえ、わたしのへやはあまりすずしくないです",
+     "いいえ、わたしのへやはあまり涼しくありません",
+     "いいえ、わたしのへやは全然涼しくないです",
+     "いいえ、わたしのへやはぜんぜんすずしくないです",
+     "いえ、涼しくないです",
+     "いえ、すずしくないです",
+     "いえ、涼しくありません",
+     "いえ、すずしくありません",
+     "いえ、あまり涼しくないです",
+     "いえ、あまりすずしくないです",
+     "いえ、あまり涼しくありません",
+     "いえ、全然涼しくないです",
+     "いえ、ぜんぜんすずしくないです",
+     "いえ、部屋は涼しくないです",
+     "いえ、部屋はすずしくないです",
+     "いえ、部屋は涼しくありません",
+     "いえ、部屋はすずしくありません",
+     "いえ、部屋はあまり涼しくないです",
+     "いえ、部屋はあまりすずしくないです",
+     "いえ、部屋はあまり涼しくありません",
+     "いえ、部屋は全然涼しくないです",
+     "いえ、部屋はぜんぜんすずしくないです",
+     "いえ、へやは涼しくないです",
+     "いえ、へやはすずしくないです",
+     "いえ、へやは涼しくありません",
+     "いえ、へやはすずしくありません",
+     "いえ、へやはあまり涼しくないです",
+     "いえ、へやはあまりすずしくないです",
+     "いえ、へやはあまり涼しくありません",
+     "いえ、へやは全然涼しくないです",
+     "いえ、へやはぜんぜんすずしくないです",
+     "いえ、私の部屋は涼しくないです",
+     "いえ、私の部屋はすずしくないです",
+     "いえ、私の部屋は涼しくありません",
+     "いえ、私の部屋はすずしくありません",
+     "いえ、私の部屋はあまり涼しくないです",
+     "いえ、私の部屋はあまりすずしくないです",
+     "いえ、私の部屋はあまり涼しくありません",
+     "いえ、私の部屋は全然涼しくないです",
+     "いえ、私の部屋はぜんぜんすずしくないです",
+     "いえ、わたしのへやは涼しくないです",
+     "いえ、わたしのへやはすずしくないです",
+     "いえ、わたしのへやは涼しくありません",
+     "いえ、わたしのへやはすずしくありません",
+     "いえ、わたしのへやはあまり涼しくないです",
+     "いえ、わたしのへやはあまりすずしくないです",
+     "いえ、わたしのへやはあまり涼しくありません",
+     "いえ、わたしのへやは全然涼しくないです",
+     "いえ、わたしのへやはぜんぜんすずしくないです",
+     "涼しくないですよ",
+     "すずしくないですよ",
+     "涼しくありませんよ",
+     "涼しくないんです",
+     "涼しくはないです",
+     "すずしくはないです",
+     "涼しくないです。暑いです",
+     "すずしくないです。あついです",
+     "涼しくないです。暑いですよ",
+     "いいえ、涼しくないですよ",
+     "いいえ、すずしくないですよ",
+     "いいえ、涼しくありませんよ",
+     "いいえ、涼しくないんです",
+     "いいえ、涼しくはないです",
+     "いいえ、すずしくはないです",
+     "いいえ、涼しくないです。暑いです",
+     "いいえ、すずしくないです。あついです",
+     "いいえ、涼しくないです。暑いですよ",
+     "いえ、涼しくないですよ",
+     "いえ、すずしくないですよ",
+     "いえ、涼しくありませんよ",
+     "いえ、涼しくないんです",
+     "いえ、涼しくはないです",
+     "いえ、すずしくはないです",
+     "いえ、涼しくないです。暑いです",
+     "いえ、すずしくないです。あついです",
+     "いえ、涼しくないです。暑いですよ"
+    ],
+    "mistakes": [
+     {
+      "text": "いいえ、涼しいじゃないです",
+      "why": "じゃないです va avec les noms et les adjectifs en な. {涼|すず}しい finit en い : {涼|すず}しくないです."
+     },
+     {
+      "text": "いいえ、涼しいくないです",
+      "why": "Il faut d'abord enlever le い final, puis ajouter くないです."
+     },
+     {
+      "text": "いいえ、涼しくないでした",
+      "why": "くないでした n'est pas une forme correcte, et la question porte sur le présent."
+     },
+     {
+      "text": "はい、涼しくないです",
+      "why": "La question est « fait-il frais ? ». Pour dire qu'il ne fait pas frais, réponds いいえ, pas はい."
+     },
+     {
+      "text": "いいえ、涼しくない",
+      "why": "Sans です, c'est familier. Avec Mme Satō, garde です."
+     },
+     {
+      "text": "いいえ、暑いです",
+      "why": "La phrase est juste, « non, il fait chaud », mais on te demandait de nier {涼|すず}しい."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L14",
+   "exercise": {
+    "id": "m3-q06",
+    "part": "B",
+    "type": "choice",
+    "instruction": "D'après la météo, il va neiger demain. Complète ce que tu annonces à Yuki : {明日|あした}、{雪|ゆき}が＿よ。",
+    "sentence": "m3-ashita-yuki",
+    "because": "La neige, comme la pluie, « tombe » : {雪|ゆき}が{降|ふ}ります. Ce qui tombe prend が.",
+    "options": [
+     {
+      "text": "{降|ふ}ります",
+      "correct": true
+     },
+     {
+      "text": "{吹|ふ}きます",
+      "correct": false,
+      "why": "{吹|ふ}きます s'emploie pour le vent : {風|かぜ}が{吹|ふ}きます. La neige, elle, « tombe »."
+     },
+     {
+      "text": "{差|さ}します",
+      "correct": false,
+      "why": "{差|さ}します, c'est ouvrir un parapluie au-dessus de soi : {傘|かさ}を{差|さ}します."
+     },
+     {
+      "text": "{晴|は}れます",
+      "correct": false,
+      "why": "{晴|は}れます veut dire que le ciel se dégage : ce n'est pas un verbe pour la neige."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L15",
+   "exercise": {
+    "id": "m3-q07",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Ken te parle de son voyage. Écoute : qu'en dit-il ?",
+    "sentence": "m3-hotel",
+    "listen": true,
+    "because": "Après un adjectif en な ({静|しず}か) comme après un nom ({曇|くも}り), c'est です qui passe au passé : でした. でも, « mais », ouvre la seconde phrase.",
+    "options": [
+     {
+      "text": "L'hôtel était calme, mais le temps était couvert.",
+      "correct": true
+     },
+     {
+      "text": "L'hôtel était calme, mais il a plu.",
+      "correct": false,
+      "why": "La pluie se dit あめ. Tu as entendu くもり, le temps couvert."
+     },
+     {
+      "text": "L'hôtel était joli, mais le temps était couvert.",
+      "correct": false,
+      "why": "« Joli » se dit きれい. Tu as entendu しずか, calme."
+     },
+     {
+      "text": "L'hôtel était joli, mais il a plu.",
+      "correct": false,
+      "why": "Tu as entendu しずか, calme, puis くもり, le temps couvert."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L15",
+   "exercise": {
+    "id": "m3-q08",
+    "part": "B",
+    "type": "order",
+    "instruction": "Demande à Ken comment se sont passées ses vacances d'été. Dans l'ordre de base, en commençant par les vacances.",
+    "sentence": "m3-natsuyasumi",
+    "because": "Ce dont on parle, {夏休|なつやす}み, puis は ; ensuite どう, « comment », でした au passé, et か pour la question.",
+    "pieces": [
+     "か",
+     "どう",
+     "は",
+     "でした",
+     "{夏休|なつやす}み"
+    ],
+    "accepted": [
+     [
+      "{夏休|なつやす}み",
+      "は",
+      "どう",
+      "でした",
+      "か"
+     ]
+    ],
+    "mistakes": [
+     {
+      "order": [
+       "どう",
+       "でした",
+       "か",
+       "{夏休|なつやす}み",
+       "は"
+      ],
+      "why": "À l'oral, on peut ajouter le sujet après coup, mais on te demandait de commencer par les vacances."
+     },
+     {
+      "order": [
+       "どう",
+       "は",
+       "{夏休|なつやす}み",
+       "でした",
+       "か"
+      ],
+      "why": "は suit ce dont tu parles, les vacances. どう, « comment », vient ensuite, devant でした."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L15",
+   "exercise": {
+    "id": "m3-q09",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Yuki te demande : アニメはどうでしたか。 L'animé était intéressant, et les dessins étaient beaux. Réponds-lui.",
+    "because": "{面白|おもしろ}い est un adjectif en い : {面白|おもしろ}かったです. きれい est un adjectif en な, malgré son い : きれいでした.",
+    "options": [
+     {
+      "text": "{面白|おもしろ}かったです。{絵|え}もきれいでした。",
+      "correct": true
+     },
+     {
+      "text": "{面白|おもしろ}いでした。{絵|え}もきれいでした。",
+      "correct": false,
+      "why": "Un adjectif en い se met lui-même au passé : {面白|おもしろ}かったです. On ne met pas です au passé après lui."
+     },
+     {
+      "text": "{面白|おもしろ}かったです。{絵|え}もきれかったです。",
+      "correct": false,
+      "why": "きれい finit par い, mais c'est un adjectif en な : son passé est きれいでした."
+     },
+     {
+      "text": "{面白|おもしろ}いでした。{絵|え}もきれかったです。",
+      "correct": false,
+      "why": "Les deux formes sont échangées : {面白|おもしろ}い prend かった, et きれい prend でした."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L16",
+   "exercise": {
+    "id": "m3-q10",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Yuki te raconte sa soirée. Écoute : dans quel ordre a-t-elle fait les choses ?",
+    "sentence": "m3-yuube",
+    "listen": true,
+    "because": "Les formes en て, {食|た}べて puis {浴|あ}びて, enchaînent les actions dans l'ordre. Elles ne disent pas le temps : c'est le dernier verbe, {寝|ね}ました, qui met toute la phrase au passé.",
+    "options": [
+     {
+      "text": "Elle a dîné, puis pris une douche, puis elle s'est couchée.",
+      "correct": true
+     },
+     {
+      "text": "Elle a pris une douche, puis dîné, puis elle s'est couchée.",
+      "correct": false,
+      "why": "L'ordre des verbes est celui des actions : たべて vient avant あびて. Elle a dîné d'abord."
+     },
+     {
+      "text": "Elle va dîner, puis prendre une douche, puis se coucher.",
+      "correct": false,
+      "why": "La phrase finit par ねました, un passé : tout est déjà fait."
+     },
+     {
+      "text": "Elle va prendre une douche, puis dîner, puis se coucher.",
+      "correct": false,
+      "why": "Elle a dîné avant la douche, et ねました, à la fin, met tout au passé."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L16",
+   "exercise": {
+    "id": "m3-q11",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Raconte à Ken : « J'ai nagé dans la mer, et ensuite j'ai déjeuné. » Complète : {海|うみ}で＿、それから{昼ご飯|ひるごはん}を{食|た}べました。",
+    "sentence": "m3-oyoide",
+    "because": "{泳|およ}ぐ finit par ぐ : sa forme en て est {泳|およ}いで.",
+    "options": [
+     {
+      "text": "{泳|およ}いで",
+      "correct": true
+     },
+     {
+      "text": "{泳|およ}いて",
+      "correct": false,
+      "why": "いて est d'ordinaire la forme des verbes en く, comme {歩|ある}く, {歩|ある}いて. {泳|およ}ぐ finit par ぐ : いで."
+     },
+     {
+      "text": "{泳|およ}んで",
+      "correct": false,
+      "why": "んで va avec les verbes en む, ぶ et ぬ, comme {休|やす}む, {休|やす}んで."
+     },
+     {
+      "text": "{泳|およ}って",
+      "correct": false,
+      "why": "って va avec les verbes en う, つ et る du groupe 1, comme {会|あ}う, {会|あ}って."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L16",
+   "exercise": {
+    "id": "m3-q12",
+    "part": "B",
+    "type": "order",
+    "instruction": "Yuki te demande où tu vas. Dis-lui que tu vas au parc prendre des photos. Commence par le lieu.",
+    "sentence": "m3-shashin",
+    "because": "Le lieu prend へ. Le but du déplacement se forme avec {撮|と}ります sans ます, suivi de に : {撮|と}りに{行|い}きます, « aller prendre ».",
+    "pieces": [
+     "に",
+     "{写真|しゃしん}",
+     "{行|い}きます",
+     "{公園|こうえん}",
+     "を",
+     "{撮|と}り",
+     "へ"
+    ],
+    "accepted": [
+     [
+      "{公園|こうえん}",
+      "へ",
+      "{写真|しゃしん}",
+      "を",
+      "{撮|と}り",
+      "に",
+      "{行|い}きます"
+     ]
+    ],
+    "mistakes": [
+     {
+      "order": [
+       "{写真|しゃしん}",
+       "を",
+       "{撮|と}り",
+       "に",
+       "{公園|こうえん}",
+       "へ",
+       "{行|い}きます"
+      ],
+      "why": "La phrase est juste, mais on te demandait de commencer par le lieu."
+     },
+     {
+      "order": [
+       "{公園|こうえん}",
+       "へ",
+       "{写真|しゃしん}",
+       "に",
+       "{撮|と}り",
+       "を",
+       "{行|い}きます"
+      ],
+      "why": "Les particules sont échangées : を suit ce qu'on photographie, {写真|しゃしん}, et に suit {撮|と}り, le but."
+     },
+     {
+      "order": [
+       "{公園|こうえん}",
+       "を",
+       "{写真|しゃしん}",
+       "へ",
+       "{撮|と}り",
+       "に",
+       "{行|い}きます"
+      ],
+      "why": "へ suit le lieu où l'on va, {公園|こうえん}, et を ce qu'on prend, {写真|しゃしん}."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L17",
+   "exercise": {
+    "id": "m3-q13",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Mme Satō t'explique son programme. Écoute : que dit-elle ?",
+    "sentence": "m3-kaimono",
+    "listen": true,
+    "because": "La raison peut arriver dans une seconde phrase, fermée par から : {明日|あした}は{雨|あめ}ですから, « c'est qu'il va pleuvoir demain ».",
+    "options": [
+     {
+      "text": "Elle fait ses courses aujourd'hui parce qu'il va pleuvoir demain.",
+      "correct": true
+     },
+     {
+      "text": "Elle fera ses courses demain parce qu'il pleut aujourd'hui.",
+      "correct": false,
+      "why": "Les jours sont inversés : きょう va avec les courses, あした avec la pluie, et から ferme la raison."
+     },
+     {
+      "text": "Elle fait ses courses aujourd'hui parce qu'il va faire beau demain.",
+      "correct": false,
+      "why": "Tu as entendu あめ, la pluie. Le beau temps se dit はれ."
+     },
+     {
+      "text": "Elle fera ses courses demain parce qu'il fait beau aujourd'hui.",
+      "correct": false,
+      "why": "Les courses sont pour aujourd'hui, きょう, et la raison est la pluie, あめ, de demain."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L17",
+   "exercise": {
+    "id": "m3-q14",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Ken te dit : テレビはあまり{見|み}ません。 Que veut-il dire ?",
+    "because": "Avec un verbe à la forme négative, あまり veut dire « pas beaucoup, pas souvent ».",
+    "options": [
+     {
+      "text": "Il ne regarde pas beaucoup la télé.",
+      "correct": true
+     },
+     {
+      "text": "Il ne regarde jamais la télé.",
+      "correct": false,
+      "why": "« Pas du tout » se dit avec {全然|ぜんぜん}. あまり dit « pas beaucoup » : il peut la regarder un peu."
+     },
+     {
+      "text": "Il regarde trop la télé.",
+      "correct": false,
+      "why": "{見|み}ません est négatif. Avec une négation, あまり veut dire « pas beaucoup », pas « trop »."
+     },
+     {
+      "text": "Il n'a pas beaucoup regardé la télé hier.",
+      "correct": false,
+      "why": "{見|み}ません n'est pas un passé, et rien ne parle d'hier. Le passé serait {見|み}ませんでした."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L17",
+   "exercise": {
+    "id": "m3-q15",
+    "part": "B",
+    "type": "input",
+    "instruction": "À la librairie, Yuki te montre un livre. Tu lui dis : この{本|ほん}は{読|よ}みません。 Elle demande : どうしてですか。 Réponds poliment : « parce que c'est difficile ».",
+    "because": "どうして demande la raison. Tu réponds avec la raison, {難|むずか}しいです, puis から, qui veut dire ici « parce que » et se place à la fin.",
+    "accepted": [
+     "難しいですから",
+     "むずかしいですから",
+     "とても難しいですから",
+     "とてもむずかしいですから",
+     "ちょっと難しいですから",
+     "ちょっとむずかしいですから",
+     "少し難しいですから",
+     "少しむずかしいですから",
+     "すこし難しいですから",
+     "すこしむずかしいですから",
+     "まだ難しいですから",
+     "まだむずかしいですから",
+     "この本は難しいですから",
+     "この本はむずかしいですから",
+     "この本はとても難しいですから",
+     "この本はとてもむずかしいですから",
+     "この本はちょっと難しいですから",
+     "この本はちょっとむずかしいですから",
+     "この本は少し難しいですから",
+     "この本は少しむずかしいですから",
+     "この本はすこし難しいですから",
+     "この本はすこしむずかしいですから",
+     "この本はまだ難しいですから",
+     "この本はまだむずかしいですから",
+     "このほんは難しいですから",
+     "このほんはむずかしいですから",
+     "このほんはとても難しいですから",
+     "このほんはとてもむずかしいですから",
+     "このほんはちょっと難しいですから",
+     "このほんはちょっとむずかしいですから",
+     "このほんは少し難しいですから",
+     "このほんは少しむずかしいですから",
+     "このほんはすこし難しいですから",
+     "このほんはすこしむずかしいですから",
+     "このほんはまだ難しいですから",
+     "このほんはまだむずかしいですから",
+     "その本は難しいですから",
+     "その本はむずかしいですから",
+     "その本はとても難しいですから",
+     "その本はとてもむずかしいですから",
+     "その本はちょっと難しいですから",
+     "その本はちょっとむずかしいですから",
+     "その本は少し難しいですから",
+     "その本は少しむずかしいですから",
+     "その本はすこし難しいですから",
+     "その本はすこしむずかしいですから",
+     "その本はまだ難しいですから",
+     "その本はまだむずかしいですから",
+     "そのほんは難しいですから",
+     "そのほんはむずかしいですから",
+     "そのほんはとても難しいですから",
+     "そのほんはとてもむずかしいですから",
+     "そのほんはちょっと難しいですから",
+     "そのほんはちょっとむずかしいですから",
+     "そのほんは少し難しいですから",
+     "そのほんは少しむずかしいですから",
+     "そのほんはすこし難しいですから",
+     "そのほんはすこしむずかしいですから",
+     "そのほんはまだ難しいですから",
+     "そのほんはまだむずかしいですから",
+     "これは難しいですから",
+     "これはむずかしいですから",
+     "これはとても難しいですから",
+     "これはとてもむずかしいですから",
+     "これはちょっと難しいですから",
+     "これはちょっとむずかしいですから",
+     "これは少し難しいですから",
+     "これは少しむずかしいですから",
+     "これはすこし難しいですから",
+     "これはすこしむずかしいですから",
+     "これはまだ難しいですから",
+     "これはまだむずかしいですから",
+     "この本が難しいですから",
+     "この本がむずかしいですから",
+     "この本がとても難しいですから",
+     "この本がとてもむずかしいですから",
+     "この本がちょっと難しいですから",
+     "この本がちょっとむずかしいですから",
+     "この本が少し難しいですから",
+     "この本が少しむずかしいですから",
+     "この本がすこし難しいですから",
+     "この本がすこしむずかしいですから",
+     "この本がまだ難しいですから",
+     "この本がまだむずかしいですから",
+     "私には難しいですから",
+     "私にはむずかしいですから",
+     "私にはとても難しいですから",
+     "私にはとてもむずかしいですから",
+     "私にはちょっと難しいですから",
+     "私にはちょっとむずかしいですから",
+     "私には少し難しいですから",
+     "私には少しむずかしいですから",
+     "私にはすこし難しいですから",
+     "私にはすこしむずかしいですから",
+     "私にはまだ難しいですから",
+     "私にはまだむずかしいですから",
+     "わたしには難しいですから",
+     "わたしにはむずかしいですから",
+     "わたしにはとても難しいですから",
+     "わたしにはとてもむずかしいですから",
+     "わたしにはちょっと難しいですから",
+     "わたしにはちょっとむずかしいですから",
+     "わたしには少し難しいですから",
+     "わたしには少しむずかしいですから",
+     "わたしにはすこし難しいですから",
+     "わたしにはすこしむずかしいですから",
+     "わたしにはまだ難しいですから",
+     "わたしにはまだむずかしいですから",
+     "難しいからです",
+     "むずかしいからです",
+     "難しいんです",
+     "むずかしいんです",
+     "難しいですからね",
+     "難しいので",
+     "むずかしいので",
+     "難しいですので",
+     "漢字が難しいですから",
+     "やさしくないですから",
+     "簡単じゃないですから",
+     "かんたんじゃないですから",
+     "簡単ではないですから",
+     "簡単じゃありませんから",
+     "簡単ではありませんから",
+     "この本は難しいからです",
+     "この本はむずかしいからです",
+     "この本は難しいんです",
+     "この本はむずかしいんです",
+     "この本は難しいですからね",
+     "この本は難しいので",
+     "この本はむずかしいので",
+     "この本は難しいですので",
+     "この本は漢字が難しいですから",
+     "この本はやさしくないですから",
+     "この本は簡単じゃないですから",
+     "この本はかんたんじゃないですから",
+     "この本は簡単ではないですから",
+     "この本は簡単じゃありませんから",
+     "この本は簡単ではありませんから",
+     "このほんは難しいからです",
+     "このほんはむずかしいからです",
+     "このほんは難しいんです",
+     "このほんはむずかしいんです",
+     "このほんは難しいですからね",
+     "このほんは難しいので",
+     "このほんはむずかしいので",
+     "このほんは難しいですので",
+     "このほんは漢字が難しいですから",
+     "このほんはやさしくないですから",
+     "このほんは簡単じゃないですから",
+     "このほんはかんたんじゃないですから",
+     "このほんは簡単ではないですから",
+     "このほんは簡単じゃありませんから",
+     "このほんは簡単ではありませんから",
+     "その本は難しいからです",
+     "その本はむずかしいからです",
+     "その本は難しいんです",
+     "その本はむずかしいんです",
+     "その本は難しいですからね",
+     "その本は難しいので",
+     "その本はむずかしいので",
+     "その本は難しいですので",
+     "その本は漢字が難しいですから",
+     "その本はやさしくないですから",
+     "その本は簡単じゃないですから",
+     "その本はかんたんじゃないですから",
+     "その本は簡単ではないですから",
+     "その本は簡単じゃありませんから",
+     "その本は簡単ではありませんから",
+     "そのほんは難しいからです",
+     "そのほんはむずかしいからです",
+     "そのほんは難しいんです",
+     "そのほんはむずかしいんです",
+     "そのほんは難しいですからね",
+     "そのほんは難しいので",
+     "そのほんはむずかしいので",
+     "そのほんは難しいですので",
+     "そのほんは漢字が難しいですから",
+     "そのほんはやさしくないですから",
+     "そのほんは簡単じゃないですから",
+     "そのほんはかんたんじゃないですから",
+     "そのほんは簡単ではないですから",
+     "そのほんは簡単じゃありませんから",
+     "そのほんは簡単ではありませんから",
+     "これは難しいからです",
+     "これはむずかしいからです",
+     "これは難しいんです",
+     "これはむずかしいんです",
+     "これは難しいですからね",
+     "これは難しいので",
+     "これはむずかしいので",
+     "これは難しいですので",
+     "これは漢字が難しいですから",
+     "これはやさしくないですから",
+     "これは簡単じゃないですから",
+     "これはかんたんじゃないですから",
+     "これは簡単ではないですから",
+     "これは簡単じゃありませんから",
+     "これは簡単ではありませんから",
+     "この本が難しいからです",
+     "この本がむずかしいからです",
+     "この本が難しいんです",
+     "この本がむずかしいんです",
+     "この本が難しいですからね",
+     "この本が難しいので",
+     "この本がむずかしいので",
+     "この本が難しいですので",
+     "この本が漢字が難しいですから",
+     "この本がやさしくないですから",
+     "この本が簡単じゃないですから",
+     "この本がかんたんじゃないですから",
+     "この本が簡単ではないですから",
+     "この本が簡単じゃありませんから",
+     "この本が簡単ではありませんから",
+     "私には難しいからです",
+     "私にはむずかしいからです",
+     "私には難しいんです",
+     "私にはむずかしいんです",
+     "私には難しいですからね",
+     "私には難しいので",
+     "私にはむずかしいので",
+     "私には難しいですので",
+     "私には漢字が難しいですから",
+     "私にはやさしくないですから",
+     "私には簡単じゃないですから",
+     "私にはかんたんじゃないですから",
+     "私には簡単ではないですから",
+     "私には簡単じゃありませんから",
+     "私には簡単ではありませんから",
+     "わたしには難しいからです",
+     "わたしにはむずかしいからです",
+     "わたしには難しいんです",
+     "わたしにはむずかしいんです",
+     "わたしには難しいですからね",
+     "わたしには難しいので",
+     "わたしにはむずかしいので",
+     "わたしには難しいですので",
+     "わたしには漢字が難しいですから",
+     "わたしにはやさしくないですから",
+     "わたしには簡単じゃないですから",
+     "わたしにはかんたんじゃないですから",
+     "わたしには簡単ではないですから",
+     "わたしには簡単じゃありませんから",
+     "わたしには簡単ではありませんから",
+     "日本語が難しいですから",
+     "日本語がむずかしいですから",
+     "日本語がちょっと難しいですから",
+     "日本語がちょっとむずかしいですから",
+     "日本語がまだ難しいですから",
+     "日本語がまだむずかしいですから",
+     "にほんごが難しいですから",
+     "にほんごがむずかしいですから",
+     "にほんごがちょっと難しいですから",
+     "にほんごがちょっとむずかしいですから",
+     "にほんごがまだ難しいですから",
+     "にほんごがまだむずかしいですから",
+     "日本語の本は難しいですから",
+     "日本語の本はむずかしいですから",
+     "日本語の本はちょっと難しいですから",
+     "日本語の本はちょっとむずかしいですから",
+     "日本語の本はまだ難しいですから",
+     "日本語の本はまだむずかしいですから",
+     "にほんごのほんは難しいですから",
+     "にほんごのほんはむずかしいですから",
+     "にほんごのほんはちょっと難しいですから",
+     "にほんごのほんはちょっとむずかしいですから",
+     "にほんごのほんはまだ難しいですから",
+     "にほんごのほんはまだむずかしいですから"
+    ],
+    "mistakes": [
+     {
+      "text": "から難しいです",
+      "why": "Le japonais place から après la raison, pas avant."
+     },
+     {
+      "text": "難しいです",
+      "why": "La phrase est juste, « c'est difficile », mais on te demandait « parce que » : ajoute から."
+     },
+     {
+      "text": "難しいから",
+      "why": "Sans です, c'est familier. Avec Yuki, pour l'instant, garde です."
+     },
+     {
+      "text": "難しいでしたから",
+      "why": "でした ne suit pas un adjectif en い, et il n'y a pas de passé à dire ici."
+     },
+     {
+      "text": "難しいなですから",
+      "why": "な va avec les adjectifs en な, devant un nom. {難|むずか}しい est un adjectif en い."
+     },
+     {
+      "text": "だから難しいです",
+      "why": "だから veut dire « c'est pourquoi » : tu présentes la difficulté comme la conséquence, pas comme la raison."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L18",
+   "exercise": {
+    "id": "m3-q16",
+    "part": "B",
+    "type": "choice",
+    "instruction": "Ken te donne de ses nouvelles. Écoute : que dit-il ?",
+    "sentence": "m3-konshuu",
+    "listen": true,
+    "because": "{先週|せんしゅう}より : « par rapport à la semaine dernière ». {今週|こんしゅう}の{方|ほう}が désigne la semaine qui l'emporte : c'est celle-ci qui est la plus chargée.",
+    "options": [
+     {
+      "text": "Il est plus occupé cette semaine que la semaine dernière.",
+      "correct": true
+     },
+     {
+      "text": "Il était plus occupé la semaine dernière que cette semaine.",
+      "correct": false,
+      "why": "C'est l'inverse : より suit le point de comparaison, せんしゅう, et のほうが désigne celle qui l'emporte, こんしゅう."
+     },
+     {
+      "text": "Il sera plus occupé la semaine prochaine que cette semaine.",
+      "correct": false,
+      "why": "La semaine prochaine se dit らいしゅう. Tu as entendu せんしゅう et こんしゅう."
+     },
+     {
+      "text": "Il est aussi occupé cette semaine que la semaine dernière.",
+      "correct": false,
+      "why": "より et のほうが disent que l'une des deux semaines l'emporte : elles ne sont pas à égalité."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L18",
+   "exercise": {
+    "id": "m3-q17",
+    "part": "B",
+    "type": "order",
+    "instruction": "Ken te demande quel sport tu préfères : c'est le football. Commence par « parmi les sports ».",
+    "sentence": "m3-soccer",
+    "because": "スポーツの{中|なか}では, « parmi les sports », puis ce que tu choisis avec が. {一番|いちばん}, « le plus », se place avant {好|す}きです.",
+    "pieces": [
+     "が",
+     "サッカー",
+     "{中|なか}",
+     "{一番|いちばん}",
+     "スポーツ",
+     "{好|す}きです",
+     "では、",
+     "の"
+    ],
+    "accepted": [
+     [
+      "スポーツ",
+      "の",
+      "{中|なか}",
+      "では、",
+      "サッカー",
+      "が",
+      "{一番|いちばん}",
+      "{好|す}きです"
+     ],
+     [
+      "スポーツ",
+      "の",
+      "{中|なか}",
+      "では、",
+      "{一番|いちばん}",
+      "サッカー",
+      "が",
+      "{好|す}きです"
+     ]
+    ],
+    "mistakes": [
+     {
+      "order": [
+       "サッカー",
+       "の",
+       "{中|なか}",
+       "では、",
+       "スポーツ",
+       "が",
+       "{一番|いちばん}",
+       "{好|す}きです"
+      ],
+      "why": "Les deux mots sont échangés. Le groupe, les sports, se met devant の{中|なか}では ; ce que tu choisis prend が."
+     },
+     {
+      "order": [
+       "サッカー",
+       "が",
+       "スポーツ",
+       "の",
+       "{中|なか}",
+       "では、",
+       "{一番|いちばん}",
+       "{好|す}きです"
+      ],
+      "why": "La phrase se comprend, mais on te demandait de commencer par « parmi les sports »."
+     },
+     {
+      "order": [
+       "スポーツ",
+       "の",
+       "{中|なか}",
+       "では、",
+       "サッカー",
+       "が",
+       "{好|す}きです",
+       "{一番|いちばん}"
+      ],
+      "why": "{一番|いちばん} se place avant ce qu'il renforce, pas après です."
+     }
+    ]
+   }
+  },
+  {
+   "lesson": "L18",
+   "exercise": {
+    "id": "m3-q18",
+    "part": "B",
+    "type": "input",
+    "instruction": "Demande à Mme Satō, avec どちら, ce qu'elle préfère : la mer ou la montagne.",
+    "sentence": "m3-umi-yama",
+    "because": "On nomme les deux choses avec と, puis どちら, « lequel des deux », suivi de が et de {好|す}きですか.",
+    "accepted": [
+     "海と山どちらが好きですか",
+     "海と山どちらがすきですか",
+     "海と山どちらがお好きですか",
+     "海と山どちらがいいですか",
+     "海と山どちらのほうが好きですか",
+     "海と山どちらのほうがすきですか",
+     "海と山どちらのほうがお好きですか",
+     "海と山どちらのほうがいいですか",
+     "海と山どちらの方が好きですか",
+     "海と山どちらの方がすきですか",
+     "海と山どちらの方がお好きですか",
+     "海と山どちらの方がいいですか",
+     "海と山どっちが好きですか",
+     "海と山どっちがすきですか",
+     "海と山どっちがお好きですか",
+     "海と山どっちがいいですか",
+     "海と山とどちらが好きですか",
+     "海と山とどちらがすきですか",
+     "海と山とどちらがお好きですか",
+     "海と山とどちらがいいですか",
+     "海と山とどちらのほうが好きですか",
+     "海と山とどちらのほうがすきですか",
+     "海と山とどちらのほうがお好きですか",
+     "海と山とどちらのほうがいいですか",
+     "海と山とどちらの方が好きですか",
+     "海と山とどちらの方がすきですか",
+     "海と山とどちらの方がお好きですか",
+     "海と山とどちらの方がいいですか",
+     "海と山とどっちが好きですか",
+     "海と山とどっちがすきですか",
+     "海と山とどっちがお好きですか",
+     "海と山とどっちがいいですか",
+     "海と山ではどちらが好きですか",
+     "海と山ではどちらがすきですか",
+     "海と山ではどちらがお好きですか",
+     "海と山ではどちらがいいですか",
+     "海と山ではどちらのほうが好きですか",
+     "海と山ではどちらのほうがすきですか",
+     "海と山ではどちらのほうがお好きですか",
+     "海と山ではどちらのほうがいいですか",
+     "海と山ではどちらの方が好きですか",
+     "海と山ではどちらの方がすきですか",
+     "海と山ではどちらの方がお好きですか",
+     "海と山ではどちらの方がいいですか",
+     "海と山ではどっちが好きですか",
+     "海と山ではどっちがすきですか",
+     "海と山ではどっちがお好きですか",
+     "海と山ではどっちがいいですか",
+     "海と山とではどちらが好きですか",
+     "海と山とではどちらがすきですか",
+     "海と山とではどちらがお好きですか",
+     "海と山とではどちらがいいですか",
+     "海と山とではどちらのほうが好きですか",
+     "海と山とではどちらのほうがすきですか",
+     "海と山とではどちらのほうがお好きですか",
+     "海と山とではどちらのほうがいいですか",
+     "海と山とではどちらの方が好きですか",
+     "海と山とではどちらの方がすきですか",
+     "海と山とではどちらの方がお好きですか",
+     "海と山とではどちらの方がいいですか",
+     "海と山とではどっちが好きですか",
+     "海と山とではどっちがすきですか",
+     "海と山とではどっちがお好きですか",
+     "海と山とではどっちがいいですか",
+     "海と山のどちらが好きですか",
+     "海と山のどちらがすきですか",
+     "海と山のどちらがお好きですか",
+     "海と山のどちらがいいですか",
+     "海と山のどちらのほうが好きですか",
+     "海と山のどちらのほうがすきですか",
+     "海と山のどちらのほうがお好きですか",
+     "海と山のどちらのほうがいいですか",
+     "海と山のどちらの方が好きですか",
+     "海と山のどちらの方がすきですか",
+     "海と山のどちらの方がお好きですか",
+     "海と山のどちらの方がいいですか",
+     "海と山のどっちが好きですか",
+     "海と山のどっちがすきですか",
+     "海と山のどっちがお好きですか",
+     "海と山のどっちがいいですか",
+     "海と山ならどちらが好きですか",
+     "海と山ならどちらがすきですか",
+     "海と山ならどちらがお好きですか",
+     "海と山ならどちらがいいですか",
+     "海と山ならどちらのほうが好きですか",
+     "海と山ならどちらのほうがすきですか",
+     "海と山ならどちらのほうがお好きですか",
+     "海と山ならどちらのほうがいいですか",
+     "海と山ならどちらの方が好きですか",
+     "海と山ならどちらの方がすきですか",
+     "海と山ならどちらの方がお好きですか",
+     "海と山ならどちらの方がいいですか",
+     "海と山ならどっちが好きですか",
+     "海と山ならどっちがすきですか",
+     "海と山ならどっちがお好きですか",
+     "海と山ならどっちがいいですか",
+     "海と山だとどちらが好きですか",
+     "海と山だとどちらがすきですか",
+     "海と山だとどちらがお好きですか",
+     "海と山だとどちらがいいですか",
+     "海と山だとどちらのほうが好きですか",
+     "海と山だとどちらのほうがすきですか",
+     "海と山だとどちらのほうがお好きですか",
+     "海と山だとどちらのほうがいいですか",
+     "海と山だとどちらの方が好きですか",
+     "海と山だとどちらの方がすきですか",
+     "海と山だとどちらの方がお好きですか",
+     "海と山だとどちらの方がいいですか",
+     "海と山だとどっちが好きですか",
+     "海と山だとどっちがすきですか",
+     "海と山だとどっちがお好きですか",
+     "海と山だとどっちがいいですか",
+     "山と海どちらが好きですか",
+     "山と海どちらがすきですか",
+     "山と海どちらがお好きですか",
+     "山と海どちらがいいですか",
+     "山と海どちらのほうが好きですか",
+     "山と海どちらのほうがすきですか",
+     "山と海どちらのほうがお好きですか",
+     "山と海どちらのほうがいいですか",
+     "山と海どちらの方が好きですか",
+     "山と海どちらの方がすきですか",
+     "山と海どちらの方がお好きですか",
+     "山と海どちらの方がいいですか",
+     "山と海どっちが好きですか",
+     "山と海どっちがすきですか",
+     "山と海どっちがお好きですか",
+     "山と海どっちがいいですか",
+     "山と海のどちらが好きですか",
+     "山と海のどちらがすきですか",
+     "山と海のどちらがお好きですか",
+     "山と海のどちらがいいですか",
+     "山と海のどちらのほうが好きですか",
+     "山と海のどちらのほうがすきですか",
+     "山と海のどちらのほうがお好きですか",
+     "山と海のどちらのほうがいいですか",
+     "山と海のどちらの方が好きですか",
+     "山と海のどちらの方がすきですか",
+     "山と海のどちらの方がお好きですか",
+     "山と海のどちらの方がいいですか",
+     "山と海のどっちが好きですか",
+     "山と海のどっちがすきですか",
+     "山と海のどっちがお好きですか",
+     "山と海のどっちがいいですか",
+     "山と海とどちらが好きですか",
+     "山と海とどちらがすきですか",
+     "山と海とどちらがお好きですか",
+     "山と海とどちらがいいですか",
+     "山と海とどちらのほうが好きですか",
+     "山と海とどちらのほうがすきですか",
+     "山と海とどちらのほうがお好きですか",
+     "山と海とどちらのほうがいいですか",
+     "山と海とどちらの方が好きですか",
+     "山と海とどちらの方がすきですか",
+     "山と海とどちらの方がお好きですか",
+     "山と海とどちらの方がいいですか",
+     "山と海とどっちが好きですか",
+     "山と海とどっちがすきですか",
+     "山と海とどっちがお好きですか",
+     "山と海とどっちがいいですか",
+     "山と海ではどちらが好きですか",
+     "山と海ではどちらがすきですか",
+     "山と海ではどちらがお好きですか",
+     "山と海ではどちらがいいですか",
+     "山と海ではどちらのほうが好きですか",
+     "山と海ではどちらのほうがすきですか",
+     "山と海ではどちらのほうがお好きですか",
+     "山と海ではどちらのほうがいいですか",
+     "山と海ではどちらの方が好きですか",
+     "山と海ではどちらの方がすきですか",
+     "山と海ではどちらの方がお好きですか",
+     "山と海ではどちらの方がいいですか",
+     "山と海ではどっちが好きですか",
+     "山と海ではどっちがすきですか",
+     "山と海ではどっちがお好きですか",
+     "山と海ではどっちがいいですか",
+     "山と海とではどちらが好きですか",
+     "山と海とではどちらがすきですか",
+     "山と海とではどちらがお好きですか",
+     "山と海とではどちらがいいですか",
+     "山と海とではどちらのほうが好きですか",
+     "山と海とではどちらのほうがすきですか",
+     "山と海とではどちらのほうがお好きですか",
+     "山と海とではどちらのほうがいいですか",
+     "山と海とではどちらの方が好きですか",
+     "山と海とではどちらの方がすきですか",
+     "山と海とではどちらの方がお好きですか",
+     "山と海とではどちらの方がいいですか",
+     "山と海とではどっちが好きですか",
+     "山と海とではどっちがすきですか",
+     "山と海とではどっちがお好きですか",
+     "山と海とではどっちがいいですか",
+     "うみとやまどちらが好きですか",
+     "うみとやまどちらがすきですか",
+     "うみとやまどちらがお好きですか",
+     "うみとやまどちらがいいですか",
+     "うみとやまどちらのほうが好きですか",
+     "うみとやまどちらのほうがすきですか",
+     "うみとやまどちらのほうがお好きですか",
+     "うみとやまどちらのほうがいいですか",
+     "うみとやまどちらの方が好きですか",
+     "うみとやまどちらの方がすきですか",
+     "うみとやまどちらの方がお好きですか",
+     "うみとやまどちらの方がいいですか",
+     "うみとやまどっちが好きですか",
+     "うみとやまどっちがすきですか",
+     "うみとやまどっちがお好きですか",
+     "うみとやまどっちがいいですか",
+     "うみとやまとどちらが好きですか",
+     "うみとやまとどちらがすきですか",
+     "うみとやまとどちらがお好きですか",
+     "うみとやまとどちらがいいですか",
+     "うみとやまとどちらのほうが好きですか",
+     "うみとやまとどちらのほうがすきですか",
+     "うみとやまとどちらのほうがお好きですか",
+     "うみとやまとどちらのほうがいいですか",
+     "うみとやまとどちらの方が好きですか",
+     "うみとやまとどちらの方がすきですか",
+     "うみとやまとどちらの方がお好きですか",
+     "うみとやまとどちらの方がいいですか",
+     "うみとやまとどっちが好きですか",
+     "うみとやまとどっちがすきですか",
+     "うみとやまとどっちがお好きですか",
+     "うみとやまとどっちがいいですか",
+     "やまとうみどちらが好きですか",
+     "やまとうみどちらがすきですか",
+     "やまとうみどちらがお好きですか",
+     "やまとうみどちらがいいですか",
+     "やまとうみどちらのほうが好きですか",
+     "やまとうみどちらのほうがすきですか",
+     "やまとうみどちらのほうがお好きですか",
+     "やまとうみどちらのほうがいいですか",
+     "やまとうみどちらの方が好きですか",
+     "やまとうみどちらの方がすきですか",
+     "やまとうみどちらの方がお好きですか",
+     "やまとうみどちらの方がいいですか",
+     "やまとうみどっちが好きですか",
+     "やまとうみどっちがすきですか",
+     "やまとうみどっちがお好きですか",
+     "やまとうみどっちがいいですか",
+     "やまとうみとどちらが好きですか",
+     "やまとうみとどちらがすきですか",
+     "やまとうみとどちらがお好きですか",
+     "やまとうみとどちらがいいですか",
+     "やまとうみとどちらのほうが好きですか",
+     "やまとうみとどちらのほうがすきですか",
+     "やまとうみとどちらのほうがお好きですか",
+     "やまとうみとどちらのほうがいいですか",
+     "やまとうみとどちらの方が好きですか",
+     "やまとうみとどちらの方がすきですか",
+     "やまとうみとどちらの方がお好きですか",
+     "やまとうみとどちらの方がいいですか",
+     "やまとうみとどっちが好きですか",
+     "やまとうみとどっちがすきですか",
+     "やまとうみとどっちがお好きですか",
+     "やまとうみとどっちがいいですか",
+     "海か山かどちらが好きですか",
+     "海か山かどちらがすきですか",
+     "海か山かどちらがお好きですか",
+     "海か山かどちらがいいですか",
+     "海か山かどちらのほうが好きですか",
+     "海か山かどちらのほうがすきですか",
+     "海か山かどちらのほうがお好きですか",
+     "海か山かどちらのほうがいいですか",
+     "海か山かどちらの方が好きですか",
+     "海か山かどちらの方がすきですか",
+     "海か山かどちらの方がお好きですか",
+     "海か山かどちらの方がいいですか",
+     "海か山かどっちが好きですか",
+     "海か山かどっちがすきですか",
+     "海か山かどっちがお好きですか",
+     "海か山かどっちがいいですか",
+     "佐藤さんは海と山どちらが好きですか",
+     "佐藤さんは海と山どちらがすきですか",
+     "佐藤さんは海と山どちらがお好きですか",
+     "佐藤さんは海と山どちらがいいですか",
+     "佐藤さんは海と山どちらのほうが好きですか",
+     "佐藤さんは海と山どちらのほうがすきですか",
+     "佐藤さんは海と山どちらのほうがお好きですか",
+     "佐藤さんは海と山どちらのほうがいいですか",
+     "佐藤さんは海と山どちらの方が好きですか",
+     "佐藤さんは海と山どちらの方がすきですか",
+     "佐藤さんは海と山どちらの方がお好きですか",
+     "佐藤さんは海と山どちらの方がいいですか",
+     "佐藤さんは海と山どっちが好きですか",
+     "佐藤さんは海と山どっちがすきですか",
+     "佐藤さんは海と山どっちがお好きですか",
+     "佐藤さんは海と山どっちがいいですか",
+     "佐藤さんは海と山とどちらが好きですか",
+     "佐藤さんは海と山とどちらがすきですか",
+     "佐藤さんは海と山とどちらがお好きですか",
+     "佐藤さんは海と山とどちらがいいですか",
+     "佐藤さんは海と山とどちらのほうが好きですか",
+     "佐藤さんは海と山とどちらのほうがすきですか",
+     "佐藤さんは海と山とどちらのほうがお好きですか",
+     "佐藤さんは海と山とどちらのほうがいいですか",
+     "佐藤さんは海と山とどちらの方が好きですか",
+     "佐藤さんは海と山とどちらの方がすきですか",
+     "佐藤さんは海と山とどちらの方がお好きですか",
+     "佐藤さんは海と山とどちらの方がいいですか",
+     "佐藤さんは海と山とどっちが好きですか",
+     "佐藤さんは海と山とどっちがすきですか",
+     "佐藤さんは海と山とどっちがお好きですか",
+     "佐藤さんは海と山とどっちがいいですか",
+     "佐藤さんは海と山ではどちらが好きですか",
+     "佐藤さんは海と山ではどちらがすきですか",
+     "佐藤さんは海と山ではどちらがお好きですか",
+     "佐藤さんは海と山ではどちらがいいですか",
+     "佐藤さんは海と山ではどちらのほうが好きですか",
+     "佐藤さんは海と山ではどちらのほうがすきですか",
+     "佐藤さんは海と山ではどちらのほうがお好きですか",
+     "佐藤さんは海と山ではどちらのほうがいいですか",
+     "佐藤さんは海と山ではどちらの方が好きですか",
+     "佐藤さんは海と山ではどちらの方がすきですか",
+     "佐藤さんは海と山ではどちらの方がお好きですか",
+     "佐藤さんは海と山ではどちらの方がいいですか",
+     "佐藤さんは海と山ではどっちが好きですか",
+     "佐藤さんは海と山ではどっちがすきですか",
+     "佐藤さんは海と山ではどっちがお好きですか",
+     "佐藤さんは海と山ではどっちがいいですか",
+     "佐藤さんは海と山とではどちらが好きですか",
+     "佐藤さんは海と山とではどちらがすきですか",
+     "佐藤さんは海と山とではどちらがお好きですか",
+     "佐藤さんは海と山とではどちらがいいですか",
+     "佐藤さんは海と山とではどちらのほうが好きですか",
+     "佐藤さんは海と山とではどちらのほうがすきですか",
+     "佐藤さんは海と山とではどちらのほうがお好きですか",
+     "佐藤さんは海と山とではどちらのほうがいいですか",
+     "佐藤さんは海と山とではどちらの方が好きですか",
+     "佐藤さんは海と山とではどちらの方がすきですか",
+     "佐藤さんは海と山とではどちらの方がお好きですか",
+     "佐藤さんは海と山とではどちらの方がいいですか",
+     "佐藤さんは海と山とではどっちが好きですか",
+     "佐藤さんは海と山とではどっちがすきですか",
+     "佐藤さんは海と山とではどっちがお好きですか",
+     "佐藤さんは海と山とではどっちがいいですか",
+     "佐藤さんは海と山のどちらが好きですか",
+     "佐藤さんは海と山のどちらがすきですか",
+     "佐藤さんは海と山のどちらがお好きですか",
+     "佐藤さんは海と山のどちらがいいですか",
+     "佐藤さんは海と山のどちらのほうが好きですか",
+     "佐藤さんは海と山のどちらのほうがすきですか",
+     "佐藤さんは海と山のどちらのほうがお好きですか",
+     "佐藤さんは海と山のどちらのほうがいいですか",
+     "佐藤さんは海と山のどちらの方が好きですか",
+     "佐藤さんは海と山のどちらの方がすきですか",
+     "佐藤さんは海と山のどちらの方がお好きですか",
+     "佐藤さんは海と山のどちらの方がいいですか",
+     "佐藤さんは海と山のどっちが好きですか",
+     "佐藤さんは海と山のどっちがすきですか",
+     "佐藤さんは海と山のどっちがお好きですか",
+     "佐藤さんは海と山のどっちがいいですか",
+     "佐藤さんは海と山ならどちらが好きですか",
+     "佐藤さんは海と山ならどちらがすきですか",
+     "佐藤さんは海と山ならどちらがお好きですか",
+     "佐藤さんは海と山ならどちらがいいですか",
+     "佐藤さんは海と山ならどちらのほうが好きですか",
+     "佐藤さんは海と山ならどちらのほうがすきですか",
+     "佐藤さんは海と山ならどちらのほうがお好きですか",
+     "佐藤さんは海と山ならどちらのほうがいいですか",
+     "佐藤さんは海と山ならどちらの方が好きですか",
+     "佐藤さんは海と山ならどちらの方がすきですか",
+     "佐藤さんは海と山ならどちらの方がお好きですか",
+     "佐藤さんは海と山ならどちらの方がいいですか",
+     "佐藤さんは海と山ならどっちが好きですか",
+     "佐藤さんは海と山ならどっちがすきですか",
+     "佐藤さんは海と山ならどっちがお好きですか",
+     "佐藤さんは海と山ならどっちがいいですか",
+     "佐藤さんは海と山だとどちらが好きですか",
+     "佐藤さんは海と山だとどちらがすきですか",
+     "佐藤さんは海と山だとどちらがお好きですか",
+     "佐藤さんは海と山だとどちらがいいですか",
+     "佐藤さんは海と山だとどちらのほうが好きですか",
+     "佐藤さんは海と山だとどちらのほうがすきですか",
+     "佐藤さんは海と山だとどちらのほうがお好きですか",
+     "佐藤さんは海と山だとどちらのほうがいいですか",
+     "佐藤さんは海と山だとどちらの方が好きですか",
+     "佐藤さんは海と山だとどちらの方がすきですか",
+     "佐藤さんは海と山だとどちらの方がお好きですか",
+     "佐藤さんは海と山だとどちらの方がいいですか",
+     "佐藤さんは海と山だとどっちが好きですか",
+     "佐藤さんは海と山だとどっちがすきですか",
+     "佐藤さんは海と山だとどっちがお好きですか",
+     "佐藤さんは海と山だとどっちがいいですか",
+     "佐藤さんは山と海どちらが好きですか",
+     "佐藤さんは山と海どちらがすきですか",
+     "佐藤さんは山と海どちらがお好きですか",
+     "佐藤さんは山と海どちらがいいですか",
+     "佐藤さんは山と海どちらのほうが好きですか",
+     "佐藤さんは山と海どちらのほうがすきですか",
+     "佐藤さんは山と海どちらのほうがお好きですか",
+     "佐藤さんは山と海どちらのほうがいいですか",
+     "佐藤さんは山と海どちらの方が好きですか",
+     "佐藤さんは山と海どちらの方がすきですか",
+     "佐藤さんは山と海どちらの方がお好きですか",
+     "佐藤さんは山と海どちらの方がいいですか",
+     "佐藤さんは山と海どっちが好きですか",
+     "佐藤さんは山と海どっちがすきですか",
+     "佐藤さんは山と海どっちがお好きですか",
+     "佐藤さんは山と海どっちがいいですか",
+     "佐藤さんは山と海のどちらが好きですか",
+     "佐藤さんは山と海のどちらがすきですか",
+     "佐藤さんは山と海のどちらがお好きですか",
+     "佐藤さんは山と海のどちらがいいですか",
+     "佐藤さんは山と海のどちらのほうが好きですか",
+     "佐藤さんは山と海のどちらのほうがすきですか",
+     "佐藤さんは山と海のどちらのほうがお好きですか",
+     "佐藤さんは山と海のどちらのほうがいいですか",
+     "佐藤さんは山と海のどちらの方が好きですか",
+     "佐藤さんは山と海のどちらの方がすきですか",
+     "佐藤さんは山と海のどちらの方がお好きですか",
+     "佐藤さんは山と海のどちらの方がいいですか",
+     "佐藤さんは山と海のどっちが好きですか",
+     "佐藤さんは山と海のどっちがすきですか",
+     "佐藤さんは山と海のどっちがお好きですか",
+     "佐藤さんは山と海のどっちがいいですか",
+     "佐藤さんは山と海とどちらが好きですか",
+     "佐藤さんは山と海とどちらがすきですか",
+     "佐藤さんは山と海とどちらがお好きですか",
+     "佐藤さんは山と海とどちらがいいですか",
+     "佐藤さんは山と海とどちらのほうが好きですか",
+     "佐藤さんは山と海とどちらのほうがすきですか",
+     "佐藤さんは山と海とどちらのほうがお好きですか",
+     "佐藤さんは山と海とどちらのほうがいいですか",
+     "佐藤さんは山と海とどちらの方が好きですか",
+     "佐藤さんは山と海とどちらの方がすきですか",
+     "佐藤さんは山と海とどちらの方がお好きですか",
+     "佐藤さんは山と海とどちらの方がいいですか",
+     "佐藤さんは山と海とどっちが好きですか",
+     "佐藤さんは山と海とどっちがすきですか",
+     "佐藤さんは山と海とどっちがお好きですか",
+     "佐藤さんは山と海とどっちがいいですか",
+     "佐藤さんは山と海ではどちらが好きですか",
+     "佐藤さんは山と海ではどちらがすきですか",
+     "佐藤さんは山と海ではどちらがお好きですか",
+     "佐藤さんは山と海ではどちらがいいですか",
+     "佐藤さんは山と海ではどちらのほうが好きですか",
+     "佐藤さんは山と海ではどちらのほうがすきですか",
+     "佐藤さんは山と海ではどちらのほうがお好きですか",
+     "佐藤さんは山と海ではどちらのほうがいいですか",
+     "佐藤さんは山と海ではどちらの方が好きですか",
+     "佐藤さんは山と海ではどちらの方がすきですか",
+     "佐藤さんは山と海ではどちらの方がお好きですか",
+     "佐藤さんは山と海ではどちらの方がいいですか",
+     "佐藤さんは山と海ではどっちが好きですか",
+     "佐藤さんは山と海ではどっちがすきですか",
+     "佐藤さんは山と海ではどっちがお好きですか",
+     "佐藤さんは山と海ではどっちがいいですか",
+     "佐藤さんは山と海とではどちらが好きですか",
+     "佐藤さんは山と海とではどちらがすきですか",
+     "佐藤さんは山と海とではどちらがお好きですか",
+     "佐藤さんは山と海とではどちらがいいですか",
+     "佐藤さんは山と海とではどちらのほうが好きですか",
+     "佐藤さんは山と海とではどちらのほうがすきですか",
+     "佐藤さんは山と海とではどちらのほうがお好きですか",
+     "佐藤さんは山と海とではどちらのほうがいいですか",
+     "佐藤さんは山と海とではどちらの方が好きですか",
+     "佐藤さんは山と海とではどちらの方がすきですか",
+     "佐藤さんは山と海とではどちらの方がお好きですか",
+     "佐藤さんは山と海とではどちらの方がいいですか",
+     "佐藤さんは山と海とではどっちが好きですか",
+     "佐藤さんは山と海とではどっちがすきですか",
+     "佐藤さんは山と海とではどっちがお好きですか",
+     "佐藤さんは山と海とではどっちがいいですか",
+     "佐藤さんはうみとやまどちらが好きですか",
+     "佐藤さんはうみとやまどちらがすきですか",
+     "佐藤さんはうみとやまどちらがお好きですか",
+     "佐藤さんはうみとやまどちらがいいですか",
+     "佐藤さんはうみとやまどちらのほうが好きですか",
+     "佐藤さんはうみとやまどちらのほうがすきですか",
+     "佐藤さんはうみとやまどちらのほうがお好きですか",
+     "佐藤さんはうみとやまどちらのほうがいいですか",
+     "佐藤さんはうみとやまどちらの方が好きですか",
+     "佐藤さんはうみとやまどちらの方がすきですか",
+     "佐藤さんはうみとやまどちらの方がお好きですか",
+     "佐藤さんはうみとやまどちらの方がいいですか",
+     "佐藤さんはうみとやまどっちが好きですか",
+     "佐藤さんはうみとやまどっちがすきですか",
+     "佐藤さんはうみとやまどっちがお好きですか",
+     "佐藤さんはうみとやまどっちがいいですか",
+     "佐藤さんはうみとやまとどちらが好きですか",
+     "佐藤さんはうみとやまとどちらがすきですか",
+     "佐藤さんはうみとやまとどちらがお好きですか",
+     "佐藤さんはうみとやまとどちらがいいですか",
+     "佐藤さんはうみとやまとどちらのほうが好きですか",
+     "佐藤さんはうみとやまとどちらのほうがすきですか",
+     "佐藤さんはうみとやまとどちらのほうがお好きですか",
+     "佐藤さんはうみとやまとどちらのほうがいいですか",
+     "佐藤さんはうみとやまとどちらの方が好きですか",
+     "佐藤さんはうみとやまとどちらの方がすきですか",
+     "佐藤さんはうみとやまとどちらの方がお好きですか",
+     "佐藤さんはうみとやまとどちらの方がいいですか",
+     "佐藤さんはうみとやまとどっちが好きですか",
+     "佐藤さんはうみとやまとどっちがすきですか",
+     "佐藤さんはうみとやまとどっちがお好きですか",
+     "佐藤さんはうみとやまとどっちがいいですか",
+     "佐藤さんはやまとうみどちらが好きですか",
+     "佐藤さんはやまとうみどちらがすきですか",
+     "佐藤さんはやまとうみどちらがお好きですか",
+     "佐藤さんはやまとうみどちらがいいですか",
+     "佐藤さんはやまとうみどちらのほうが好きですか",
+     "佐藤さんはやまとうみどちらのほうがすきですか",
+     "佐藤さんはやまとうみどちらのほうがお好きですか",
+     "佐藤さんはやまとうみどちらのほうがいいですか",
+     "佐藤さんはやまとうみどちらの方が好きですか",
+     "佐藤さんはやまとうみどちらの方がすきですか",
+     "佐藤さんはやまとうみどちらの方がお好きですか",
+     "佐藤さんはやまとうみどちらの方がいいですか",
+     "佐藤さんはやまとうみどっちが好きですか",
+     "佐藤さんはやまとうみどっちがすきですか",
+     "佐藤さんはやまとうみどっちがお好きですか",
+     "佐藤さんはやまとうみどっちがいいですか",
+     "佐藤さんはやまとうみとどちらが好きですか",
+     "佐藤さんはやまとうみとどちらがすきですか",
+     "佐藤さんはやまとうみとどちらがお好きですか",
+     "佐藤さんはやまとうみとどちらがいいですか",
+     "佐藤さんはやまとうみとどちらのほうが好きですか",
+     "佐藤さんはやまとうみとどちらのほうがすきですか",
+     "佐藤さんはやまとうみとどちらのほうがお好きですか",
+     "佐藤さんはやまとうみとどちらのほうがいいですか",
+     "佐藤さんはやまとうみとどちらの方が好きですか",
+     "佐藤さんはやまとうみとどちらの方がすきですか",
+     "佐藤さんはやまとうみとどちらの方がお好きですか",
+     "佐藤さんはやまとうみとどちらの方がいいですか",
+     "佐藤さんはやまとうみとどっちが好きですか",
+     "佐藤さんはやまとうみとどっちがすきですか",
+     "佐藤さんはやまとうみとどっちがお好きですか",
+     "佐藤さんはやまとうみとどっちがいいですか",
+     "佐藤さんは海か山かどちらが好きですか",
+     "佐藤さんは海か山かどちらがすきですか",
+     "佐藤さんは海か山かどちらがお好きですか",
+     "佐藤さんは海か山かどちらがいいですか",
+     "佐藤さんは海か山かどちらのほうが好きですか",
+     "佐藤さんは海か山かどちらのほうがすきですか",
+     "佐藤さんは海か山かどちらのほうがお好きですか",
+     "佐藤さんは海か山かどちらのほうがいいですか",
+     "佐藤さんは海か山かどちらの方が好きですか",
+     "佐藤さんは海か山かどちらの方がすきですか",
+     "佐藤さんは海か山かどちらの方がお好きですか",
+     "佐藤さんは海か山かどちらの方がいいですか",
+     "佐藤さんは海か山かどっちが好きですか",
+     "佐藤さんは海か山かどっちがすきですか",
+     "佐藤さんは海か山かどっちがお好きですか",
+     "佐藤さんは海か山かどっちがいいですか",
+     "さとうさんは海と山どちらが好きですか",
+     "さとうさんは海と山どちらがすきですか",
+     "さとうさんは海と山どちらがお好きですか",
+     "さとうさんは海と山どちらがいいですか",
+     "さとうさんは海と山どちらのほうが好きですか",
+     "さとうさんは海と山どちらのほうがすきですか",
+     "さとうさんは海と山どちらのほうがお好きですか",
+     "さとうさんは海と山どちらのほうがいいですか",
+     "さとうさんは海と山どちらの方が好きですか",
+     "さとうさんは海と山どちらの方がすきですか",
+     "さとうさんは海と山どちらの方がお好きですか",
+     "さとうさんは海と山どちらの方がいいですか",
+     "さとうさんは海と山どっちが好きですか",
+     "さとうさんは海と山どっちがすきですか",
+     "さとうさんは海と山どっちがお好きですか",
+     "さとうさんは海と山どっちがいいですか",
+     "さとうさんは海と山とどちらが好きですか",
+     "さとうさんは海と山とどちらがすきですか",
+     "さとうさんは海と山とどちらがお好きですか",
+     "さとうさんは海と山とどちらがいいですか",
+     "さとうさんは海と山とどちらのほうが好きですか",
+     "さとうさんは海と山とどちらのほうがすきですか",
+     "さとうさんは海と山とどちらのほうがお好きですか",
+     "さとうさんは海と山とどちらのほうがいいですか",
+     "さとうさんは海と山とどちらの方が好きですか",
+     "さとうさんは海と山とどちらの方がすきですか",
+     "さとうさんは海と山とどちらの方がお好きですか",
+     "さとうさんは海と山とどちらの方がいいですか",
+     "さとうさんは海と山とどっちが好きですか",
+     "さとうさんは海と山とどっちがすきですか",
+     "さとうさんは海と山とどっちがお好きですか",
+     "さとうさんは海と山とどっちがいいですか",
+     "さとうさんは海と山ではどちらが好きですか",
+     "さとうさんは海と山ではどちらがすきですか",
+     "さとうさんは海と山ではどちらがお好きですか",
+     "さとうさんは海と山ではどちらがいいですか",
+     "さとうさんは海と山ではどちらのほうが好きですか",
+     "さとうさんは海と山ではどちらのほうがすきですか",
+     "さとうさんは海と山ではどちらのほうがお好きですか",
+     "さとうさんは海と山ではどちらのほうがいいですか",
+     "さとうさんは海と山ではどちらの方が好きですか",
+     "さとうさんは海と山ではどちらの方がすきですか",
+     "さとうさんは海と山ではどちらの方がお好きですか",
+     "さとうさんは海と山ではどちらの方がいいですか",
+     "さとうさんは海と山ではどっちが好きですか",
+     "さとうさんは海と山ではどっちがすきですか",
+     "さとうさんは海と山ではどっちがお好きですか",
+     "さとうさんは海と山ではどっちがいいですか",
+     "さとうさんは海と山とではどちらが好きですか",
+     "さとうさんは海と山とではどちらがすきですか",
+     "さとうさんは海と山とではどちらがお好きですか",
+     "さとうさんは海と山とではどちらがいいですか",
+     "さとうさんは海と山とではどちらのほうが好きですか",
+     "さとうさんは海と山とではどちらのほうがすきですか",
+     "さとうさんは海と山とではどちらのほうがお好きですか",
+     "さとうさんは海と山とではどちらのほうがいいですか",
+     "さとうさんは海と山とではどちらの方が好きですか",
+     "さとうさんは海と山とではどちらの方がすきですか",
+     "さとうさんは海と山とではどちらの方がお好きですか",
+     "さとうさんは海と山とではどちらの方がいいですか",
+     "さとうさんは海と山とではどっちが好きですか",
+     "さとうさんは海と山とではどっちがすきですか",
+     "さとうさんは海と山とではどっちがお好きですか",
+     "さとうさんは海と山とではどっちがいいですか",
+     "さとうさんは海と山のどちらが好きですか",
+     "さとうさんは海と山のどちらがすきですか",
+     "さとうさんは海と山のどちらがお好きですか",
+     "さとうさんは海と山のどちらがいいですか",
+     "さとうさんは海と山のどちらのほうが好きですか",
+     "さとうさんは海と山のどちらのほうがすきですか",
+     "さとうさんは海と山のどちらのほうがお好きですか",
+     "さとうさんは海と山のどちらのほうがいいですか",
+     "さとうさんは海と山のどちらの方が好きですか",
+     "さとうさんは海と山のどちらの方がすきですか",
+     "さとうさんは海と山のどちらの方がお好きですか",
+     "さとうさんは海と山のどちらの方がいいですか",
+     "さとうさんは海と山のどっちが好きですか",
+     "さとうさんは海と山のどっちがすきですか",
+     "さとうさんは海と山のどっちがお好きですか",
+     "さとうさんは海と山のどっちがいいですか",
+     "さとうさんは海と山ならどちらが好きですか",
+     "さとうさんは海と山ならどちらがすきですか",
+     "さとうさんは海と山ならどちらがお好きですか",
+     "さとうさんは海と山ならどちらがいいですか",
+     "さとうさんは海と山ならどちらのほうが好きですか",
+     "さとうさんは海と山ならどちらのほうがすきですか",
+     "さとうさんは海と山ならどちらのほうがお好きですか",
+     "さとうさんは海と山ならどちらのほうがいいですか",
+     "さとうさんは海と山ならどちらの方が好きですか",
+     "さとうさんは海と山ならどちらの方がすきですか",
+     "さとうさんは海と山ならどちらの方がお好きですか",
+     "さとうさんは海と山ならどちらの方がいいですか",
+     "さとうさんは海と山ならどっちが好きですか",
+     "さとうさんは海と山ならどっちがすきですか",
+     "さとうさんは海と山ならどっちがお好きですか",
+     "さとうさんは海と山ならどっちがいいですか",
+     "さとうさんは海と山だとどちらが好きですか",
+     "さとうさんは海と山だとどちらがすきですか",
+     "さとうさんは海と山だとどちらがお好きですか",
+     "さとうさんは海と山だとどちらがいいですか",
+     "さとうさんは海と山だとどちらのほうが好きですか",
+     "さとうさんは海と山だとどちらのほうがすきですか",
+     "さとうさんは海と山だとどちらのほうがお好きですか",
+     "さとうさんは海と山だとどちらのほうがいいですか",
+     "さとうさんは海と山だとどちらの方が好きですか",
+     "さとうさんは海と山だとどちらの方がすきですか",
+     "さとうさんは海と山だとどちらの方がお好きですか",
+     "さとうさんは海と山だとどちらの方がいいですか",
+     "さとうさんは海と山だとどっちが好きですか",
+     "さとうさんは海と山だとどっちがすきですか",
+     "さとうさんは海と山だとどっちがお好きですか",
+     "さとうさんは海と山だとどっちがいいですか",
+     "さとうさんは山と海どちらが好きですか",
+     "さとうさんは山と海どちらがすきですか",
+     "さとうさんは山と海どちらがお好きですか",
+     "さとうさんは山と海どちらがいいですか",
+     "さとうさんは山と海どちらのほうが好きですか",
+     "さとうさんは山と海どちらのほうがすきですか",
+     "さとうさんは山と海どちらのほうがお好きですか",
+     "さとうさんは山と海どちらのほうがいいですか",
+     "さとうさんは山と海どちらの方が好きですか",
+     "さとうさんは山と海どちらの方がすきですか",
+     "さとうさんは山と海どちらの方がお好きですか",
+     "さとうさんは山と海どちらの方がいいですか",
+     "さとうさんは山と海どっちが好きですか",
+     "さとうさんは山と海どっちがすきですか",
+     "さとうさんは山と海どっちがお好きですか",
+     "さとうさんは山と海どっちがいいですか",
+     "さとうさんは山と海のどちらが好きですか",
+     "さとうさんは山と海のどちらがすきですか",
+     "さとうさんは山と海のどちらがお好きですか",
+     "さとうさんは山と海のどちらがいいですか",
+     "さとうさんは山と海のどちらのほうが好きですか",
+     "さとうさんは山と海のどちらのほうがすきですか",
+     "さとうさんは山と海のどちらのほうがお好きですか",
+     "さとうさんは山と海のどちらのほうがいいですか",
+     "さとうさんは山と海のどちらの方が好きですか",
+     "さとうさんは山と海のどちらの方がすきですか",
+     "さとうさんは山と海のどちらの方がお好きですか",
+     "さとうさんは山と海のどちらの方がいいですか",
+     "さとうさんは山と海のどっちが好きですか",
+     "さとうさんは山と海のどっちがすきですか",
+     "さとうさんは山と海のどっちがお好きですか",
+     "さとうさんは山と海のどっちがいいですか",
+     "さとうさんは山と海とどちらが好きですか",
+     "さとうさんは山と海とどちらがすきですか",
+     "さとうさんは山と海とどちらがお好きですか",
+     "さとうさんは山と海とどちらがいいですか",
+     "さとうさんは山と海とどちらのほうが好きですか",
+     "さとうさんは山と海とどちらのほうがすきですか",
+     "さとうさんは山と海とどちらのほうがお好きですか",
+     "さとうさんは山と海とどちらのほうがいいですか",
+     "さとうさんは山と海とどちらの方が好きですか",
+     "さとうさんは山と海とどちらの方がすきですか",
+     "さとうさんは山と海とどちらの方がお好きですか",
+     "さとうさんは山と海とどちらの方がいいですか",
+     "さとうさんは山と海とどっちが好きですか",
+     "さとうさんは山と海とどっちがすきですか",
+     "さとうさんは山と海とどっちがお好きですか",
+     "さとうさんは山と海とどっちがいいですか",
+     "さとうさんは山と海ではどちらが好きですか",
+     "さとうさんは山と海ではどちらがすきですか",
+     "さとうさんは山と海ではどちらがお好きですか",
+     "さとうさんは山と海ではどちらがいいですか",
+     "さとうさんは山と海ではどちらのほうが好きですか",
+     "さとうさんは山と海ではどちらのほうがすきですか",
+     "さとうさんは山と海ではどちらのほうがお好きですか",
+     "さとうさんは山と海ではどちらのほうがいいですか",
+     "さとうさんは山と海ではどちらの方が好きですか",
+     "さとうさんは山と海ではどちらの方がすきですか",
+     "さとうさんは山と海ではどちらの方がお好きですか",
+     "さとうさんは山と海ではどちらの方がいいですか",
+     "さとうさんは山と海ではどっちが好きですか",
+     "さとうさんは山と海ではどっちがすきですか",
+     "さとうさんは山と海ではどっちがお好きですか",
+     "さとうさんは山と海ではどっちがいいですか",
+     "さとうさんは山と海とではどちらが好きですか",
+     "さとうさんは山と海とではどちらがすきですか",
+     "さとうさんは山と海とではどちらがお好きですか",
+     "さとうさんは山と海とではどちらがいいですか",
+     "さとうさんは山と海とではどちらのほうが好きですか",
+     "さとうさんは山と海とではどちらのほうがすきですか",
+     "さとうさんは山と海とではどちらのほうがお好きですか",
+     "さとうさんは山と海とではどちらのほうがいいですか",
+     "さとうさんは山と海とではどちらの方が好きですか",
+     "さとうさんは山と海とではどちらの方がすきですか",
+     "さとうさんは山と海とではどちらの方がお好きですか",
+     "さとうさんは山と海とではどちらの方がいいですか",
+     "さとうさんは山と海とではどっちが好きですか",
+     "さとうさんは山と海とではどっちがすきですか",
+     "さとうさんは山と海とではどっちがお好きですか",
+     "さとうさんは山と海とではどっちがいいですか",
+     "さとうさんはうみとやまどちらが好きですか",
+     "さとうさんはうみとやまどちらがすきですか",
+     "さとうさんはうみとやまどちらがお好きですか",
+     "さとうさんはうみとやまどちらがいいですか",
+     "さとうさんはうみとやまどちらのほうが好きですか",
+     "さとうさんはうみとやまどちらのほうがすきですか",
+     "さとうさんはうみとやまどちらのほうがお好きですか",
+     "さとうさんはうみとやまどちらのほうがいいですか",
+     "さとうさんはうみとやまどちらの方が好きですか",
+     "さとうさんはうみとやまどちらの方がすきですか",
+     "さとうさんはうみとやまどちらの方がお好きですか",
+     "さとうさんはうみとやまどちらの方がいいですか",
+     "さとうさんはうみとやまどっちが好きですか",
+     "さとうさんはうみとやまどっちがすきですか",
+     "さとうさんはうみとやまどっちがお好きですか",
+     "さとうさんはうみとやまどっちがいいですか",
+     "さとうさんはうみとやまとどちらが好きですか",
+     "さとうさんはうみとやまとどちらがすきですか",
+     "さとうさんはうみとやまとどちらがお好きですか",
+     "さとうさんはうみとやまとどちらがいいですか",
+     "さとうさんはうみとやまとどちらのほうが好きですか",
+     "さとうさんはうみとやまとどちらのほうがすきですか",
+     "さとうさんはうみとやまとどちらのほうがお好きですか",
+     "さとうさんはうみとやまとどちらのほうがいいですか",
+     "さとうさんはうみとやまとどちらの方が好きですか",
+     "さとうさんはうみとやまとどちらの方がすきですか",
+     "さとうさんはうみとやまとどちらの方がお好きですか",
+     "さとうさんはうみとやまとどちらの方がいいですか",
+     "さとうさんはうみとやまとどっちが好きですか",
+     "さとうさんはうみとやまとどっちがすきですか",
+     "さとうさんはうみとやまとどっちがお好きですか",
+     "さとうさんはうみとやまとどっちがいいですか",
+     "さとうさんはやまとうみどちらが好きですか",
+     "さとうさんはやまとうみどちらがすきですか",
+     "さとうさんはやまとうみどちらがお好きですか",
+     "さとうさんはやまとうみどちらがいいですか",
+     "さとうさんはやまとうみどちらのほうが好きですか",
+     "さとうさんはやまとうみどちらのほうがすきですか",
+     "さとうさんはやまとうみどちらのほうがお好きですか",
+     "さとうさんはやまとうみどちらのほうがいいですか",
+     "さとうさんはやまとうみどちらの方が好きですか",
+     "さとうさんはやまとうみどちらの方がすきですか",
+     "さとうさんはやまとうみどちらの方がお好きですか",
+     "さとうさんはやまとうみどちらの方がいいですか",
+     "さとうさんはやまとうみどっちが好きですか",
+     "さとうさんはやまとうみどっちがすきですか",
+     "さとうさんはやまとうみどっちがお好きですか",
+     "さとうさんはやまとうみどっちがいいですか",
+     "さとうさんはやまとうみとどちらが好きですか",
+     "さとうさんはやまとうみとどちらがすきですか",
+     "さとうさんはやまとうみとどちらがお好きですか",
+     "さとうさんはやまとうみとどちらがいいですか",
+     "さとうさんはやまとうみとどちらのほうが好きですか",
+     "さとうさんはやまとうみとどちらのほうがすきですか",
+     "さとうさんはやまとうみとどちらのほうがお好きですか",
+     "さとうさんはやまとうみとどちらのほうがいいですか",
+     "さとうさんはやまとうみとどちらの方が好きですか",
+     "さとうさんはやまとうみとどちらの方がすきですか",
+     "さとうさんはやまとうみとどちらの方がお好きですか",
+     "さとうさんはやまとうみとどちらの方がいいですか",
+     "さとうさんはやまとうみとどっちが好きですか",
+     "さとうさんはやまとうみとどっちがすきですか",
+     "さとうさんはやまとうみとどっちがお好きですか",
+     "さとうさんはやまとうみとどっちがいいですか",
+     "さとうさんは海か山かどちらが好きですか",
+     "さとうさんは海か山かどちらがすきですか",
+     "さとうさんは海か山かどちらがお好きですか",
+     "さとうさんは海か山かどちらがいいですか",
+     "さとうさんは海か山かどちらのほうが好きですか",
+     "さとうさんは海か山かどちらのほうがすきですか",
+     "さとうさんは海か山かどちらのほうがお好きですか",
+     "さとうさんは海か山かどちらのほうがいいですか",
+     "さとうさんは海か山かどちらの方が好きですか",
+     "さとうさんは海か山かどちらの方がすきですか",
+     "さとうさんは海か山かどちらの方がお好きですか",
+     "さとうさんは海か山かどちらの方がいいですか",
+     "さとうさんは海か山かどっちが好きですか",
+     "さとうさんは海か山かどっちがすきですか",
+     "さとうさんは海か山かどっちがお好きですか",
+     "さとうさんは海か山かどっちがいいですか",
+     "佐藤さん、海と山どちらが好きですか",
+     "佐藤さん、海と山どちらがすきですか",
+     "佐藤さん、海と山どちらがお好きですか",
+     "佐藤さん、海と山どちらがいいですか",
+     "佐藤さん、海と山どちらのほうが好きですか",
+     "佐藤さん、海と山どちらのほうがすきですか",
+     "佐藤さん、海と山どちらのほうがお好きですか",
+     "佐藤さん、海と山どちらのほうがいいですか",
+     "佐藤さん、海と山どちらの方が好きですか",
+     "佐藤さん、海と山どちらの方がすきですか",
+     "佐藤さん、海と山どちらの方がお好きですか",
+     "佐藤さん、海と山どちらの方がいいですか",
+     "佐藤さん、海と山どっちが好きですか",
+     "佐藤さん、海と山どっちがすきですか",
+     "佐藤さん、海と山どっちがお好きですか",
+     "佐藤さん、海と山どっちがいいですか",
+     "佐藤さん、海と山とどちらが好きですか",
+     "佐藤さん、海と山とどちらがすきですか",
+     "佐藤さん、海と山とどちらがお好きですか",
+     "佐藤さん、海と山とどちらがいいですか",
+     "佐藤さん、海と山とどちらのほうが好きですか",
+     "佐藤さん、海と山とどちらのほうがすきですか",
+     "佐藤さん、海と山とどちらのほうがお好きですか",
+     "佐藤さん、海と山とどちらのほうがいいですか",
+     "佐藤さん、海と山とどちらの方が好きですか",
+     "佐藤さん、海と山とどちらの方がすきですか",
+     "佐藤さん、海と山とどちらの方がお好きですか",
+     "佐藤さん、海と山とどちらの方がいいですか",
+     "佐藤さん、海と山とどっちが好きですか",
+     "佐藤さん、海と山とどっちがすきですか",
+     "佐藤さん、海と山とどっちがお好きですか",
+     "佐藤さん、海と山とどっちがいいですか",
+     "佐藤さん、海と山ではどちらが好きですか",
+     "佐藤さん、海と山ではどちらがすきですか",
+     "佐藤さん、海と山ではどちらがお好きですか",
+     "佐藤さん、海と山ではどちらがいいですか",
+     "佐藤さん、海と山ではどちらのほうが好きですか",
+     "佐藤さん、海と山ではどちらのほうがすきですか",
+     "佐藤さん、海と山ではどちらのほうがお好きですか",
+     "佐藤さん、海と山ではどちらのほうがいいですか",
+     "佐藤さん、海と山ではどちらの方が好きですか",
+     "佐藤さん、海と山ではどちらの方がすきですか",
+     "佐藤さん、海と山ではどちらの方がお好きですか",
+     "佐藤さん、海と山ではどちらの方がいいですか",
+     "佐藤さん、海と山ではどっちが好きですか",
+     "佐藤さん、海と山ではどっちがすきですか",
+     "佐藤さん、海と山ではどっちがお好きですか",
+     "佐藤さん、海と山ではどっちがいいですか",
+     "佐藤さん、海と山とではどちらが好きですか",
+     "佐藤さん、海と山とではどちらがすきですか",
+     "佐藤さん、海と山とではどちらがお好きですか",
+     "佐藤さん、海と山とではどちらがいいですか",
+     "佐藤さん、海と山とではどちらのほうが好きですか",
+     "佐藤さん、海と山とではどちらのほうがすきですか",
+     "佐藤さん、海と山とではどちらのほうがお好きですか",
+     "佐藤さん、海と山とではどちらのほうがいいですか",
+     "佐藤さん、海と山とではどちらの方が好きですか",
+     "佐藤さん、海と山とではどちらの方がすきですか",
+     "佐藤さん、海と山とではどちらの方がお好きですか",
+     "佐藤さん、海と山とではどちらの方がいいですか",
+     "佐藤さん、海と山とではどっちが好きですか",
+     "佐藤さん、海と山とではどっちがすきですか",
+     "佐藤さん、海と山とではどっちがお好きですか",
+     "佐藤さん、海と山とではどっちがいいですか",
+     "佐藤さん、海と山のどちらが好きですか",
+     "佐藤さん、海と山のどちらがすきですか",
+     "佐藤さん、海と山のどちらがお好きですか",
+     "佐藤さん、海と山のどちらがいいですか",
+     "佐藤さん、海と山のどちらのほうが好きですか",
+     "佐藤さん、海と山のどちらのほうがすきですか",
+     "佐藤さん、海と山のどちらのほうがお好きですか",
+     "佐藤さん、海と山のどちらのほうがいいですか",
+     "佐藤さん、海と山のどちらの方が好きですか",
+     "佐藤さん、海と山のどちらの方がすきですか",
+     "佐藤さん、海と山のどちらの方がお好きですか",
+     "佐藤さん、海と山のどちらの方がいいですか",
+     "佐藤さん、海と山のどっちが好きですか",
+     "佐藤さん、海と山のどっちがすきですか",
+     "佐藤さん、海と山のどっちがお好きですか",
+     "佐藤さん、海と山のどっちがいいですか",
+     "佐藤さん、海と山ならどちらが好きですか",
+     "佐藤さん、海と山ならどちらがすきですか",
+     "佐藤さん、海と山ならどちらがお好きですか",
+     "佐藤さん、海と山ならどちらがいいですか",
+     "佐藤さん、海と山ならどちらのほうが好きですか",
+     "佐藤さん、海と山ならどちらのほうがすきですか",
+     "佐藤さん、海と山ならどちらのほうがお好きですか",
+     "佐藤さん、海と山ならどちらのほうがいいですか",
+     "佐藤さん、海と山ならどちらの方が好きですか",
+     "佐藤さん、海と山ならどちらの方がすきですか",
+     "佐藤さん、海と山ならどちらの方がお好きですか",
+     "佐藤さん、海と山ならどちらの方がいいですか",
+     "佐藤さん、海と山ならどっちが好きですか",
+     "佐藤さん、海と山ならどっちがすきですか",
+     "佐藤さん、海と山ならどっちがお好きですか",
+     "佐藤さん、海と山ならどっちがいいですか",
+     "佐藤さん、海と山だとどちらが好きですか",
+     "佐藤さん、海と山だとどちらがすきですか",
+     "佐藤さん、海と山だとどちらがお好きですか",
+     "佐藤さん、海と山だとどちらがいいですか",
+     "佐藤さん、海と山だとどちらのほうが好きですか",
+     "佐藤さん、海と山だとどちらのほうがすきですか",
+     "佐藤さん、海と山だとどちらのほうがお好きですか",
+     "佐藤さん、海と山だとどちらのほうがいいですか",
+     "佐藤さん、海と山だとどちらの方が好きですか",
+     "佐藤さん、海と山だとどちらの方がすきですか",
+     "佐藤さん、海と山だとどちらの方がお好きですか",
+     "佐藤さん、海と山だとどちらの方がいいですか",
+     "佐藤さん、海と山だとどっちが好きですか",
+     "佐藤さん、海と山だとどっちがすきですか",
+     "佐藤さん、海と山だとどっちがお好きですか",
+     "佐藤さん、海と山だとどっちがいいですか",
+     "佐藤さん、山と海どちらが好きですか",
+     "佐藤さん、山と海どちらがすきですか",
+     "佐藤さん、山と海どちらがお好きですか",
+     "佐藤さん、山と海どちらがいいですか",
+     "佐藤さん、山と海どちらのほうが好きですか",
+     "佐藤さん、山と海どちらのほうがすきですか",
+     "佐藤さん、山と海どちらのほうがお好きですか",
+     "佐藤さん、山と海どちらのほうがいいですか",
+     "佐藤さん、山と海どちらの方が好きですか",
+     "佐藤さん、山と海どちらの方がすきですか",
+     "佐藤さん、山と海どちらの方がお好きですか",
+     "佐藤さん、山と海どちらの方がいいですか",
+     "佐藤さん、山と海どっちが好きですか",
+     "佐藤さん、山と海どっちがすきですか",
+     "佐藤さん、山と海どっちがお好きですか",
+     "佐藤さん、山と海どっちがいいですか",
+     "佐藤さん、山と海のどちらが好きですか",
+     "佐藤さん、山と海のどちらがすきですか",
+     "佐藤さん、山と海のどちらがお好きですか",
+     "佐藤さん、山と海のどちらがいいですか",
+     "佐藤さん、山と海のどちらのほうが好きですか",
+     "佐藤さん、山と海のどちらのほうがすきですか",
+     "佐藤さん、山と海のどちらのほうがお好きですか",
+     "佐藤さん、山と海のどちらのほうがいいですか",
+     "佐藤さん、山と海のどちらの方が好きですか",
+     "佐藤さん、山と海のどちらの方がすきですか",
+     "佐藤さん、山と海のどちらの方がお好きですか",
+     "佐藤さん、山と海のどちらの方がいいですか",
+     "佐藤さん、山と海のどっちが好きですか",
+     "佐藤さん、山と海のどっちがすきですか",
+     "佐藤さん、山と海のどっちがお好きですか",
+     "佐藤さん、山と海のどっちがいいですか",
+     "佐藤さん、山と海とどちらが好きですか",
+     "佐藤さん、山と海とどちらがすきですか",
+     "佐藤さん、山と海とどちらがお好きですか",
+     "佐藤さん、山と海とどちらがいいですか",
+     "佐藤さん、山と海とどちらのほうが好きですか",
+     "佐藤さん、山と海とどちらのほうがすきですか",
+     "佐藤さん、山と海とどちらのほうがお好きですか",
+     "佐藤さん、山と海とどちらのほうがいいですか",
+     "佐藤さん、山と海とどちらの方が好きですか",
+     "佐藤さん、山と海とどちらの方がすきですか",
+     "佐藤さん、山と海とどちらの方がお好きですか",
+     "佐藤さん、山と海とどちらの方がいいですか",
+     "佐藤さん、山と海とどっちが好きですか",
+     "佐藤さん、山と海とどっちがすきですか",
+     "佐藤さん、山と海とどっちがお好きですか",
+     "佐藤さん、山と海とどっちがいいですか",
+     "佐藤さん、山と海ではどちらが好きですか",
+     "佐藤さん、山と海ではどちらがすきですか",
+     "佐藤さん、山と海ではどちらがお好きですか",
+     "佐藤さん、山と海ではどちらがいいですか",
+     "佐藤さん、山と海ではどちらのほうが好きですか",
+     "佐藤さん、山と海ではどちらのほうがすきですか",
+     "佐藤さん、山と海ではどちらのほうがお好きですか",
+     "佐藤さん、山と海ではどちらのほうがいいですか",
+     "佐藤さん、山と海ではどちらの方が好きですか",
+     "佐藤さん、山と海ではどちらの方がすきですか",
+     "佐藤さん、山と海ではどちらの方がお好きですか",
+     "佐藤さん、山と海ではどちらの方がいいですか",
+     "佐藤さん、山と海ではどっちが好きですか",
+     "佐藤さん、山と海ではどっちがすきですか",
+     "佐藤さん、山と海ではどっちがお好きですか",
+     "佐藤さん、山と海ではどっちがいいですか",
+     "佐藤さん、山と海とではどちらが好きですか",
+     "佐藤さん、山と海とではどちらがすきですか",
+     "佐藤さん、山と海とではどちらがお好きですか",
+     "佐藤さん、山と海とではどちらがいいですか",
+     "佐藤さん、山と海とではどちらのほうが好きですか",
+     "佐藤さん、山と海とではどちらのほうがすきですか",
+     "佐藤さん、山と海とではどちらのほうがお好きですか",
+     "佐藤さん、山と海とではどちらのほうがいいですか",
+     "佐藤さん、山と海とではどちらの方が好きですか",
+     "佐藤さん、山と海とではどちらの方がすきですか",
+     "佐藤さん、山と海とではどちらの方がお好きですか",
+     "佐藤さん、山と海とではどちらの方がいいですか",
+     "佐藤さん、山と海とではどっちが好きですか",
+     "佐藤さん、山と海とではどっちがすきですか",
+     "佐藤さん、山と海とではどっちがお好きですか",
+     "佐藤さん、山と海とではどっちがいいですか",
+     "佐藤さん、うみとやまどちらが好きですか",
+     "佐藤さん、うみとやまどちらがすきですか",
+     "佐藤さん、うみとやまどちらがお好きですか",
+     "佐藤さん、うみとやまどちらがいいですか",
+     "佐藤さん、うみとやまどちらのほうが好きですか",
+     "佐藤さん、うみとやまどちらのほうがすきですか",
+     "佐藤さん、うみとやまどちらのほうがお好きですか",
+     "佐藤さん、うみとやまどちらのほうがいいですか",
+     "佐藤さん、うみとやまどちらの方が好きですか",
+     "佐藤さん、うみとやまどちらの方がすきですか",
+     "佐藤さん、うみとやまどちらの方がお好きですか",
+     "佐藤さん、うみとやまどちらの方がいいですか",
+     "佐藤さん、うみとやまどっちが好きですか",
+     "佐藤さん、うみとやまどっちがすきですか",
+     "佐藤さん、うみとやまどっちがお好きですか",
+     "佐藤さん、うみとやまどっちがいいですか",
+     "佐藤さん、うみとやまとどちらが好きですか",
+     "佐藤さん、うみとやまとどちらがすきですか",
+     "佐藤さん、うみとやまとどちらがお好きですか",
+     "佐藤さん、うみとやまとどちらがいいですか",
+     "佐藤さん、うみとやまとどちらのほうが好きですか",
+     "佐藤さん、うみとやまとどちらのほうがすきですか",
+     "佐藤さん、うみとやまとどちらのほうがお好きですか",
+     "佐藤さん、うみとやまとどちらのほうがいいですか",
+     "佐藤さん、うみとやまとどちらの方が好きですか",
+     "佐藤さん、うみとやまとどちらの方がすきですか",
+     "佐藤さん、うみとやまとどちらの方がお好きですか",
+     "佐藤さん、うみとやまとどちらの方がいいですか",
+     "佐藤さん、うみとやまとどっちが好きですか",
+     "佐藤さん、うみとやまとどっちがすきですか",
+     "佐藤さん、うみとやまとどっちがお好きですか",
+     "佐藤さん、うみとやまとどっちがいいですか",
+     "佐藤さん、やまとうみどちらが好きですか",
+     "佐藤さん、やまとうみどちらがすきですか",
+     "佐藤さん、やまとうみどちらがお好きですか",
+     "佐藤さん、やまとうみどちらがいいですか",
+     "佐藤さん、やまとうみどちらのほうが好きですか",
+     "佐藤さん、やまとうみどちらのほうがすきですか",
+     "佐藤さん、やまとうみどちらのほうがお好きですか",
+     "佐藤さん、やまとうみどちらのほうがいいですか",
+     "佐藤さん、やまとうみどちらの方が好きですか",
+     "佐藤さん、やまとうみどちらの方がすきですか",
+     "佐藤さん、やまとうみどちらの方がお好きですか",
+     "佐藤さん、やまとうみどちらの方がいいですか",
+     "佐藤さん、やまとうみどっちが好きですか",
+     "佐藤さん、やまとうみどっちがすきですか",
+     "佐藤さん、やまとうみどっちがお好きですか",
+     "佐藤さん、やまとうみどっちがいいですか",
+     "佐藤さん、やまとうみとどちらが好きですか",
+     "佐藤さん、やまとうみとどちらがすきですか",
+     "佐藤さん、やまとうみとどちらがお好きですか",
+     "佐藤さん、やまとうみとどちらがいいですか",
+     "佐藤さん、やまとうみとどちらのほうが好きですか",
+     "佐藤さん、やまとうみとどちらのほうがすきですか",
+     "佐藤さん、やまとうみとどちらのほうがお好きですか",
+     "佐藤さん、やまとうみとどちらのほうがいいですか",
+     "佐藤さん、やまとうみとどちらの方が好きですか",
+     "佐藤さん、やまとうみとどちらの方がすきですか",
+     "佐藤さん、やまとうみとどちらの方がお好きですか",
+     "佐藤さん、やまとうみとどちらの方がいいですか",
+     "佐藤さん、やまとうみとどっちが好きですか",
+     "佐藤さん、やまとうみとどっちがすきですか",
+     "佐藤さん、やまとうみとどっちがお好きですか",
+     "佐藤さん、やまとうみとどっちがいいですか",
+     "佐藤さん、海か山かどちらが好きですか",
+     "佐藤さん、海か山かどちらがすきですか",
+     "佐藤さん、海か山かどちらがお好きですか",
+     "佐藤さん、海か山かどちらがいいですか",
+     "佐藤さん、海か山かどちらのほうが好きですか",
+     "佐藤さん、海か山かどちらのほうがすきですか",
+     "佐藤さん、海か山かどちらのほうがお好きですか",
+     "佐藤さん、海か山かどちらのほうがいいですか",
+     "佐藤さん、海か山かどちらの方が好きですか",
+     "佐藤さん、海か山かどちらの方がすきですか",
+     "佐藤さん、海か山かどちらの方がお好きですか",
+     "佐藤さん、海か山かどちらの方がいいですか",
+     "佐藤さん、海か山かどっちが好きですか",
+     "佐藤さん、海か山かどっちがすきですか",
+     "佐藤さん、海か山かどっちがお好きですか",
+     "佐藤さん、海か山かどっちがいいですか"
+    ],
+    "mistakes": [
+     {
+      "text": "海と山、どれが好きですか",
+      "why": "どれ fait d'ordinaire choisir parmi trois choses ou plus. Pour deux, c'est どちら."
+     },
+     {
+      "text": "海と山、どちらを好きですか",
+      "why": "{好|す}き est un adjectif : ce qu'on aime prend が, pas を."
+     },
+     {
+      "text": "海と山、どんなが好きですか",
+      "why": "どんな se place devant un nom et demande un genre. Pour choisir entre deux, c'est どちら."
+     },
+     {
+      "text": "海と山、どちらが好きです",
+      "why": "Sans か, ce n'est pas présenté comme une question."
+     },
+     {
+      "text": "海が好きですか、山が好きですか",
+      "why": "La question se comprend, mais on te demandait どちら."
+     },
+     {
+      "text": "あなたは海と山、どちらが好きですか",
+      "why": "Tu connais son nom : on évite あなた. Dis {佐藤|さとう}さんは, ou rien."
+     }
+    ]
+   }
+  }
+ ]
+}

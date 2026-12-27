@@ -500,7 +500,7 @@
      "t": "。"
     }
    ],
-   "fr": "Oui, avec plaisir.",
+   "fr": "Oui, allons-y.",
    "register": "poli",
    "origin": {
     "type": "tatoeba",
@@ -623,40 +623,6 @@
      "t": "は"
     },
     {
-     "t": "レオ",
-     "name": true
-    },
-    {
-     "t": "さん"
-    },
-    {
-     "t": "の"
-    },
-    {
-     "t": "友達",
-     "r": "ともだち",
-     "w": "1540170"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "ね"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "ケン",
-     "name": true
-    },
-    {
-     "t": "さん"
-    },
-    {
-     "t": "は"
-    },
-    {
      "t": "結婚",
      "r": "けっこん",
      "w": "1254790"
@@ -675,7 +641,7 @@
      "t": "。"
     }
    ],
-   "fr": "Ah, d'accord. Ken est un ami à vous, n'est-ce pas ? Il est marié ?",
+   "fr": "Ah, d'accord. Il est marié, Ken ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -880,6 +846,87 @@
     "mada-mou"
    ],
    "review": "pending"
+  },
+  {
+   "id": "l22-ken-matte",
+   "seg": [
+    {
+     "t": "ケン",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "待って",
+     "r": "まって",
+     "w": "1410590"
+    },
+    {
+     "t": "います"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "J'attends Ken.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "te-iru-action"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l22-kimashita",
+   "seg": [
+    {
+     "t": "そう",
+     "w": "2137720"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "ケン",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "来ました",
+     "r": "きました",
+     "w": "1547720"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je vois. Tiens, voilà Ken qui arrive.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
   }
  ],
  "dialogue": [
@@ -924,7 +971,7 @@
   {
    "grammar": "te-iru-action",
    "title": "〜ている : en train de, en ce moment",
-   "body": "Prends la forme en て du verbe et ajoute います, la forme polie de いる : {待|ま}つ, « attendre » → {待|ま}って → {待|ま}っています, « j'attends ». Pour demander à quelqu'un ce qu'il fait : {何|なに}をしていますか. La négation porte sur いる : いいえ、{寝|ね}ていません, « non, je ne dors pas ». La même forme couvre aussi une activité qui dure sur une période, même si tu ne la fais pas à la seconde où tu parles : {今|いま}は、この{辺|へん}の{本屋|ほんや}でアルバイトをしています, « maintenant, j'ai un petit boulot dans une librairie du coin ». Et une habitude suivie : {大学|だいがく}に{通|かよ}っています, « je vais à la fac ».",
+   "body": "Prends la forme en て du verbe et ajoute います, la forme polie de いる : {待|ま}つ, « attendre » → {待|ま}って → {待|ま}っています, « j'attends ». Pour demander à quelqu'un ce qu'il fait : {何|なに}をしていますか. La négation porte sur いる : いいえ、{待|ま}っていません, « non, je n'attends pas ». La même forme couvre aussi une activité qui dure sur une période, même si tu ne la fais pas à la seconde où tu parles : {今|いま}は、この{辺|へん}の{本屋|ほんや}でアルバイトをしています, « maintenant, j'ai un petit boulot dans une librairie du coin ». Et une habitude suivie : {大学|だいがく}に{通|かよ}っています, « je vais à la fac ».",
    "trap": "Le français dit « j'attends » aussi bien pour maintenant que pour plus tard. En japonais, {友達|ともだち}を{待|ま}ちます annonce plutôt ce que tu vas faire, ou ce que tu fais d'habitude ; ce qui se passe en ce moment demande {待|ま}っています. Attention aussi à l'inverse : avec {行|い}く et {来|く}る, la forme ne veut le plus souvent pas dire « en train d'aller » ou « en train de venir ». En dehors d'une habitude, {行|い}っています se comprend « il y est allé et il y est », et {来|き}ています « il est venu, il est là ».",
    "register": "ています est la forme polie. Entre proches, on dit ている, et à l'oral le い disparaît souvent : {待|ま}ってる. Pour l'instant, contente-toi de le reconnaître.",
    "examples": [
@@ -1008,7 +1055,7 @@
   {
    "exercise": "l22-r1",
    "speaker": "leo",
-   "sentence": "l22-basu"
+   "sentence": "l22-ken-matte"
   },
   {
    "speaker": "sato",
@@ -1027,6 +1074,10 @@
    "exercise": "l22-r3",
    "speaker": "leo",
    "sentence": "l22-tabeteimasen"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l22-kimashita"
   }
  ],
  "able": "Tu sais dire où tu habites, ce que tu fais en ce moment et si quelque chose est déjà fait ou pas encore.",
@@ -1035,7 +1086,7 @@
    "id": "l22-e1",
    "part": "A",
    "type": "choice",
-   "instruction": "Tu es devant la gare. Yuki te demande pourquoi tu restes là. Dis-lui : « J'attends un ami. »",
+   "instruction": "Tu es devant la gare. Yuki te demande ce que tu fais là. Dis-lui : « J'attends un ami. »",
    "because": "L'attente a lieu maintenant : forme en て + います.",
    "options": [
     {
@@ -1129,7 +1180,7 @@
     {
      "text": "はい、もう{終|お}わります。",
      "correct": false,
-     "why": "{終|お}わります est au présent : « je vais bientôt finir ». Tu as déjà fini."
+     "why": "もう{終|お}わります annonce la suite : « ça va bientôt finir ». Tu as déjà fini."
     }
    ]
   },
@@ -1160,7 +1211,7 @@
    "id": "l22-e6",
    "part": "B",
    "type": "choice",
-   "instruction": "Écoute Yuki. Où fait-elle un petit boulot en ce moment ?",
+   "instruction": "Yuki est dans le quartier de Léo. Écoute-la. Où a-t-elle un petit boulot ?",
    "because": "この{辺|へん}の{本屋|ほんや}で : dans une librairie du coin. {郊外|こうがい} est l'endroit où elle habite.",
    "sentence": "l22-kougai",
    "listen": true,
@@ -1388,7 +1439,43 @@
     "僕の家は郊外にあります",
     "ぼくの家は郊外にあります",
     "僕の家はこうがいにあります",
-    "ぼくの家はこうがいにあります"
+    "ぼくの家はこうがいにあります",
+    "私のうちは郊外です",
+    "私のうちは郊外にあります",
+    "私のうちはこうがいです",
+    "私のうちはこうがいにあります",
+    "私のいえは郊外です",
+    "私のいえは郊外にあります",
+    "私のいえはこうがいです",
+    "私のいえはこうがいにあります",
+    "わたしのうちは郊外です",
+    "わたしのうちは郊外にあります",
+    "わたしのうちはこうがいです",
+    "わたしのうちはこうがいにあります",
+    "わたしのいえは郊外です",
+    "わたしのいえは郊外にあります",
+    "わたしのいえはこうがいです",
+    "わたしのいえはこうがいにあります",
+    "僕のうちは郊外です",
+    "僕のうちは郊外にあります",
+    "僕のうちはこうがいです",
+    "僕のうちはこうがいにあります",
+    "僕のいえは郊外です",
+    "僕のいえは郊外にあります",
+    "僕のいえはこうがいです",
+    "僕のいえはこうがいにあります",
+    "ぼくのうちは郊外です",
+    "ぼくのうちは郊外にあります",
+    "ぼくのうちはこうがいです",
+    "ぼくのうちはこうがいにあります",
+    "ぼくのいえは郊外です",
+    "ぼくのいえは郊外にあります",
+    "ぼくのいえはこうがいです",
+    "ぼくのいえはこうがいにあります",
+    "いえは郊外です",
+    "いえは郊外にあります",
+    "いえはこうがいです",
+    "いえはこうがいにあります"
    ],
    "mistakes": [
     {
@@ -1405,7 +1492,7 @@
    "id": "l22-e12",
    "part": "B",
    "type": "input",
-   "instruction": "Demande à Yuki si elle connaît Ken.",
+   "instruction": "Demande à Yuki si elle connaît Ken. Parle de lui comme dans la scène.",
    "because": "« Connaître » au présent : {知|し}っていますか. La personne connue prend を.",
    "accepted": [
     "ケンさんを知っていますか",
@@ -1452,12 +1539,60 @@
     "ゆきさんケンさんしってますか",
     "ゆきさんケンさんをご存じですか",
     "ゆきさんケンさんをご存知ですか",
-    "ゆきさんケンさんをごぞんじですか"
+    "ゆきさんケンさんをごぞんじですか",
+    "ケンさんという人を知っていますか",
+    "ケンさんという人をしっていますか",
+    "ケンさんという人を知ってますか",
+    "ケンさんという人をしってますか",
+    "ケンさんというひとを知っていますか",
+    "ケンさんというひとをしっていますか",
+    "ケンさんというひとを知ってますか",
+    "ケンさんというひとをしってますか",
+    "ケンさんと言う人を知っていますか",
+    "ケンさんと言う人をしっていますか",
+    "ケンさんと言う人を知ってますか",
+    "ケンさんと言う人をしってますか",
+    "ケンさんと言うひとを知っていますか",
+    "ケンさんと言うひとをしっていますか",
+    "ケンさんと言うひとを知ってますか",
+    "ケンさんと言うひとをしってますか",
+    "ゆきさんはケンさんという人を知っていますか",
+    "ゆきさんはケンさんという人をしっていますか",
+    "ゆきさんはケンさんという人を知ってますか",
+    "ゆきさんはケンさんという人をしってますか",
+    "ゆきさんはケンさんというひとを知っていますか",
+    "ゆきさんはケンさんというひとをしっていますか",
+    "ゆきさんはケンさんというひとを知ってますか",
+    "ゆきさんはケンさんというひとをしってますか",
+    "ゆきさんはケンさんと言う人を知っていますか",
+    "ゆきさんはケンさんと言う人をしっていますか",
+    "ゆきさんはケンさんと言う人を知ってますか",
+    "ゆきさんはケンさんと言う人をしってますか",
+    "ゆきさんはケンさんと言うひとを知っていますか",
+    "ゆきさんはケンさんと言うひとをしっていますか",
+    "ゆきさんはケンさんと言うひとを知ってますか",
+    "ゆきさんはケンさんと言うひとをしってますか",
+    "ゆきさんケンさんという人を知っていますか",
+    "ゆきさんケンさんという人をしっていますか",
+    "ゆきさんケンさんという人を知ってますか",
+    "ゆきさんケンさんという人をしってますか",
+    "ゆきさんケンさんというひとを知っていますか",
+    "ゆきさんケンさんというひとをしっていますか",
+    "ゆきさんケンさんというひとを知ってますか",
+    "ゆきさんケンさんというひとをしってますか",
+    "ゆきさんケンさんと言う人を知っていますか",
+    "ゆきさんケンさんと言う人をしっていますか",
+    "ゆきさんケンさんと言う人を知ってますか",
+    "ゆきさんケンさんと言う人をしってますか",
+    "ゆきさんケンさんと言うひとを知っていますか",
+    "ゆきさんケンさんと言うひとをしっていますか",
+    "ゆきさんケンさんと言うひとを知ってますか",
+    "ゆきさんケンさんと言うひとをしってますか"
    ],
    "mistakes": [
     {
      "text": "ケンを知っていますか",
-     "why": "Il manque さん : on l'ajoute au nom des autres, ici ケンさん."
+     "why": "Il manque さん. Léo dit toujours ケンさん : sans さん, d'ordinaire, on parle de quelqu'un de très proche."
     },
     {
      "text": "ケンさんを知りますか",
@@ -1473,23 +1608,23 @@
    "id": "l22-r1",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Mme Satō te voit à l'arrêt et te demande ce que tu fais. Tu attends le bus.",
+   "instruction": "Le soir, devant chez toi, tu regardes au bout de la rue. Mme Satō te demande ce que tu fais. Tu attends Ken.",
    "because": "Ce que tu fais en ce moment : {待|ま}っています.",
-   "sentence": "l22-basu",
+   "sentence": "l22-ken-matte",
    "options": [
     {
-     "text": "バスを待っています。",
+     "text": "ケンさんを{待|ま}ちました。",
+     "correct": false,
+     "why": "C'est un passé : « j'ai attendu Ken ». Tu l'attends encore."
+    },
+    {
+     "text": "ケンさんを待っています。",
      "correct": true
     },
     {
-     "text": "バスを{待|ま}ちました。",
+     "text": "ケンさんが{待|ま}っています。",
      "correct": false,
-     "why": "C'est un passé : « j'ai attendu le bus ». Tu l'attends encore."
-    },
-    {
-     "text": "バスに{乗|の}っています。",
-     "correct": false,
-     "why": "Cela se dit une fois à bord : « je suis dans le bus ». Tu es encore à l'arrêt."
+     "why": "が fait de Ken celui qui attend : « Ken attend »."
     }
    ]
   },
@@ -1497,7 +1632,7 @@
    "id": "l22-r2",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Elle demande si ton ami Ken est marié. Il est célibataire et travaille dans une société automobile.",
+   "instruction": "Mme Satō connaît Ken de vue et demande s'il est marié. Il est célibataire et travaille dans une société automobile.",
    "because": "{独身|どくしん}です, puis {勤|つと}めています pour son travail actuel.",
    "sentence": "l22-dokushin",
    "options": [

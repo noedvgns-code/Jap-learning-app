@@ -178,9 +178,16 @@ for (const id of testsDeModule) test(`test du module ${id} : tout se répond, un
 
 const suitesDe = <T extends { id: string }>(d: string) => (existsSync(`content/${d}`) ? readdirSync(`content/${d}`) : []).map((f) => lit<T>(`content/${d}/${f}`)).filter((x) => process.env.BROUILLONS || lit<string[]>("content/published.json").includes(x.id));
 
+/** Déplie les modules de l'accueil, l'un après l'autre, jusqu'à voir l'entrée voulue. */
+async function ouvreDepuisAccueil(p: Page, nom: string) {
+  const entree = p.getByRole("button", { name: nom }), modules = p.locator(".parcours h3 button");
+  await expect(modules.first()).toBeVisible();
+  for (let i = 0; i < await modules.count() && !(await entree.isVisible()); i++) if (await modules.nth(i).getAttribute("aria-expanded") === "false") await modules.nth(i).click();
+  return entree;
+}
 for (const h of suitesDe<Story>("histoires")) test(`histoire ${h.id} : se lit phrase par phrase, chaque question accepte sa réponse @affichage`, async ({ page }) => {
   await page.goto("");
-  await page.getByRole("button", { name: `Lire : ${h.title}` }).click();
+  await (await ouvreDepuisAccueil(page, `Lire : ${h.title}`)).click();
   await bouton(page, "Commencer").click();
   for (const [i, x] of h.sentences.entries()) {
     await expect(page.locator(".recit li")).toHaveCount(i + 1);
@@ -192,7 +199,7 @@ for (const h of suitesDe<Story>("histoires")) test(`histoire ${h.id} : se lit ph
   await expect(page.getByText(`${h.questions.length} réponses justes du premier coup sur ${h.questions.length}.`)).toBeVisible();
   if (h.news.length) { await page.getByRole("button", { name: /à mes révisions/ }).click(); await expect(page.getByText("Dans tes révisions.")).toBeVisible(); }
   await bouton(page, "Accueil").click();
-  await expect(page.getByRole("button", { name: `Lire : ${h.title}` })).toContainText("Déjà lue");
+  await expect(await ouvreDepuisAccueil(page, `Lire : ${h.title}`)).toContainText("Déjà lue");
 });
 
 for (const s of suitesDe<Scenario>("scenarios")) test(`jeu de rôle ${s.id} : chaque réponse de chaque étape mène où elle doit, toutes les fins se voient @affichage`, async ({ page }) => {
@@ -201,7 +208,7 @@ for (const s of suitesDe<Scenario>("scenarios")) test(`jeu de rôle ${s.id} : ch
   // Assez de parcours pour prendre chaque réponse au moins une fois.
   const prises = new Set<string>(), fins = new Set<string>(), total = s.steps.reduce((n, e) => n + (e.choices?.length ?? 0), 0);
   await page.goto("");
-  await page.getByRole("button", { name: `Jouer : ${s.title}` }).click();
+  await (await ouvreDepuisAccueil(page, `Jouer : ${s.title}`)).click();
   await bouton(page, "Commencer").click();
   const vers = (id: string): boolean => !!etapes.get(id)!.choices?.some((c) => !prises.has(c.sentence + id) || vers(c.next));
   while (prises.size < total) {

@@ -723,19 +723,6 @@
    "id": "l23-rainen",
    "seg": [
     {
-     "t": "いい",
-     "w": "2820690"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "ね"
-    },
-    {
-     "t": "。"
-    },
-    {
      "t": "レオ",
      "name": true
     },
@@ -784,7 +771,7 @@
      "t": "。"
     }
    ],
-   "fr": "Bonne idée. Léo, tu comptes revenir à cette fête l'an prochain ?",
+   "fr": "Léo, tu comptes revenir à cette fête l'an prochain ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -934,6 +921,49 @@
    ],
    "review": "pending",
    "speaker": "leo"
+  },
+  {
+   "id": "l23-kaini",
+   "seg": [
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "飲み物",
+     "r": "のみもの",
+     "w": "1600430"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "買い",
+     "r": "かい",
+     "w": "1473740"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "行きましょう",
+     "r": "いきましょう",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Alors, allons acheter à boire.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
   }
  ],
  "dialogue": [
@@ -974,7 +1004,7 @@
   {
    "grammar": "tai",
    "title": "Avoir envie de faire : 〜たい",
-   "body": "Prends la forme en ます, enlève ます et ajoute たいです : {食|た}べます → {食|た}べたいです, « j'ai envie de manger » ; {飲|の}みます → {飲|の}みたいです ; {見|み}ます → {見|み}たいです ; {行|い}きます → {行|い}きたいです ; します → したいです ; {来|き}ます → {来|き}たいです, avec une lecture différente de celle de {来|く}る. たい se conjugue ensuite comme un adjectif en い : {食|た}べたくないです, « je n'ai pas envie de manger » ; {食|た}べたかったです, « j'avais envie de manger ». La chose que le verbe prenait avec を peut aussi prendre が : かき氷を{食|た}べたいです et かき氷が{食|た}べたいです se disent tous les deux. Les autres particules ne changent pas : {花見|はなみ}に{行|い}きたいです.",
+   "body": "Prends la forme en ます, enlève ます et ajoute たいです : {食|た}べます → {食|た}べたいです, « j'ai envie de manger » ; {飲|の}みます → {飲|の}みたいです ; {見|み}ます → {見|み}たいです ; {行|い}きます → {行|い}きたいです ; します → したいです ; {来|き}ます → {来|き}たいです, avec une lecture différente de celle de {来|く}る. たい se conjugue ensuite comme un adjectif en い : {食|た}べたくないです, « je n'ai pas envie de manger » ; {食|た}べたかったです, « j'avais envie de manger ». La chose que le verbe prenait avec を peut aussi prendre が : かき氷を{食|た}べたいです et かき氷が{食|た}べたいです se disent tous les deux. Dans {踊|おど}りを{見|み}に{行|い}きたいです, garde を, qui dépend de {見|み}に. Les autres particules ne changent pas : {花見|はなみ}に{行|い}きたいです.",
    "trap": "たい parle de ta propre envie, ou de celle de la personne à qui tu poses la question. Pour l'envie de quelqu'un d'autre, le japonais emploie d'ordinaire une autre forme, que tu verras plus tard : ne calque pas « Yuki a envie de danser » avec たいです. Règle simplifiée : dans un récit, par exemple, c'est plus souple. Autre piège : たい s'attache à un verbe, jamais directement à un nom. Pour une chose qu'on veut avoir, c'est ほしい.",
    "register": "Avec です, la phrase est polie. Entre amis, comme Yuki et Léo, tu peux demander {食|た}べたいですか. Mais la question n'est pas une invitation : pour proposer de manger ensemble, garde {食|た}べませんか. Pour refuser une invitation, {行|い}きたくないです est très direct : ちょっと…… est bien plus doux.",
    "examples": [
@@ -1058,6 +1088,10 @@
    "exercise": "l23-r2",
    "speaker": "leo",
    "sentence": "l23-mizu"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "l23-kaini"
   },
   {
    "speaker": "yuki",
@@ -1747,7 +1781,47 @@
     "いつかにほんではたらきたいです",
     "いつかにほんで仕事をしたいです",
     "いつかにほんで仕事がしたいです",
-    "いつかにほんで仕事したいです"
+    "いつかにほんで仕事したいです",
+    "私はいつか日本で働きたいです",
+    "私はいつか日本ではたらきたいです",
+    "私はいつか日本で仕事をしたいです",
+    "私はいつか日本で仕事がしたいです",
+    "私はいつか日本で仕事したいです",
+    "私はいつかにほんで働きたいです",
+    "私はいつかにほんではたらきたいです",
+    "私はいつかにほんで仕事をしたいです",
+    "私はいつかにほんで仕事がしたいです",
+    "私はいつかにほんで仕事したいです",
+    "わたしはいつか日本で働きたいです",
+    "わたしはいつか日本ではたらきたいです",
+    "わたしはいつか日本で仕事をしたいです",
+    "わたしはいつか日本で仕事がしたいです",
+    "わたしはいつか日本で仕事したいです",
+    "わたしはいつかにほんで働きたいです",
+    "わたしはいつかにほんではたらきたいです",
+    "わたしはいつかにほんで仕事をしたいです",
+    "わたしはいつかにほんで仕事がしたいです",
+    "わたしはいつかにほんで仕事したいです",
+    "僕はいつか日本で働きたいです",
+    "僕はいつか日本ではたらきたいです",
+    "僕はいつか日本で仕事をしたいです",
+    "僕はいつか日本で仕事がしたいです",
+    "僕はいつか日本で仕事したいです",
+    "僕はいつかにほんで働きたいです",
+    "僕はいつかにほんではたらきたいです",
+    "僕はいつかにほんで仕事をしたいです",
+    "僕はいつかにほんで仕事がしたいです",
+    "僕はいつかにほんで仕事したいです",
+    "ぼくはいつか日本で働きたいです",
+    "ぼくはいつか日本ではたらきたいです",
+    "ぼくはいつか日本で仕事をしたいです",
+    "ぼくはいつか日本で仕事がしたいです",
+    "ぼくはいつか日本で仕事したいです",
+    "ぼくはいつかにほんで働きたいです",
+    "ぼくはいつかにほんではたらきたいです",
+    "ぼくはいつかにほんで仕事をしたいです",
+    "ぼくはいつかにほんで仕事がしたいです",
+    "ぼくはいつかにほんで仕事したいです"
    ],
    "mistakes": [
     {
@@ -1990,7 +2064,22 @@
     "ええ来年もお祭りにくるつもりです",
     "ええらいねんもおまつりに来るつもりです",
     "ええらいねんもおまつりにくるつもりです",
-    "ええ来年もこのお祭りにくるつもりです"
+    "ええ来年もこのお祭りにくるつもりです",
+    "もちろんそのつもりです",
+    "はいもちろんそのつもりです",
+    "ええもちろんそのつもりです",
+    "来年もまた来るつもりです",
+    "来年もまたくるつもりです",
+    "らいねんもまた来るつもりです",
+    "らいねんもまたくるつもりです",
+    "はい来年もまた来るつもりです",
+    "はい来年もまたくるつもりです",
+    "はいらいねんもまた来るつもりです",
+    "はいらいねんもまたくるつもりです",
+    "ええ来年もまた来るつもりです",
+    "ええ来年もまたくるつもりです",
+    "ええらいねんもまた来るつもりです",
+    "ええらいねんもまたくるつもりです"
    ],
    "mistakes": [
     {
