@@ -2,6 +2,7 @@
   import Barre from "../lib/Barre.svelte";
   import { phrases } from "../lib/contenu.ts";
   import { etat, type Reglages } from "../lib/etat.svelte.ts";
+  import { va } from "../lib/route.svelte.ts";
 
   const CHOIX = [
     ["lectures", "Lectures au-dessus des kanji", [["toujours", "Toujours"], ["inconnus", "Mots inconnus"], ["jamais", "Jamais"]], "«\u00a0Mots inconnus\u00a0» cache la lecture des mots que tes révisions tiennent pour acquis."],
@@ -63,6 +64,12 @@
       {#if aide}<p class="discret">{aide}</p>{/if}
     </fieldset>
   {/each}
+
+  <section>
+    <h2>Trouver où commencer</h2>
+    <p>Un test court te dit par quelle leçon commencer, et ce que tu peux sauter.</p>
+    <div class="boutons"><button class="bouton second" onclick={() => va("placement")}>Ouvrir le test de placement</button></div>
+  </section>
 
   <section>
     <h2>Mes progrès</h2>

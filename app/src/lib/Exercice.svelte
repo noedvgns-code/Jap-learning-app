@@ -11,11 +11,13 @@
   import { joue, son } from "./son.svelte.ts";
   import Texte from "./Texte.svelte";
 
-  let { ex, lexique, fini, suite = "Suite", examen = false }: {
+  let { ex, lexique, fini, suite = "Suite", examen = false, cle = ex.id }: {
     ex: Exercise; lexique: Lexique; suite?: string;
     fini: (juste: boolean, rendu: Rendu) => void;
     /** Une seule réponse, et le corrigé attend la fin du test : une correction aiderait pour la question d'après. */
     examen?: boolean;
+    /** Nom de la réponse dans le journal : le test de placement ne se mélange pas aux tests de module. */
+    cle?: string;
   } = $props();
   // Un exercice garde son état tant qu'il est affiché : le parent le recrée avec {#key}.
   // svelte-ignore state_referenced_locally
@@ -43,7 +45,7 @@
   $effect(() => { if (verdict || abandon || vide) retour?.scrollIntoView({ block: "nearest" }); });
   $effect(() => { if (termine) retour?.focus({ preventScroll: true }); });
   function montreReponse() {
-    if (premier === null) { premier = false; etat.note({ k: "exercice", exercice: ex.id, juste: false }); }
+    if (premier === null) { premier = false; etat.note({ k: "exercice", exercice: cle, juste: false }); }
     vide = false;
     if (examen) return fini(false, { texte: "", jugement: { etat: "inconnu" } });
     abandon = true;
@@ -56,7 +58,7 @@
   }
   function rend(v: Jugement, texte = "") {
     signale = vide = false;
-    if (premier === null) { premier = v.etat === "juste"; etat.note({ k: "exercice", exercice: ex.id, juste: premier }); }
+    if (premier === null) { premier = v.etat === "juste"; etat.note({ k: "exercice", exercice: cle, juste: premier }); }
     if (examen) return fini(premier, { texte, jugement: v });
     verdict = v;
     if (v.etat === "juste" && phrase) joue(`phrase:${phrase.id}`);

@@ -46,13 +46,16 @@
 <Barre titre="Écouter" />
 <main>
   {#if !ouvertes.length}
+    <h2>Dictée</h2>
     <p>La dictée reprend les phrases des scènes que tu as déjà vues. Va d'abord au bout d'une scène.</p>
     <button class="bouton" onclick={() => va("")}>Choisir une leçon</button>
+    {@render proches()}
   {:else if !liste.length}
     <h2>Dictée</h2>
     <p>Tu entends une phrase que tu connais, tu l'écris en kana. L'app te montre ce que ton oreille a manqué : une voyelle longue, un petit っ, un ん.</p>
     <p class="discret">{parPhrase.size} phrases disponibles, {Math.min(PAR_SEANCE, parPhrase.size)} par séance, environ 5 min.</p>
     <button class="bouton" onclick={commence}>Commencer</button>
+    {@render proches()}
   {:else if phrase}
     <p class="discret">Phrase {n + 1} sur {liste.length}</p>
     <div class="ecoute"><button class="bouton second" aria-pressed={son.en === `phrase:${id}`} onclick={() => joue(`phrase:${id}`)}><Icone nom="son" /> Écouter</button><button class="bouton second" onclick={() => joue(`phrase:${id}`, true)}><Icone nom="lent" taille={26} /> Lentement</button></div>
@@ -84,9 +87,18 @@
   {/if}
 </main>
 
+{#snippet proches()}
+  <section>
+    <h2>Sons proches</h2>
+    <p><span class="ja" lang="ja">ビル</span>, un immeuble, ou <span class="ja" lang="ja">ビール</span>, une bière&#8239;? Un seul temps les sépare. Entraîne ton oreille à l'entendre, même avec des mots nouveaux.</p>
+    <button class="bouton second" onclick={() => va("ecoute/sons")}>Écouter des paires de mots</button>
+  </section>
+{/snippet}
+
 <style>
   main { overflow-y: auto; display: grid; grid-template-columns: minmax(0, 620px); justify-content: center; align-content: start; gap: 14px; padding: 16px 22px calc(28px + env(safe-area-inset-bottom)); }
   h2 { font-size: 1.6rem; }
+  section { display: grid; gap: 14px; margin-top: 14px; padding-top: 20px; border-top: 2px dotted var(--trait); }
   .ecoute { display: flex; flex-wrap: wrap; gap: 10px; } .ecoute .bouton { display: flex; align-items: center; gap: 8px; }
   form { display: grid; gap: 10px; } form .ja { font-size: 1.35rem; }
   .retour { outline: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }

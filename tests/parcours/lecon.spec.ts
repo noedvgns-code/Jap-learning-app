@@ -221,6 +221,75 @@ test("dictée : la cause de l'erreur est nommée, la séance va au bout", async 
   expect(await dehors(page)).toEqual([]);
 });
 
+test("sons proches : l'oreille choisit, l'erreur montre les deux mots, la séance va au bout", async ({ page }) => {
+  await page.goto("#/ecoute");
+  await bouton(page, "Écouter des paires de mots").click();
+  await bouton(page, "Commencer").click();
+  for (let i = 1; i <= 10; i++) {
+    await expect(page.getByText(`Paire ${i} sur 10`)).toBeVisible();
+    const dit = (await page.locator(".question").getAttribute("data-dit"))!;
+    // La première est ratée exprès.
+    await page.locator(i === 1 ? `.option:not([data-mot="${dit}"])` : `.option[data-mot="${dit}"]`).click();
+    await expect(page.locator(".retour")).toContainText(i === 1 ? "Non." : "Oui.");
+    await expect(page.locator(".retour .mot")).toHaveCount(2);
+    expect(await dehors(page)).toEqual([]);
+    await bouton(page, i < 10 ? "Paire suivante" : "Terminer").click();
+  }
+  await expect(page.getByRole("heading", { name: "9 sur 10" })).toBeVisible();
+  expect(await dehors(page)).toEqual([]);
+});
+
+const testesPlacement = new Map(testsDeModule.flatMap((id) => lit<ModuleTest>(`content/tests/${id}.json`).questions.map((q) => [nu(q.exercise.instruction), q] as const)));
+async function passeKana(p: Page, juste: boolean) {
+  await p.goto("#/placement");
+  await bouton(p, "Commencer").click();
+  for (let i = 0; i < 9; i++) {
+    const zone = p.locator("[data-signe]");
+    if (!(await zone.count())) break;
+    await expect(p.getByText(`Les kana, ${i + 1} sur 9`)).toBeVisible();
+    if (juste) { await touche(p, ".signes .option", (await zone.getAttribute("data-signe"))!); await bouton(p, "Valider").click(); }
+    else await bouton(p, "Je ne sais pas").click();
+  }
+}
+/** Répond à la question affichée, et rend sa leçon. */
+async function repondPlacement(p: Page, juste: boolean): Promise<string> {
+  const consigne = await p.locator(".consigne").evaluate((e) => { const c = e.cloneNode(true) as Element; c.querySelectorAll("rt").forEach((r) => r.remove()); return c.textContent!.replace(/\s/g, ""); });
+  const q = testesPlacement.get(consigne) ?? [...testesPlacement.values()].find((x) => nu(x.exercise.instruction) === nu(consigne))!, e = q.exercise;
+  if (!juste) { await bouton(p, "Je ne sais pas").click(); return q.lesson; }
+  if (e.type === "choice") await touche(p, ".option", e.options.find((o) => o.correct)!.text);
+  else if (e.type === "order") for (const m of e.accepted[0]!) await touche(p, ".reserve .morceau", m);
+  else await p.getByLabel("Ta réponse en japonais").fill(e.accepted[0]!);
+  await bouton(p, "Valider").click();
+  return q.lesson;
+}
+if (kana && testsDeModule.length) {
+  test("placement : qui ne lit pas les hiragana commence au début", async ({ page }) => {
+    await passeKana(page, false);
+    await expect(page.getByRole("heading", { name: `Commence par « ${lecon.title} »` })).toBeVisible();
+    await expect(page.getByText("3 signes ratés sur 3")).toBeVisible();
+    expect(await dehors(page)).toEqual([]);
+    await bouton(page, "Ouvrir la leçon").click();
+    expect(page.url()).toContain("#/lecon/L01/scene");
+  });
+  test("placement : le départ est la première leçon ratée, les leçons sues rejoignent les révisions", async ({ page }) => {
+    await passeKana(page, true);
+    const premier = lit<ModuleTest>(`content/tests/${testsDeModule[0]}.json`), n = new Set(premier.questions.map((q) => q.lesson)).size * 2;
+    for (let i = 1; i <= n; i++) { await expect(page.getByText(`question ${i}`)).toBeVisible(); await repondPlacement(page, true); }
+    const ratees: string[] = [];
+    if (testsDeModule.length > 1) for (let i = 1; i <= 3; i++) { await expect(page.getByText(`question ${i}`)).toBeVisible(); ratees.push(await repondPlacement(page, false)); }
+    const attendue = lit<Lesson>(`content/lessons/${ratees.sort()[0]}.json`);
+    await expect(page.locator("main h2")).toHaveText(new RegExp(attendue.title.replace(/[?.*()]/g, "\\$&").replace(/\s/g, "\\s")));
+    expect(await dehors(page)).toEqual([]);
+    await bouton(page, "Ajouter ces mots à mes révisions").click();
+    await expect(bouton(page, "Ajouter ces mots à mes révisions")).toHaveCount(0);
+    // Le placement ne compte pas comme un test de module.
+    await page.goto("#/");
+    await expect(page.getByText("cartes t'attendent")).toBeVisible();
+    await expect(page.getByText("Dernier résultat")).toHaveCount(0);
+    await expect(page.getByRole("button", { name: /^Trouver où commencer/ })).toHaveCount(0);
+  });
+}
+
 test("une erreur est expliquée, une réponse inconnue n'est pas déclarée fausse", async ({ page }) => {
   await page.goto("#/lecon/L01/entrainement");
   await touche(page, ".option", "レオさんです。");
@@ -244,7 +313,7 @@ test("une erreur est expliquée, une réponse inconnue n'est pas déclarée faus
 
 test("la table des kana s'ouvre partout, avec les 46 signes et leur son", async ({ page }) => {
   const larges = page.viewportSize()!.width >= 760;
-  for (const h of ["", "lecon/L01/scene", "lecon/L01/recap", "lecon/L01/entrainement", "lecon/L01/ecriture", "lecon/L01/jeu", "revisions", "ecriture", "ecoute"]) {
+  for (const h of ["", "lecon/L01/scene", "lecon/L01/recap", "lecon/L01/entrainement", "lecon/L01/ecriture", "lecon/L01/jeu", "revisions", "ecriture", "ecoute", "ecoute/sons", "placement"]) {
     await page.goto(`#/${h}`);
     await bouton(page, "Table des kana").click();
     await expect(page.locator("dialog .grille button:visible")).toHaveCount(larges ? 92 : 46);
@@ -446,7 +515,7 @@ for (const heure of ["12:00", "22:00"]) {
     await page.reload();
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     await expect.poll(() => page.evaluate(() => document.documentElement.classList.contains("nuit"))).toBe(heure === "22:00");
-    for (const h of ["", ...["scene", "recap", "guide", "entrainement", "ecoute", "ecriture", "jeu", "bilan"].map((e) => `lecon/L01/${e}`), "revisions", "ecriture", "ecriture/前", "mots", "mots/apprendre", "mots/apprendre/manger", "mots/serie/manger", "mots/hasard", ...(kana ? ["kana", "kana/K5", "kana/K6"] : []), "reglages"]) {
+    for (const h of ["", ...["scene", "recap", "guide", "entrainement", "ecoute", "ecriture", "jeu", "bilan"].map((e) => `lecon/L01/${e}`), "revisions", "ecriture", "ecriture/前", "mots", "mots/apprendre", "mots/apprendre/manger", "mots/serie/manger", "mots/hasard", "ecoute/sons", "placement", ...(kana ? ["kana", "kana/K5", "kana/K6"] : []), "reglages"]) {
       await page.goto(`#/${h}`);
       await page.waitForTimeout(60);
       expect(await dehors(page), h).toEqual([]);

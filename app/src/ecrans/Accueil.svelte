@@ -71,6 +71,9 @@
       <section class="parcours">
         <h2>Toutes les leçons</h2>
         <p class="discret">Dans l'ordre, chaque leçon s'appuie sur les précédentes. Tu peux aussi ouvrir celle qui te plaît.</p>
+        {#if !lecons.some(finie) && !etat.etapes.has("placement/test")}
+          <button class="test" onclick={() => va("placement")}><Icone nom="loupe" /><span><strong>Trouver où commencer</strong><small>Un test court, si tu connais déjà un peu de japonais</small></span></button>
+        {/if}
         {#if kanas.sessions.length}{const faits = $derived(kanas.sessions.filter((s) => s.groups.flat().every((k) => etat.appris.has(`kana:${k}`))).length)}
           <button class="test" onclick={() => va("kana")}><Icone nom="crayon" /><span><strong>Lire et écrire les kana</strong><small>{faits ? `${faits} ${faits > 1 ? "séances faites" : "séance faite"} sur ${kanas.sessions.length}` : `${kanas.sessions.length} séances, à mener en parallèle des leçons`}</small></span></button>
         {/if}
