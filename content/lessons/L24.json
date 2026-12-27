@@ -101,7 +101,7 @@
    "review": "pending"
   },
   {
-   "id": "l24-takusan",
+   "id": "l24-haitte",
    "seg": [
     {
      "t": "ええ",
@@ -109,10 +109,6 @@
     },
     {
      "t": "、"
-    },
-    {
-     "t": "たくさん",
-     "w": "1415870"
     },
     {
      "t": "入って",
@@ -129,7 +125,7 @@
      "t": "。"
     }
    ],
-   "fr": "Oui, il y en a beaucoup, tu sais.",
+   "fr": "Oui, il y en a, tu sais.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -138,14 +134,20 @@
    "review": "pending"
   },
   {
-   "id": "l24-irenaide",
+   "id": "l24-tabemasen",
    "seg": [
     {
-     "t": "すみません",
-     "w": "1295060"
+     "t": "そう",
+     "w": "2137720"
     },
     {
-     "t": "、"
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
     },
     {
      "t": "私",
@@ -170,13 +172,43 @@
     },
     {
      "t": "。"
+    }
+   ],
+   "fr": "Ah bon. Moi, je ne mange pas de porc.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l24-kudasai",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "この",
+     "w": "1582920"
     },
     {
      "t": "サラダ",
      "w": "1057850"
     },
     {
-     "t": "に"
+     "t": "を"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
     },
     {
      "t": "豚肉",
@@ -184,7 +216,7 @@
      "w": "1457440"
     },
     {
-     "t": "を"
+     "t": "は"
     },
     {
      "t": "入れないで",
@@ -199,7 +231,7 @@
      "t": "。"
     }
    ],
-   "fr": "(Au personnel) Excusez-moi, je ne mange pas de porc. N'en mettez pas dans la salade, s'il vous plaît.",
+   "fr": "(Au personnel) Excusez-moi, cette salade, s'il vous plaît. Ne mettez pas de porc, s'il vous plaît.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -210,21 +242,8 @@
    "review": "pending"
   },
   {
-   "id": "l24-kimemashita",
+   "id": "l24-nomimono",
    "seg": [
-    {
-     "t": "そう",
-     "w": "2137720"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    },
     {
      "t": "レオ",
      "name": true
@@ -259,7 +278,7 @@
      "t": "。"
     }
    ],
-   "fr": "Ah, d'accord. Et pour la boisson, Léo, tu as choisi ?",
+   "fr": "Et pour la boisson, Léo, tu as choisi ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -630,7 +649,7 @@
    "review": "pending"
   },
   {
-   "id": "l24-tamago-arerugii",
+   "id": "l24-arerugii",
    "seg": [
     {
      "t": "すみません",
@@ -638,6 +657,25 @@
     },
     {
      "t": "、"
+    },
+    {
+     "t": "小さい",
+     "r": "ちいさい",
+     "w": "1347750"
+    },
+    {
+     "t": "サラダ",
+     "w": "1057850"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
     },
     {
      "t": "卵",
@@ -652,7 +690,10 @@
      "t": "です"
     },
     {
-     "t": "。"
+     "t": "から"
+    },
+    {
+     "t": "、"
     },
     {
      "t": "卵",
@@ -660,7 +701,7 @@
      "w": "1549140"
     },
     {
-     "t": "を"
+     "t": "は"
     },
     {
      "t": "入れないで",
@@ -675,7 +716,7 @@
      "t": "。"
     }
    ],
-   "fr": "(Au personnel) Excusez-moi, je suis allergique aux œufs. N'en mettez pas, s'il vous plaît.",
+   "fr": "(Au personnel) Excusez-moi, la petite salade, s'il vous plaît. Je suis allergique aux œufs, alors n'en mettez pas, s'il vous plaît.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -842,15 +883,19 @@
   },
   {
    "speaker": "yuki",
-   "sentence": "l24-takusan"
+   "sentence": "l24-haitte"
   },
   {
    "speaker": "leo",
-   "sentence": "l24-irenaide"
+   "sentence": "l24-tabemasen"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l24-kudasai"
   },
   {
    "speaker": "yuki",
-   "sentence": "l24-kimemashita"
+   "sentence": "l24-nomimono"
   },
   {
    "speaker": "leo",
@@ -873,8 +918,8 @@
   {
    "grammar": "ni-suru-choix",
    "title": "Annoncer son choix : 〜にします",
-   "body": "Après un nom, にします dit ce que tu choisis : サラダにします, « je vais prendre une salade ». C'est する, « faire », précédé de に : on arrête son choix sur quelque chose. La question est {何|なに}にしますか, « qu'est-ce que tu prends ? », ou どれにしますか quand les choix sont sous les yeux. Réponds en reprenant にします : これにします. Avec ましょう, tu proposes un choix commun : ジュースにしましょう, « prenons du jus de fruits ».",
-   "trap": "La particule est に, pas を : サラダをします ne veut pas dire « je prends une salade ». Et にします annonce une décision prise sur le moment, devant une carte ou en réponse à une question. Pour ce que tu bois d'habitude, emploie le verbe : {毎朝|まいあさ}コーヒーを{飲|の}みます.",
+   "body": "Après un nom, にします dit ce que tu choisis : サラダにします, « je vais prendre une salade ». C'est する, « faire », précédé de に : on arrête son choix sur quelque chose. La question est {何|なに}にしますか, « qu'est-ce que tu prends ? ». Pour choisir parmi trois choses ou plus, bien définies, on demande どれにしますか ; entre deux, どちらにしますか. Réponds en reprenant にします : これにします. Avec ましょう, tu proposes un choix commun : ジュースにしましょう, « prenons du jus de fruits ».",
+   "trap": "La particule est に, pas を : サラダをします ne veut pas dire « je prends une salade ». Et にします annonce d'ordinaire un choix, pas une habitude. Pour ce que tu bois d'habitude, emploie le verbe : {毎朝|まいあさ}コーヒーを{飲|の}みます.",
    "register": "Poli, avec une connaissance comme avec le personnel. です peut aussi annoncer un choix : {私|わたし}はビールです, « moi, ce sera une bière ». La phrase ne dit pas que tu es une bière : on sait qu'on parle de la commande. Pour demander la chose au personnel, tu connais 〜をください.",
    "examples": [
     "l24-nani-ni",
@@ -888,7 +933,7 @@
   {
    "grammar": "dake-shika",
    "title": "« Ne… que » : だけ et しか",
-   "body": "Les deux se placent juste après le mot qu'ils limitent. だけ va avec une phrase affirmative : {小|ちい}さいサラダだけにします, « je prends juste une petite salade ». しか demande un verbe négatif, alors que le sens reste positif : {少|すこ}ししか{飲|の}みません, « je n'en bois qu'un peu » (mot à mot : « à part un peu, je ne bois pas »). On note la forme しか〜ない, ない marquant la négation ; dans une phrase polie, c'est 〜ません : {千円|せんえん}しかありません, « je n'ai que mille yens ». Devant しか, が et を disparaissent d'ordinaire : お{茶|ちゃ}を{飲|の}みます → お{茶|ちゃ}しか{飲|の}みません, « je ne bois que du thé ». Après だけ, を peut rester ou tomber.",
+   "body": "Les deux se placent juste après le mot qu'ils limitent. だけ n'exige pas de négation : {小|ちい}さいサラダだけにします, « je prends juste une petite salade ». しか demande un verbe négatif, alors que le sens reste positif : {少|すこ}ししか{飲|の}みません, « je n'en bois qu'un peu » (mot à mot : « à part un peu, je ne bois pas »). On note la forme しか〜ない, ない marquant la négation ; dans une phrase polie, c'est 〜ません : {千円|せんえん}しかありません, « je n'ai que mille yens ». Devant しか, が et を disparaissent d'ordinaire : お{茶|ちゃ}を{飲|の}みます → お{茶|ちゃ}しか{飲|の}みません, « je ne bois que du thé ». Après だけ, を peut rester ou tomber.",
    "trap": "しか sans négation ne se dit pas. Et avec だけ, un verbe négatif nie pour de bon : {豚肉|ぶたにく}だけは{食|た}べません, « il n'y a que le porc que je ne mange pas ». À l'opposé, {豚肉|ぶたにく}しか{食|た}べません veut dire « je ne mange que du porc ». Pour dire que tu n'en manges pas, le plus simple est {豚肉|ぶたにく}は{食|た}べません.",
    "register": "だけ est neutre : il pose une limite. しか insiste sur le peu, sur ce qui manque : {千円|せんえん}しかありません laisse entendre que c'est juste. La nuance est simplifiée. Les deux s'emploient dans tous les registres ; c'est la fin de la phrase qui porte la politesse.",
    "examples": [
@@ -906,11 +951,11 @@
    "title": "Demander de ne pas faire : 〜ないでください",
    "body": "Prends la forme en ない du verbe, qui est sa négation, et ajoute でください : {入|い}れる → {入|い}れない → {入|い}れないでください, « n'en mettez pas, s'il vous plaît ». Pour la former, reprends les trois groupes de la forme en て. Groupe 2 : る tombe ({食|た}べる → {食|た}べない). Groupe 1 : le dernier son en « ou » passe en « a » devant ない ({飲|の}む → {飲|の}まない, {撮|と}る → {撮|と}らない, {押|お}す → {押|お}さない) ; un verbe en う prend わ ({吸|す}う → {吸|す}わない). Groupe 3 : する → しない, {来|く}る → {来|こ}ない (la lecture change). Ici, la forme en ない sert seulement à construire cette demande ; tu la reverras seule à la leçon 25.",
    "trap": "C'est で, pas て : on ne dit pas {入|い}れないてください. Ne confonds pas ce que toi tu ne manges pas, {豚肉|ぶたにく}は{食|た}べません, avec une demande faite à l'autre, {豚肉|ぶたにく}を{食|た}べないでください, « ne mangez pas de porc ». Et si tu dois vraiment éviter un aliment, demande aussi s'il y en a, avec 〜は{入|はい}っていますか : une sauce ou un bouillon peuvent en contenir.",
-   "register": "Poli, mais c'est une demande directe, comme 〜てください. Au restaurant, un client peut s'en servir pour faire retirer un ingrédient, en commençant par すみません. On l'entend aussi pour faire respecter un règlement : ここで{写真|しゃしん}を{撮|と}らないでください. Pour énoncer une interdiction, tu connais aussi 〜てはいけません.",
+   "register": "Poli, mais c'est une demande directe, comme 〜てください. Au restaurant, un client peut s'en servir pour faire retirer un ingrédient, en commençant par すみません. Tu entendras aussi {抜|ぬ}きで, « sans » : サビ{抜|ぬ}きで, « sans wasabi ». On l'entend aussi pour faire respecter un règlement : ここで{写真|しゃしん}を{撮|と}らないでください. Pour énoncer une interdiction, tu connais aussi 〜てはいけません.",
    "examples": [
-    "l24-irenaide",
+    "l24-kudasai",
     "l24-satou",
-    "l24-tamago-arerugii"
+    "l24-arerugii"
    ],
    "refs": [
     "https://guidetojapanese.org/learn/grammar/requests",
@@ -919,28 +964,28 @@
   }
  ],
  "guided": {
-  "sentence": "l24-irenaide",
-  "intro": "La salade contient du porc, et tu n'en manges pas. Préviens le personnel et demande qu'on n'en mette pas. On construit la demande morceau par morceau.",
+  "sentence": "l24-kudasai",
+  "intro": "La salade contient du porc, et tu n'en manges pas. Commande-la au personnel et demande qu'on n'en mette pas. On construit la demande morceau par morceau.",
   "steps": [
    {
-    "upto": 4,
-    "text": "すみません appelle le personnel, avant toute demande. Puis {私|わたし}は, « moi »."
+    "upto": 2,
+    "text": "すみません appelle le personnel, avant toute demande."
    },
    {
     "upto": 7,
-    "text": "{豚肉|ぶたにく}は{食|た}べません : « le porc, je n'en mange pas ». Ce second は remplace を et met le porc à part."
+    "text": "このサラダをください : tu commandes d'abord, avec 〜をください, que tu connais."
+   },
+   {
+    "upto": 9,
+    "text": "{豚肉|ぶたにく}は : « le porc, lui ». は remplace を et met le porc à part du reste."
    },
    {
     "upto": 10,
-    "text": "サラダに : « dans la salade ». に marque l'endroit où l'on mettrait quelque chose."
+    "text": "{入|い}れないで : {入|い}れる, « mettre », à la forme en ない, puis で."
    },
    {
     "upto": 12,
-    "text": "{豚肉|ぶたにく}を : la chose à ne pas mettre."
-   },
-   {
-    "upto": 14,
-    "text": "{入|い}れないでください : {入|い}れる, « mettre », à la forme en ない, puis で et ください."
+    "text": "ください termine la demande : « n'en mettez pas, s'il vous plaît »."
    }
   ]
  },
@@ -961,7 +1006,7 @@
   {
    "exercise": "l24-r2",
    "speaker": "leo",
-   "sentence": "l24-tamago-arerugii"
+   "sentence": "l24-arerugii"
   },
   {
    "speaker": "yuki",
@@ -973,7 +1018,7 @@
    "sentence": "l24-betsubetsu"
   }
  ],
- "able": "Tu sais annoncer ton choix, dire ce que tu ne manges pas, demander qu'on n'en mette pas et payer chacun ta part.",
+ "able": "Tu sais annoncer ton choix, dire ce que tu ne manges pas, demander qu'on n'en mette pas et payer ta part.",
  "exercises": [
   {
    "id": "l24-e1",
@@ -1165,7 +1210,7 @@
    "part": "B",
    "type": "order",
    "instruction": "Au personnel : « Excusez-moi, ne mettez pas de miso dans la salade, s'il vous plaît. »",
-   "because": "D'abord すみません, puis le lieu avec に et la chose avec を, enfin la demande.",
+   "because": "D'abord すみません, puis le lieu avec に et la chose avec を, dans l'ordre que tu veux, enfin la demande.",
    "pieces": [
     "{入|い}れないで",
     "サラダに",
@@ -1432,7 +1477,307 @@
     "すみませんたまごアレルギーです玉子は入れないでください",
     "すみませんたまごアレルギーです玉子は入れないで下さい",
     "すみませんたまごアレルギーです玉子はいれないでください",
-    "すみませんたまごアレルギーです玉子はいれないで下さい"
+    "すみませんたまごアレルギーです玉子はいれないで下さい",
+    "すみませんサラダに卵を入れないでください",
+    "すみません料理に卵を入れないでください",
+    "すみませんサラダに卵を入れないで下さい",
+    "すみません料理に卵を入れないで下さい",
+    "すみませんサラダに卵をいれないでください",
+    "すみません料理に卵をいれないでください",
+    "すみませんサラダに卵をいれないで下さい",
+    "すみません料理に卵をいれないで下さい",
+    "すみませんサラダに卵は入れないでください",
+    "すみません料理に卵は入れないでください",
+    "すみませんサラダに卵は入れないで下さい",
+    "すみません料理に卵は入れないで下さい",
+    "すみませんサラダに卵はいれないでください",
+    "すみません料理に卵はいれないでください",
+    "すみませんサラダに卵はいれないで下さい",
+    "すみません料理に卵はいれないで下さい",
+    "すみませんサラダにたまごを入れないでください",
+    "すみません料理にたまごを入れないでください",
+    "すみませんサラダにたまごを入れないで下さい",
+    "すみません料理にたまごを入れないで下さい",
+    "すみませんサラダにたまごをいれないでください",
+    "すみません料理にたまごをいれないでください",
+    "すみませんサラダにたまごをいれないで下さい",
+    "すみません料理にたまごをいれないで下さい",
+    "すみませんサラダにたまごは入れないでください",
+    "すみません料理にたまごは入れないでください",
+    "すみませんサラダにたまごは入れないで下さい",
+    "すみません料理にたまごは入れないで下さい",
+    "すみませんサラダにたまごはいれないでください",
+    "すみません料理にたまごはいれないでください",
+    "すみませんサラダにたまごはいれないで下さい",
+    "すみません料理にたまごはいれないで下さい",
+    "すみませんサラダに玉子を入れないでください",
+    "すみません料理に玉子を入れないでください",
+    "すみませんサラダに玉子を入れないで下さい",
+    "すみません料理に玉子を入れないで下さい",
+    "すみませんサラダに玉子をいれないでください",
+    "すみません料理に玉子をいれないでください",
+    "すみませんサラダに玉子をいれないで下さい",
+    "すみません料理に玉子をいれないで下さい",
+    "すみませんサラダに玉子は入れないでください",
+    "すみません料理に玉子は入れないでください",
+    "すみませんサラダに玉子は入れないで下さい",
+    "すみません料理に玉子は入れないで下さい",
+    "すみませんサラダに玉子はいれないでください",
+    "すみません料理に玉子はいれないでください",
+    "すみませんサラダに玉子はいれないで下さい",
+    "すみません料理に玉子はいれないで下さい",
+    "サラダに卵を入れないでください",
+    "料理に卵を入れないでください",
+    "サラダに卵を入れないで下さい",
+    "料理に卵を入れないで下さい",
+    "サラダに卵をいれないでください",
+    "料理に卵をいれないでください",
+    "サラダに卵をいれないで下さい",
+    "料理に卵をいれないで下さい",
+    "サラダに卵は入れないでください",
+    "料理に卵は入れないでください",
+    "サラダに卵は入れないで下さい",
+    "料理に卵は入れないで下さい",
+    "サラダに卵はいれないでください",
+    "料理に卵はいれないでください",
+    "サラダに卵はいれないで下さい",
+    "料理に卵はいれないで下さい",
+    "サラダにたまごを入れないでください",
+    "料理にたまごを入れないでください",
+    "サラダにたまごを入れないで下さい",
+    "料理にたまごを入れないで下さい",
+    "サラダにたまごをいれないでください",
+    "料理にたまごをいれないでください",
+    "サラダにたまごをいれないで下さい",
+    "料理にたまごをいれないで下さい",
+    "サラダにたまごは入れないでください",
+    "料理にたまごは入れないでください",
+    "サラダにたまごは入れないで下さい",
+    "料理にたまごは入れないで下さい",
+    "サラダにたまごはいれないでください",
+    "料理にたまごはいれないでください",
+    "サラダにたまごはいれないで下さい",
+    "料理にたまごはいれないで下さい",
+    "サラダに玉子を入れないでください",
+    "料理に玉子を入れないでください",
+    "サラダに玉子を入れないで下さい",
+    "料理に玉子を入れないで下さい",
+    "サラダに玉子をいれないでください",
+    "料理に玉子をいれないでください",
+    "サラダに玉子をいれないで下さい",
+    "料理に玉子をいれないで下さい",
+    "サラダに玉子は入れないでください",
+    "料理に玉子は入れないでください",
+    "サラダに玉子は入れないで下さい",
+    "料理に玉子は入れないで下さい",
+    "サラダに玉子はいれないでください",
+    "料理に玉子はいれないでください",
+    "サラダに玉子はいれないで下さい",
+    "料理に玉子はいれないで下さい",
+    "卵をサラダに入れないでください",
+    "このサラダに卵を入れないでください",
+    "このサラダに卵は入れないでください",
+    "卵を料理に入れないでください",
+    "この料理に卵を入れないでください",
+    "この料理に卵は入れないでください",
+    "卵入れないでください",
+    "卵をサラダに入れないで下さい",
+    "このサラダに卵を入れないで下さい",
+    "このサラダに卵は入れないで下さい",
+    "卵を料理に入れないで下さい",
+    "この料理に卵を入れないで下さい",
+    "この料理に卵は入れないで下さい",
+    "卵入れないで下さい",
+    "卵をサラダにいれないでください",
+    "このサラダに卵をいれないでください",
+    "このサラダに卵はいれないでください",
+    "卵を料理にいれないでください",
+    "この料理に卵をいれないでください",
+    "この料理に卵はいれないでください",
+    "卵いれないでください",
+    "卵をサラダにいれないで下さい",
+    "このサラダに卵をいれないで下さい",
+    "このサラダに卵はいれないで下さい",
+    "卵を料理にいれないで下さい",
+    "この料理に卵をいれないで下さい",
+    "この料理に卵はいれないで下さい",
+    "卵いれないで下さい",
+    "卵を使わないでください",
+    "卵をつかわないでください",
+    "卵は使わないでください",
+    "卵を使わないで下さい",
+    "卵をつかわないで下さい",
+    "卵は使わないで下さい",
+    "たまごをサラダに入れないでください",
+    "このサラダにたまごを入れないでください",
+    "このサラダにたまごは入れないでください",
+    "たまごを料理に入れないでください",
+    "この料理にたまごを入れないでください",
+    "この料理にたまごは入れないでください",
+    "たまご入れないでください",
+    "たまごをサラダに入れないで下さい",
+    "このサラダにたまごを入れないで下さい",
+    "このサラダにたまごは入れないで下さい",
+    "たまごを料理に入れないで下さい",
+    "この料理にたまごを入れないで下さい",
+    "この料理にたまごは入れないで下さい",
+    "たまご入れないで下さい",
+    "たまごをサラダにいれないでください",
+    "このサラダにたまごをいれないでください",
+    "このサラダにたまごはいれないでください",
+    "たまごを料理にいれないでください",
+    "この料理にたまごをいれないでください",
+    "この料理にたまごはいれないでください",
+    "たまごいれないでください",
+    "たまごをサラダにいれないで下さい",
+    "このサラダにたまごをいれないで下さい",
+    "このサラダにたまごはいれないで下さい",
+    "たまごを料理にいれないで下さい",
+    "この料理にたまごをいれないで下さい",
+    "この料理にたまごはいれないで下さい",
+    "たまごいれないで下さい",
+    "たまごを使わないでください",
+    "たまごをつかわないでください",
+    "たまごは使わないでください",
+    "たまごを使わないで下さい",
+    "たまごをつかわないで下さい",
+    "たまごは使わないで下さい",
+    "玉子をサラダに入れないでください",
+    "このサラダに玉子を入れないでください",
+    "このサラダに玉子は入れないでください",
+    "玉子を料理に入れないでください",
+    "この料理に玉子を入れないでください",
+    "この料理に玉子は入れないでください",
+    "玉子入れないでください",
+    "玉子をサラダに入れないで下さい",
+    "このサラダに玉子を入れないで下さい",
+    "このサラダに玉子は入れないで下さい",
+    "玉子を料理に入れないで下さい",
+    "この料理に玉子を入れないで下さい",
+    "この料理に玉子は入れないで下さい",
+    "玉子入れないで下さい",
+    "玉子をサラダにいれないでください",
+    "このサラダに玉子をいれないでください",
+    "このサラダに玉子はいれないでください",
+    "玉子を料理にいれないでください",
+    "この料理に玉子をいれないでください",
+    "この料理に玉子はいれないでください",
+    "玉子いれないでください",
+    "玉子をサラダにいれないで下さい",
+    "このサラダに玉子をいれないで下さい",
+    "このサラダに玉子はいれないで下さい",
+    "玉子を料理にいれないで下さい",
+    "この料理に玉子をいれないで下さい",
+    "この料理に玉子はいれないで下さい",
+    "玉子いれないで下さい",
+    "玉子を使わないでください",
+    "玉子をつかわないでください",
+    "玉子は使わないでください",
+    "玉子を使わないで下さい",
+    "玉子をつかわないで下さい",
+    "玉子は使わないで下さい",
+    "すみません、卵をサラダに入れないでください",
+    "すみません、このサラダに卵を入れないでください",
+    "すみません、このサラダに卵は入れないでください",
+    "すみません、卵を料理に入れないでください",
+    "すみません、この料理に卵を入れないでください",
+    "すみません、この料理に卵は入れないでください",
+    "すみません、卵入れないでください",
+    "すみません、卵をサラダに入れないで下さい",
+    "すみません、このサラダに卵を入れないで下さい",
+    "すみません、このサラダに卵は入れないで下さい",
+    "すみません、卵を料理に入れないで下さい",
+    "すみません、この料理に卵を入れないで下さい",
+    "すみません、この料理に卵は入れないで下さい",
+    "すみません、卵入れないで下さい",
+    "すみません、卵をサラダにいれないでください",
+    "すみません、このサラダに卵をいれないでください",
+    "すみません、このサラダに卵はいれないでください",
+    "すみません、卵を料理にいれないでください",
+    "すみません、この料理に卵をいれないでください",
+    "すみません、この料理に卵はいれないでください",
+    "すみません、卵いれないでください",
+    "すみません、卵をサラダにいれないで下さい",
+    "すみません、このサラダに卵をいれないで下さい",
+    "すみません、このサラダに卵はいれないで下さい",
+    "すみません、卵を料理にいれないで下さい",
+    "すみません、この料理に卵をいれないで下さい",
+    "すみません、この料理に卵はいれないで下さい",
+    "すみません、卵いれないで下さい",
+    "すみません、卵を使わないでください",
+    "すみません、卵をつかわないでください",
+    "すみません、卵は使わないでください",
+    "すみません、卵を使わないで下さい",
+    "すみません、卵をつかわないで下さい",
+    "すみません、卵は使わないで下さい",
+    "すみません、たまごをサラダに入れないでください",
+    "すみません、このサラダにたまごを入れないでください",
+    "すみません、このサラダにたまごは入れないでください",
+    "すみません、たまごを料理に入れないでください",
+    "すみません、この料理にたまごを入れないでください",
+    "すみません、この料理にたまごは入れないでください",
+    "すみません、たまご入れないでください",
+    "すみません、たまごをサラダに入れないで下さい",
+    "すみません、このサラダにたまごを入れないで下さい",
+    "すみません、このサラダにたまごは入れないで下さい",
+    "すみません、たまごを料理に入れないで下さい",
+    "すみません、この料理にたまごを入れないで下さい",
+    "すみません、この料理にたまごは入れないで下さい",
+    "すみません、たまご入れないで下さい",
+    "すみません、たまごをサラダにいれないでください",
+    "すみません、このサラダにたまごをいれないでください",
+    "すみません、このサラダにたまごはいれないでください",
+    "すみません、たまごを料理にいれないでください",
+    "すみません、この料理にたまごをいれないでください",
+    "すみません、この料理にたまごはいれないでください",
+    "すみません、たまごいれないでください",
+    "すみません、たまごをサラダにいれないで下さい",
+    "すみません、このサラダにたまごをいれないで下さい",
+    "すみません、このサラダにたまごはいれないで下さい",
+    "すみません、たまごを料理にいれないで下さい",
+    "すみません、この料理にたまごをいれないで下さい",
+    "すみません、この料理にたまごはいれないで下さい",
+    "すみません、たまごいれないで下さい",
+    "すみません、たまごを使わないでください",
+    "すみません、たまごをつかわないでください",
+    "すみません、たまごは使わないでください",
+    "すみません、たまごを使わないで下さい",
+    "すみません、たまごをつかわないで下さい",
+    "すみません、たまごは使わないで下さい",
+    "すみません、玉子をサラダに入れないでください",
+    "すみません、このサラダに玉子を入れないでください",
+    "すみません、このサラダに玉子は入れないでください",
+    "すみません、玉子を料理に入れないでください",
+    "すみません、この料理に玉子を入れないでください",
+    "すみません、この料理に玉子は入れないでください",
+    "すみません、玉子入れないでください",
+    "すみません、玉子をサラダに入れないで下さい",
+    "すみません、このサラダに玉子を入れないで下さい",
+    "すみません、このサラダに玉子は入れないで下さい",
+    "すみません、玉子を料理に入れないで下さい",
+    "すみません、この料理に玉子を入れないで下さい",
+    "すみません、この料理に玉子は入れないで下さい",
+    "すみません、玉子入れないで下さい",
+    "すみません、玉子をサラダにいれないでください",
+    "すみません、このサラダに玉子をいれないでください",
+    "すみません、このサラダに玉子はいれないでください",
+    "すみません、玉子を料理にいれないでください",
+    "すみません、この料理に玉子をいれないでください",
+    "すみません、この料理に玉子はいれないでください",
+    "すみません、玉子いれないでください",
+    "すみません、玉子をサラダにいれないで下さい",
+    "すみません、このサラダに玉子をいれないで下さい",
+    "すみません、このサラダに玉子はいれないで下さい",
+    "すみません、玉子を料理にいれないで下さい",
+    "すみません、この料理に玉子をいれないで下さい",
+    "すみません、この料理に玉子はいれないで下さい",
+    "すみません、玉子いれないで下さい",
+    "すみません、玉子を使わないでください",
+    "すみません、玉子をつかわないでください",
+    "すみません、玉子は使わないでください",
+    "すみません、玉子を使わないで下さい",
+    "すみません、玉子をつかわないで下さい",
+    "すみません、玉子は使わないで下さい"
    ],
    "mistakes": [
     {
@@ -1539,7 +1884,87 @@
     "ぼくはおやさいしか食べません",
     "ぼくはおやさいしかたべません",
     "ぼくはおやさいしか食べないです",
-    "ぼくはおやさいしかたべないです"
+    "ぼくはおやさいしかたべないです",
+    "野菜だけしか食べません",
+    "野菜だけしかたべません",
+    "野菜だけしか食べないです",
+    "野菜だけしかたべないです",
+    "やさいだけしか食べません",
+    "やさいだけしかたべません",
+    "やさいだけしか食べないです",
+    "やさいだけしかたべないです",
+    "お野菜だけしか食べません",
+    "お野菜だけしかたべません",
+    "お野菜だけしか食べないです",
+    "お野菜だけしかたべないです",
+    "おやさいだけしか食べません",
+    "おやさいだけしかたべません",
+    "おやさいだけしか食べないです",
+    "おやさいだけしかたべないです",
+    "私は野菜だけしか食べません",
+    "私は野菜だけしかたべません",
+    "私は野菜だけしか食べないです",
+    "私は野菜だけしかたべないです",
+    "私はやさいだけしか食べません",
+    "私はやさいだけしかたべません",
+    "私はやさいだけしか食べないです",
+    "私はやさいだけしかたべないです",
+    "私はお野菜だけしか食べません",
+    "私はお野菜だけしかたべません",
+    "私はお野菜だけしか食べないです",
+    "私はお野菜だけしかたべないです",
+    "私はおやさいだけしか食べません",
+    "私はおやさいだけしかたべません",
+    "私はおやさいだけしか食べないです",
+    "私はおやさいだけしかたべないです",
+    "わたしは野菜だけしか食べません",
+    "わたしは野菜だけしかたべません",
+    "わたしは野菜だけしか食べないです",
+    "わたしは野菜だけしかたべないです",
+    "わたしはやさいだけしか食べません",
+    "わたしはやさいだけしかたべません",
+    "わたしはやさいだけしか食べないです",
+    "わたしはやさいだけしかたべないです",
+    "わたしはお野菜だけしか食べません",
+    "わたしはお野菜だけしかたべません",
+    "わたしはお野菜だけしか食べないです",
+    "わたしはお野菜だけしかたべないです",
+    "わたしはおやさいだけしか食べません",
+    "わたしはおやさいだけしかたべません",
+    "わたしはおやさいだけしか食べないです",
+    "わたしはおやさいだけしかたべないです",
+    "僕は野菜だけしか食べません",
+    "僕は野菜だけしかたべません",
+    "僕は野菜だけしか食べないです",
+    "僕は野菜だけしかたべないです",
+    "僕はやさいだけしか食べません",
+    "僕はやさいだけしかたべません",
+    "僕はやさいだけしか食べないです",
+    "僕はやさいだけしかたべないです",
+    "僕はお野菜だけしか食べません",
+    "僕はお野菜だけしかたべません",
+    "僕はお野菜だけしか食べないです",
+    "僕はお野菜だけしかたべないです",
+    "僕はおやさいだけしか食べません",
+    "僕はおやさいだけしかたべません",
+    "僕はおやさいだけしか食べないです",
+    "僕はおやさいだけしかたべないです",
+    "ぼくは野菜だけしか食べません",
+    "ぼくは野菜だけしかたべません",
+    "ぼくは野菜だけしか食べないです",
+    "ぼくは野菜だけしかたべないです",
+    "ぼくはやさいだけしか食べません",
+    "ぼくはやさいだけしかたべません",
+    "ぼくはやさいだけしか食べないです",
+    "ぼくはやさいだけしかたべないです",
+    "ぼくはお野菜だけしか食べません",
+    "ぼくはお野菜だけしかたべません",
+    "ぼくはお野菜だけしか食べないです",
+    "ぼくはお野菜だけしかたべないです",
+    "ぼくはおやさいだけしか食べません",
+    "ぼくはおやさいだけしかたべません",
+    "ぼくはおやさいだけしか食べないです",
+    "ぼくはおやさいだけしかたべないです"
    ],
    "mistakes": [
     {
@@ -1589,22 +2014,22 @@
    "id": "l24-r2",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Il y a de l'œuf dans la salade, et tu y es allergique. Préviens le personnel.",
-   "because": "Dis l'allergie, puis demande de ne pas en mettre.",
-   "sentence": "l24-tamago-arerugii",
+   "instruction": "Commande la petite salade au personnel. Il y a de l'œuf dedans, et tu y es allergique : dis-le.",
+   "because": "Commande, donne la raison avec から, puis demande de ne pas en mettre.",
+   "sentence": "l24-arerugii",
    "options": [
     {
-     "text": "すみません、卵アレルギーです。卵を食べないでください。",
+     "text": "すみません、小さいサラダをください。卵アレルギーですから、卵は{食|た}べないでください。",
      "correct": false,
-     "why": "La seconde phrase demande au personnel de ne pas manger d'œuf."
+     "why": "La fin demande au personnel de ne pas manger d'œuf."
     },
     {
-     "text": "すみません、卵アレルギーです。卵を{入|い}れてください。",
+     "text": "すみません、小さいサラダをください。卵アレルギーですから、卵は{入|い}れてください。",
      "correct": false,
      "why": "{入|い}れてください demande d'en mettre."
     },
     {
-     "text": "すみません、卵アレルギーです。卵を入れないでください。",
+     "text": "すみません、小さいサラダをください。卵アレルギーですから、卵は入れないでください。",
      "correct": true
     }
    ]

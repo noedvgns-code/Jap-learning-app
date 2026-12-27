@@ -116,5 +116,6 @@
  {"sentence": "*", "segment": "四本", "written": "よんほん", "sudachi": "よんぽん", "reason": "Tofugu, « counter 本 » : 一本 いっぽん, 二本 にほん, 三本 さんぼん, 四本 よんほん."},
  {"sentence": "*", "segment": "二本", "written": "にほん", "sudachi": "にぽん", "reason": "Tofugu, « counter 本 » : 一本 いっぽん, 二本 にほん, 三本 さんぼん, 四本 よんほん."},
  {"sentence": "l24-nani-ni", "segment": "何", "written": "なに", "sudachi": "なん", "reason": "Devant に, 何 se lit なに : なににしますか. なん s'emploie devant です et les compteurs."},
- {"sentence": "l24-ryouri", "segment": "何", "written": "なに", "sudachi": "なん", "reason": "Devant に, 何 se lit なに : なににしますか. なん s'emploie devant です et les compteurs."}
+ {"sentence": "l24-ryouri", "segment": "何", "written": "なに", "sudachi": "なん", "reason": "Devant に, 何 se lit なに : なににしますか. なん s'emploie devant です et les compteurs."},
+ {"sentence": "s01-nani-suru", "segment": "何", "written": "なに", "sudachi": "なん", "reason": "Devant を, 何 se lit なに : なにをしますか. なん s'emploie devant です et les compteurs."}
 ]
