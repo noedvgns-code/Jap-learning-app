@@ -19,7 +19,7 @@ function entendu(kana: string): string {
   }
   return out;
 }
-/** 思う, 追う : la terminaison う du verbe se dit à part, ce n'est pas une voyelle longue. */
+/** おもう (penser) : la terminaison う du verbe se dit à part, ce n'est pas une voyelle longue. */
 const trompeur = (f: Fiche) => f.kana[0]!.endsWith("う") && f.kanji.some((k) => k.endsWith("う"));
 
 export function paires(fiches: Readonly<Record<string, Fiche>>, audible: (id: string) => boolean): Paire[] {
