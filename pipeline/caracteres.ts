@@ -24,6 +24,7 @@ export function caracteres(): Set<string> {
     ...lessons.map((f) => read(`content/lessons/${f}`)),
     ...(existsSync(join(ROOT, "content/tests")) ? readdirSync(join(ROOT, "content/tests")).map((f) => read(`content/tests/${f}`)) : []),
     ...stories.map((f) => read(`content/stories/${f}`)),
+    ...(existsSync(join(ROOT, "content/encounters")) ? readdirSync(join(ROOT, "content/encounters")).map((f) => read(`content/encounters/${f}`)) : []),
     read("content/word-notes.json"),
     ...readdirSync(join(ROOT, "content/notes")).map((f) => read(`content/notes/${f}`)),
     JSON.stringify((JSON.parse(read("data/words.json")) as { id: string }[]).filter((w) => words.has(w.id))),

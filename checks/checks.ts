@@ -2,7 +2,7 @@
  * Contrôles bloquants. Une leçon ne sort que si la liste rendue est vide.
  * Chaque code a au moins une erreur volontaire dans tests/checks/.
  */
-import { EVERYWHERE, Lesson, ModuleTest, Story, unitOf, unitOfStory, type Exercise, type Segment, type Unit } from "../schema/content.ts";
+import { Encounter, EVERYWHERE, Lesson, ModuleTest, Story, unitOf, unitOfEncounter, unitOfStory, type Exercise, type Segment, type Unit } from "../schema/content.ts";
 import { hasKanji, isNumber, matchesWord, normalize, numberReadings, readingOf, textOf, toHiragana } from "./japanese.ts";
 import { annote, lexiqueDe, parties, surTextes } from "../schema/lectures.ts";
 import type { Analyse, Input, Issue, Token } from "./types.ts";
@@ -78,6 +78,21 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
     if (input.published.includes(h.id) && !input.published.includes(h.after)) add("H03", h.id, `histoire publiée avant la leçon ${h.after}`);
   }
 
+  for (const [i, raw] of input.encounters.entries()) {
+    const r = Encounter.safeParse(raw);
+    if (!r.success) {
+      const id = (raw as { id?: unknown } | null)?.id;
+      for (const e of r.error.issues) add("S01", String(id ?? `scène n° ${i + 1}`), `${e.path.join(".")} : ${e.message}`);
+      continue;
+    }
+    const j = r.data, ici = rank.get(j.after);
+    if (ici === undefined) { add("I01", j.id, `leçon inconnue : ${j.after}`); continue; }
+    rank.set(j.id, ici);
+    units.push(unitOfEncounter(j));
+    chemins(j, add);
+    if (input.published.includes(j.id) && !input.published.includes(j.after)) add("J02", j.id, `scène publiée avant la leçon ${j.after}`);
+  }
+
   duplicates(input, units, add);
 
   const grammar = new Map(input.grammar.map((g) => [g.id, g]));
@@ -107,7 +122,7 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
   }
 
   for (const lesson of units) {
-    const here = rank.get(lesson.id), isTest = /^[MH]/.test(lesson.id), neufs = nouveaux.get(lesson.id) ?? [];
+    const here = rank.get(lesson.id), isTest = /^[MHJ]/.test(lesson.id), neufs = nouveaux.get(lesson.id) ?? [];
     const plan = here === undefined ? undefined : isTest ? { words: neufs, grammar: [] } : input.programme[here];
     if (here === undefined || !plan) {
       add("I01", lesson.id, isTest ? "module absent du programme" : "leçon absente du programme");
@@ -277,6 +292,34 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
     if (!units.some((l) => l.id === id)) add("I01", id, "leçon publiée introuvable ou invalide");
   }
   return issues;
+}
+
+/** Une scène à embranchements mène toujours à une fin, sans tourner en rond, et ses choix comptent vraiment. */
+function chemins(j: Encounter, add: Add) {
+  const etapes = new Map(j.steps.map((e) => [e.id, e])), vues = new Set<string>(), longueurs: number[] = [];
+  if (etapes.size < j.steps.length) add("J01", j.id, "deux étapes portent le même nom");
+  for (const e of j.steps) {
+    const at = `${j.id}/${e.id}`;
+    if ([e.choices, e.to, e.end].filter(Boolean).length !== 1) add("J01", at, "une étape finit par des choix, un renvoi ou une fin, et un seul des trois");
+    for (const c of e.choices ?? []) if (e.choices!.some((x) => x !== c && x.sentence === c.sentence)) add("J01", at, "deux choix identiques");
+    if (e.choices && new Set(e.choices.map((c) => c.to)).size < 2) add("J01", at, "tous les choix mènent au même endroit");
+    if (e.says.some((l) => l.speaker === j.role) && e.choices) add("J01", at, `${j.role} parle avant de choisir`);
+  }
+  const suit = (id: string, passe: readonly string[], choix: number): void => {
+    const e = etapes.get(id);
+    if (!e) { add("J01", `${j.id}/${passe.at(-1)}`, `étape inconnue : ${id}`); return; }
+    if (passe.includes(id)) { add("J01", `${j.id}/${id}`, "la scène tourne en rond"); return; }
+    vues.add(id);
+    if (e.end) longueurs.push(choix);
+    if (e.to) suit(e.to, [...passe, id], choix);
+    for (const c of e.choices ?? []) suit(c.to, [...passe, id], choix + 1);
+  };
+  suit(j.steps[0]!.id, [], 0);
+  for (const e of j.steps) if (!vues.has(e.id)) add("J01", `${j.id}/${e.id}`, "étape jamais atteinte");
+  if (j.steps.filter((e) => e.end).length < 2) add("J01", j.id, "une seule fin");
+  if (Math.min(...longueurs) < 2) add("J01", j.id, "un chemin compte moins de deux choix");
+  const dites = new Set(unitOfEncounter(j).dialogue.map((l) => l.sentence));
+  for (const s of j.sentences) if (!dites.has(s.id)) add("J02", `${j.id}/${s.id}`, "phrase jamais dite");
 }
 
 /** Phrases qui donnent leurs lectures aux textes de cette page : les leçons déjà vues, et les siennes. Un test ou une histoire n'influence jamais une leçon. */

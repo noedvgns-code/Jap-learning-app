@@ -36,6 +36,7 @@ export interface Input {
   /** Tests de module, dans le même état. */
   tests: unknown[];
   stories: unknown[];
+  encounters: unknown[];
   sounds: unknown;
   /** Mots hors des leçons, dans le même état, et thèmes admis. */
   vocabulary: unknown[];

@@ -170,6 +170,29 @@ export const Story = z.strictObject({
   questions: z.array(Exercise).min(3),
 });
 
+/**
+ * Scène à embranchements : toutes les répliques proposées sont du bon japonais, mais chacune mène ailleurs.
+ * `note` dit pourquoi. Aucun mot nouveau : tout est connu à la leçon `after`.
+ */
+export const Encounter = z.strictObject({
+  id: z.string().regex(/^J\d{1,2}$/),
+  after: lessonId,
+  place: slug,
+  title: text,
+  /** Qui tu es, à qui tu parles, ce que tu veux obtenir. */
+  pitch: text,
+  role: slug,
+  sentences: z.array(Sentence).min(8),
+  /** On commence par la première étape. Une étape finit par des choix, un renvoi ou une fin. */
+  steps: z.array(z.strictObject({
+    id: slug,
+    says: z.array(z.strictObject({ speaker: slug, sentence: slug })).max(4),
+    choices: z.array(z.strictObject({ sentence: slug, to: slug, note: text })).min(2).max(3).optional(),
+    to: slug.optional(),
+    end: z.strictObject({ title: text, text }).optional(),
+  })).min(4),
+});
+
 export const GrammarPoint = z.strictObject({
   id: slug,
   title: text,
@@ -224,10 +247,12 @@ export type Exercise = z.infer<typeof Exercise>;
 export type Lesson = z.infer<typeof Lesson>;
 export type ModuleTest = z.infer<typeof ModuleTest>;
 /** Ce que les contrôles et la pose des lectures savent traiter : une leçon, ou un test ramené à la même forme. */
-export type Unit = Omit<Lesson, "guided"> & { guided: Lesson["guided"] | null };
+export type Unit = Omit<Lesson, "guided"> & { guided: Lesson["guided"] | null; /** Textes libres d'une scène à embranchements. */ libres?: { ou: string; t: string }[] };
 export const unitOf = (t: ModuleTest): Unit => ({ id: t.id, title: t.id, place: t.place, goal: "", able: "", sentences: t.sentences, dialogue: [], explanations: [], guided: null, roleplay: [], exercises: t.questions.map((q) => q.exercise) });
 export type Story = z.infer<typeof Story>;
 export const unitOfStory = (h: Story): Unit => ({ id: h.id, title: h.title, place: h.place, goal: "", able: "", sentences: h.sentences, dialogue: h.lines.map(({ speaker, sentence }) => ({ speaker, sentence })), explanations: [], guided: null, roleplay: [], exercises: h.questions });
+export type Encounter = z.infer<typeof Encounter>;
+export const unitOfEncounter = (j: Encounter): Unit => ({ id: j.id, title: j.title, place: j.place, goal: "", able: "", sentences: j.sentences, dialogue: j.steps.flatMap((e) => [...e.says, ...(e.choices ?? []).map((c) => ({ speaker: j.role, sentence: c.sentence }))]), explanations: [], guided: null, roleplay: [], exercises: [], libres: [{ ou: "pitch", t: j.pitch }, ...j.steps.flatMap((e) => [...(e.choices ?? []).map((c) => ({ ou: `${e.id}/${c.sentence}`, t: c.note })), ...(e.end ? [{ ou: `${e.id}/fin`, t: e.end.text }] : [])])] });
 export type GrammarPoint = z.infer<typeof GrammarPoint>;
 export type Particle = z.infer<typeof Particle>;
 export type ProgrammeLesson = z.infer<typeof ProgrammeLesson>;

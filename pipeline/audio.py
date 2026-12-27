@@ -70,10 +70,13 @@ def demandes() -> list[dict]:
     reglages = json.loads((ROOT / "content/accents.json").read_text("utf-8"))
     names, retombe = reglages.get("noms", {}), set(reglages.get("retombe", []))
     out, ids = [], []
-    for f in [*sorted((ROOT / "content/lessons").glob("*.json")), *sorted((ROOT / "content/tests").glob("*.json")), *sorted((ROOT / "content/stories").glob("*.json"))]:
+    for f in [*sorted((ROOT / "content/lessons").glob("*.json")), *sorted((ROOT / "content/tests").glob("*.json")), *sorted((ROOT / "content/stories").glob("*.json")), *sorted((ROOT / "content/encounters").glob("*.json"))]:
         lesson = json.loads(f.read_text("utf-8"))
         # Une phrase est dite par le personnage qui la prononce dans la leçon.
         who = {t["sentence"]: t["speaker"] for t in lesson.get("dialogue", []) + lesson.get("roleplay", []) + lesson.get("lines", [])}
+        # Dans une scène à embranchements, les choix sont dits par le personnage qu'on joue.
+        for e in lesson.get("steps", []):
+            who |= {t["sentence"]: t["speaker"] for t in e["says"]} | {c["sentence"]: lesson["role"] for c in e.get("choices", [])}
         ids += lesson.get("words", [])
         for s in lesson["sentences"]:
             v = speakers[who.get(s["id"]) or s.get("speaker") or PAR_DEFAUT]["voice"]

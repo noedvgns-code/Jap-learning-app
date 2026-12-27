@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { expect, test as base, type Page } from "@playwright/test";
-import type { Exercise, Kana, Lesson, ModuleTest, Story } from "../../schema/content.ts";
+import type { Encounter, Exercise, Kana, Lesson, ModuleTest, Story } from "../../schema/content.ts";
 import { sansMarques } from "../../schema/lectures.ts";
 import { points } from "../../app/src/lib/traits.ts";
 
@@ -276,6 +276,47 @@ test("où tu en es : ce qui tient, la semaine, ce qui résiste, les leçons à r
   expect(await dehors(page)).toEqual([]);
   await page.getByRole("button", { name: /3 erreurs sur 3/ }).click();
   await expect(page).toHaveURL(/lecon\/L01\/recap$/);
+});
+
+const scenes = existsSync("content/encounters") ? readdirSync("content/encounters").map((f) => f.replace(".json", "")).filter((id) => process.env.BROUILLONS || lit<string[]>("content/published.json").includes(id)) : [];
+for (const id of scenes) test(`scène ${id} : chaque choix mène à sa suite, toutes les fins se jouent @affichage`, async ({ page }) => {
+  test.setTimeout(120_000);
+  const j = lit<Encounter>(`content/encounters/${id}.json`), etapes = new Map(j.steps.map((e) => [e.id, e])), fins = j.steps.filter((e) => e.end);
+  const chemins: number[][] = [], vus = new Set<string>();
+  const suit = (e: string, pris: number[]): void => { const x = etapes.get(e)!; if (x.end) chemins.push(pris); else if (x.to) suit(x.to, pris); else x.choices!.forEach((c, i) => suit(c.to, [...pris, i])); };
+  suit(j.steps[0]!.id, []);
+  // Chaque choix est pris au moins une fois, sans rejouer tous les chemins possibles.
+  const utiles = chemins.filter((c) => { let e = etapes.get(j.steps[0]!.id)!, neuf = false; for (const i of c) { while (e.to) e = etapes.get(e.to)!; const k = `${e.id}/${i}`; if (!vus.has(k)) { vus.add(k); neuf = true; } e = etapes.get(e.choices![i]!.to)!; } return neuf; });
+  const texte = (s: string) => j.sentences.find((x) => x.id === s)!.seg.map((g) => g.t).join("");
+  const dite = () => page.locator(".bulle .ja").evaluate((x) => { const d = x.cloneNode(true) as Element; d.querySelectorAll("rt").forEach((r) => r.remove()); return d.textContent; });
+  const entiere = async () => { const b = (await page.locator(".bulle").boundingBox())!, h = (await page.locator(".scene").boundingBox())!; expect(b.y, "bulle coupée en haut").toBeGreaterThanOrEqual(h.y - 1); };
+  await page.goto(`#/scene/${id}`);
+  await bouton(page, "Commencer").click();
+  for (const [n, c] of utiles.entries()) {
+    let e = etapes.get(j.steps[0]!.id)!;
+    const reste = [...c];
+    for (;;) {
+      for (const [i, l] of e.says.entries()) {
+        await expect.poll(dite).toBe(texte(l.sentence));
+        if (!n) await entiere();
+        if (i < e.says.length - 1 || e.to || e.end) await bouton(page, "Suite").click();
+      }
+      if (e.end) break;
+      if (e.to) { e = etapes.get(e.to)!; continue; }
+      const choix = e.choices![reste.shift()!]!;
+      await expect(page.locator(".option")).toHaveCount(e.choices!.length);
+      if (!n) expect(await dehors(page)).toEqual([]);
+      await page.locator(".option").nth(e.choices!.indexOf(choix)).click();
+      if (!n) await entiere();
+      await bouton(page, "Suite").click();
+      e = etapes.get(choix.to)!;
+    }
+    await expect(page.getByRole("heading", { name: e.end!.title })).toBeVisible();
+    if (n < utiles.length - 1) await page.getByRole("button", { name: /^(Répondre autrement|Rejouer)$/ }).click();
+  }
+  await expect(page.getByText(`Tu as vu les ${fins.length} fins.`)).toBeVisible();
+  await page.getByText("Relire l'échange").click();
+  expect(await dehors(page)).toEqual([]);
 });
 
 test("sons proches : une erreur fait réécouter les deux mots, et revient à la série suivante @affichage", async ({ page }) => {

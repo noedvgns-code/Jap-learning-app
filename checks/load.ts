@@ -31,6 +31,7 @@ export function loadContent(): Input {
     lessons: dossier("content/lessons"),
     tests: dossier("content/tests"),
     stories: dossier("content/stories"),
+    encounters: dossier("content/encounters"),
     vocabulary: read("content/vocabulaire.json") as unknown[],
     kana: read("content/kana.json"),
     sounds: read("content/sons.json"),

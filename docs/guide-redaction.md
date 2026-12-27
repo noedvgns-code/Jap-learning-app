@@ -105,6 +105,18 @@ Référence : `content/stories/H06.json`. Champs : `after` (la leçon après laq
 - Un mot écrit en kana qui a un jumeau de même son (はし) : signale-le, son accent se règle à la main.
 - は pour ce dont on parle déjà, が pour ce qui apparaît : c'est la première faute à chercher dans un récit.
 
+## Scènes à embranchements
+
+Référence : `content/encounters/J01.json`. L'élève joue Léo et choisit ses répliques ; chaque réponse change la suite. Champs : `after`, `pitch` (qui, où, ce qu'on veut), `role`, `sentences`, `steps`. Une étape contient des répliques (`says`), puis **un seul** des trois : `choices` (2 ou 3, chacun avec `to` et `note`), `to`, ou `end`.
+
+- **Aucun mot ni forme nouveaux** : c'est la mise en pratique de ce qui est su à la leçon `after`.
+- **Toutes les répliques proposées sont du bon japonais**, dites par une vraie personne dans cette situation. Elles diffèrent par ce qu'elles produisent : accepter ou décliner, donner une raison ou non, demander de répéter ou faire semblant. Jamais une « mauvaise réponse » déguisée.
+- `note` dit ce que cette réplique fait à l'autre, en une ou deux phrases. Elle explique le japonais, pas l'intrigue.
+- Au moins deux fins vraiment différentes, au moins deux choix sur chaque chemin, 14 à 24 phrases. Une fin moins heureuse dit ce qui aurait changé la suite, sans gronder.
+- Au moins une branche s'entraîne à se débrouiller : ne pas comprendre, faire répéter, vérifier un chiffre.
+- Relis **chaque chemin d'une traite** : quand deux branches se rejoignent, la réplique commune doit répondre aux deux.
+- Choix courts : une ou deux phrases. Trois choix de trois lignes ne tiennent pas sur un téléphone.
+
 ## Vocabulaire et grammaire
 
 Seulement ce que `cherche -- lecon` liste comme déjà vu ou nouveau. **Emploie en contexte autant de mots nouveaux que le naturel le permet**, au moins un tiers ; les autres vivent dans leurs fiches et les révisions. Ne tords jamais une phrase pour caser un mot. Si une phrase naturelle demande une forme pas encore vue, change de phrase.
