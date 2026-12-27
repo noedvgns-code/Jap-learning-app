@@ -1,0 +1,1786 @@
+{
+ "id": "L21",
+ "title": "Je peux ?",
+ "place": "temple",
+ "goal": "Demander la permission de faire quelque chose et comprendre quand c'est interdit.",
+ "sentences": [
+  {
+   "id": "l21-shashin",
+   "seg": [
+    {
+     "t": "ここ",
+     "w": "1288810"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "写真",
+     "r": "しゃしん",
+     "w": "1321900"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "撮って",
+     "r": "とって",
+     "w": "1298790"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "fr": "Est-ce que je peux prendre des photos ici ?",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "12324554",
+    "author": "small_snow"
+   },
+   "shows": [
+    "te-mo-ii"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l21-soto",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "外",
+     "r": "そと",
+     "w": "1203250"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "でも",
+     "w": "1008460"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "w": "1423310"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "写真",
+     "r": "しゃしん",
+     "w": "1321900"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "撮って",
+     "r": "とって",
+     "w": "1298790"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "いけません"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, dehors, pas de problème. Mais à l'intérieur, il est interdit de prendre des photos.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "te-wa-ikenai"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l21-hairu",
+   "seg": [
+    {
+     "t": "わかりました",
+     "w": "1606560"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "w": "1423310"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "入って",
+     "r": "はいって",
+     "w": "1465590"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "D'accord. Et je peux entrer ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "te-mo-ii"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l21-kutsu",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "どうぞ",
+     "w": "1189130"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "ここ",
+     "w": "1288810"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "靴",
+     "r": "くつ",
+     "w": "1246700"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "脱いで",
+     "r": "ぬいで",
+     "w": "1416400"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, allez-y. Retirez vos chaussures ici, s'il vous plaît.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l21-kazari",
+   "seg": [
+    {
+     "t": "きれい",
+     "w": "1591900"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "飾り",
+     "r": "かざり",
+     "w": "1357160"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "触って",
+     "r": "さわって",
+     "w": "1357980"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Quelle jolie décoration ! Je peux toucher ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "te-mo-ii"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l21-chotto",
+   "seg": [
+    {
+     "t": "それ",
+     "w": "1006970"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "ちょっと",
+     "w": "1163940"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "とても",
+     "w": "1008630"
+    },
+    {
+     "t": "古い",
+     "r": "ふるい",
+     "w": "1265070"
+    },
+    {
+     "t": "もの",
+     "w": "1502390"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ah, ça, c'est délicat… C'est quelque chose de très ancien, vous comprenez.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l21-suwaru",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "ここ",
+     "w": "1288810"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "座って",
+     "r": "すわって",
+     "w": "1291800"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Pardon. Alors, est-ce que je peux m'asseoir ici ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "te-mo-ii"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l21-yasumu",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "少し",
+     "r": "すこし",
+     "w": "1348870"
+    },
+    {
+     "t": "休みます",
+     "r": "やすみます",
+     "w": "1227560"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, bien sûr. Je vais me reposer un peu, moi aussi.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l21-yuumei",
+   "seg": [
+    {
+     "t": "ここ",
+     "w": "1288810"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "有名",
+     "r": "ゆうめい",
+     "w": "1541620"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "寺",
+     "r": "てら",
+     "w": "1315240"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "神社",
+     "r": "じんじゃ",
+     "w": "1364670"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "あちら",
+     "w": "1483185"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "C'est un temple célèbre, ici. Le sanctuaire shinto, lui, est par là.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l21-toire",
+   "seg": [
+    {
+     "t": "そう",
+    "w": "2137720"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "トイレ",
+     "w": "1084810"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "使って",
+     "r": "つかって",
+     "w": "1305990"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ah, d'accord. Excusez-moi, est-ce que je peux utiliser les toilettes ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "te-mo-ii"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l21-boushi",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "あそこ",
+     "w": "1000320"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "それから",
+     "w": "1006980"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "w": "1423310"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "帽子",
+     "r": "ぼうし",
+     "w": "1519170"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "脱いで",
+     "r": "ぬいで",
+     "w": "1416400"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, c'est là-bas. Et puis, à l'intérieur, pensez à retirer votre chapeau.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l21-niwa",
+   "seg": [
+    {
+     "t": "わかりました",
+     "w": "1606560"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "庭",
+     "r": "にわ",
+     "w": "1436130"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "写真",
+     "r": "しゃしん",
+     "w": "1321900"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "撮って",
+     "r": "とって",
+     "w": "1298790"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Entendu. Est-ce que je peux photographier le jardin ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "te-mo-ii"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l21-dame",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "庭",
+     "r": "にわ",
+     "w": "1436130"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "でも",
+     "w": "1008460"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "w": "1423310"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "だめ",
+     "w": "1409110"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, le jardin, pas de souci. Mais l'intérieur, non.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l21-toranai",
+   "seg": [
+    {
+     "t": "わかりました",
+     "w": "1606560"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "w": "1423310"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "撮りません",
+     "r": "とりません",
+     "w": "1298790"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Compris. À l'intérieur, je ne prendrai pas de photos.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "pending"
+  },
+  {
+   "id": "l21-tabako",
+   "seg": [
+    {
+     "t": "ここ",
+     "w": "1288810"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "タバコ",
+     "w": "1597150"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "吸って",
+     "r": "すって",
+     "w": "1228260"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "いけません"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il est interdit de fumer ici.",
+   "register": "poli",
+   "speaker": "tanaka",
+   "origin": {
+    "type": "tatoeba",
+    "id": "988065",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "te-wa-ikenai"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "l21-heya",
+   "seg": [
+    {
+     "t": "この",
+     "w": "1582920"
+    },
+    {
+     "t": "部屋",
+     "r": "へや",
+     "w": "1499320"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "入って",
+     "r": "はいって",
+     "w": "1465590"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "だめ",
+     "w": "1409110"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il ne faut pas entrer dans cette pièce.",
+   "register": "poli",
+   "speaker": "yuki",
+   "origin": {
+    "type": "tatoeba",
+    "id": "10901874",
+    "author": "small_snow"
+   },
+   "shows": [
+    "te-wa-ikenai"
+   ],
+   "review": "pending"
+  }
+ ],
+ "dialogue": [
+  {
+   "speaker": "leo",
+   "sentence": "l21-shashin"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l21-soto"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l21-hairu"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l21-kutsu"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l21-kazari"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l21-chotto"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l21-suwaru"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l21-yasumu"
+  }
+ ],
+ "explanations": [
+  {
+   "grammar": "te-mo-ii",
+   "title": "Demander la permission : 〜てもいいですか",
+   "body": "Mets le verbe à la forme en て (leçon 16), puis ajoute もいいですか : {撮|と}る → {撮|と}って → {撮|と}ってもいいですか. Mot à mot : « même si je prends, ça va ? ». Les verbes en ぐ, む, ぶ, ぬ ont une forme en で, qui reste : {脱|ぬ}ぐ → {脱|ぬ}いでもいいですか. De même : {使|つか}う → {使|つか}ってもいいですか, {持|も}つ → {持|も}ってもいいですか, {立|た}つ → {立|た}ってもいいですか, {待|ま}つ → {待|ま}ってもいいですか. L'endroit où l'on entre ou s'assoit prend に : {中|なか}に{入|はい}る, ここに{座|すわ}る. Pour accorder, on dit d'ordinaire ええ、どうぞ ou いいですよ. Pour refuser, souvent sans dire non : すみません、ちょっと……, la phrase reste en l'air. Plus net : ここはだめです.",
+   "trap": "{入|はい}る a l'air d'un verbe du groupe 2, mais il est du groupe 1 : {入|はい}って, et non {入|はい}て. Quand c'est toi qu'on interroge, tu n'as pas besoin de reprendre tout le verbe : ええ、どうぞ suffit. Et le « je peux » français sert aussi à dire qu'on est capable de quelque chose : 〜てもいい, lui, ne dit pas qu'on est capable.",
+   "register": "いいですか est poli et convient à un inconnu ou à une personne plus âgée, avec すみません devant au besoin. Plus soigné encore : {座|すわ}ってもよろしいですか. Entre proches, on entend {座|すわ}ってもいい？, avec la voix qui monte ; tu reverras cela avec le familier.",
+   "examples": [
+    "l21-shashin",
+    "l21-hairu",
+    "l21-toire"
+   ],
+   "refs": [
+    "https://imabi.org/permission/",
+    "https://www.tofugu.com/japanese-grammar/temoii/"
+   ]
+  },
+  {
+   "grammar": "te-wa-ikenai",
+   "title": "Comprendre une interdiction : 〜てはいけません",
+   "body": "Forme en て, puis はいけません. Ce は se lit « wa ». {撮|と}ってはいけません : « il ne faut pas prendre », « il est interdit de prendre ». Avec une forme en で : {脱|ぬ}いではいけません. Tu entendras aussi 〜てはだめです, de même sens, surtout à l'oral : この{部屋|へや}に{入|はい}ってはだめです. La phrase énonce une règle : on l'entend d'un parent, d'un professeur, d'un responsable, ou de quelqu'un qui rappelle le règlement d'un lieu, comme Mme Satō au temple. Sur les panneaux, on lit plutôt un mot court comme {禁止|きんし}, « interdiction ».",
+   "trap": "Tu dois surtout la comprendre. La dire à un inconnu ou à une personne plus âgée, c'est lui faire la leçon : c'est rude. Pour refuser quelque chose qu'on te demande, すみません、ちょっと…… est bien plus doux. Et ne mélange pas les deux formes de la leçon : {撮|と}ってもいいです autorise, {撮|と}ってはいけません interdit.",
+   "register": "いけません est une fin polie, mais le fond reste ferme : la politesse n'adoucit pas l'interdiction.",
+   "examples": [
+    "l21-soto",
+    "l21-tabako",
+    "l21-heya"
+   ],
+   "refs": [
+    "https://imabi.org/must-not/",
+    "https://guidetojapanese.org/learn/grammar/must"
+   ]
+  }
+ ],
+ "guided": {
+  "sentence": "l21-suwaru",
+  "intro": "Tu viens de demander à toucher quelque chose et Mme Satō a refusé. Excuse-toi, puis demande si tu peux t'asseoir. On construit la phrase morceau par morceau.",
+  "steps": [
+   {
+    "upto": 4,
+    "text": "すみません prend acte du refus : « pardon ». Puis じゃ, « alors », passe à la demande suivante."
+   },
+   {
+    "upto": 6,
+    "text": "ここに : « ici », avec に, parce que c'est l'endroit où l'on va s'asseoir."
+   },
+   {
+    "upto": 7,
+    "text": "{座|すわ}る est du groupe 1 : la forme en て est {座|すわ}って."
+   },
+   {
+    "upto": 9,
+    "text": "もいい : « même ainsi, ça va ». も se colle à la forme en て."
+   },
+   {
+    "upto": 12,
+    "text": "ですか en fait une question polie : « est-ce que je peux ? »."
+   }
+  ]
+ },
+ "roleplay": [
+  {
+   "speaker": "sato",
+   "sentence": "l21-yuumei"
+  },
+  {
+   "exercise": "l21-r1",
+   "speaker": "leo",
+   "sentence": "l21-toire"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l21-boushi"
+  },
+  {
+   "exercise": "l21-r2",
+   "speaker": "leo",
+   "sentence": "l21-niwa"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "l21-dame"
+  },
+  {
+   "exercise": "l21-r3",
+   "speaker": "leo",
+   "sentence": "l21-toranai"
+  }
+ ],
+ "able": "Tu sais demander une permission et comprendre un refus ou une interdiction.",
+ "exercises": [
+  {
+   "id": "l21-e1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu veux demander si tu peux entrer. Complète : {中|なか}に＿もいいですか。",
+   "because": "{入|はい}る est du groupe 1 : sa forme en て est {入|はい}って.",
+   "options": [
+    {
+     "text": "{入|はい}て",
+     "correct": false,
+     "why": "C'est la recette du groupe 2. {入|はい}る en a l'air, mais il est du groupe 1 : る devient って."
+    },
+    {
+     "text": "{入|はい}りて",
+     "correct": false,
+     "why": "Remplacer ます par て ne marche pas pour ce verbe : le る de {入|はい}る devient って."
+    },
+    {
+     "text": "{入|はい}って",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l21-e2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Au temple, tu es fatigué. Demande à Mme Satō si tu peux t'asseoir ici.",
+   "because": "La permission se demande avec la forme en て suivie de もいいですか.",
+   "options": [
+    {
+     "text": "ここに{座|すわ}ってもいいですか。",
+     "correct": true
+    },
+    {
+     "text": "ここに{座|すわ}ってください。",
+     "correct": false,
+     "why": "Avec てください, c'est à elle que tu demandes de s'asseoir ici."
+    },
+    {
+     "text": "ここに{座|すわ}ってはいけませんよ。",
+     "correct": false,
+     "why": "Tu lui interdis de s'asseoir ici : c'est l'inverse d'une demande, et c'est rude."
+    }
+   ]
+  },
+  {
+   "id": "l21-e3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Un gardien te dit : ここで{写真|しゃしん}を{撮|と}ってはいけません。 Que dois-tu comprendre ?",
+   "because": "てはいけません énonce une interdiction.",
+   "options": [
+    {
+     "text": "Tu peux prendre des photos ici, si tu veux.",
+     "correct": false,
+     "why": "La permission serait {撮|と}ってもいいです. Ici, tu as はいけません."
+    },
+    {
+     "text": "Les photos sont interdites ici.",
+     "correct": true
+    },
+    {
+     "text": "Tu n'es pas obligé de prendre des photos.",
+     "correct": false,
+     "why": "Il ne te dispense de rien : il défend de le faire."
+    }
+   ]
+  },
+  {
+   "id": "l21-e4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Dans le jardin, une dame âgée te demande : ここに{座|すわ}ってもいいですか。 La place à côté de toi est libre. Que réponds-tu ?",
+   "because": "ええ、どうぞ accorde la permission et invite à le faire.",
+   "options": [
+    {
+     "text": "ええ、どうぞ。",
+     "correct": true
+    },
+    {
+     "text": "いいえ、いいです。",
+     "correct": false,
+     "why": "いいえ、いいです sert à décliner une offre, « non merci ». Elle ne t'offre rien : elle demande la place."
+    },
+    {
+     "text": "{座|すわ}ってはいけません。",
+     "correct": false,
+     "why": "Tu lui interdis de s'asseoir, sur le ton de quelqu'un qui fait la leçon."
+    },
+    {
+     "text": "ありがとうございます。",
+     "correct": false,
+     "why": "C'est à elle de remercier : ta réponse ne lui dit pas si la place est libre."
+    }
+   ]
+  },
+  {
+   "id": "l21-e5",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu demandes si tu peux enlever tes chaussures. Complète : {靴|くつ}を＿もいいですか。",
+   "because": "{脱|ぬ}ぐ finit par ぐ : la forme en て est {脱|ぬ}いで.",
+   "options": [
+    {
+     "text": "{脱|ぬ}いで",
+     "correct": true
+    },
+    {
+     "text": "{脱|ぬ}いて",
+     "correct": false,
+     "why": "Les verbes en く donnent いて. {脱|ぬ}ぐ finit par ぐ, qui donne いで."
+    },
+    {
+     "text": "{脱|ぬ}ぐ",
+     "correct": false,
+     "why": "Devant もいいですか, il faut la forme en て, pas la forme du dictionnaire."
+    }
+   ]
+  },
+  {
+   "id": "l21-e6",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Écoute Mme Satō. Où peux-tu prendre des photos ?",
+   "because": "{外|そと}はいいですよ, puis {中|なか}では{撮|と}ってはいけません.",
+   "sentence": "l21-soto",
+   "listen": true,
+   "options": [
+    {
+     "text": "À l'intérieur seulement.",
+     "correct": false,
+     "why": "C'est l'inverse : {中|なか} est suivi de l'interdiction."
+    },
+    {
+     "text": "Dehors seulement.",
+     "correct": true
+    },
+    {
+     "text": "Partout, dedans comme dehors.",
+     "correct": false,
+     "why": "La deuxième phrase interdit les photos à l'intérieur : はいけません."
+    }
+   ]
+  },
+  {
+   "id": "l21-e7",
+   "part": "B",
+   "type": "choice",
+   "instruction": "Tu as demandé si tu pouvais toucher la décoration. Écoute Mme Satō. Que répond-elle ?",
+   "because": "それはちょっと…… est un refus poli, laissé en suspens. La raison suit : とても{古|ふる}いものですから.",
+   "sentence": "l21-chotto",
+   "listen": true,
+   "options": [
+    {
+     "text": "Elle accepte, à condition de toucher seulement un peu.",
+     "correct": false,
+     "why": "Ici, ちょっと ne veut pas dire « un peu » : la phrase laissée en l'air est un refus poli."
+    },
+    {
+     "text": "Elle refuse, parce que c'est dangereux.",
+     "correct": false,
+     "why": "Elle ne parle pas de danger : elle dit que c'est {古|ふる}い, « ancien »."
+    },
+    {
+     "text": "Elle refuse, parce que l'objet est très ancien.",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l21-e8",
+   "part": "B",
+   "type": "order",
+   "instruction": "Demande : « Est-ce que je peux prendre des photos ici ? » Commence par le lieu et suis l'ordre de base.",
+   "because": "Le lieu, puis l'objet, puis le verbe en て, et もいいですか à la fin.",
+   "sentence": "l21-shashin",
+   "pieces": [
+    "{撮|と}って",
+    "ここで",
+    "もいいですか",
+    "{写真|しゃしん}を"
+   ],
+   "accepted": [
+    [
+     "ここで",
+     "{写真|しゃしん}を",
+     "{撮|と}って",
+     "もいいですか"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "ここで",
+      "{撮|と}って",
+      "{写真|しゃしん}を",
+      "もいいですか"
+     ],
+     "why": "もいいですか se colle au verbe en て : rien ne les sépare."
+    },
+    {
+     "order": [
+      "ここで",
+      "{写真|しゃしん}を",
+      "もいいですか",
+      "{撮|と}って"
+     ],
+     "why": "Le verbe en て vient avant もいいですか, comme dans {撮|と}ってもいいですか."
+    }
+   ]
+  },
+  {
+   "id": "l21-e9",
+   "part": "B",
+   "type": "order",
+   "instruction": "Un responsable du temple t'explique une règle. Reconstitue sa phrase : « Il est interdit de fumer dans cette pièce. » Commence par le lieu et suis l'ordre de base.",
+   "because": "Le lieu avec で, puis タバコを, le verbe en て suivi de は, et いけません.",
+   "pieces": [
+    "{吸|す}っては",
+    "この{部屋|へや}で",
+    "いけません",
+    "タバコを"
+   ],
+   "accepted": [
+    [
+     "この{部屋|へや}で",
+     "タバコを",
+     "{吸|す}っては",
+     "いけません"
+    ]
+   ],
+   "mistakes": [
+    {
+     "order": [
+      "この{部屋|へや}で",
+      "{吸|す}っては",
+      "タバコを",
+      "いけません"
+     ],
+     "why": "{吸|す}っては et いけません forment un bloc ; タバコを se place avant le verbe."
+    },
+    {
+     "order": [
+      "この{部屋|へや}で",
+      "タバコを",
+      "いけません",
+      "{吸|す}っては"
+     ],
+     "why": "いけません ferme la phrase, après la forme en ては."
+    }
+   ]
+  },
+  {
+   "id": "l21-e10",
+   "part": "B",
+   "type": "input",
+   "instruction": "Écoute et écris ce que tu entends.",
+   "because": "{吸|す}って est la forme en て de {吸|す}う ; はいけません l'interdit. は s'écrit « ha » et se lit « wa ».",
+   "sentence": "l21-tabako",
+   "listen": true,
+   "accepted": [
+    "ここでタバコを吸ってはいけません",
+    "ここでタバコをすってはいけません",
+    "ここで煙草を吸ってはいけません",
+    "ここで煙草をすってはいけません"
+   ],
+   "mistakes": [
+    {
+     "text": "ここでタバコを吸ってもいいですか",
+     "why": "C'est une demande de permission. Tu as entendu une interdiction : はいけません."
+    },
+    {
+     "text": "ここでタバコを吸ってわいけません",
+     "why": "Le son « wa » s'écrit ici は."
+    }
+   ]
+  },
+  {
+   "id": "l21-e11",
+   "part": "B",
+   "type": "input",
+   "instruction": "Tu es devant la porte d'un bâtiment du temple, avec Mme Satō. Demande-lui poliment : « Est-ce que je peux entrer ? »",
+   "because": "{入|はい}る donne {入|はい}って, puis もいいですか.",
+   "accepted": [
+    "入ってもいいですか",
+    "入ってもよいですか",
+    "入っても良いですか",
+    "入ってもよろしいですか",
+    "はいってもいいですか",
+    "はいってもよいですか",
+    "はいっても良いですか",
+    "はいってもよろしいですか",
+    "中に入ってもいいですか",
+    "中に入ってもよいですか",
+    "中に入っても良いですか",
+    "中に入ってもよろしいですか",
+    "中にはいってもいいですか",
+    "中にはいってもよいですか",
+    "中にはいっても良いですか",
+    "中にはいってもよろしいですか",
+    "なかに入ってもいいですか",
+    "なかに入ってもよいですか",
+    "なかに入っても良いですか",
+    "なかに入ってもよろしいですか",
+    "なかにはいってもいいですか",
+    "なかにはいってもよいですか",
+    "なかにはいっても良いですか",
+    "なかにはいってもよろしいですか",
+    "中へ入ってもいいですか",
+    "中へ入ってもよいですか",
+    "中へ入っても良いですか",
+    "中へ入ってもよろしいですか",
+    "中へはいってもいいですか",
+    "中へはいってもよいですか",
+    "中へはいっても良いですか",
+    "中へはいってもよろしいですか",
+    "なかへ入ってもいいですか",
+    "なかへ入ってもよいですか",
+    "なかへ入っても良いですか",
+    "なかへ入ってもよろしいですか",
+    "なかへはいってもいいですか",
+    "なかへはいってもよいですか",
+    "なかへはいっても良いですか",
+    "なかへはいってもよろしいですか",
+    "ここに入ってもいいですか",
+    "ここに入ってもよいですか",
+    "ここに入っても良いですか",
+    "ここに入ってもよろしいですか",
+    "ここにはいってもいいですか",
+    "ここにはいってもよいですか",
+    "ここにはいっても良いですか",
+    "ここにはいってもよろしいですか",
+    "寺に入ってもいいですか",
+    "寺に入ってもよいですか",
+    "寺に入っても良いですか",
+    "寺に入ってもよろしいですか",
+    "寺にはいってもいいですか",
+    "寺にはいってもよいですか",
+    "寺にはいっても良いですか",
+    "寺にはいってもよろしいですか",
+    "お寺に入ってもいいですか",
+    "お寺に入ってもよいですか",
+    "お寺に入っても良いですか",
+    "お寺に入ってもよろしいですか",
+    "お寺にはいってもいいですか",
+    "お寺にはいってもよいですか",
+    "お寺にはいっても良いですか",
+    "お寺にはいってもよろしいですか",
+    "この中に入ってもいいですか",
+    "この中に入ってもよいですか",
+    "この中に入っても良いですか",
+    "この中に入ってもよろしいですか",
+    "この中にはいってもいいですか",
+    "この中にはいってもよいですか",
+    "この中にはいっても良いですか",
+    "この中にはいってもよろしいですか",
+    "すみません入ってもいいですか",
+    "すみません入ってもよいですか",
+    "すみません入っても良いですか",
+    "すみません入ってもよろしいですか",
+    "すみませんはいってもいいですか",
+    "すみませんはいってもよいですか",
+    "すみませんはいっても良いですか",
+    "すみませんはいってもよろしいですか",
+    "すみません中に入ってもいいですか",
+    "すみません中に入ってもよいですか",
+    "すみません中に入っても良いですか",
+    "すみません中に入ってもよろしいですか",
+    "すみません中にはいってもいいですか",
+    "すみません中にはいってもよいですか",
+    "すみません中にはいっても良いですか",
+    "すみません中にはいってもよろしいですか",
+    "すみませんなかに入ってもいいですか",
+    "すみませんなかに入ってもよいですか",
+    "すみませんなかに入っても良いですか",
+    "すみませんなかに入ってもよろしいですか",
+    "すみませんなかにはいってもいいですか",
+    "すみませんなかにはいってもよいですか",
+    "すみませんなかにはいっても良いですか",
+    "すみませんなかにはいってもよろしいですか",
+    "すみません中へ入ってもいいですか",
+    "すみません中へ入ってもよいですか",
+    "すみません中へ入っても良いですか",
+    "すみません中へ入ってもよろしいですか",
+    "すみません中へはいってもいいですか",
+    "すみません中へはいってもよいですか",
+    "すみません中へはいっても良いですか",
+    "すみません中へはいってもよろしいですか",
+    "すみませんなかへ入ってもいいですか",
+    "すみませんなかへ入ってもよいですか",
+    "すみませんなかへ入っても良いですか",
+    "すみませんなかへ入ってもよろしいですか",
+    "すみませんなかへはいってもいいですか",
+    "すみませんなかへはいってもよいですか",
+    "すみませんなかへはいっても良いですか",
+    "すみませんなかへはいってもよろしいですか",
+    "すみませんここに入ってもいいですか",
+    "すみませんここに入ってもよいですか",
+    "すみませんここに入っても良いですか",
+    "すみませんここに入ってもよろしいですか",
+    "すみませんここにはいってもいいですか",
+    "すみませんここにはいってもよいですか",
+    "すみませんここにはいっても良いですか",
+    "すみませんここにはいってもよろしいですか",
+    "すみません寺に入ってもいいですか",
+    "すみません寺に入ってもよいですか",
+    "すみません寺に入っても良いですか",
+    "すみません寺に入ってもよろしいですか",
+    "すみません寺にはいってもいいですか",
+    "すみません寺にはいってもよいですか",
+    "すみません寺にはいっても良いですか",
+    "すみません寺にはいってもよろしいですか",
+    "すみませんお寺に入ってもいいですか",
+    "すみませんお寺に入ってもよいですか",
+    "すみませんお寺に入っても良いですか",
+    "すみませんお寺に入ってもよろしいですか",
+    "すみませんお寺にはいってもいいですか",
+    "すみませんお寺にはいってもよいですか",
+    "すみませんお寺にはいっても良いですか",
+    "すみませんお寺にはいってもよろしいですか",
+    "すみませんこの中に入ってもいいですか",
+    "すみませんこの中に入ってもよいですか",
+    "すみませんこの中に入っても良いですか",
+    "すみませんこの中に入ってもよろしいですか",
+    "すみませんこの中にはいってもいいですか",
+    "すみませんこの中にはいってもよいですか",
+    "すみませんこの中にはいっても良いですか",
+    "すみませんこの中にはいってもよろしいですか",
+    "入っていいですか",
+    "入ってもいいでしょうか",
+    "入ってもよろしいでしょうか",
+    "はいっていいですか",
+    "はいってもいいでしょうか",
+    "はいってもよろしいでしょうか",
+    "中に入っていいですか",
+    "中に入ってもいいでしょうか",
+    "中に入ってもよろしいでしょうか",
+    "中にはいっていいですか",
+    "中にはいってもいいでしょうか",
+    "中にはいってもよろしいでしょうか",
+    "なかに入っていいですか",
+    "なかに入ってもいいでしょうか",
+    "なかに入ってもよろしいでしょうか",
+    "なかにはいっていいですか",
+    "なかにはいってもいいでしょうか",
+    "なかにはいってもよろしいでしょうか",
+    "すみません入っていいですか",
+    "すみません入ってもいいでしょうか",
+    "すみません入ってもよろしいでしょうか",
+    "すみませんはいっていいですか",
+    "すみませんはいってもいいでしょうか",
+    "すみませんはいってもよろしいでしょうか",
+    "すみません中に入っていいですか",
+    "すみません中に入ってもいいでしょうか",
+    "すみません中に入ってもよろしいでしょうか",
+    "すみません中にはいっていいですか",
+    "すみません中にはいってもいいでしょうか",
+    "すみません中にはいってもよろしいでしょうか",
+    "すみませんなかに入っていいですか",
+    "すみませんなかに入ってもいいでしょうか",
+    "すみませんなかに入ってもよろしいでしょうか",
+    "すみませんなかにはいっていいですか",
+    "すみませんなかにはいってもいいでしょうか",
+    "すみませんなかにはいってもよろしいでしょうか"
+   ],
+   "mistakes": [
+    {
+     "text": "入てもいいですか",
+     "why": "{入|はい}る est du groupe 1 : sa forme en て est {入|はい}って."
+    },
+    {
+     "text": "入りてもいいですか",
+     "why": "Ne pars pas de la forme en ます. La forme en て de {入|はい}る est {入|はい}って."
+    },
+    {
+     "text": "入ってもいいです",
+     "why": "Sans か, tu n'interroges plus : la phrase accorde une permission."
+    }
+   ]
+  },
+  {
+   "id": "l21-e12",
+   "part": "B",
+   "type": "input",
+   "instruction": "Il se met à pleuvoir, et Mme Satō a posé un parapluie à côté d'elle. Demande-lui : « Est-ce que je peux utiliser ce parapluie ? »",
+   "because": "この{傘|かさ}を, puis {使|つか}って et もいいですか.",
+   "accepted": [
+    "この傘を使ってもいいですか",
+    "この傘を使ってもよいですか",
+    "この傘を使っても良いですか",
+    "この傘を使ってもよろしいですか",
+    "この傘をつかってもいいですか",
+    "この傘をつかってもよいですか",
+    "この傘をつかっても良いですか",
+    "この傘をつかってもよろしいですか",
+    "この傘使ってもいいですか",
+    "この傘使ってもよいですか",
+    "この傘使っても良いですか",
+    "この傘使ってもよろしいですか",
+    "この傘つかってもいいですか",
+    "この傘つかってもよいですか",
+    "この傘つかっても良いですか",
+    "この傘つかってもよろしいですか",
+    "このかさを使ってもいいですか",
+    "このかさを使ってもよいですか",
+    "このかさを使っても良いですか",
+    "このかさを使ってもよろしいですか",
+    "このかさをつかってもいいですか",
+    "このかさをつかってもよいですか",
+    "このかさをつかっても良いですか",
+    "このかさをつかってもよろしいですか",
+    "このかさ使ってもいいですか",
+    "このかさ使ってもよいですか",
+    "このかさ使っても良いですか",
+    "このかさ使ってもよろしいですか",
+    "このかさつかってもいいですか",
+    "このかさつかってもよいですか",
+    "このかさつかっても良いですか",
+    "このかさつかってもよろしいですか",
+    "すみませんこの傘を使ってもいいですか",
+    "すみませんこの傘を使ってもよいですか",
+    "すみませんこの傘を使っても良いですか",
+    "すみませんこの傘を使ってもよろしいですか",
+    "すみませんこの傘をつかってもいいですか",
+    "すみませんこの傘をつかってもよいですか",
+    "すみませんこの傘をつかっても良いですか",
+    "すみませんこの傘をつかってもよろしいですか",
+    "すみませんこの傘使ってもいいですか",
+    "すみませんこの傘使ってもよいですか",
+    "すみませんこの傘使っても良いですか",
+    "すみませんこの傘使ってもよろしいですか",
+    "すみませんこの傘つかってもいいですか",
+    "すみませんこの傘つかってもよいですか",
+    "すみませんこの傘つかっても良いですか",
+    "すみませんこの傘つかってもよろしいですか",
+    "すみませんこのかさを使ってもいいですか",
+    "すみませんこのかさを使ってもよいですか",
+    "すみませんこのかさを使っても良いですか",
+    "すみませんこのかさを使ってもよろしいですか",
+    "すみませんこのかさをつかってもいいですか",
+    "すみませんこのかさをつかってもよいですか",
+    "すみませんこのかさをつかっても良いですか",
+    "すみませんこのかさをつかってもよろしいですか",
+    "すみませんこのかさ使ってもいいですか",
+    "すみませんこのかさ使ってもよいですか",
+    "すみませんこのかさ使っても良いですか",
+    "すみませんこのかさ使ってもよろしいですか",
+    "すみませんこのかさつかってもいいですか",
+    "すみませんこのかさつかってもよいですか",
+    "すみませんこのかさつかっても良いですか",
+    "すみませんこのかさつかってもよろしいですか",
+    "この傘を使っていいですか",
+    "この傘を使ってもいいでしょうか",
+    "この傘を使ってもよろしいでしょうか",
+    "この傘をつかっていいですか",
+    "この傘をつかってもいいでしょうか",
+    "この傘をつかってもよろしいでしょうか",
+    "この傘は使ってもいいですか",
+    "この傘は使っていいですか",
+    "この傘は使ってもいいでしょうか",
+    "この傘は使ってもよろしいでしょうか",
+    "この傘はつかってもいいですか",
+    "この傘はつかっていいですか",
+    "この傘はつかってもいいでしょうか",
+    "この傘はつかってもよろしいでしょうか",
+    "この傘使っていいですか",
+    "この傘使ってもいいでしょうか",
+    "この傘使ってもよろしいでしょうか",
+    "この傘つかっていいですか",
+    "この傘つかってもいいでしょうか",
+    "この傘つかってもよろしいでしょうか",
+    "このかさを使っていいですか",
+    "このかさを使ってもいいでしょうか",
+    "このかさを使ってもよろしいでしょうか",
+    "このかさをつかっていいですか",
+    "このかさをつかってもいいでしょうか",
+    "このかさをつかってもよろしいでしょうか",
+    "このかさは使ってもいいですか",
+    "このかさは使っていいですか",
+    "このかさは使ってもいいでしょうか",
+    "このかさは使ってもよろしいでしょうか",
+    "このかさはつかってもいいですか",
+    "このかさはつかっていいですか",
+    "このかさはつかってもいいでしょうか",
+    "このかさはつかってもよろしいでしょうか",
+    "このかさ使っていいですか",
+    "このかさ使ってもいいでしょうか",
+    "このかさ使ってもよろしいでしょうか",
+    "このかさつかっていいですか",
+    "このかさつかってもいいでしょうか",
+    "このかさつかってもよろしいでしょうか",
+    "すみませんこの傘を使っていいですか",
+    "すみませんこの傘を使ってもいいでしょうか",
+    "すみませんこの傘を使ってもよろしいでしょうか",
+    "すみませんこの傘をつかっていいですか",
+    "すみませんこの傘をつかってもいいでしょうか",
+    "すみませんこの傘をつかってもよろしいでしょうか",
+    "すみませんこの傘は使ってもいいですか",
+    "すみませんこの傘は使っていいですか",
+    "すみませんこの傘は使ってもいいでしょうか",
+    "すみませんこの傘は使ってもよろしいでしょうか",
+    "すみませんこの傘はつかってもいいですか",
+    "すみませんこの傘はつかっていいですか",
+    "すみませんこの傘はつかってもいいでしょうか",
+    "すみませんこの傘はつかってもよろしいでしょうか",
+    "すみませんこの傘使っていいですか",
+    "すみませんこの傘使ってもいいでしょうか",
+    "すみませんこの傘使ってもよろしいでしょうか",
+    "すみませんこの傘つかっていいですか",
+    "すみませんこの傘つかってもいいでしょうか",
+    "すみませんこの傘つかってもよろしいでしょうか",
+    "すみませんこのかさを使っていいですか",
+    "すみませんこのかさを使ってもいいでしょうか",
+    "すみませんこのかさを使ってもよろしいでしょうか",
+    "すみませんこのかさをつかっていいですか",
+    "すみませんこのかさをつかってもいいでしょうか",
+    "すみませんこのかさをつかってもよろしいでしょうか",
+    "すみませんこのかさは使ってもいいですか",
+    "すみませんこのかさは使っていいですか",
+    "すみませんこのかさは使ってもいいでしょうか",
+    "すみませんこのかさは使ってもよろしいでしょうか",
+    "すみませんこのかさはつかってもいいですか",
+    "すみませんこのかさはつかっていいですか",
+    "すみませんこのかさはつかってもいいでしょうか",
+    "すみませんこのかさはつかってもよろしいでしょうか",
+    "すみませんこのかさ使っていいですか",
+    "すみませんこのかさ使ってもいいでしょうか",
+    "すみませんこのかさ使ってもよろしいでしょうか",
+    "すみませんこのかさつかっていいですか",
+    "すみませんこのかさつかってもいいでしょうか",
+    "すみませんこのかさつかってもよろしいでしょうか",
+    "この傘を借りてもいいですか",
+    "この傘を借りていいですか",
+    "この傘をかりてもいいですか",
+    "この傘をかりていいですか",
+    "この傘借りてもいいですか",
+    "この傘借りていいですか",
+    "この傘かりてもいいですか",
+    "この傘かりていいですか",
+    "このかさを借りてもいいですか",
+    "このかさを借りていいですか",
+    "このかさをかりてもいいですか",
+    "このかさをかりていいですか",
+    "このかさ借りてもいいですか",
+    "このかさ借りていいですか",
+    "このかさかりてもいいですか",
+    "このかさかりていいですか",
+    "すみませんこの傘を借りてもいいですか",
+    "すみませんこの傘を借りていいですか",
+    "すみませんこの傘をかりてもいいですか",
+    "すみませんこの傘をかりていいですか",
+    "すみませんこの傘借りてもいいですか",
+    "すみませんこの傘借りていいですか",
+    "すみませんこの傘かりてもいいですか",
+    "すみませんこの傘かりていいですか",
+    "すみませんこのかさを借りてもいいですか",
+    "すみませんこのかさを借りていいですか",
+    "すみませんこのかさをかりてもいいですか",
+    "すみませんこのかさをかりていいですか",
+    "すみませんこのかさ借りてもいいですか",
+    "すみませんこのかさ借りていいですか",
+    "すみませんこのかさかりてもいいですか",
+    "すみませんこのかさかりていいですか"
+   ],
+   "mistakes": [
+    {
+     "text": "この傘を使いてもいいですか",
+     "why": "{使|つか}う finit par う : sa forme en て est {使|つか}って."
+    },
+    {
+     "text": "この傘を使ってください",
+     "why": "Tu lui demandes à elle d'utiliser le parapluie. Pour toi, c'est {使|つか}ってもいいですか."
+    },
+    {
+     "text": "この傘を使ってもいいです",
+     "why": "Sans か, ce n'est plus une question : tu accordes une permission."
+    }
+   ]
+  },
+  {
+   "id": "l21-r1",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Tu prends note, puis tu demandes à Mme Satō si tu peux utiliser les toilettes.",
+   "because": "{使|つか}って + もいいですか demande la permission.",
+   "sentence": "l21-toire",
+   "options": [
+    {
+     "text": "そうですか。すみません、トイレを使ってはいけません。",
+     "correct": false,
+     "why": "C'est une interdiction : tu lui défends d'utiliser les toilettes."
+    },
+    {
+     "text": "そうですか。すみません、トイレを使ってもいいですか。",
+     "correct": true
+    },
+    {
+     "text": "そうですか。すみません、トイレを使ってください。",
+     "correct": false,
+     "why": "てください lui demande, à elle, de les utiliser."
+    }
+   ]
+  },
+  {
+   "id": "l21-r2",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Tu voudrais photographier le jardin. Fais signe que tu as compris, puis demande la permission.",
+   "because": "{撮|と}ってもいいですか, avec か : tu demandes.",
+   "sentence": "l21-niwa",
+   "options": [
+    {
+     "text": "わかりました。庭の写真を撮ってもいいですよ。",
+     "correct": false,
+     "why": "Avec よ, c'est toi qui accordes la permission à Mme Satō."
+    },
+    {
+     "text": "わかりました。庭の写真を{撮|と}りましたか。",
+     "correct": false,
+     "why": "Tu lui demandes si elle a pris une photo du jardin."
+    },
+    {
+     "text": "わかりました。庭の写真を撮ってもいいですか。",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "id": "l21-r3",
+   "part": "jeu",
+   "type": "choice",
+   "instruction": "Mme Satō t'a dit : oui pour le jardin, non pour l'intérieur. Montre que tu as bien compris.",
+   "because": "{中|なか}では{撮|と}りません : à l'intérieur, tu ne le feras pas.",
+   "sentence": "l21-toranai",
+   "options": [
+    {
+     "text": "わかりました。中では撮りません。",
+     "correct": true
+    },
+    {
+     "text": "わかりました。中で{撮|と}ります。",
+     "correct": false,
+     "why": "Tu annonces que tu vas faire ce qu'elle vient de refuser."
+    },
+    {
+     "text": "わかりました。外では撮りません。",
+     "correct": false,
+     "why": "Elle a dit oui pour le jardin. C'est à l'intérieur qu'on ne photographie pas."
+    }
+   ]
+  }
+ ]
+}

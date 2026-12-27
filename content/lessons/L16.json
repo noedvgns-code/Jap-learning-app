@@ -1068,7 +1068,7 @@
     {
      "text": "{行|い}きて",
      "correct": false,
-     "why": "Remplacer ます par て ne marche que pour les verbes du groupe 2, comme {食|た}べます. {行|い}く est du groupe 1."
+     "why": "Remplacer ます par て marche pour {食|た}べます, du groupe 2, mais pas ici. {行|い}く est du groupe 1."
     },
     {
      "text": "{行|い}って",
@@ -1090,7 +1090,7 @@
     {
      "text": "{休|やす}みて",
      "correct": false,
-     "why": "{休|やす}む est du groupe 1 : む devient んで. Remplacer ます par て ne marche que pour le groupe 2."
+     "why": "{休|やす}む est du groupe 1 : む devient んで. Remplacer ます par て ne marche pas pour lui."
     },
     {
      "text": "{休|やす}って",
