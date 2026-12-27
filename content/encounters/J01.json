@@ -62,7 +62,7 @@
    "shows": [
     "masen-ka"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-nanji",
@@ -109,7 +109,7 @@
    "shows": [
     "mashou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-chotto",
@@ -146,7 +146,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-kawari",
@@ -204,7 +204,7 @@
    "shows": [
     "masen-ka"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-juuji",
@@ -252,7 +252,7 @@
      "t": "。"
     }
    ],
-   "fr": "Alors, retrouvons-nous à dix heures devant la gare.",
+   "fr": "Alors, on se retrouve à dix heures devant la gare.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -260,7 +260,7 @@
    "shows": [
     "mashou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-wakarimashita",
@@ -290,13 +290,13 @@
      "t": "。"
     }
    ],
-   "fr": "À dix heures, donc. Entendu.",
+   "fr": "À dix heures, d'accord.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-gogo",
@@ -355,7 +355,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-niji",
@@ -408,7 +408,7 @@
      "t": "。"
     }
    ],
-   "fr": "Oui, ça me va. Alors, retrouvons-nous à deux heures.",
+   "fr": "Oui, ça me va. Alors, on se retrouve à deux heures.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -416,7 +416,7 @@
    "shows": [
     "mashou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-nichiyou",
@@ -459,7 +459,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-daijoubu",
@@ -490,7 +490,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-mo-chotto",
@@ -521,13 +521,13 @@
      "t": "。"
     }
    ],
-   "fr": "Désolé, dimanche non plus, ce n'est pas possible…",
+   "fr": "Désolé, dimanche aussi, ça tombe mal…",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-raishuu",
@@ -545,7 +545,7 @@
      "w": "1464900"
     },
     {
-     "t": "も"
+     "t": "は"
     },
     {
      "t": "アルバイト",
@@ -585,7 +585,7 @@
      "t": "。"
     }
    ],
-   "fr": "Désolé, dimanche aussi, j'ai mon job. On y va samedi de la semaine prochaine ?",
+   "fr": "Désolé, dimanche, j'ai mon job. On y va samedi de la semaine prochaine ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -593,39 +593,59 @@
    "shows": [
     "masen-ka"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-sou",
    "seg": [
-    {
-     "t": "そう",
-     "w": "2137720"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    },
     {
      "t": "わかりました",
      "w": "1606560"
     },
     {
      "t": "。"
+    },
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "月曜日",
+     "r": "げつようび",
+     "w": "1255890"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "w": "1413240"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "会いましょう",
+     "r": "あいましょう",
+     "w": "1198180"
+    },
+    {
+     "t": "。"
     }
    ],
-   "fr": "Ah… D'accord.",
+   "fr": "D'accord. Alors, on se voit lundi à la fac.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
-   "shows": [],
-   "review": "pending"
+   "shows": [
+    "mashou"
+   ],
+   "review": "ok"
   },
   {
    "id": "j01-raishuu-ne",
@@ -677,11 +697,18 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-dokode",
    "seg": [
+    {
+     "t": "わかりました",
+     "w": "1606560"
+    },
+    {
+     "t": "。"
+    },
     {
      "t": "じゃ",
      "w": "1005900"
@@ -724,7 +751,7 @@
      "t": "。"
     }
    ],
-   "fr": "Alors, allons-y dimanche. On se retrouve où ?",
+   "fr": "D'accord. Alors, allons-y dimanche. On se retrouve où ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -732,7 +759,7 @@
    "shows": [
     "mashou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-ekimae",
@@ -762,7 +789,7 @@
      "t": "。"
     }
    ],
-   "fr": "Retrouvons-nous devant la gare.",
+   "fr": "On se retrouve devant la gare.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -770,7 +797,7 @@
    "shows": [
     "mashou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-daigaku",
@@ -811,7 +838,7 @@
    "shows": [
     "masen-ka"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-daigaku-ne",
@@ -846,13 +873,13 @@
      "t": "。"
     }
    ],
-   "fr": "Devant la fac, donc. Entendu.",
+   "fr": "Devant la fac, d'accord.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "j01-ekimae-ne",
@@ -887,13 +914,13 @@
      "t": "。"
     }
    ],
-   "fr": "Devant la gare, donc. Entendu.",
+   "fr": "Devant la gare, d'accord.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "steps": [
@@ -940,7 +967,7 @@
     {
      "sentence": "j01-gogo",
      "to": "apres-midi",
-     "note": "Tu dis ce qui te bloque, puis tu demandes si l'après-midi lui va. 大丈夫ですか marche pour un jour, une heure ou un lieu."
+     "note": "Tu dis ce qui te bloque, puis tu demandes si l'après-midi lui va. 大丈夫ですか marche pour un jour comme pour une heure."
     }
    ]
   },
@@ -971,7 +998,7 @@
     {
      "sentence": "j01-mo-chotto",
      "to": "fin-non",
-     "note": "Deux ちょっと de suite, sans rien proposer : Yuki comprend que tu n'as pas envie, et elle n'insiste pas."
+     "note": "Deux ちょっと de suite, sans rien proposer : Yuki risque de comprendre que tu n'as pas envie. Elle n'insiste pas."
     },
     {
      "sentence": "j01-raishuu",
@@ -1052,7 +1079,7 @@
    "says": [],
    "end": {
     "title": "Ce sera la semaine prochaine",
-    "text": "Tu as refusé deux dates, mais la troisième vient de toi. C'est ce qui a tout changé."
+    "text": "Tu as refusé deux dates, mais la troisième vient de toi. C'est ce qui a tout changé. Il reste à fixer l'heure et le lieu."
    }
   },
   {

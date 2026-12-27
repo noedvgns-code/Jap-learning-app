@@ -158,7 +158,7 @@
     <div class="fin">
       <h2>{questions.length - rates} mots lus sur {questions.length}</h2>
       <p>Les signes de cette séance reviendront dans tes révisions, juste avant que tu les oublies.</p>
-      {#if suite}<button class="bouton" onclick={() => va(`kana/${suite.id}`)}>Séance suivante : {suite.title}</button>{/if}
+      {#if suite}<button class="bouton" onclick={() => va(`kana/${suite.id}`)}>Séance suivante&nbsp;: {suite.title}</button>{/if}
       <button class={["bouton", { second: suite }]} onclick={() => va("kana")}>Toutes les séances</button>
     </div>
   {/if}

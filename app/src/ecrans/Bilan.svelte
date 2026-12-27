@@ -20,7 +20,7 @@
   <div class="texte bilan">
     <h2>{restes.length ? "Où tu en es" : lecon.able}</h2>
     {#if restes.length}
-      <p>Il te reste :</p>
+      <p>Il te reste&nbsp;:</p>
       <ul>{#each restes as e}<li><button class="lien" onclick={() => va(`lecon/${lecon.id}/${e.id}`)}>{e.titre}</button></li>{/each}</ul>
     {/if}
     <h3>Les formes de la leçon</h3>

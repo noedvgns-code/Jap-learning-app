@@ -54,7 +54,7 @@
 
       {#if aFaire}
         <section class="tour">
-          <div><h2>Révisions</h2><p>{aFaire} {aFaire > 1 ? "cartes t'attendent" : "carte t'attend"}, environ {Math.max(1, Math.round(aFaire * 0.25))} min.</p></div>
+          <div><h2>Révisions</h2><p>{aFaire} {aFaire > 1 ? "cartes t'attendent" : "carte t'attend"}, environ {Math.max(1, Math.round(aFaire * 0.25))}&nbsp;min.</p></div>
           <button class="bouton" onclick={() => va("revisions")}>Réviser</button>
         </section>
       {:else if etat.appris.size}
@@ -87,10 +87,10 @@
                 {/each}
               </ol>
               {#each histoires.filter((h) => h.module === m.id) as h (h.id)}{const su = $derived(h.mots.filter((w) => etat.appris.has(`mot:${w}`)).length)}
-                <button class="test" onclick={() => va(`histoire/${h.id}`)}><Icone nom="livre" /><span><strong>Lire : {h.titre}</strong><small>{etat.etapes.has(`${h.id}/lue`) ? "Histoire lue" : su ? `Tu connais ${su} de ses ${h.mots.length} mots` : `Une petite histoire, après la leçon «\u00a0${lecons.find((l) => l.id === h.apres)?.title}\u00a0»`}</small></span></button>
+                <button class="test" onclick={() => va(`histoire/${h.id}`)}><Icone nom="livre" /><span><strong>Lire&nbsp;: {h.titre}</strong><small>{etat.etapes.has(`${h.id}/lue`) ? "Histoire lue" : su ? `Tu connais ${su} de ses ${h.mots.length} mots` : `Une petite histoire, après la leçon «\u00a0${lecons.find((l) => l.id === h.apres)?.title}\u00a0»`}</small></span></button>
               {/each}
               {#each rencontres.filter((r) => r.module === m.id) as r (r.id)}{const vues = $derived(r.fins.filter((f) => etat.etapes.has(`${r.id}/fin-${f}`)).length)}
-                <button class="test" onclick={() => va(`scene/${r.id}`)}><Icone nom="bulle" /><span><strong>Jouer : {r.titre}</strong><small>{vues ? `${vues} ${vues > 1 ? "fins vues" : "fin vue"} sur ${r.fins.length}` : `Une scène où tes réponses changent la suite, après la leçon «\u00a0${lecons.find((l) => l.id === r.apres)?.title}\u00a0»`}</small></span></button>
+                <button class="test" onclick={() => va(`scene/${r.id}`)}><Icone nom="bulle" /><span><strong>Jouer&nbsp;: {r.titre}</strong><small>{vues ? `${vues} ${vues > 1 ? "fins vues" : "fin vue"} sur ${r.fins.length}` : `Une scène où tes réponses changent la suite, après la leçon «\u00a0${lecons.find((l) => l.id === r.apres)?.title}\u00a0»`}</small></span></button>
               {/each}
               {#if tests[m.id]}{const r = $derived(resultatDe(m.id, tests[m.id]!.questions, etat.journal))}
                 <button class="test" onclick={() => va(`test/${m.id}`)}><Icone nom="coche" /><span><strong>Test du module</strong><small>{r ? `Dernier résultat : ${r.justes} sur ${r.total}` : "Pour vérifier, ou pour sauter ce que tu sais déjà"}</small></span></button>

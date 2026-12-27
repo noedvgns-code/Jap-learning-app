@@ -1,6 +1,6 @@
 # Avancement
 
-**Pilote validé par l'utilisateur. Production autorisée. Les modules 1 à 4 (leçons 1 à 24), les tests des modules 1 et 2, six petites histoires, les séances de kana, les sons proches, le vocabulaire par thème et le dictionnaire complet sont en ligne.** Suite : tests des modules 3 et 4, module 5, jeux de rôle à embranchements, bilans de niveau.
+**Pilote validé par l'utilisateur. Production autorisée. Les modules 1 à 4 (leçons 1 à 24), leurs quatre tests, six petites histoires, une première scène à embranchements, l'écran de progression, les séances de kana, les sons proches, le vocabulaire par thème et le dictionnaire complet sont en ligne.** Suite : module 5, quatre autres scènes, test de placement et bilans de niveau, animations des décors.
 
 **Questions à l'utilisateur : dans `questions.md`, jamais dans la conversation.** Il répond quand il peut ; on avance avec le choix par défaut écrit sous chaque question.
 
@@ -8,20 +8,21 @@
 
 - **Leçons** : 24 publiées sur 60. Chaque leçon a eu au moins deux relectures indépendantes, la seconde après corrections. Aucun natif n'a relu.
 - **Accueil** : leçon à reprendre, révisions, outils, toutes les leçons par module, capacités acquises, modules en préparation.
-- **Contenu à la demande** : un sommaire à l'ouverture, un paquet par leçon. JavaScript de départ : 138 Ko compressés.
+- **Contenu à la demande** : un sommaire à l'ouverture, un paquet par leçon. JavaScript de départ : environ 155 Ko compressés.
 - **Dictée** (« Écouter ») : phrases des scènes déjà ouvertes, écart montré kana par kana, cause nommée (voyelle longue, っ, ん, particule). Puis répétition à voix haute : on s'enregistre et on compare à l'oreille, rien n'est gardé.
-- **Test de module** (`content/tests/M1.json` et `M2.json`, écran `Test`) : 18 questions sur des phrases nouvelles, 3 par leçon. Une seule réponse, aucun corrigé en route ; à la fin, corrigé et leçons à revoir. Une réponse inconnue de l'app se tranche par l'élève (« J'avais juste »). Sert aussi à sauter des leçons connues.
+- **Test de module** (`content/tests/M1.json` à `M4.json`, écran `Test`) : 18 questions sur des phrases nouvelles, 3 par leçon. Une seule réponse, aucun corrigé en route ; à la fin, corrigé et leçons à revoir. Une réponse inconnue de l'app se tranche par l'élève (« J'avais juste »). Sert aussi à sauter des leçons connues.
 - **Dictionnaire** (écran « Mots ») : tout JMdict, 219 543 entrées. Les 22 685 mots courants (0,7 Mo) à l'ouverture, le reste (6,7 Mo) sur demande, gardés hors ligne. 15 417 entrées en français, les autres en anglais, signalé. Fichiers produits par `npm run dictionnaire`, à relancer après `build_data.py` quand `french.json` change.
 - **Vocabulaire hors leçons** (écran « Mots ») : 1 677 mots en 26 thèmes (`content/themes.json`, `content/vocabulaire.json`), 1 561 avec une phrase de natif. Séries de 8 : découverte (mot, sens, exemple, voix), puis quatre exercices par mot (sens, oreille, retrouver le mot, le dire de mémoire). Un mot réussi rejoint les révisions comme ceux des leçons. Aussi : « Réviser au bon moment » (FSRS, mots seulement) et « Test au hasard » (tous, derniers, « Ceux que j'oublie », par leçon) ; une erreur fait revenir le mot plus tôt.
 - **Produire du vocabulaire** : `pipeline/exemples.py candidats dossier`, choix des phrases par agents (`res*.jsonl`), relecture (`corr*.jsonl`), `pipeline/exemples.py integre dossier`, seconde relecture, puis `review: ok`. Le japonais ne reste jamais dans une traduction (elle sert de question) : il passe dans `note`.
 - **Séances de kana** (écran « Lire et écrire les kana », `content/kana.json`) : 9 séances. Chaque signe s'entend, se lit, puis s'écrit de mémoire (les 92 signes simples) ; viennent ensuite de vrais mots et des paires à l'oreille. Les signes sus rejoignent les révisions. Contrôles K01 à K04 (`checks/kana.ts`).
 - **Petites histoires** (`content/stories/`, six publiées, écran `Histoire`) : tout est connu à la leçon `after`, sauf quelques mots annoncés. Lecture suivie, français passage par passage, questions, mots nouveaux ajoutables aux révisions. L'accueil dit combien de mots l'élève connaît déjà. Contrôles H01 à H03. Règles d'écriture : `docs/guide-redaction.md`.
+- **Scènes à embranchements** (`content/encounters/`, écran `Rencontre`, route `#/scene/J01`) : l'élève joue Léo ; toutes les répliques sont du bon japonais, chacune mène ailleurs, une note dit ce qu'elle fait à l'autre. Les fins vues sont comptées. Contrôles J01 (pas de boucle, pas d'étape perdue, deux fins et deux choix au moins) et J02. Règles d'écriture : `docs/guide-redaction.md`.
 - **Sons proches** (« Écouter », `content/sons.json`, écran `Sons`) : 44 paires de vrais mots en cinq familles (voyelle longue, っ, ん, h, つ et す). On entend un mot, on choisit entre deux ; un mot manqué revient à la série suivante. Contrôles P01 et P02 : la paire ne diffère que par le son annoncé.
 - **Où tu en es** (écran `Progres`, calculs dans `app/src/lib/progres.ts`) : mots, kana, kanji et formes, solides ou en cours ; révisions des sept prochains jours ; ce qui a été oublié au moins deux fois ; leçons où un quart des dernières réponses étaient fausses. Aucun point, aucune série.
 - **Moteur en place** : choix, réponse écrite, remise en ordre, compréhension orale, jeu de rôle, écriture au doigt, révisions FSRS, export et import.
-- **Moteur à faire** : tests de niveau et de placement, jeux de rôle à embranchements, synchronisation.
+- **Moteur à faire** : tests de niveau et de placement, synchronisation.
 - **Décors** : les 21 lieux sont dessinés, 4 plans, moins de 400 Ko par format.
-- **Audio** : 3 761 fichiers VOICEVOX Nemo, lecture contrôlée. Une question monte, un écho retombe (`content/accents.json`, « retombe »). Un mot écrit en kana qui a un jumeau (はし, pont ou baguettes) reçoit son accent à la main : le contrôle compare les sons, pas la hauteur. **Aucun humain n'a vérifié l'intonation.**
+- **Audio** : 3 911 fichiers VOICEVOX Nemo, lecture contrôlée. Une question monte, un écho retombe (`content/accents.json`, « retombe »). Un mot écrit en kana qui a un jumeau (はし, pont ou baguettes) reçoit son accent à la main : le contrôle compare les sons, pas la hauteur. **Aucun humain n'a vérifié l'intonation.**
 - **Tests** : unitaires (`npm test`, `npm run test:pipeline`), parcours simulés sur téléphone et iPad, où chaque leçon est jouée en entier (`npm run build`, puis `npm run parcours`).
 - **Site** : `.github/workflows/pages.yml` publie depuis `main`.
 

@@ -396,6 +396,8 @@ function checkExercise(ex: Exercise, at: string, add: Add) {
     return;
   }
   if (ex.accepted.length === 0) add("E01", at, "aucune réponse acceptée");
+  // Des milliers de variantes ne se relisent pas : une réponse absente de la liste est dite « inconnue », jamais fausse.
+  if (ex.accepted.length > 1200) add("E06", at, `trop de réponses acceptées : ${ex.accepted.length}`);
   const key = (v: string | string[]) => normalize(typeof v === "string" ? v : v.join(""));
   const accepted = new Set(ex.accepted.map(key));
   if (accepted.size < ex.accepted.length) add("E02", at, "deux réponses acceptées identiques");

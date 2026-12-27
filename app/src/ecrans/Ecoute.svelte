@@ -46,7 +46,7 @@
 
 {#snippet proches()}
   <h2>Sons proches</h2>
-  <p>Deux vrais mots, un seul son d'écart. Tu en entends un : lequel ?</p>
+  <p>Deux vrais mots, un seul son d'écart. Tu en entends un&nbsp;: lequel&nbsp;?</p>
   <ul class="familles">{#each sons as f (f.id)}{const n = $derived(sues(f, etat.journal))}<li><button onclick={() => va(`sons/${f.id}`)}><strong>{f.title}</strong><small class={{ oui: n === f.pairs.length }}>{#if n === f.pairs.length}<Icone nom="coche" taille={18} />{:else if n}{n} sur {f.pairs.length}{:else}{f.pairs.length} paires{/if}</small><Icone nom="droite" taille={20} /></button></li>{/each}</ul>
 {/snippet}
 
@@ -59,8 +59,8 @@
     <button class="bouton second" onclick={() => va("")}>Choisir une leçon</button>
   {:else if !liste.length}
     <h2>Dictée</h2>
-    <p>Tu entends une phrase que tu connais, tu l'écris en kana. L'app te montre ce que ton oreille a manqué : une voyelle longue, un petit っ, un ん.</p>
-    <p class="discret">{parPhrase.size} phrases disponibles, {Math.min(PAR_SEANCE, parPhrase.size)} par séance, environ 5 min.</p>
+    <p>Tu entends une phrase que tu connais, tu l'écris en kana. L'app te montre ce que ton oreille a manqué&nbsp;: une voyelle longue, un petit っ, un ん.</p>
+    <p class="discret">{parPhrase.size} phrases disponibles, {Math.min(PAR_SEANCE, parPhrase.size)} par séance, environ 5&nbsp;min.</p>
     <button class="bouton" onclick={commence}>Commencer la dictée</button>
     {@render proches()}
   {:else if phrase}

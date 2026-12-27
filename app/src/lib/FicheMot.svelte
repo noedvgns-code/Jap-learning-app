@@ -24,7 +24,7 @@
   </header>
   <p class="sens">{f.fr.join(" ; ")}</p>
   {#if f.note}<p><Texte t={f.note} /></p>{/if}
-  {#if f.usually_kana && f.kanji[0]}<p class="discret">S'écrit presque toujours en kana. En kanji : <span class="ja" lang="ja">{f.kanji[0]}</span>.</p>{/if}
+  {#if f.usually_kana && f.kanji[0]}<p class="discret">S'écrit presque toujours en kana. En kanji&nbsp;: <span class="ja" lang="ja">{f.kanji[0]}</span>.</p>{/if}
   {#if signes.length}
     <ul class="signes">
       {#each signes as c}

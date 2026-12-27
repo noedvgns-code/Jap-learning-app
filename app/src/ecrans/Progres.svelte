@@ -30,7 +30,7 @@
 <main>
   <div>
     {#if !su.length && !finies && !reprises.length && !passes.length}
-      <p>Rien à montrer encore. Termine les exercices d'une leçon, ou apprends quelques mots : cette page dira ce que tu sais, ce qui revient bientôt et ce qui résiste.</p>
+      <p>Rien à montrer encore. Termine les exercices d'une leçon, ou apprends quelques mots&nbsp;: cette page dira ce que tu sais, ce qui revient bientôt et ce qui résiste.</p>
       <button class="bouton" onclick={() => va("")}>Choisir une leçon</button>
     {:else}
       <p class="resume">{finies} {finies > 1 ? "leçons finies" : "leçon finie"} sur {lecons.length}{#if lues}, {lues} {lues > 1 ? "histoires lues" : "histoire lue"} sur {histoires.length}{/if}.</p>
@@ -43,7 +43,7 @@
             <li><p><strong>{m.total} {NOM[m.genre][m.total > 1 ? 1 : 0]}</strong><span>{m.solides} {m.solides > 1 ? "solides" : "solide"}, {m.encours} en cours</span></p>
               <div class="barre" aria-hidden="true">{#if m.solides}<i class="solide" style:flex-grow={m.solides}></i>{/if}{#if m.encours}<i class="encours" style:flex-grow={m.encours}></i>{/if}{#if m.total > m.solides + m.encours}<i style:flex-grow={m.total - m.solides - m.encours}></i>{/if}</div></li>
           {/each}</ul>
-          <p class="discret">Solide : trois semaines après la dernière révision, tu aurais encore neuf chances sur dix de t'en souvenir.</p>
+          <p class="discret">Solide&nbsp;: trois semaines après la dernière révision, tu aurais encore neuf chances sur dix de t'en souvenir.</p>
         </section>
         {#if total}
           <section>

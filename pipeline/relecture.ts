@@ -22,13 +22,14 @@ const phrase = (s: string) => phrases.find((x) => x.id === s)!;
 const jp = (s: string) => { const x = phrase(s); return `${textOf(x.seg)}  [lu : ${x.seg.map((g) => g.r ?? g.t).join(" ")}]`; };
 const melange = <T>(a: T[]) => a.map((x, i) => [((i + 1) * 7919) % 101, x] as const).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 mkdirSync(dossier, { recursive: true });
+const echantillon = <T>(a: readonly T[]) => (a.length <= 80 ? a : Array.from({ length: 80 }, (_, i) => a[Math.floor((i * a.length) / 80)]!));
 const aveugle = (e: Exercise) => [
   "", `### ${e.id} (${e.type})`, sansMarques(e.instruction), ...(e.type === "choice" && e.context ? [`Contexte : ${sansMarques(e.context)}`] : []),
   ...(e.listen && e.sentence ? [`Phrase entendue : ${textOf(phrase(e.sentence).seg)}`] : []),
   ...(e.type === "choice" ? melange(e.options).map((o) => `- ${sansMarques(o.text)}`) : e.type === "order" ? [`Morceaux : ${melange(e.pieces).map(sansMarques).join(" / ")}`] : ["Réponse à écrire en japonais."]),
 ];
 const corrige = (e: Exercise) => ["", `### ${e.id} (${e.type}, séance ${e.part})`, lu(e.instruction), ...(e.type === "choice" && e.context ? [`Contexte : ${lu(e.context)}`] : []), ...(e.sentence ? [`${e.listen ? "Phrase entendue" : "Phrase liée"} : ${jp(e.sentence)}`] : []),
-    ...(e.type === "choice" ? e.options.map((o) => `${o.correct ? "JUSTE" : "FAUX "} ${lu(o.text)}${o.why ? `\n    ${lu(o.why)}` : ""}`) : [`Acceptées : ${e.accepted.map((a) => (Array.isArray(a) ? a.map(sansMarques).join(" ") : a)).join(" | ")}`, ...e.mistakes.map((m) => `FAUX  ${"text" in m ? m.text : m.order.map(sansMarques).join(" ")}\n    ${lu(m.why)}`)]),
+    ...(e.type === "choice" ? e.options.map((o) => `${o.correct ? "JUSTE" : "FAUX "} ${lu(o.text)}${o.why ? `\n    ${lu(o.why)}` : ""}`) : [`Acceptées (${e.accepted.length}${e.accepted.length > 80 ? ", en voici 80 réparties sur toute la liste" : ""}) : ${echantillon<string | string[]>(e.accepted).map((a) => (Array.isArray(a) ? a.map(sansMarques).join(" ") : a)).join(" | ")}`, ...e.mistakes.map((m) => `FAUX  ${"text" in m ? m.text : m.order.map(sansMarques).join(" ")}\n    ${lu(m.why)}`)]),
     `Pourquoi c'est juste : ${lu(e.because)}`];
 const ecritesEn = phrases.map((s) => `${s.id} | ${s.register} | ${s.origin.type === "tatoeba" ? `Tatoeba ${s.origin.id}, ${s.origin.author}` : "écrite pour l'app"}\n    ${jp(s.id)}\n    → ${s.fr}`);
 

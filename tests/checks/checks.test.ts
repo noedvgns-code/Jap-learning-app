@@ -57,6 +57,7 @@ const ERRORS: [string, string, Edit][] = [
   ["erreur listée qui est aussi une bonne réponse", "E02", (l) => { exercise(l, "input").mistakes[0]!.text = "学生です。"; }],
   ["mauvaise réponse sans explication", "E03", (l) => { delete exercise(l, "choice").options[1]!.why; }],
   ["particules interchangeables sans contexte", "E04", (l) => { const o = exercise(l, "choice").options; o[0]!.text = "は"; o[1]!.text = "が"; }],
+  ["des milliers de réponses acceptées", "E06", (l) => { const e = exercise(l, "input"); e.accepted = Array.from({ length: 1201 }, (_, i) => `はい${i}`); }],
   ["ordre avec un morceau manquant", "E05", (l) => { exercise(l, "order").accepted[0]!.pop(); }],
   ["audio manquant", "A01", (_, i) => { i.audio.shift(); }],
   ["audio d'un mot manquant", "A01", (_, i) => { i.audio.pop(); }],

@@ -58,8 +58,8 @@
       <div class="texte pile">
         <h2>{module.titre}</h2>
         <p>{test.questions.length} questions, une seule réponse à chacune. Le corrigé vient à la fin, avec les leçons à revoir.</p>
-        <p>Tu connais déjà un peu de japonais ? Commence par là : tu pourras sauter les leçons que tu maîtrises.</p>
-        {#if resultat}<p class="discret">Dernier résultat : {resultat.justes} sur {resultat.total}.</p>{/if}
+        <p>Tu connais déjà un peu de japonais&nbsp;? Commence par là&nbsp;: tu pourras sauter les leçons que tu maîtrises.</p>
+        {#if resultat}<p class="discret">Dernier résultat&nbsp;: {resultat.justes} sur {resultat.total}.</p>{/if}
       </div>
     {:else if resultat}
       <div class="texte pile">
@@ -77,11 +77,11 @@
               <li class="faute">
                 <p class="discret">Question {i + 1}</p>
                 <p><Texte t={ex.instruction} /></p>
-                {#if r.texte}<p><span class="discret">Ta réponse :</span> <Texte t={r.texte} /></p>{/if}
+                {#if r.texte}<p><span class="discret">Ta réponse&nbsp;:</span> <Texte t={r.texte} /></p>{/if}
                 {#if r.jugement.etat === "faux"}<p><Texte t={r.jugement.pourquoi} /></p>{/if}
                 <div class="bonne"><p class="attendu"><Texte t={attendue(ex)} /></p>{#if ex.sentence}<Ecouter id={`phrase:${ex.sentence}`} />{/if}</div>
                 <p><Texte t={ex.because} /></p>
-                {#if r.texte && r.jugement.etat === "inconnu"}<p class="discret">Ta réponse n'est pas dans ma liste. Elle est peut-être juste quand même : compare.</p><button class="lien" onclick={() => avaitJuste(i, ex.id)}>J'avais juste</button>{/if}
+                {#if r.texte && r.jugement.etat === "inconnu"}<p class="discret">Ta réponse n'est pas dans ma liste. Elle est peut-être juste quand même&nbsp;: compare.</p><button class="lien" onclick={() => avaitJuste(i, ex.id)}>J'avais juste</button>{/if}
               </li>
             {/each}
           </ol>
