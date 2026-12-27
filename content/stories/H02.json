@@ -1,0 +1,1063 @@
+{
+ "id": "H02",
+ "after": "L09",
+ "place": "marche-aux-poissons",
+ "title": "Le client de six heures",
+ "pitch": "Mme Mori a des journées réglées comme une horloge. Un de ses clients aussi.",
+ "words": [
+  "1001760"
+ ],
+ "sentences": [
+  {
+   "id": "h02-okiru",
+   "seg": [
+    {
+     "t": "森",
+     "r": "もり",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "毎朝",
+     "r": "まいあさ",
+     "w": "1524700"
+    },
+    {
+     "t": "四時",
+     "r": "よじ"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "起きます",
+     "r": "おきます",
+     "w": "1223640"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Mme Mori se lève tous les matins à quatre heures.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-kau",
+   "seg": [
+    {
+     "t": "五",
+     "r": "ご",
+     "w": "1268060"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "魚",
+     "r": "さかな",
+     "w": "1578010"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "買います",
+     "r": "かいます",
+     "w": "1473740"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "À cinq heures, elle achète son poisson.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-uru",
+   "seg": [
+    {
+     "t": "朝",
+     "r": "あさ",
+     "w": "1428280"
+    },
+    {
+     "t": "八",
+     "r": "はち",
+     "w": "1583090"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "午後",
+     "r": "ごご",
+     "w": "1268990"
+    },
+    {
+     "t": "六",
+     "r": "ろく",
+     "w": "1585310"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "まで"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "魚",
+     "r": "さかな",
+     "w": "1578010"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "売ります",
+     "r": "うります",
+     "w": "1473950"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Elle vend du poisson de huit heures du matin à six heures du soir.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-shimaru",
+   "seg": [
+    {
+     "t": "店",
+     "r": "みせ",
+     "w": "1582120"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "六",
+     "r": "ろく",
+     "w": "1585310"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "閉まります",
+     "r": "しまります",
+     "w": "1436560"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "La boutique ferme à six heures.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-itsumo",
+   "seg": [
+    {
+     "t": "いつも",
+     "w": "1188890"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "お客さん",
+     "r": "おきゃくさん",
+     "w": "1001760"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "六",
+     "r": "ろく",
+     "w": "1585310"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "ちょうど",
+     "w": "1427340"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "来ます",
+     "r": "きます",
+     "w": "1547720"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Son habitué, lui, arrive à six heures précises.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-leo",
+   "seg": [
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "五",
+     "r": "ご",
+     "w": "1268060"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "半",
+     "r": "はん",
+     "w": "1478750"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "w": "1582120"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Samedi, Léo va à la boutique à cinq heures et demie.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-kudasai",
+   "seg": [
+    {
+     "t": "森",
+     "r": "もり",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "こんばんは",
+     "w": "1289480"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "この",
+     "w": "1582920"
+    },
+    {
+     "t": "魚",
+     "r": "さかな",
+     "w": "1578010"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Bonsoir, madame Mori. Ce poisson-ci, s'il vous plaît.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-sumimasen",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "それ",
+     "w": "1006970"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "いつも",
+     "w": "1188890"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "お客さん",
+     "r": "おきゃくさん",
+     "w": "1001760"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "魚",
+     "r": "さかな",
+     "w": "1578010"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Désolée, c'est le poisson de mon habitué.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-nanji",
+   "seg": [
+    {
+     "t": "そう",
+     "w": "2137720"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "お客さん",
+     "r": "おきゃくさん",
+     "w": "1001760"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "何時",
+     "r": "なんじ",
+     "w": "1188770"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "来ます",
+     "r": "きます",
+     "w": "1547720"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ah bon. Il vient à quelle heure, ce client ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-rokuji",
+   "seg": [
+    {
+     "t": "六",
+     "r": "ろく",
+     "w": "1585310"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "毎日",
+     "r": "まいにち",
+     "w": "1524720"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "六",
+     "r": "ろく",
+     "w": "1585310"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "ちょうど",
+     "w": "1427340"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "À six heures. Tous les jours, à six heures pile.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-choudo",
+   "seg": [
+    {
+     "t": "六",
+     "r": "ろく",
+     "w": "1585310"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il est six heures.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-irasshai",
+   "seg": [
+    {
+     "t": "いらっしゃいませ",
+     "w": "1000930"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "fr": "Bienvenue !",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-neko",
+   "seg": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "お客さん",
+     "r": "おきゃくさん",
+     "w": "1001760"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "… Le client, c'est un chat ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-mainichi",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "毎日",
+     "r": "まいにち",
+     "w": "1524720"
+    },
+    {
+     "t": "来ます",
+     "r": "きます",
+     "w": "1547720"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui. Il vient tous les jours.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-tarou",
+   "seg": [
+    {
+     "t": "佐藤",
+     "r": "さとう",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "たろう",
+     "name": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "C'est Tarō, le chat de Mme Satō.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-okaneha",
+   "seg": [
+    {
+     "t": "たろう",
+     "name": true
+    },
+    {
+     "t": "先輩",
+     "r": "せんぱい",
+     "w": "1388410"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "こんばんは",
+     "w": "1289480"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "森",
+     "r": "もり",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "お金",
+     "r": "おかね",
+     "w": "1001820"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "fr": "Bonsoir, Tarō, mon aîné. … Madame Mori, et l'argent ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-nekodesu",
+   "seg": [
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "C'est un chat, voyons.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-watashimo",
+   "seg": [
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "毎日",
+     "r": "まいにち",
+     "w": "1524720"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "六",
+     "r": "ろく",
+     "w": "1585310"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "来ます",
+     "r": "きます",
+     "w": "1547720"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Alors moi aussi, je viendrai tous les jours à six heures.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h02-gohyaku",
+   "seg": [
+    {
+     "t": "どうぞ",
+     "w": "1189130"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "五百",
+     "r": "ごひゃく"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "w": "1175570"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je vous en prie. Pour vous, Léo, c'est cinq cents yens.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "recit",
+   "sentence": "h02-okiru",
+   "para": true
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h02-kau"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h02-uru"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h02-shimaru"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h02-itsumo"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h02-leo",
+   "para": true
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h02-kudasai"
+  },
+  {
+   "speaker": "mori",
+   "sentence": "h02-sumimasen"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h02-nanji"
+  },
+  {
+   "speaker": "mori",
+   "sentence": "h02-rokuji"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h02-choudo",
+   "para": true
+  },
+  {
+   "speaker": "mori",
+   "sentence": "h02-irasshai"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h02-neko"
+  },
+  {
+   "speaker": "mori",
+   "sentence": "h02-mainichi"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h02-tarou"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h02-okaneha"
+  },
+  {
+   "speaker": "mori",
+   "sentence": "h02-nekodesu"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h02-watashimo",
+   "para": true
+  },
+  {
+   "speaker": "mori",
+   "sentence": "h02-gohyaku"
+  }
+ ],
+ "questions": [
+  {
+   "id": "h02-q1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "À quelle heure la boutique ferme-t-elle ?",
+   "because": "店は六時に閉まります : à six heures. Elle vend jusqu'à 午後六時.",
+   "options": [
+    {
+     "text": "À six heures du soir.",
+     "correct": true
+    },
+    {
+     "text": "À huit heures.",
+     "correct": false,
+     "why": "八時, c'est le début : 朝八時から, « à partir de huit heures du matin »."
+    },
+    {
+     "text": "À cinq heures et demie.",
+     "correct": false,
+     "why": "五時半 est l'heure à laquelle Léo arrive, pas l'heure de fermeture."
+    }
+   ]
+  },
+  {
+   "id": "h02-q2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Pourquoi Mme Mori ne vend-elle pas ce poisson à Léo ?",
+   "because": "それはいつものお客さんの魚です : « c'est le poisson de mon habitué ». Il est mis de côté pour lui.",
+   "options": [
+    {
+     "text": "Il est réservé à quelqu'un d'autre.",
+     "correct": true
+    },
+    {
+     "text": "La boutique est déjà fermée.",
+     "correct": false,
+     "why": "Il est cinq heures et demie : la boutique ne ferme qu'à six heures."
+    },
+    {
+     "text": "Léo n'a pas d'argent.",
+     "correct": false,
+     "why": "La question de l'argent vient plus tard, et elle porte sur le chat : お金は？"
+    }
+   ]
+  },
+  {
+   "id": "h02-q3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Qui est le client de six heures ?",
+   "because": "Léo demande お客さんは猫ですか et Mme Mori répond ええ. C'est Tarō, le chat de Mme Satō.",
+   "options": [
+    {
+     "text": "Le chat de Mme Satō.",
+     "correct": true
+    },
+    {
+     "text": "Léo.",
+     "correct": false,
+     "why": "Léo arrive à cinq heures et demie, et c'est lui qui demande qui est ce client."
+    },
+    {
+     "text": "Un voisin qui paie cinq cents yens.",
+     "correct": false,
+     "why": "五百円 est le prix annoncé à Léo, à la toute fin."
+    }
+   ]
+  },
+  {
+   "id": "h02-q4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Que veut dire Mme Mori avec レオさんは五百円です ?",
+   "because": "は oppose : le chat ne paie pas, mais pour Léo, c'est cinq cents yens.",
+   "options": [
+    {
+     "text": "Léo, lui, devra payer cinq cents yens.",
+     "correct": true
+    },
+    {
+     "text": "Léo a cinq cents yens sur lui.",
+     "correct": false,
+     "why": "Elle ne dit pas qu'il possède cet argent : après どうぞ, elle annonce le prix pour lui."
+    },
+    {
+     "text": "Elle donne cinq cents yens à Léo.",
+     "correct": false,
+     "why": "Rien ne dit qu'elle donne : 五百円です annonce un prix."
+    }
+   ]
+  },
+  {
+   "id": "h02-q5",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu veux savoir à quelle heure le client vient, comme Léo. Quelle phrase ?",
+   "because": "何時に来ますか : 何時 « quelle heure », に marque le moment.",
+   "options": [
+    {
+     "text": "何時に来ますか。",
+     "correct": true
+    },
+    {
+     "text": "何時ですか。",
+     "correct": false,
+     "why": "Seule, cette phrase demande plutôt l'heure qu'il est : elle ne parle pas de venir."
+    },
+    {
+     "text": "何時まで来ますか。",
+     "correct": false,
+     "why": "まで veut dire « jusqu'à » : ce n'est pas l'heure d'arrivée. Il faut に."
+    }
+   ]
+  }
+ ]
+}

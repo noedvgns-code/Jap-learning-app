@@ -49,7 +49,7 @@
     {/if}
   </div>
   {#if refus}<p class="discret" role="status">Le micro n'est pas autorisé. Tu peux l'activer pour ce site dans les réglages du navigateur.</p>
-  {:else if url}<p class="discret">Compare à l'oreille : longueur des voyelles, petits arrêts, rythme. Ta voix n'est ni gardée ni envoyée.</p>{/if}
+  {:else if url}<p class="discret">Compare à l'oreille&nbsp;: longueur des voyelles, petits arrêts, rythme. Ta voix n'est ni gardée ni envoyée.</p>{/if}
 {/if}
 
 <style>

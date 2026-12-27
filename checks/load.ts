@@ -30,10 +30,11 @@ export function loadContent(): Input {
   return {
     lessons: dossier("content/lessons"),
     tests: dossier("content/tests"),
-    stories: dossier("content/histoires"),
-    scenarios: dossier("content/scenarios"),
+    stories: dossier("content/stories"),
+    encounters: dossier("content/encounters"),
     vocabulary: read("content/vocabulaire.json") as unknown[],
     kana: read("content/kana.json"),
+    sounds: read("content/sons.json"),
     themes: (read("content/themes.json") as { id: string }[]).map((t) => t.id),
     programme: z.array(ProgrammeLesson).parse(read("content/programme.json")),
     grammar: loadGrammar(),

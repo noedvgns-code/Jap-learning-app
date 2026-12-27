@@ -1,7 +1,7 @@
 <script lang="ts">
   import Barre from "../lib/Barre.svelte";
   import { chargeTout } from "../lib/chargement.svelte.ts";
-  import { kanas, lecons, modules, suites, tests, vignette, type Apercu, type Suite } from "../lib/contenu.ts";
+  import { histoires, kanas, lecons, modules, rencontres, tests, vignette, type Apercu } from "../lib/contenu.ts";
   import { etat } from "../lib/etat.svelte.ts";
   import Feuille from "../lib/Feuille.svelte";
   import { horsLigne } from "../lib/horsligne.svelte.ts";
@@ -35,13 +35,6 @@
     const n = faites(l.id);
     return n === ETAPES.length ? "finie" : n ? `${n} étapes sur ${ETAPES.length}` : "";
   }
-  const inconnus = (s: Suite) => s.mots.filter((m) => !etat.appris.has(`mot:${m}`)).length;
-  /** On ne verrouille rien : on dit ce qui attend le lecteur. */
-  function annonce(s: Suite) {
-    if (etat.etapes.has(`${s.id}/fin`)) return s.genre === "histoire" ? "Déjà lue" : "Déjà joué";
-    const n = inconnus(s);
-    return n > 8 ? `Plus facile après « ${lecons.find((l) => l.id === s.after)!.title} »` : n ? `${n} ${n > 1 ? "mots nouveaux" : "mot nouveau"} pour toi` : "Tu connais tous les mots";
-  }
   const ouvre = (l: Apercu) => va(`lecon/${l.id}/${suivante(l.id)?.id ?? "scene"}`);
 </script>
 
@@ -61,7 +54,7 @@
 
       {#if aFaire}
         <section class="tour">
-          <div><h2>Révisions</h2><p>{aFaire} {aFaire > 1 ? "cartes t'attendent" : "carte t'attend"}, environ {Math.max(1, Math.round(aFaire * 0.25))} min.</p></div>
+          <div><h2>Révisions</h2><p>{aFaire} {aFaire > 1 ? "cartes t'attendent" : "carte t'attend"}, environ {Math.max(1, Math.round(aFaire * 0.25))}&nbsp;min.</p></div>
           <button class="bouton" onclick={() => va("revisions")}>Réviser</button>
         </section>
       {:else if etat.appris.size}
@@ -74,6 +67,7 @@
         <button onclick={() => va("mots")}><Icone nom="liste" /> Mots</button>
         <button onclick={() => va("reglages")}><Icone nom="reglages" /> Réglages</button>
       </nav>
+      {#if etat.appris.size || etat.etapes.size}<button class="test progres" onclick={() => va("progres")}><Icone nom="progres" /><span><strong>Où tu en es</strong><small>Ce que tu sais, ce qui revient bientôt, ce qui résiste</small></span></button>{/if}
 
       <section class="parcours">
         <h2>Toutes les leçons</h2>
@@ -95,8 +89,11 @@
                   <li><button onclick={() => ouvre(l)}><img src={vignette(l.place)} alt="" width="540" height="360" loading="lazy" /><strong>{l.title}</strong>{#if e}<small class={{ oui: e === "finie" }}>{#if e === "finie"}<Icone nom="coche" taille={18} />{/if}{e}</small>{/if}</button></li>
                 {/each}
               </ol>
-              {#each suites.filter((s) => s.module === m.id) as s (s.id)}
-                <button class="test" onclick={() => va(`${s.genre}/${s.id}`)}><Icone nom={s.genre === "histoire" ? "livre" : "bulles"} /><span><strong>{s.genre === "histoire" ? "Lire" : "Jouer"} : {s.title}</strong><small>{annonce(s)}</small></span></button>
+              {#each histoires.filter((h) => h.module === m.id) as h (h.id)}{const su = $derived(h.mots.filter((w) => etat.appris.has(`mot:${w}`)).length)}
+                <button class="test" onclick={() => va(`histoire/${h.id}`)}><Icone nom="livre" /><span><strong>Lire&nbsp;: {h.titre}</strong><small>{etat.etapes.has(`${h.id}/lue`) ? "Histoire lue" : su ? `Tu connais ${su} de ses ${h.mots.length} mots` : `Une petite histoire, après la leçon «\u00a0${lecons.find((l) => l.id === h.apres)?.title}\u00a0»`}</small></span></button>
+              {/each}
+              {#each rencontres.filter((r) => r.module === m.id) as r (r.id)}{const vues = $derived(r.fins.filter((f) => etat.etapes.has(`${r.id}/fin-${f}`)).length)}
+                <button class="test" onclick={() => va(`scene/${r.id}`)}><Icone nom="bulle" /><span><strong>Jouer&nbsp;: {r.titre}</strong><small>{vues ? `${vues} ${vues > 1 ? "fins vues" : "fin vue"} sur ${r.fins.length}` : `Une scène où tes réponses changent la suite, après la leçon «\u00a0${lecons.find((l) => l.id === r.apres)?.title}\u00a0»`}</small></span></button>
               {/each}
               {#if tests[m.id]}{const r = $derived(resultatDe(m.id, tests[m.id]!.questions, etat.journal))}
                 <button class="test" onclick={() => va(`test/${m.id}`)}><Icone nom="coche" /><span><strong>Test du module</strong><small>{r ? `Dernier résultat : ${r.justes} sur ${r.total}` : "Pour vérifier, ou pour sauter ce que tu sais déjà"}</small></span></button>
@@ -124,7 +121,7 @@
   .lecon .bouton { width: 100%; }
   .tour { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 14px 0; margin-top: 12px; border-top: 2px dotted var(--trait); }
   .tour h2 { font-size: 1.2rem; }
-  nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin: 8px 0 30px; }
+  nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin: 8px 0 14px; }
   nav button { min-height: 66px; display: grid; justify-items: center; align-content: center; gap: 2px; color: var(--mot); font-weight: 500; border-radius: 14px 18px 15px 20px; background: var(--papier-2); }
   article { padding: 12px 0; } article + article { border-top: 2px dotted var(--trait); }
   h3 { font: inherit; }
@@ -137,9 +134,10 @@
   img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin-bottom: 4px; border-radius: 9px 13px 8px 14px / 12px 8px 13px 9px; }
   li strong { font-size: 1.12rem; line-height: 1.2; }
   li small { display: flex; align-items: center; gap: 4px; } li small.oui { color: var(--juste); }
-  .test { width: 100%; display: flex; align-items: center; gap: 12px; margin: 12px 0 0; padding: 12px 16px; text-align: left; color: var(--mot); background: var(--papier-2); border-radius: 14px 18px 15px 20px; } .test small { display: block; }
+  .test { width: 100%; display: flex; align-items: center; gap: 12px; margin: 16px 0 6px; padding: 12px 16px; text-align: left; color: var(--mot); background: var(--papier-2); border-radius: 14px 18px 15px 20px; } .test small { display: block; } .test.progres { margin: 0; }
   h4 { font-size: 1.1rem; margin-top: 12px; }
   .sait li { display: flex; gap: 8px; align-items: baseline; margin: 4px 0; }
+  .parcours { margin-top: 30px; }
   .venir { margin-top: 28px; padding-top: 18px; border-top: 2px dotted var(--trait); }
   dl { display: grid; gap: 12px; margin-top: 10px; } dt { font-weight: 700; } dd { color: var(--encre-2); line-height: 1.35; }
   .vide { padding: 24px; }

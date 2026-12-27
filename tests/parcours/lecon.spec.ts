@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { expect, test as base, type Page } from "@playwright/test";
-import type { Exercise, Kana, Lesson, ModuleTest, Scenario, Story } from "../../schema/content.ts";
+import type { Encounter, Exercise, Kana, Lesson, ModuleTest, Story } from "../../schema/content.ts";
 import { sansMarques } from "../../schema/lectures.ts";
 import { points } from "../../app/src/lib/traits.ts";
 
@@ -176,63 +176,34 @@ for (const id of testsDeModule) test(`test du module ${id} : tout se répond, un
   await expect(sien.getByText(`Dernier résultat : ${bonnes.length} sur ${t.questions.length}`)).toBeVisible();
 });
 
-const suitesDe = <T extends { id: string }>(d: string) => (existsSync(`content/${d}`) ? readdirSync(`content/${d}`) : []).map((f) => lit<T>(`content/${d}/${f}`)).filter((x) => process.env.BROUILLONS || lit<string[]>("content/published.json").includes(x.id));
-
-/** Déplie les modules de l'accueil, l'un après l'autre, jusqu'à voir l'entrée voulue. */
-async function ouvreDepuisAccueil(p: Page, nom: string) {
-  const entree = p.getByRole("button", { name: nom }), modules = p.locator(".parcours h3 button");
-  await expect(modules.first()).toBeVisible();
-  for (let i = 0; i < await modules.count() && !(await entree.isVisible()); i++) if (await modules.nth(i).getAttribute("aria-expanded") === "false") await modules.nth(i).click();
-  return entree;
-}
-for (const h of suitesDe<Story>("histoires")) test(`histoire ${h.id} : se lit phrase par phrase, chaque question accepte sa réponse @affichage`, async ({ page }) => {
-  await page.goto("");
-  await (await ouvreDepuisAccueil(page, `Lire : ${h.title}`)).click();
-  await bouton(page, "Commencer").click();
-  for (const [i, x] of h.sentences.entries()) {
-    await expect(page.locator(".recit li")).toHaveCount(i + 1);
-    expect(nu((await page.locator(".recit li").nth(i).locator(".jp").evaluate((e) => { const c = e.cloneNode(true) as Element; c.querySelectorAll("rt").forEach((r) => r.remove()); return c.textContent!; })))).toBe(nu(x.seg.map((g) => g.t).join("")));
+const recits = existsSync("content/stories") ? readdirSync("content/stories").map((f) => f.replace(".json", "")).filter((id) => process.env.BROUILLONS || lit<string[]>("content/published.json").includes(id)) : [];
+for (const id of recits) test(`histoire ${id} : on lit, on traduit, on répond, les mots nouveaux rejoignent les révisions @affichage`, async ({ page }) => {
+  const h = lit<Story>(`content/stories/${id}.json`);
+  await page.goto(`#/histoire/${id}`);
+  await expect(page.getByRole("heading", { name: h.title })).toBeVisible();
+  for (const b of await page.getByRole("button", { name: "Voir en français" }).all().then((l) => l.map((_, i) => i).reverse())) await page.getByRole("button", { name: "Voir en français" }).nth(b).click();
+  for (const s of h.sentences) await expect(page.locator(".para .discret").filter({ hasText: s.fr.slice(0, 12).replace(/[ \u00a0].*$/, "") }).first()).toBeAttached();
+  expect(await dehors(page)).toEqual([]);
+  // La lecture suivie passe d'elle-même à la phrase d'après, et s'arrête quand on le demande.
+  await bouton(page, "Écouter toute l'histoire").click();
+  await expect(bouton(page, "Arrêter la lecture")).toBeVisible();
+  await expect(page.locator(".dite")).toHaveCount(1);
+  await bouton(page, "Arrêter la lecture").click();
+  await expect(page.locator(".dite")).toHaveCount(0);
+  await bouton(page, "Répondre aux questions").click();
+  for (const [i, q] of h.questions.entries()) {
+    await expect(page.getByText(`Question ${i + 1} sur ${h.questions.length}`)).toBeVisible();
+    if (q.type === "choice") for (const o of q.options.filter((x) => !x.correct)) { await touche(page, ".option", o.text); await expect(page.locator(".retour")).not.toBeEmpty(); }
     expect(await dehors(page)).toEqual([]);
-    await page.getByRole("button", { name: i + 1 < h.sentences.length ? "Phrase suivante" : /As-tu tout compris/ }).click();
+    await repond(page, q);
   }
-  for (const q of h.questions) await repond(page, q);
-  await expect(page.getByText(`${h.questions.length} réponses justes du premier coup sur ${h.questions.length}.`)).toBeVisible();
-  if (h.news.length) { await page.getByRole("button", { name: /à mes révisions/ }).click(); await expect(page.getByText("Dans tes révisions.")).toBeVisible(); }
-  await page.locator("main").getByRole("button", { name: "Accueil", exact: true }).click();
-  await expect(await ouvreDepuisAccueil(page, `Lire : ${h.title}`)).toContainText("Déjà lue");
-});
-
-for (const s of suitesDe<Scenario>("scenarios")) test(`jeu de rôle ${s.id} : chaque réponse de chaque étape mène où elle doit, toutes les fins se voient @affichage`, async ({ page }) => {
-  test.setTimeout(120_000);
-  const etapes = new Map(s.steps.map((e) => [e.id, e])), texte = (id: string) => s.sentences.find((x) => x.id === id)!.seg.map((g) => g.t).join("");
-  // Assez de parcours pour prendre chaque réponse au moins une fois.
-  const prises = new Set<string>(), fins = new Set<string>(), total = s.steps.reduce((n, e) => n + (e.choices?.length ?? 0), 0);
-  await page.goto("");
-  await (await ouvreDepuisAccueil(page, `Jouer : ${s.title}`)).click();
-  await bouton(page, "Commencer").click();
-  const vers = (id: string): boolean => !!etapes.get(id)!.choices?.some((c) => !prises.has(c.sentence + id) || vers(c.next));
-  while (prises.size < total) {
-    let e = s.steps[0]!;
-    for (;;) {
-      for (const [i, l] of e.lines.entries()) {
-        await expect.poll(async () => nu(await page.locator(".bulle .jp").evaluate((x) => { const c = x.cloneNode(true) as Element; c.querySelectorAll("rt").forEach((r) => r.remove()); return c.textContent!; }))).toBe(nu(texte(l.sentence)));
-        if (i < e.lines.length - 1) await bouton(page, "Suite").click();
-      }
-      expect(await dehors(page)).toEqual([]);
-      if (!e.choices) break;
-      const c = e.choices.find((x) => !prises.has(x.sentence + e.id)) ?? e.choices.find((x) => vers(x.next)) ?? e.choices[0]!;
-      prises.add(c.sentence + e.id);
-      await touche(page, ".option", texte(c.sentence));
-      await expect(page.locator(".note")).toBeVisible();
-      await bouton(page, "Suite").click();
-      e = etapes.get(c.next)!;
-    }
-    fins.add(e.id);
-    await expect(page.getByRole("heading", { name: s.able })).toBeVisible();
-    if (prises.size < total) await bouton(page, "Rejouer autrement").click();
+  if (h.words.length) {
+    const ajoute = page.getByRole("button", { name: /^Ajouter ce/ });
+    await ajoute.click();
+    await expect(ajoute).toHaveCount(0);
   }
-  expect(fins.size).toBe(s.steps.filter((e) => e.end).length);
-  await expect(page.getByText("Tu as vu toutes les fins.")).toBeVisible();
+  await page.goto("#/mots");
+  await expect(page.locator("main li .mot")).toHaveCount(h.words.length);
 });
 
 test("un double appui sur « suite » n'enjambe pas une étape", async ({ page }) => {
@@ -259,7 +230,7 @@ test("dictée : la cause de l'erreur est nommée, la séance va au bout", async 
   for (let i = 1; i < lecon.dialogue.length; i++) await bouton(page, "Suite").click();
   await bouton(page, "Le récap").click();
   await page.goto("#/ecoute");
-  await bouton(page, "Commencer").click();
+  await bouton(page, "Commencer la dictée").click();
   const champ = page.getByLabel("Ce que tu entends");
   await champ.fill("はじめましてゆっきです");
   await bouton(page, "Vérifier").click();
@@ -280,74 +251,95 @@ test("dictée : la cause de l'erreur est nommée, la séance va au bout", async 
   expect(await dehors(page)).toEqual([]);
 });
 
-test("sons proches : l'oreille choisit, l'erreur montre les deux mots, la séance va au bout", async ({ page }) => {
-  await page.goto("#/ecoute");
-  await bouton(page, "Écouter des paires de mots").click();
+test("où tu en es : ce qui tient, la semaine, ce qui résiste, les leçons à reprendre @affichage", async ({ page }) => {
+  const J = 86400e3, T = Date.now() - 60 * J;
+  let n = 0;
+  const ev = (jours: number, x: object) => ({ id: `parcours-${++n}`, d: "essai", t: Math.round(T + jours * J) + n, ...x });
+  const mots = [...new Set(lecon.sentences.flatMap((s) => s.seg.flatMap((g) => g.w ?? [])))];
+  const journal = [
+    ev(0, { k: "apprend", lecon: "L01" }),
+    ...[0, 1, 4, 12, 35].map((j) => ev(j, { k: "revue", carte: `mot:${mots[0]}:lire`, note: 3 })),
+    ...[3, 3, 1, 3, 1, 3].map((note, i) => ev(i * 5, { k: "revue", carte: `mot:${mots[1]}:lire`, note })),
+    ...["l01-e1", "l01-e2", "l01-e3"].map((exercice) => ev(1, { k: "exercice", exercice, juste: false })),
+  ];
+  await page.goto("#/progres");
+  await expect(page.getByText("Rien à montrer encore")).toBeVisible();
+  await page.goto("#/reglages");
+  await page.locator('input[type="file"]').setInputFiles({ name: "s.json", mimeType: "application/json", buffer: Buffer.from(JSON.stringify({ app: "japonais", version: 1, journal })) });
+  await expect(page.getByText("entrées ajoutées")).toBeVisible();
+  await page.goto("#/");
+  await page.getByRole("button", { name: /^Où tu en es/ }).click();
+  await expect(page.getByText("1 solide, 1 en cours")).toBeVisible();
+  await expect(page.locator(".semaine li")).toHaveCount(7);
+  await expect(page.locator(".tenaces button")).toHaveCount(1);
+  expect((await page.locator(".tenaces .ja").boundingBox())!.height).toBeLessThan(60);
+  expect(await dehors(page)).toEqual([]);
+  await page.getByRole("button", { name: /3 erreurs sur 3/ }).click();
+  await expect(page).toHaveURL(/lecon\/L01\/recap$/);
+});
+
+const scenes = existsSync("content/encounters") ? readdirSync("content/encounters").map((f) => f.replace(".json", "")).filter((id) => process.env.BROUILLONS || lit<string[]>("content/published.json").includes(id)) : [];
+for (const id of scenes) test(`scène ${id} : chaque choix mène à sa suite, toutes les fins se jouent @affichage`, async ({ page }) => {
+  test.setTimeout(120_000);
+  const j = lit<Encounter>(`content/encounters/${id}.json`), etapes = new Map(j.steps.map((e) => [e.id, e])), fins = j.steps.filter((e) => e.end);
+  const chemins: number[][] = [], vus = new Set<string>();
+  const suit = (e: string, pris: number[]): void => { const x = etapes.get(e)!; if (x.end) chemins.push(pris); else if (x.to) suit(x.to, pris); else x.choices!.forEach((c, i) => suit(c.to, [...pris, i])); };
+  suit(j.steps[0]!.id, []);
+  // Chaque choix est pris au moins une fois, sans rejouer tous les chemins possibles.
+  const utiles = chemins.filter((c) => { let e = etapes.get(j.steps[0]!.id)!, neuf = false; for (const i of c) { while (e.to) e = etapes.get(e.to)!; const k = `${e.id}/${i}`; if (!vus.has(k)) { vus.add(k); neuf = true; } e = etapes.get(e.choices![i]!.to)!; } return neuf; });
+  const texte = (s: string) => j.sentences.find((x) => x.id === s)!.seg.map((g) => g.t).join("");
+  const dite = () => page.locator(".bulle .ja").evaluate((x) => { const d = x.cloneNode(true) as Element; d.querySelectorAll("rt").forEach((r) => r.remove()); return d.textContent; });
+  const entiere = async () => { const b = (await page.locator(".bulle").boundingBox())!, h = (await page.locator(".scene").boundingBox())!; expect(b.y, "bulle coupée en haut").toBeGreaterThanOrEqual(h.y - 1); };
+  await page.goto(`#/scene/${id}`);
   await bouton(page, "Commencer").click();
-  for (let i = 1; i <= 10; i++) {
-    await expect(page.getByText(`Paire ${i} sur 10`)).toBeVisible();
-    const dit = (await page.locator(".question").getAttribute("data-dit"))!;
-    // La première est ratée exprès.
-    await page.locator(i === 1 ? `.option:not([data-mot="${dit}"])` : `.option[data-mot="${dit}"]`).click();
-    await expect(page.locator(".retour")).toContainText(i === 1 ? "Non." : "Oui.");
-    await expect(page.locator(".retour .mot")).toHaveCount(2);
-    expect(await dehors(page)).toEqual([]);
-    await bouton(page, i < 10 ? "Paire suivante" : "Terminer").click();
+  for (const [n, c] of utiles.entries()) {
+    let e = etapes.get(j.steps[0]!.id)!;
+    const reste = [...c];
+    for (;;) {
+      for (const [i, l] of e.says.entries()) {
+        await expect.poll(dite).toBe(texte(l.sentence));
+        if (!n) await entiere();
+        if (i < e.says.length - 1 || e.to || e.end) await bouton(page, "Suite").click();
+      }
+      if (e.end) break;
+      if (e.to) { e = etapes.get(e.to)!; continue; }
+      const choix = e.choices![reste.shift()!]!;
+      await expect(page.locator(".option")).toHaveCount(e.choices!.length);
+      if (!n) expect(await dehors(page)).toEqual([]);
+      await page.locator(".option").nth(e.choices!.indexOf(choix)).click();
+      if (!n) await entiere();
+      await bouton(page, "Suite").click();
+      e = etapes.get(choix.to)!;
+    }
+    await expect(page.getByRole("heading", { name: e.end!.title })).toBeVisible();
+    if (n < utiles.length - 1) await page.getByRole("button", { name: /^(Répondre autrement|Rejouer)$/ }).click();
   }
-  await expect(page.getByRole("heading", { name: "9 sur 10" })).toBeVisible();
+  await expect(page.getByText(`Tu as vu les ${fins.length} fins.`)).toBeVisible();
+  await page.getByText("Relire l'échange").click();
   expect(await dehors(page)).toEqual([]);
 });
 
-const testesPlacement = new Map(testsDeModule.flatMap((id) => lit<ModuleTest>(`content/tests/${id}.json`).questions.map((q) => [nu(q.exercise.instruction), q] as const)));
-async function passeKana(p: Page, juste: boolean) {
-  await p.goto("#/placement");
-  await bouton(p, "Commencer").click();
-  for (let i = 0; i < 9; i++) {
-    const zone = p.locator("[data-signe]");
-    if (!(await zone.count())) break;
-    await expect(p.getByText(`Les kana, ${i + 1} sur 9`)).toBeVisible();
-    if (juste) { await touche(p, ".signes .option", (await zone.getAttribute("data-signe"))!); await bouton(p, "Valider").click(); }
-    else await bouton(p, "Je ne sais pas").click();
+test("sons proches : une erreur fait réécouter les deux mots, et revient à la série suivante @affichage", async ({ page }) => {
+  await page.goto("#/ecoute");
+  await page.getByRole("button", { name: /^Le petit っ/ }).click();
+  await bouton(page, "Commencer").click();
+  const total = 8;
+  let rate = "";
+  for (let i = 1; i <= total; i++) {
+    await expect(page.getByText(`Mot ${i} sur ${total}`)).toBeVisible();
+    const dit = (await page.locator("[data-dit]").getAttribute("data-dit"))!;
+    if (i === 1) rate = dit;
+    await page.locator(i === 1 ? `.option:not([data-mot="${dit}"])` : `.option[data-mot="${dit}"]`).click();
+    await expect(page.locator(".retour")).toContainText(i === 1 ? "Non." : "Oui.");
+    await expect(page.locator(".retour li")).toHaveCount(2);
+    expect(await dehors(page)).toEqual([]);
+    await bouton(page, "Suite").click();
   }
-}
-/** Répond à la question affichée, et rend sa leçon. */
-async function repondPlacement(p: Page, juste: boolean): Promise<string> {
-  const consigne = await p.locator(".consigne").evaluate((e) => { const c = e.cloneNode(true) as Element; c.querySelectorAll("rt").forEach((r) => r.remove()); return c.textContent!.replace(/\s/g, ""); });
-  const q = testesPlacement.get(consigne) ?? [...testesPlacement.values()].find((x) => nu(x.exercise.instruction) === nu(consigne))!, e = q.exercise;
-  if (!juste) { await bouton(p, "Je ne sais pas").click(); return q.lesson; }
-  if (e.type === "choice") await touche(p, ".option", e.options.find((o) => o.correct)!.text);
-  else if (e.type === "order") for (const m of e.accepted[0]!) await touche(p, ".reserve .morceau", m);
-  else await p.getByLabel("Ta réponse en japonais").fill(e.accepted[0]!);
-  await bouton(p, "Valider").click();
-  return q.lesson;
-}
-if (kana && testsDeModule.length) {
-  test("placement : qui ne lit pas les hiragana commence au début", async ({ page }) => {
-    await passeKana(page, false);
-    await expect(page.getByRole("heading", { name: `Commence par « ${lecon.title} »` })).toBeVisible();
-    await expect(page.getByText("3 signes ratés sur 3")).toBeVisible();
-    expect(await dehors(page)).toEqual([]);
-    await bouton(page, "Ouvrir la leçon").click();
-    expect(page.url()).toContain("#/lecon/L01/scene");
-  });
-  test("placement : le départ est la première leçon ratée, les leçons sues rejoignent les révisions", async ({ page }) => {
-    await passeKana(page, true);
-    const premier = lit<ModuleTest>(`content/tests/${testsDeModule[0]}.json`), n = new Set(premier.questions.map((q) => q.lesson)).size * 2;
-    for (let i = 1; i <= n; i++) { await expect(page.getByText(`question ${i}`)).toBeVisible(); await repondPlacement(page, true); }
-    const ratees: string[] = [];
-    if (testsDeModule.length > 1) for (let i = 1; i <= 3; i++) { await expect(page.getByText(`question ${i}`)).toBeVisible(); ratees.push(await repondPlacement(page, false)); }
-    const attendue = lit<Lesson>(`content/lessons/${ratees.sort()[0]}.json`);
-    await expect(page.locator("main h2")).toHaveText(new RegExp(attendue.title.replace(/[?.*()]/g, "\\$&").replace(/\s/g, "\\s")));
-    expect(await dehors(page)).toEqual([]);
-    await bouton(page, "Ajouter ces mots à mes révisions").click();
-    await expect(bouton(page, "Ajouter ces mots à mes révisions")).toHaveCount(0);
-    // Le placement ne compte pas comme un test de module.
-    await page.goto("#/");
-    await expect(page.getByText("cartes t'attendent")).toBeVisible();
-    await expect(page.getByText("Dernier résultat")).toHaveCount(0);
-    await expect(page.getByRole("button", { name: /^Trouver où commencer/ })).toHaveCount(0);
-  });
-}
+  await expect(page.getByRole("heading", { name: `${total - 1} sur ${total} du premier coup` })).toBeVisible();
+  await page.getByRole("button", { name: "Tous les exercices d'écoute" }).click();
+  await expect(page.getByRole("button", { name: /^Le petit っ/ })).toContainText("3 sur 4");
+  expect(rate).not.toBe("");
+});
 
 test("une erreur est expliquée, une réponse inconnue n'est pas déclarée fausse", async ({ page }) => {
   await page.goto("#/lecon/L01/entrainement");
@@ -372,7 +364,7 @@ test("une erreur est expliquée, une réponse inconnue n'est pas déclarée faus
 
 test("la table des kana s'ouvre partout, avec les 46 signes et leur son", async ({ page }) => {
   const larges = page.viewportSize()!.width >= 760;
-  for (const h of ["", "lecon/L01/scene", "lecon/L01/recap", "lecon/L01/entrainement", "lecon/L01/ecriture", "lecon/L01/jeu", "revisions", "ecriture", "ecoute", "ecoute/sons", "placement"]) {
+  for (const h of ["", "lecon/L01/scene", "lecon/L01/recap", "lecon/L01/entrainement", "lecon/L01/ecriture", "lecon/L01/jeu", "revisions", "ecriture", "ecoute"]) {
     await page.goto(`#/${h}`);
     await bouton(page, "Table des kana").click();
     await expect(page.locator("dialog .grille button:visible")).toHaveCount(larges ? 92 : 46);
@@ -574,7 +566,7 @@ for (const heure of ["12:00", "22:00"]) {
     await page.reload();
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     await expect.poll(() => page.evaluate(() => document.documentElement.classList.contains("nuit"))).toBe(heure === "22:00");
-    for (const h of ["", ...["scene", "recap", "guide", "entrainement", "ecoute", "ecriture", "jeu", "bilan"].map((e) => `lecon/L01/${e}`), "revisions", "ecriture", "ecriture/前", "mots", "mots/apprendre", "mots/apprendre/manger", "mots/serie/manger", "mots/hasard", "ecoute/sons", "placement", ...(kana ? ["kana", "kana/K5", "kana/K6"] : []), "reglages"]) {
+    for (const h of ["", ...["scene", "recap", "guide", "entrainement", "ecoute", "ecriture", "jeu", "bilan"].map((e) => `lecon/L01/${e}`), "revisions", "ecriture", "ecriture/前", "mots", "mots/apprendre", "mots/apprendre/manger", "mots/serie/manger", "mots/hasard", ...(kana ? ["kana", "kana/K5", "kana/K6"] : []), "reglages", "placement"]) {
       await page.goto(`#/${h}`);
       await page.waitForTimeout(60);
       expect(await dehors(page), h).toEqual([]);
@@ -656,3 +648,54 @@ test("au clavier, le focus suit la correction, la question et l'étape", async (
   await bouton(page, "Suite").click();
   await expect.poll(ou).toBe("consigne");
 });
+
+const testesPlacement = new Map(testsDeModule.flatMap((id) => lit<ModuleTest>(`content/tests/${id}.json`).questions.map((q) => [nu(q.exercise.instruction), q] as const)));
+async function passeKana(p: Page, juste: boolean) {
+  await p.goto("#/placement");
+  await bouton(p, "Commencer").click();
+  for (let i = 0; i < 9; i++) {
+    const zone = p.locator("[data-signe]");
+    if (!(await zone.count())) break;
+    await expect(p.getByText(`Les kana, ${i + 1} sur 9`)).toBeVisible();
+    if (juste) { await touche(p, ".signes .option", (await zone.getAttribute("data-signe"))!); await bouton(p, "Valider").click(); }
+    else await bouton(p, "Je ne sais pas").click();
+  }
+}
+/** Répond à la question affichée, et rend sa leçon. */
+async function repondPlacement(p: Page, juste: boolean): Promise<string> {
+  const consigne = await p.locator(".consigne").evaluate((e) => { const c = e.cloneNode(true) as Element; c.querySelectorAll("rt").forEach((r) => r.remove()); return c.textContent!.replace(/\s/g, ""); });
+  const q = testesPlacement.get(consigne) ?? [...testesPlacement.values()].find((x) => nu(x.exercise.instruction) === nu(consigne))!, e = q.exercise;
+  if (!juste) { await bouton(p, "Je ne sais pas").click(); return q.lesson; }
+  if (e.type === "choice") await touche(p, ".option", e.options.find((o) => o.correct)!.text);
+  else if (e.type === "order") for (const m of e.accepted[0]!) await touche(p, ".reserve .morceau", m);
+  else await p.getByLabel("Ta réponse en japonais").fill(e.accepted[0]!);
+  await bouton(p, "Valider").click();
+  return q.lesson;
+}
+if (kana && testsDeModule.length) {
+  test("placement : qui ne lit pas les hiragana commence au début", async ({ page }) => {
+    await passeKana(page, false);
+    await expect(page.getByRole("heading", { name: `Commence par « ${lecon.title} »` })).toBeVisible();
+    await expect(page.getByText("3 signes ratés sur 3")).toBeVisible();
+    expect(await dehors(page)).toEqual([]);
+    await bouton(page, "Ouvrir la leçon").click();
+    expect(page.url()).toContain("#/lecon/L01/scene");
+  });
+  test("placement : le départ est la première leçon ratée, les leçons sues rejoignent les révisions", async ({ page }) => {
+    await passeKana(page, true);
+    const premier = lit<ModuleTest>(`content/tests/${testsDeModule[0]}.json`), n = new Set(premier.questions.map((q) => q.lesson)).size * 2;
+    for (let i = 1; i <= n; i++) { await expect(page.getByText(`question ${i}`)).toBeVisible(); await repondPlacement(page, true); }
+    const ratees: string[] = [];
+    if (testsDeModule.length > 1) for (let i = 1; i <= 3; i++) { await expect(page.getByText(`question ${i}`)).toBeVisible(); ratees.push(await repondPlacement(page, false)); }
+    const attendue = lit<Lesson>(`content/lessons/${ratees.sort()[0]}.json`);
+    await expect(page.locator("main h2")).toHaveText(new RegExp(attendue.title.replace(/[?.*()]/g, "\\$&").replace(/\s/g, "\\s")));
+    expect(await dehors(page)).toEqual([]);
+    await bouton(page, "Ajouter ces mots à mes révisions").click();
+    await expect(bouton(page, "Ajouter ces mots à mes révisions")).toHaveCount(0);
+    // Le placement ne compte pas comme un test de module.
+    await page.goto("#/");
+    await expect(page.getByText("cartes t'attendent")).toBeVisible();
+    await expect(page.getByText("Dernier résultat")).toHaveCount(0);
+    await expect(page.getByRole("button", { name: /^Trouver où commencer/ })).toHaveCount(0);
+  });
+}

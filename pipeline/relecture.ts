@@ -12,10 +12,9 @@ import { decoupe } from "../app/src/lib/furigana.ts";
 import { parties, sansMarques } from "../schema/lectures.ts";
 
 const [id = "", dossier = ""] = process.argv.slice(2);
-const { paquets, tests, suites, sommaire } = assemble(true), p = paquets[id], essai = tests[id]?.test, suite = suites[id];
-const histoire = suite && "histoire" in suite ? suite.histoire : null, jeu = suite && "jeu" in suite ? suite.jeu : null;
-if (!(p || essai || suite) || !dossier) throw new Error("Usage : relecture.ts L02 dossier");
-const phrases = (p?.lecon ?? essai ?? histoire ?? jeu!).sentences, qui = (s: string) => sommaire.personnages[s]!.name;
+const { paquets, tests, histoires, rencontres, sommaire } = assemble(true), p = paquets[id], essai = tests[id]?.test, recit = histoires[id], jeu = rencontres[id]?.rencontre;
+if (!(p || essai || recit || jeu) || !dossier) throw new Error("Usage : relecture.ts L02 dossier");
+const phrases = (p?.lecon ?? essai ?? jeu ?? recit!.histoire).sentences, qui = (s: string) => sommaire.personnages[s]!.name;
 const lu = (t: string) => parties(t).map(([x, r]) => (r ? sansRuby(x, r) : x)).join("");
 /** La lecture se pose sur les seuls kanji, comme dans l'app. */
 const sansRuby = (x: string, r: string) => { const [a, k, l, b] = decoupe(x, r); return `${a}${k}（${l}）${b}`; };
@@ -23,13 +22,14 @@ const phrase = (s: string) => phrases.find((x) => x.id === s)!;
 const jp = (s: string) => { const x = phrase(s); return `${textOf(x.seg)}  [lu : ${x.seg.map((g) => g.r ?? g.t).join(" ")}]`; };
 const melange = <T>(a: T[]) => a.map((x, i) => [((i + 1) * 7919) % 101, x] as const).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 mkdirSync(dossier, { recursive: true });
+const echantillon = <T>(a: readonly T[]) => (a.length <= 80 ? a : Array.from({ length: 80 }, (_, i) => a[Math.floor((i * a.length) / 80)]!));
 const aveugle = (e: Exercise) => [
   "", `### ${e.id} (${e.type})`, sansMarques(e.instruction), ...(e.type === "choice" && e.context ? [`Contexte : ${sansMarques(e.context)}`] : []),
   ...(e.listen && e.sentence ? [`Phrase entendue : ${textOf(phrase(e.sentence).seg)}`] : []),
   ...(e.type === "choice" ? melange(e.options).map((o) => `- ${sansMarques(o.text)}`) : e.type === "order" ? [`Morceaux : ${melange(e.pieces).map(sansMarques).join(" / ")}`] : ["Réponse à écrire en japonais."]),
 ];
 const corrige = (e: Exercise) => ["", `### ${e.id} (${e.type}, séance ${e.part})`, lu(e.instruction), ...(e.type === "choice" && e.context ? [`Contexte : ${lu(e.context)}`] : []), ...(e.sentence ? [`${e.listen ? "Phrase entendue" : "Phrase liée"} : ${jp(e.sentence)}`] : []),
-    ...(e.type === "choice" ? e.options.map((o) => `${o.correct ? "JUSTE" : "FAUX "} ${lu(o.text)}${o.why ? `\n    ${lu(o.why)}` : ""}`) : [`Acceptées : ${e.accepted.map((a) => (Array.isArray(a) ? a.map(sansMarques).join(" ") : a)).join(" | ")}`, ...e.mistakes.map((m) => `FAUX  ${"text" in m ? m.text : m.order.map(sansMarques).join(" ")}\n    ${lu(m.why)}`)]),
+    ...(e.type === "choice" ? e.options.map((o) => `${o.correct ? "JUSTE" : "FAUX "} ${lu(o.text)}${o.why ? `\n    ${lu(o.why)}` : ""}`) : [`Acceptées (${e.accepted.length}${e.accepted.length > 80 ? ", en voici 80 réparties sur toute la liste" : ""}) : ${echantillon<string | string[]>(e.accepted).map((a) => (Array.isArray(a) ? a.map(sansMarques).join(" ") : a)).join(" | ")}`, ...e.mistakes.map((m) => `FAUX  ${"text" in m ? m.text : m.order.map(sansMarques).join(" ")}\n    ${lu(m.why)}`)]),
     `Pourquoi c'est juste : ${lu(e.because)}`];
 const ecritesEn = phrases.map((s) => `${s.id} | ${s.register} | ${s.origin.type === "tatoeba" ? `Tatoeba ${s.origin.id}, ${s.origin.author}` : "écrite pour l'app"}\n    ${jp(s.id)}\n    → ${s.fr}`);
 
@@ -37,16 +37,18 @@ if (essai) {
   const parLecon = essai.questions.map((q) => ({ e: q.exercise, l: sommaire.lecons.find((x) => x.id === q.lesson)!.title }));
   writeFileSync(join(dossier, `${id}-aveugle.md`), [`# Test ${id}, sans corrigé`, ...parLecon.flatMap(({ e, l }) => [...aveugle(e), `(vérifie la leçon « ${l} »)`]), ""].join("\n"));
   writeFileSync(join(dossier, `${id}-relecture.md`), [`# Test ${id}`, "", "## Toutes les phrases", ...ecritesEn, "", "## Questions corrigées", ...parLecon.flatMap(({ e, l }) => [...corrige(e), `Leçon vérifiée : ${l}`]), ""].join("\n"));
-} else if (histoire) {
-  const apres = `À lire après la leçon « ${sommaire.lecons.find((x) => x.id === histoire.after)!.title} ». ${lu(histoire.intro)}`;
-  writeFileSync(join(dossier, `${id}-aveugle.md`), [`# ${id} · ${histoire.title}, questions sans corrigé`, apres, "", ...phrases.map((s) => `${s.speaker ? `${qui(s.speaker)} : ` : ""}${jp(s.id)}`), ...histoire.questions.flatMap(aveugle), ""].join("\n"));
-  writeFileSync(join(dossier, `${id}-relecture.md`), [`# ${id} · ${histoire.title}`, `Lieu : ${histoire.place}. ${apres} À la fin : ${lu(histoire.able)}`, "", "## L'histoire, dans l'ordre", ...phrases.map((s, i) => `${s.speaker ? `(${qui(s.speaker)}) ` : ""}${ecritesEn[i]}`), "",
-    "## Mots nouveaux", ...histoire.news.map((w) => suite!.fiches[w]!).map((f) => `${f.kanji[0] ?? f.kana[0]}（${f.kana[0]}） : ${f.fr.join(" ; ")}`), "", "## Questions corrigées", ...histoire.questions.flatMap(corrige), ""].join("\n"));
 } else if (jeu) {
-  const etapes = (notes: boolean) => jeu.steps.flatMap((e) => ["", `### Étape ${e.id}`, ...e.lines.map((x) => `${qui(x.speaker)} : ${jp(x.sentence)}`), ...(e.choices ?? []).map((c) => `- ${qui(jeu.role)} peut répondre : ${jp(c.sentence)}  ⇒ étape ${c.next}${notes ? `\n    Effet annoncé : ${lu(c.note)}` : ""}`), ...(e.end ? [`Fin : ${notes ? lu(e.end) : "(la scène s'arrête ici)"}`] : [])]);
-  const tete = `À jouer après la leçon « ${sommaire.lecons.find((x) => x.id === jeu.after)!.title} ». ${lu(jeu.intro)}`;
-  writeFileSync(join(dossier, `${id}-aveugle.md`), [`# ${id} · ${jeu.title}, sans les commentaires`, tete, ...etapes(false), ""].join("\n"));
-  writeFileSync(join(dossier, `${id}-relecture.md`), [`# ${id} · ${jeu.title}`, `Lieu : ${jeu.place}. ${tete} À la fin : ${lu(jeu.able)}`, ...etapes(true), "", "## Toutes les phrases", ...ecritesEn, ""].join("\n"));
+  const tete = [`# ${id} · ${jeu.title}`, lu(jeu.pitch), `Se joue après la leçon « ${sommaire.lecons.find((x) => x.id === jeu.after)!.title} ». Lieu : ${jeu.place}. L'élève joue ${qui(jeu.role)}.`, "Toutes les répliques proposées doivent être du japonais correct ; elles diffèrent par ce qu'elles produisent.", ""];
+  const etape = (e: (typeof jeu.steps)[number], tout: boolean) => ["", `## Étape ${e.id}`, ...e.says.map((l) => `${qui(l.speaker)} : ${tout ? `${jp(l.sentence)}\n    → ${phrase(l.sentence).fr}` : textOf(phrase(l.sentence).seg)}`),
+    ...(e.choices ?? []).map((c) => `CHOIX → ${c.to} : ${tout ? `${jp(c.sentence)}\n    → ${phrase(c.sentence).fr}\n    Note : ${lu(c.note)}` : textOf(phrase(c.sentence).seg)}`), ...(e.to ? [`(puis étape ${e.to})`] : []), ...(e.end ? [`FIN : ${e.end.title}. ${lu(e.end.text)}`] : [])];
+  writeFileSync(join(dossier, `${id}-aveugle.md`), [...tete, ...jeu.steps.flatMap((e) => etape(e, false)), ""].join("\n"));
+  writeFileSync(join(dossier, `${id}-relecture.md`), [...tete, "## Toutes les phrases", ...ecritesEn, ...jeu.steps.flatMap((e) => etape(e, true)), ""].join("\n"));
+} else if (recit) {
+  const h = recit.histoire, apres = sommaire.lecons.find((x) => x.id === h.after)!, texte = h.lines.map((l) => `${l.para ? "\n" : ""}${l.speaker === "recit" ? "" : `${qui(l.speaker)} : `}`);
+  const neufs = h.words.map((w) => recit.fiches[w]!).map((f) => `${f.usually_kana || !f.kanji.length ? f.kana[0] : `${f.kanji[0]}（${f.kana[0]}）`} : ${f.fr.join(" ; ")}`);
+  const tete = [`# ${id} · ${h.title}`, h.pitch, `Se lit après la leçon « ${apres.title} ». Lieu : ${h.place}.`, "", "## Mots annoncés comme nouveaux", ...neufs, ""];
+  writeFileSync(join(dossier, `${id}-aveugle.md`), [...tete, "## Texte", ...h.lines.map((l, i) => `${texte[i]}${textOf(phrase(l.sentence).seg)}`), "", "## Questions sans corrigé", ...h.questions.flatMap(aveugle), ""].join("\n"));
+  writeFileSync(join(dossier, `${id}-relecture.md`), [...tete, "## Texte", ...h.lines.map((l, i) => `${texte[i]}${jp(l.sentence)}\n    → ${phrase(l.sentence).fr}`), "", "## Questions corrigées", ...h.questions.flatMap(corrige), ""].join("\n"));
 } else if (p) {
 const l = p.lecon;
 

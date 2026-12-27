@@ -1,95 +1,87 @@
 <script lang="ts">
-  /** Sons proches : deux mots qu'un seul temps sépare, on entend l'un des deux. */
-  import { untrack } from "svelte";
+  /** Sons proches : on entend un mot, on choisit entre deux qu'un seul son sépare. */
   import Barre from "../lib/Barre.svelte";
-  import { audio, fiches } from "../lib/contenu.ts";
-  import { choisit } from "../lib/dictee.ts";
+  import { fiches, sons } from "../lib/contenu.ts";
   import Ecouter from "../lib/Ecouter.svelte";
   import { etat } from "../lib/etat.svelte.ts";
-  import { clePaire, paires, temps, type Cause } from "../lib/paires.ts";
+  import LigneMot from "../lib/LigneMot.svelte";
   import { va } from "../lib/route.svelte.ts";
   import { joue, prepare, son } from "../lib/son.svelte.ts";
+  import { serie, type Question } from "../lib/sons.ts";
+  import Texte from "../lib/Texte.svelte";
 
-  const PAR_SEANCE = 10;
-  const toutes = paires(fiches, (id) => !!audio[`mot:${id}`]), parCle = new Map(toutes.map((p) => [clePaire(p), p]));
-  const CAUSES: Record<Cause, { nom: string; regle: string }> = {
-    longue: { nom: "Voyelles longues", regle: "La voyelle longue dure un temps de plus." },
-    tsu: { nom: "Petit っ", regle: "Le petit っ dure un temps : la consonne se fait attendre." },
-    n: { nom: "ん", regle: "ん dure un temps à lui seul." },
-  };
-  const dernieres = () => new Map(etat.journal.flatMap((e) => (e.k === "exercice" && parCle.has(e.exercice) ? [[e.exercice, { t: e.t, juste: e.juste }] as const] : [])));
+  let { id }: { id: string } = $props();
+  // svelte-ignore state_referenced_locally
+  const f = sons.find((s) => s.id === id)!, suivante = sons[sons.indexOf(f) + 1];
+  const melange = <T,>(l: readonly T[]) => l.map((x) => [Math.random(), x] as const).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
+  const exemple = f.pairs[0]!;
 
-  let liste = $state.raw<{ dit: string; cle: string; ordre: string[] }[]>([]);
+  let questions = $state.raw<Question[]>([]);
   let n = $state(0);
+  let justes = $state(0);
   let choix = $state<string | null>(null);
-  let bilan = $state<{ cause: Cause; juste: boolean }[]>([]);
   let page = $state<HTMLElement>();
-  let retour = $state<HTMLElement>();
-  const q = $derived(liste[n]), p = $derived(q ? parCle.get(q.cle)! : null);
+  const q = $derived(questions[n]);
+  $effect(() => { if (questions.length || choix) page?.querySelector<HTMLElement>(".retour")?.scrollIntoView({ block: "nearest" }); });
 
   function commence() {
-    liste = choisit([...parCle.keys()], dernieres(), PAR_SEANCE).map((cle) => {
-      const { moins, plus } = parCle.get(cle)!;
-      return { cle, dit: Math.random() < 0.5 ? moins : plus, ordre: Math.random() < 0.5 ? [moins, plus] : [plus, moins] };
-    });
-    n = 0; choix = null; bilan = [];
-    prepare(liste.flatMap((x) => x.ordre.map((m) => `mot:${m}`)));
+    questions = serie(f, etat.journal, melange);
+    n = justes = 0; choix = null;
+    prepare(questions.flatMap((x) => x.paire.map((m) => `mot:${m}`)));
+    joue(`mot:${questions[0]!.dit}`);
   }
-  $effect(() => { const x = q; if (x) untrack(() => joue(`mot:${x.dit}`)); });
-  $effect(() => { if (choix) { retour?.focus({ preventScroll: true }); retour?.scrollIntoView({ block: "nearest" }); } });
-  async function repond(m: string) {
-    if (choix) return;
+  function choisit(m: string) {
     choix = m;
-    bilan = [...bilan, { cause: p!.cause, juste: m === q!.dit }];
-    await etat.note({ k: "exercice", exercice: q!.cle, juste: m === q!.dit });
+    const juste = m === q!.dit;
+    if (juste) justes++;
+    etat.note({ k: "exercice", exercice: `son:${id}:${q!.dit}`, juste });
   }
-  function passe() { choix = null; n++; page?.scrollTo(0, 0); }
+  function passe() { choix = null; n++; if (questions[n]) joue(`mot:${questions[n]!.dit}`); }
 </script>
 
-<Barre titre="Sons proches" retour={{ vers: "ecoute", nom: "Retour à l'écoute" }} />
+<Barre titre={f.title} retour={{ vers: "ecoute", nom: "Retour à l'écoute" }} />
 <main bind:this={page}>
-  {#if q && p}
+  {#if !questions.length}
+    <div class="haut">
+      <h2>{f.title}</h2>
+      <p><Texte t={f.text} /></p>
+      <p class="discret">Écoute ces deux mots, l'un après l'autre.</p>
+      <ul>{#each exemple as m}<LigneMot f={fiches[m]!} />{/each}</ul>
+    </div>
+    <div class="pied"><button class="bouton" onclick={commence}>Commencer</button></div>
+  {:else if q}
     {#key n}
-      <div class="question" data-dit={q.dit}>
-        <p class="discret">Paire {n + 1} sur {liste.length}</p>
+      <div class="haut" data-dit={q.dit}>
+        <p class="discret">Mot {n + 1} sur {questions.length}</p>
         <h2>Quel mot entends-tu&#8239;?</h2>
-        <p class="ecoute"><Ecouter id={`mot:${q.dit}`} quoi="le mot" lent /></p>
+        <div class="sons"><Ecouter id={`mot:${q.dit}`} quoi="le mot" lent /></div>
         {#if son.muet}<p class="non">Le son n'a pas pu être chargé. Vérifie ta connexion.</p>{/if}
-        <ul class="options">{#each q.ordre as m}<li><button data-mot={m} class={["option", choix && (m === q.dit ? "juste" : m === choix && "faux")]} disabled={!!choix} onclick={() => repond(m)}><span class="ja" lang="ja">{fiches[m]!.kana[0]}</span></button></li>{/each}</ul>
-        <div class="retour" tabindex="-1" bind:this={retour} aria-live="polite">
-          {#if choix}
-            <p>{#if choix === q.dit}<strong class="oui">Oui.</strong>{:else}<strong class="non">Non.</strong> Écoute les deux à la suite.{/if} {CAUSES[p.cause].regle}</p>
-            {#each q.ordre as m}{const f = $derived(fiches[m]!)}
-              <div class="mot"><p><span class="ja" lang="ja">{f.kana[0]}</span><small>{temps(f.kana[0]!)} temps</small></p><p>{f.fr.join("\u00a0; ")}</p><Ecouter id={`mot:${m}`} quoi={f.kana[0]!} lent /></div>
-            {/each}
-            <button class="bouton" onclick={passe}>{n + 1 < liste.length ? "Paire suivante" : "Terminer"}</button>
-          {/if}
+        <div class="deux">{#each q.paire as m}<button data-mot={m} class={["option", choix && (m === q.dit ? "juste" : m === choix && "faux")]} disabled={!!choix} onclick={() => choisit(m)}><span class="ja" lang="ja">{fiches[m]!.kana[0]}</span></button>{/each}</div>
+        <div class="retour" aria-live="polite">
+          {#if choix}<p>{#if choix === q.dit}<strong class="oui">Oui.</strong>{:else}<strong class="non">Non.</strong> Écoute les deux à la suite, puis lentement.{/if}</p><ul>{#each q.paire as m}<LigneMot f={fiches[m]!} />{/each}</ul>{/if}
         </div>
       </div>
+      <div class="pied">{#if choix}<button class="bouton" onclick={passe}>Suite</button>{/if}</div>
     {/key}
-  {:else if liste.length}
-    <h2>{bilan.filter((b) => b.juste).length} sur {liste.length}</h2>
-    <ul class="bilan">{#each Object.entries(CAUSES) as [c, { nom }]}{const ici = $derived(bilan.filter((b) => b.cause === c))}{#if ici.length}<li><span>{nom}</span><small>{ici.filter((b) => b.juste).length} sur {ici.length}</small></li>{/if}{/each}</ul>
-    <p>{bilan.every((b) => b.juste) ? "Tu as entendu toutes les différences." : "Les paires ratées reviendront avant celles que tu as réussies."}</p>
-    <button class="bouton" onclick={commence}>Encore une séance</button>
-    <button class="bouton second" onclick={() => va("ecoute")}>Retour à l'écoute</button>
   {:else}
-    <h2>Un temps de plus, et le mot change</h2>
-    <p>En japonais, la durée compte autant que le son. Une voyelle longue, un petit っ ou un ん ajoutent un temps, et c'est un autre mot. Tu entends un mot, tu choisis entre deux.</p>
-    <p class="discret">{toutes.length} paires, {Math.min(PAR_SEANCE, toutes.length)} par séance, environ 3 min. Les mots peuvent être nouveaux : seule ton oreille travaille.</p>
-    <button class="bouton" onclick={commence}>Commencer</button>
+    <div class="fin">
+      <h2>{justes} sur {questions.length} du premier coup</h2>
+      <p>{justes === questions.length ? "Ton oreille fait la différence." : "Les mots manqués reviendront en premier."}</p>
+      <button class="bouton" onclick={commence}>Encore une série</button>
+      {#if suivante}<button class="bouton second" onclick={() => va(`sons/${suivante.id}`)}>{suivante.title}</button>{/if}
+      <button class="lien" onclick={() => va("ecoute")}>Tous les exercices d'écoute</button>
+    </div>
   {/if}
 </main>
 
 <style>
-  main { overflow-y: auto; display: grid; grid-template-columns: minmax(0, 620px); justify-content: center; align-content: start; gap: 14px; padding: 16px 22px calc(28px + env(safe-area-inset-bottom)); }
-  h2 { font-size: 1.6rem; line-height: 1.2; }
-  .question, .retour { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; outline: none; }
-  .ecoute { display: flex; gap: 8px; }
-  .option .ja { font-size: 1.6rem; }
-  .mot { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; padding: 4px 0 4px 14px; border-left: 4px solid var(--trait); }
-  .mot p { grid-column: 1; } .mot p:first-child { display: flex; align-items: baseline; gap: 12px; } .mot .ja { font-size: 1.5rem; }
-  .mot > :global(.rond) { grid-row: 1 / span 2; } .mot > :global(.rond:nth-of-type(1)) { grid-column: 2; } .mot > :global(.rond:nth-of-type(2)) { grid-column: 3; }
-  small { font-size: 1rem; color: var(--encre-2); }
-  .bilan li { display: flex; justify-content: space-between; min-height: 48px; align-items: center; border-bottom: 2px dotted var(--trait); }
+  main { overflow-y: auto; display: flex; flex-direction: column; padding: 14px 22px calc(18px + env(safe-area-inset-bottom)); }
+  main > div { width: 100%; max-width: 560px; margin-inline: auto; }
+  .haut { flex: 1; display: grid; gap: 14px; align-content: start; }
+  h2 { font-size: 1.35rem; line-height: 1.25; } .fin h2 { font-size: 1.7rem; }
+  .sons { display: flex; justify-content: center; gap: 14px; }
+  .deux { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .deux .option { justify-content: center; text-align: center; min-height: 84px; } .deux .ja { font-size: clamp(1.3rem, 6.5vw, 1.9rem); }
+  .retour { display: grid; gap: 8px; }
+  .pied { display: grid; padding-top: 16px; } .fin { display: grid; gap: 14px; margin-block: auto; }
 </style>

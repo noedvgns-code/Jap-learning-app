@@ -1,115 +1,95 @@
 <script lang="ts">
-  /** Lecture i+1 : l'histoire avance phrase par phrase, avec un seul mot nouveau à la fois, puis quelques questions. */
-  import { untrack } from "svelte";
-  import type { PaquetSuite } from "../../../schema/paquet.ts";
+  /** Une petite histoire : presque tout est connu. On lit, on écoute, on répond, puis les mots nouveaux rejoignent les révisions. */
   import Barre from "../lib/Barre.svelte";
-  import { fiches, paquetsSuites, personnages, phrases } from "../lib/contenu.ts";
+  import { ecrit, fiches, histoires, paquetsHistoires, personnages, phrases } from "../lib/contenu.ts";
   import Ecouter from "../lib/Ecouter.svelte";
   import { etat, ui } from "../lib/etat.svelte.ts";
   import Exercice from "../lib/Exercice.svelte";
   import Feuille from "../lib/Feuille.svelte";
   import { gardeTest } from "../lib/horsligne.svelte.ts";
   import Icone from "../lib/Icone.svelte";
-  import MotJa from "../lib/MotJa.svelte";
   import Phrase from "../lib/Phrase.svelte";
   import { va } from "../lib/route.svelte.ts";
-  import { arrete, joue, prepare } from "../lib/son.svelte.ts";
-  import Texte from "../lib/Texte.svelte";
+  import { arrete, enchaine, prepare, son } from "../lib/son.svelte.ts";
 
   let { id }: { id: string } = $props();
   // svelte-ignore state_referenced_locally
-  const { histoire: h, lexique } = paquetsSuites.get(id) as Extract<PaquetSuite, { histoire: unknown }>;
-  /** Mot nouveau de chaque phrase, à sa première apparition. */
-  const neufs = h.sentences.map((s, i) => h.news.find((w) => s.seg.some((g) => g.w === w) && !h.sentences.slice(0, i).some((x) => x.seg.some((g) => g.w === w))));
+  const { histoire: h, lexique } = paquetsHistoires.get(id)!, suivante = histoires[histoires.findIndex((x) => x.id === id) + 1];
+  type Ligne = (typeof h.lines)[number];
+  const paragraphes = h.lines.reduce<Ligne[][]>((l, x) => { if (x.para || !l.length) l.push([x]); else l.at(-1)!.push(x); return l; }, []);
+  const son1 = (l: Ligne) => `phrase:${l.sentence}`;
+  const tout = h.lines.map(son1);
+  const lit = $derived(son.en !== null && tout.includes(son.en));
 
-  type Phase = "debut" | "lecture" | "questions" | "fin";
-  let phase = $state<Phase>("debut");
-  let n = $state(0);
-  let q = $state(0);
+  /** -1 : lecture. Ensuite les questions, puis la fin. */
+  let n = $state(-1);
   let justes = $state(0);
-  let traduites = $state<Record<string, boolean>>({});
+  let traduits = $state<boolean[]>([]);
   let defile = $state<HTMLElement>();
-  let derniere = $state<HTMLElement>();
-  const reste = $derived(h.news.filter((w) => !etat.appris.has(`mot:${w}`)));
+  const q = $derived(h.questions[n]);
+  const neufs = $derived(h.words.filter((w) => !etat.appris.has(`mot:${w}`)));
 
-  $effect(() => { gardeTest(id).catch(() => {}); prepare(h.sentences.map((s) => `phrase:${s.id}`)); return arrete; });
-  function avance(k: number) { n = k; joue(`phrase:${h.sentences[k]!.id}`); }
-  function commence() { phase = "lecture"; q = justes = 0; traduites = {}; avance(0); }
-  $effect(() => { void n; if (phase === "lecture") untrack(() => derniere?.scrollIntoView({ block: "nearest" })); });
-  $effect(() => { void q; if (phase !== "lecture") untrack(() => defile?.scrollTo(0, 0)); });
-  async function repond(juste: boolean) {
+  $effect(() => { gardeTest(id).catch(() => {}); prepare(tout); return arrete; });
+  function passe(k: number) { arrete(); n = k; defile?.scrollTo(0, 0); }
+  async function fini(juste: boolean) {
     if (juste) justes++;
-    if (q + 1 < h.questions.length) { q++; return; }
-    phase = "fin";
-    if (!etat.etapes.has(`${id}/fin`)) await etat.note({ k: "etape", lecon: id, etape: "fin" });
+    if (n === h.questions.length - 1) await etat.note({ k: "etape", lecon: id, etape: "lue" });
+    passe(n + 1);
   }
-  async function garde() { for (const w of [...reste]) await etat.note({ k: "ajoute", lecon: id, mot: w }); }
+  async function garde() { for (const mot of neufs) await etat.note({ k: "ajoute", lecon: id, mot }); }
 </script>
-
-{#snippet texte(jusqua: number)}
-  <ol class="recit">
-    {#each h.sentences.slice(0, jusqua) as s, i (s.id)}
-      <li class={{ ici: phase === "lecture" && i === n }}>
-        {#if s.speaker}<p class="qui">{personnages[s.speaker]!.name}</p>{/if}
-        <div class="ligne"><p class="jp"><Phrase phrase={phrases.get(s.id)!} /></p><Ecouter id={`phrase:${s.id}`} /></div>
-        {#if phase === "lecture" && neufs[i]}{const f = $derived(fiches[neufs[i]!]!)}<button class="neuf" onclick={() => (ui.mot = f.id)}><span class="discret">Mot nouveau</span> <MotJa {f} /> <span>{f.fr.join("\u00a0; ")}</span></button>{/if}
-        {#if traduites[s.id]}<p class="fr">{s.fr}</p>{:else}<button class="lien" onclick={() => (traduites[s.id] = true)}>Voir en français</button>{/if}
-      </li>
-    {/each}
-  </ol>
-{/snippet}
 
 <Barre titre={h.title} />
 <main>
-  <Feuille lieu={h.place} haut={phase === "debut" ? 38 : 18} bind:defile>
-    {#if phase === "debut"}
+  <Feuille lieu={h.place} haut={q ? 18 : 34} bind:defile>
+    {#if q}
+      <p class="discret compte">Question {n + 1} sur {h.questions.length}</p>
+      {#key n}<Exercice ex={q} {lexique} {fini} />{/key}
+    {:else if n < 0}
       <div class="pile">
-        <h2>{h.title}</h2>
-        <p><Texte t={h.intro} /></p>
-        <p class="discret">{h.sentences.length} phrases{#if h.news.length}, {h.news.length} {h.news.length > 1 ? "mots nouveaux, un à la fois" : "mot nouveau"}{/if}. Lis d'abord, écoute ensuite, et ne regarde le français que si tu bloques.</p>
-      </div>
-    {:else if phase === "lecture"}
-      {@render texte(n + 1)}
-      <div bind:this={derniere}></div>
-    {:else if phase === "questions"}
-      <p class="discret">Question {q + 1} sur {h.questions.length}</p>
-      {#key q}<Exercice ex={h.questions[q]!} {lexique} fini={repond} />{/key}
-      <details><summary>Relire l'histoire</summary>{@render texte(h.sentences.length)}</details>
-    {:else}
-      <div class="pile">
-        <h2>{h.able}</h2>
-        <p>{justes} {justes > 1 ? "réponses justes" : "réponse juste"} du premier coup sur {h.questions.length}.</p>
-        {#if h.news.length}
-          <h3>Les mots nouveaux</h3>
-          <ul>{#each h.news as w}<li><button class="mot" onclick={() => (ui.mot = w)}><MotJa f={fiches[w]!} /><span>{fiches[w]!.fr.join("\u00a0; ")}</span></button></li>{/each}</ul>
-          {#if reste.length}<button class="bouton second" onclick={garde}>{reste.length > 1 ? "Ajouter ces mots à mes révisions" : "Ajouter ce mot à mes révisions"}</button>{:else}<p class="oui garde"><Icone nom="coche" taille={20} /> Dans tes révisions.</p>{/if}
+        <p>{h.pitch}</p>
+        {#if h.words.length}
+          <h2>{h.words.length > 1 ? "Les mots nouveaux" : "Le mot nouveau"}</h2>
+          <ul>{#each h.words as w}{const f = $derived(fiches[w]!)}<li><button onclick={() => (ui.mot = w)}><span class="ja" lang="ja">{ecrit(f)}</span>{#if ecrit(f) !== f.kana[0]}<small class="ja" lang="ja">{f.kana[0]}</small>{/if}<span>{f.fr[0]}</span></button><Ecouter id={`mot:${w}`} quoi="le mot" /></li>{/each}</ul>
         {/if}
-        <h3>L'histoire entière</h3>
-        {@render texte(h.sentences.length)}
+        <button class="lien ecoute" onclick={() => (lit ? arrete() : enchaine(tout))}><Icone nom="son" /> {lit ? "Arrêter la lecture" : "Écouter toute l'histoire"}</button>
+        {#each paragraphes as p, i}
+          <section class="para" data-para={i}>
+            {#each p as l}{const s = $derived(phrases.get(l.sentence)!)}
+              {#if l.speaker === "recit"}<span class={["ligne", { dite: son.en === son1(l) }]}><Phrase phrase={s} /></span>
+              {:else}<p class={["replique", { dite: son.en === son1(l) }]}><small>{personnages[l.speaker]!.name}</small><Phrase phrase={s} /></p>{/if}
+            {/each}
+            <div class="outils"><button class="rond" onclick={() => enchaine(p.map(son1))} aria-label="Écouter ce passage"><Icone nom="son" /></button><button class="lien" aria-expanded={!!traduits[i]} onclick={() => (traduits[i] = !traduits[i])}>{traduits[i] ? "Cacher le français" : "Voir en français"}</button></div>
+            {#if traduits[i]}<p class="discret">{p.map((l) => phrases.get(l.sentence)!.fr).join(" ")}</p>{/if}
+          </section>
+        {/each}
+      </div>
+    {:else}
+      <div class="pile fin">
+        <h2>Tu as lu une histoire en japonais</h2>
+        <p>{justes} sur {h.questions.length} aux questions.</p>
+        {#if neufs.length}<p>{neufs.length > 1 ? "Ses mots nouveaux peuvent" : "Son mot nouveau peut"} rejoindre tes révisions.</p><button class="bouton second" onclick={garde}>{neufs.length > 1 ? `Ajouter ces ${neufs.length} mots` : "Ajouter ce mot"}</button>{/if}
+        <button class="bouton second" onclick={() => { justes = 0; passe(-1); }}>Relire l'histoire</button>
       </div>
     {/if}
     {#snippet pied()}
-      {#if phase === "debut"}<button class="bouton suite" onclick={commence}>Commencer</button>
-      {:else if phase === "lecture"}
-        {#if n + 1 < h.sentences.length}<button class="bouton suite" onclick={() => avance(n + 1)}>Phrase suivante</button>
-        {:else}<button class="bouton suite" onclick={() => { arrete(); phase = "questions"; }}>As-tu tout compris&#8239;?</button>{/if}
-      {:else if phase === "fin"}<button class="bouton second" onclick={commence}>Relire</button><button class="bouton suite" onclick={() => va("")}>Accueil</button>{/if}
+      {#if n < 0}<button class="bouton suite" onclick={() => passe(0)}>Répondre aux questions</button>
+      {:else if !q}<button class="bouton suite" onclick={() => va(suivante ? `histoire/${suivante.id}` : "")}>{suivante ? `Lire «\u00a0${suivante.titre}\u00a0»` : "Accueil"}</button>{/if}
     {/snippet}
   </Feuille>
 </main>
 
 <style>
-  .pile { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; justify-items: start; }
-  h2 { font-size: 1.7rem; line-height: 1.2; } h3 { font-size: 1.25rem; margin-top: 10px; }
-  ol, ul { width: 100%; }
-  .recit li { padding: 8px 0; } .recit li + li { border-top: 2px dotted var(--trait); }
-  .qui { font-weight: 700; color: var(--accent); }
-  .ligne { display: flex; align-items: start; gap: 8px; } .jp { flex: 1; min-width: 0; font-size: 1.4rem; line-height: 1.95; }
-  .ici .jp { font-size: 1.55rem; }
-  .neuf { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; width: 100%; min-height: 44px; margin: 4px 0; padding: 6px 14px; background: var(--papier-2); border-radius: 12px 15px 13px 16px; }
-  .neuf :global(.ja), .mot :global(.ja) { font-size: 1.3rem; line-height: 1.7; }
-  .fr { min-height: 44px; padding-top: 8px; color: var(--encre-2); }
-  .mot { width: 100%; min-height: 48px; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 12px; padding: 6px 0; border-bottom: 2px dotted var(--trait); }
-  .garde { display: flex; align-items: center; gap: 6px; }
-  details { margin-top: 24px; } summary { min-height: 44px; line-height: 44px; color: var(--mot); cursor: pointer; }
+  .compte { margin-bottom: 6px; }
+  .pile { display: grid; gap: 14px; padding-top: 8px; }
+  h2 { font-size: 1.3rem; } .fin h2 { font-size: 1.7rem; }
+  li { display: flex; align-items: center; gap: 8px; } li + li { border-top: 2px dotted var(--trait); }
+  li button:first-child { flex: 1; min-height: 52px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; padding: 8px 0; text-align: left; }
+  li .ja { font-size: 1.4rem; color: var(--mot); } li small.ja { font-size: 1rem; color: var(--encre-2); }
+  .ecoute { display: inline-flex; align-items: center; gap: 8px; justify-self: start; min-height: 44px; }
+  .para { padding-top: 10px; border-top: 2px dotted var(--trait); }
+  .ligne, .replique { font-size: 1.45rem; line-height: 2.15; }
+  .replique { padding-left: 14px; border-left: 4px solid var(--trait); margin-block: 6px; } .replique small { display: block; font-size: 1rem; line-height: 1.3; color: var(--encre-2); }
+  .dite { background: var(--papier-2); border-radius: 8px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .outils { display: flex; align-items: center; gap: 10px; }
 </style>

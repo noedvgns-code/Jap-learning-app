@@ -2,11 +2,11 @@
  "id": "L19",
  "title": "À l'izakaya",
  "place": "ruelle-izakaya",
- "goal": "Commander à boire et à manger pour deux, avec les quantités.",
- "able": "Tu sais dire combien vous êtes, commander avec les quantités et citer des exemples.",
+ "goal": "Commander à manger et à boire pour deux, avec les quantités.",
+ "able": "Tu sais dire combien tu en veux, commander pour deux et proposer des plats.",
  "sentences": [
   {
-   "id": "l19-yakitori-oishii",
+   "id": "l19-nani",
    "seg": [
     {
      "t": "レオ",
@@ -19,11 +19,102 @@
      "t": "、"
     },
     {
+     "t": "何",
+     "r": "なに",
+     "w": "1577100"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "飲みます",
+     "r": "のみます",
+     "w": "1169870"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo, qu'est-ce que vous buvez ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "l19-biiru-ga",
+   "seg": [
+    {
+     "t": "ビール",
+     "w": "2796520"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "ケン",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "fr": "Une bière, pour moi. Et vous ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "l19-nado",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "ビール",
+     "w": "2796520"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
      "t": "ここ",
      "w": "1288810"
     },
     {
-     "t": "の"
+     "t": "は"
     },
     {
      "t": "焼き鳥",
@@ -31,7 +122,18 @@
      "w": "1605410"
     },
     {
-     "t": "は"
+     "t": "や"
+    },
+    {
+     "t": "刺身",
+     "r": "さしみ",
+     "w": "1306570"
+    },
+    {
+     "t": "など"
+    },
+    {
+     "t": "が"
     },
     {
      "t": "おいしい",
@@ -47,16 +149,18 @@
      "t": "。"
     }
    ],
-   "fr": "Léo, les brochettes de poulet d'ici sont bonnes, vous savez.",
+   "fr": "Une bière pour moi aussi. Ici, les brochettes, le sashimi, ce genre de choses, c'est bon.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
-   "shows": [],
+   "shows": [
+    "ya-nado"
+   ],
    "review": "ok"
   },
   {
-   "id": "l19-tabemashou",
+   "id": "l19-shimashou",
    "seg": [
     {
      "t": "じゃ",
@@ -71,7 +175,15 @@
      "w": "1605410"
     },
     {
-     "t": "や"
+     "t": "を"
+    },
+    {
+     "t": "食べましょう",
+     "r": "たべましょう",
+     "w": "1358280"
+    },
+    {
+     "t": "。"
     },
     {
      "t": "枝豆",
@@ -79,35 +191,34 @@
      "w": "1310570"
     },
     {
-     "t": "など"
+     "t": "も"
     },
     {
-     "t": "を"
+     "t": "注文",
+     "r": "ちゅうもん",
+     "w": "1426650"
     },
     {
-     "t": "食べ",
-     "r": "たべ",
-     "w": "1358280"
+     "t": "しません",
+     "w": "1157170"
     },
     {
-     "t": "ましょう"
+     "t": "か"
     },
     {
      "t": "。"
     }
    ],
-   "fr": "Alors prenons des brochettes, des edamame, ce genre de choses.",
+   "fr": "Alors, prenons des brochettes. On commande aussi des edamame ?",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
-   "shows": [
-    "ya-nado"
-   ],
+   "shows": [],
    "review": "ok"
   },
   {
-   "id": "l19-nomimono",
+   "id": "l19-sumimasen",
    "seg": [
     {
      "t": "いい",
@@ -123,25 +234,14 @@
      "t": "。"
     },
     {
-     "t": "ビール",
-     "w": "2796520"
+     "t": "すみません",
+     "w": "1295060"
     },
     {
-     "t": "も"
-    },
-    {
-     "t": "飲み",
-     "r": "のみ",
-     "w": "1169870"
-    },
-    {
-     "t": "ましょう"
-    },
-    {
-     "t": "。"
+     "t": "！"
     }
    ],
-   "fr": "Très bien. Prenons aussi de la bière.",
+   "fr": "Bonne idée. S'il vous plaît !",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -153,36 +253,8 @@
    "id": "l19-chuumon",
    "seg": [
     {
-     "t": "はい",
-     "w": "1010080"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "すみません",
-     "w": "1295060"
-    },
-    {
-     "t": "、"
-    },
-    {
      "t": "ビール",
      "w": "2796520"
-    },
-    {
-     "t": "を"
-    },
-    {
-     "t": "一本",
-     "r": "いっぽん"
-    },
-    {
-     "t": "と"
-    },
-    {
-     "t": "コップ",
-     "w": "1050390"
     },
     {
      "t": "を"
@@ -193,30 +265,7 @@
      "w": "1461160"
     },
     {
-     "t": "ください",
-     "w": "1184270"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Oui. (Au personnel) Excusez-moi ! Une bouteille de bière et deux verres, s'il vous plaît.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "compteurs",
-    "quantite-avant-verbe"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l19-sorekara",
-   "seg": [
-    {
-     "t": "それから",
-     "w": "1006980"
+     "t": "と"
     },
     {
      "t": "、"
@@ -230,11 +279,22 @@
      "t": "を"
     },
     {
-     "t": "四本",
-     "r": "よんほん"
+     "t": "六本",
+     "r": "ろっぽん"
     },
     {
-     "t": "と"
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "それから",
+     "w": "1006980"
+    },
+    {
+     "t": "、"
     },
     {
      "t": "枝豆",
@@ -250,14 +310,15 @@
      "w": "1160820"
     },
     {
-     "t": "ください",
-     "w": "1184270"
+     "t": "お願いします",
+     "r": "おねがいします",
+     "w": "1001720"
     },
     {
      "t": "。"
     }
    ],
-   "fr": "Et puis quatre brochettes et une portion d'edamame, s'il vous plaît.",
+   "fr": "Deux bières et six brochettes, s'il vous plaît. Et puis une portion d'edamame.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -291,7 +352,7 @@
    "review": "ok"
   },
   {
-   "id": "l19-oishii-ne",
+   "id": "l19-oishii",
    "seg": [
     {
      "t": "この",
@@ -333,402 +394,15 @@
    "review": "ok"
   },
   {
-   "id": "l19-wain-nomimasen",
-   "seg": [
-    {
-     "t": "レオ",
-     "name": true
-    },
-    {
-     "t": "さん"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "今日",
-     "r": "きょう",
-     "w": "1579110"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "ワイン",
-     "w": "1148850"
-    },
-    {
-     "t": "を"
-    },
-    {
-     "t": "飲み",
-     "r": "のみ",
-     "w": "1169870"
-    },
-    {
-     "t": "ません"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Léo, ça vous dirait de boire du vin, aujourd'hui ?",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "ok"
-  },
-  {
-   "id": "l19-wain-ippon",
-   "seg": [
-    {
-     "t": "いい",
-     "w": "2820690"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "ね"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "じゃ",
-     "w": "1005900"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "ワイン",
-     "w": "1148850"
-    },
-    {
-     "t": "を"
-    },
-    {
-     "t": "一本",
-     "r": "いっぽん"
-    },
-    {
-     "t": "注文",
-     "r": "ちゅうもん",
-     "w": "1426650"
-    },
-    {
-     "t": "し",
-     "w": "1157170"
-    },
-    {
-     "t": "ましょう"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Bonne idée. Alors commandons une bouteille de vin.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "compteurs"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l19-ryouri",
-   "seg": [
-    {
-     "t": "どんな",
-     "w": "1009330"
-    },
-    {
-     "t": "料理",
-     "r": "りょうり",
-     "w": "1554310"
-    },
-    {
-     "t": "が"
-    },
-    {
-     "t": "いい",
-     "w": "2820690"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Et à manger, quel genre de plats vous ferait envie ?",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "ok"
-  },
-  {
-   "id": "l19-sashimi",
-   "seg": [
-    {
-     "t": "刺身",
-     "r": "さしみ",
-     "w": "1306570"
-    },
-    {
-     "t": "や"
-    },
-    {
-     "t": "焼き鳥",
-     "r": "やきとり",
-     "w": "1605410"
-    },
-    {
-     "t": "など"
-    },
-    {
-     "t": "が"
-    },
-    {
-     "t": "いい",
-     "w": "2820690"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Des choses comme du sashimi ou des brochettes.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "ya-nado"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l19-onegai",
-   "seg": [
-    {
-     "t": "じゃ",
-     "w": "1005900"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "レオ",
-     "name": true
-    },
-    {
-     "t": "さん"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "注文",
-     "r": "ちゅうもん",
-     "w": "1426650"
-    },
-    {
-     "t": "を"
-    },
-    {
-     "t": "お願いします",
-     "r": "おねがいします",
-     "w": "1001720"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Alors, Léo, je vous laisse commander.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "ok"
-  },
-  {
-   "id": "l19-sanbon",
+   "id": "l19-futari",
    "seg": [
     {
      "t": "すみません",
      "w": "1295060"
     },
     {
-     "t": "。"
-    },
-    {
-     "t": "ワイン",
-     "w": "1148850"
-    },
-    {
-     "t": "を"
-    },
-    {
-     "t": "一本",
-     "r": "いっぽん"
-    },
-    {
-     "t": "と"
-    },
-    {
      "t": "、"
     },
-    {
-     "t": "焼き鳥",
-     "r": "やきとり",
-     "w": "1605410"
-    },
-    {
-     "t": "を"
-    },
-    {
-     "t": "三本",
-     "r": "さんぼん"
-    },
-    {
-     "t": "と"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "刺身",
-     "r": "さしみ",
-     "w": "1306570"
-    },
-    {
-     "t": "を"
-    },
-    {
-     "t": "一つ",
-     "r": "ひとつ",
-     "w": "1160820"
-    },
-    {
-     "t": "ください",
-     "w": "1184270"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Excusez-moi ! Une bouteille de vin, trois brochettes et une assiette de sashimi, s'il vous plaît.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "compteurs",
-    "quantite-avant-verbe"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l19-mittsu",
-   "seg": [
-    {
-     "t": "これ",
-     "w": "1628530"
-    },
-    {
-     "t": "を"
-    },
-    {
-     "t": "三つ",
-     "r": "みっつ",
-     "w": "1299740"
-    },
-    {
-     "t": "ください",
-     "w": "1184270"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "J'en voudrais trois comme ça, s'il vous plaît.",
-   "register": "poli",
-   "origin": {
-    "type": "tatoeba",
-    "id": "217647",
-    "author": "bunbuku"
-   },
-   "shows": [
-    "compteurs",
-    "quantite-avant-verbe"
-   ],
-   "review": "ok",
-   "speaker": "leo"
-  },
-  {
-   "id": "l19-osusume",
-   "seg": [
-    {
-     "t": "おすすめ",
-     "w": "1002150"
-    },
-    {
-     "t": "の"
-    },
-    {
-     "t": "料理",
-     "r": "りょうり",
-     "w": "1554310"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "何",
-     "r": "なん",
-     "w": "2846738"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Quel plat nous conseillez-vous ?",
-   "register": "poli",
-   "origin": {
-    "type": "tatoeba",
-    "id": "227685",
-    "author": "bunbuku"
-   },
-   "shows": [],
-   "review": "ok",
-   "speaker": "leo"
-  },
-  {
-   "id": "l19-futari",
-   "seg": [
     {
      "t": "二人",
      "r": "ふたり",
@@ -741,7 +415,7 @@
      "t": "。"
     }
    ],
-   "fr": "Nous sommes deux.",
+   "fr": "Excusez-moi, nous sommes deux.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -751,28 +425,314 @@
    ],
    "review": "ok",
    "speaker": "leo"
+  },
+  {
+   "id": "l19-biiru2",
+   "seg": [
+    {
+     "t": "ビール",
+     "w": "2796520"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "２つ",
+     "r": "ふたつ",
+     "w": "1461160"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Deux bières, s'il vous plaît.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "197660",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "compteurs",
+    "quantite-avant-verbe"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l19-nihonshu",
+   "seg": [
+    {
+     "t": "日本酒",
+     "r": "にほんしゅ",
+     "w": "1464670"
+    },
+    {
+     "t": "や"
+    },
+    {
+     "t": "ワイン",
+     "w": "1148850"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "あります",
+     "w": "1296400"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ils ont aussi du saké, du vin…",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ya-nado"
+   ],
+   "review": "ok",
+   "speaker": "ken"
+  },
+  {
+   "id": "l19-osusume",
+   "seg": [
+    {
+     "t": "おすすめ",
+     "w": "1002150"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どれ",
+     "w": "1009290"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Lequel vous conseillez ?",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "12945969",
+    "author": "bunbuku"
+   },
+   "shows": [],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l19-kono-osake",
+   "seg": [
+    {
+     "t": "この",
+     "w": "1582920"
+    },
+    {
+     "t": "お酒",
+     "r": "おさけ",
+     "w": "1329015"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "おすすめ",
+     "w": "1002150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je vous conseille ce saké-là.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok",
+   "speaker": "ken"
+  },
+  {
+   "id": "l19-osake-futatsu",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "この",
+     "w": "1582920"
+    },
+    {
+     "t": "お酒",
+     "r": "おさけ",
+     "w": "1329015"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "二つ",
+     "r": "ふたつ",
+     "w": "1461160"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Excusez-moi, deux verres de ce saké, s'il vous plaît.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "compteurs",
+    "quantite-avant-verbe"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l19-tabemono",
+   "seg": [
+    {
+     "t": "食べ物",
+     "r": "たべもの",
+     "w": "1358340"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どれ",
+     "w": "1009290"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Et à manger, qu'est-ce qui vous fait envie ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok",
+   "speaker": "ken"
+  },
+  {
+   "id": "l19-sashimi-ya",
+   "seg": [
+    {
+     "t": "刺身",
+     "r": "さしみ",
+     "w": "1306570"
+    },
+    {
+     "t": "や"
+    },
+    {
+     "t": "枝豆",
+     "r": "えだまめ",
+     "w": "1310570"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どう",
+     "w": "1008910"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Du sashimi, des edamame, ça vous dirait ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ya-nado"
+   ],
+   "review": "ok",
+   "speaker": "leo"
   }
  ],
  "dialogue": [
   {
    "speaker": "ken",
-   "sentence": "l19-yakitori-oishii"
+   "sentence": "l19-nani"
   },
   {
    "speaker": "leo",
-   "sentence": "l19-tabemashou"
+   "sentence": "l19-biiru-ga"
   },
   {
    "speaker": "ken",
-   "sentence": "l19-nomimono"
+   "sentence": "l19-nado"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l19-shimashou"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l19-sumimasen"
   },
   {
    "speaker": "leo",
    "sentence": "l19-chuumon"
-  },
-  {
-   "speaker": "leo",
-   "sentence": "l19-sorekara"
   },
   {
    "speaker": "ken",
@@ -780,87 +740,80 @@
   },
   {
    "speaker": "leo",
-   "sentence": "l19-oishii-ne"
+   "sentence": "l19-oishii"
   }
  ],
  "explanations": [
   {
    "grammar": "compteurs",
-   "title": "Compter : 〜つ, 〜人, 〜本",
-   "body": "D'ordinaire, pour dire combien, le japonais ajoute au nombre un compteur, choisi selon ce qu'on compte. 〜つ sert pour les objets et les plats en général : {一つ|ひとつ}, {二つ|ふたつ}, {三つ|みっつ}, {四つ|よっつ}, {五つ|いつつ}, {六つ|むっつ}, {七つ|ななつ}, {八つ|やっつ}, {九つ|ここのつ}. Pour dix, on dit {十|とお}, sans つ. « Combien ? » se dit いくつ. 〜{本|ほん} sert pour ce qui est long et mince, comme une bouteille ou une brochette, et son premier son change selon le nombre : {一本|いっぽん}, {二本|にほん}, {三本|さんぼん}, {四本|よんほん}, {五本|ごほん}, {六本|ろっぽん}, {七本|ななほん}, {八本|はっぽん}, {九本|きゅうほん}, {十本|じゅっぽん} ; « combien ? » : {何本|なんぼん}. 〜{人|にん} compte les gens : {一人|ひとり}, {二人|ふたり}, puis {三人|さんにん}, {四人|よにん}, {五人|ごにん} ; « combien ? » : {何人|なんにん}.",
-   "trap": "{一人|ひとり} et {二人|ふたり} ne suivent pas le modèle des autres : pour compter des gens, on ne dit pas « いちにん » ni « ににん ». {四人|よにん} se dit avec よ, pas よん. Les gens ne se comptent pas avec 〜つ. Et 〜{本|ほん} n'a ici rien à voir avec « livre » : ビールを{一本|いっぽん}, c'est une bouteille (ou une canette) de bière.",
-   "register": "Ces compteurs ne changent pas avec la politesse. Un verre plein se compte avec 〜{杯|はい}, que tu verras à la leçon 24 : ビールを{一杯|いっぱい}, « un verre de bière ». Le verre lui-même, l'objet, reste avec 〜つ : コップを{二つ|ふたつ}. En commandant, ビールを{二つ|ふたつ}ください se dit aussi couramment : 〜{本|ほん} n'est donc pas la seule façon de compter des bières. À l'entrée, on te demandera souvent {何名様|なんめいさま}ですか, « vous êtes combien ? » en très poli ; réponds simplement {二人|ふたり}です.",
+   "title": "Compter : 〜つ, 〜{人|にん}, 〜{本|ほん}",
+   "body": "Pour compter, le japonais ajoute au nombre un mot qui dépend de ce qu'on compte. Trois suffisent pour commencer. 〜つ compte les objets et les portions, jusqu'à neuf : {一つ|ひとつ}, {二つ|ふたつ}, {三つ|みっつ}, {四つ|よっつ}, {五つ|いつつ}, {六つ|むっつ}, {七つ|ななつ}, {八つ|やっつ}, {九つ|ここのつ}. À dix, on dit {十|とお}, et pour demander combien, いくつ. 〜{人|にん} compte les gens. {一人|ひとり} et {二人|ふたり} ont une lecture à part ; à partir de trois, on dit にん : {三人|さんにん}, {四人|よにん}. Combien : {何人|なんにん}. 〜{本|ほん} compte les choses longues et minces, comme une bouteille ou une brochette. Sa lecture change avec le nombre : {一本|いっぽん}, {二本|にほん}, {三本|さんぼん}, {四本|よんほん}, {五本|ごほん}, {六本|ろっぽん}, {七本|ななほん}, {八本|はっぽん}, {九本|きゅうほん}, {十本|じゅっぽん} ; combien : {何本|なんぼん}.",
+   "trap": "{一つ|ひとつ} ne se lit pas いちつ, ni {一人|ひとり} いちにん. {四人|よにん} se lit よにん, sans ん après よ. Et le kanji des personnes change de lecture : à partir de trois, にん ({三人|さんにん}) ; après un pays, じん (フランス{人|じん}). Au restaurant, 〜つ suffit le plus souvent, même pour ce qui a un compteur à lui.",
+   "register": "Les compteurs ne changent pas avec la politesse. À l'entrée d'un restaurant, on te demandera souvent {何名様|なんめいさま}ですか : c'est « combien de personnes ? » en plus poli. Réponds simplement par le nombre de personnes : {二人|ふたり}です.",
    "examples": [
     "l19-futari",
-    "l19-chuumon",
-    "l19-sorekara",
-    "l19-sanbon"
+    "l19-biiru2",
+    "l19-chuumon"
    ],
    "refs": [
     "https://www.tofugu.com/japanese/japanese-counter-tsu/",
+    "https://www.tofugu.com/japanese/japanese-counter-nin/",
     "https://www.tofugu.com/japanese/japanese-counter-hon/",
-    "https://www.tofugu.com/japanese/japanese-counter-nin/"
-   ]
-  },
-  {
-   "grammar": "quantite-avant-verbe",
-   "title": "La quantité, juste avant le verbe",
-   "body": "L'ordre de base est : la chose, を, la quantité, puis le verbe. これを{三つ|みっつ}ください, « trois comme ça, s'il vous plaît ». La quantité ne prend d'ordinaire aucune particule. Pour deux choses, répète « chose + を + quantité » et relie les deux groupes avec と ; ください vient une seule fois, à la fin : ビールを{一本|いっぽん}とコップを{二つ|ふたつ}ください. Le modèle vaut aussi avec d'autres verbes : ワインを{一本|いっぽん}{注文|ちゅうもん}しましょう.",
-   "trap": "Le français met le nombre devant le nom, « deux verres » : en japonais, place-le après le nom et を. N'ajoute pas un second を après la quantité : コップを{二つ|ふたつ}をください ne va pas. D'autres ordres existent, comme {二つ|ふたつ}のコップ, avec の, pour parler de deux verres. La règle est simplifiée : pour commander, garde le modèle.",
-   "register": "Au restaurant, on entend souvent la commande sans を : ビール{二つ|ふたつ}ください. Avec を, la phrase est un peu plus posée. Les deux conviennent face au personnel.",
-   "examples": [
-    "l19-mittsu",
-    "l19-chuumon",
-    "l19-sorekara"
-   ],
-   "refs": [
-    "https://www.tofugu.com/japanese/japanese-counters-guide/",
     "https://imabi.org/native-numbers-the-counter-%ef%bd%9e%e3%81%a4/"
    ]
   },
   {
-   "grammar": "ya-nado",
-   "title": "Donner des exemples : や et など",
-   "body": "や relie des noms qu'on cite comme exemples : {刺身|さしみ}や{焼き鳥|やきとり}, « du sashimi, des brochettes… », et peut-être autre chose. Pour un troisième nom, on peut répéter や. など se place après le dernier nom et dit « et ce genre de choses ». La particule du groupe (を, が) vient après など : {焼き鳥|やきとり}や{枝豆|えだまめ}などを{食|た}べましょう. や et など vont souvent ensemble, mais や peut se passer de など.",
-   "trap": "と, vu à la leçon 6, présente la liste comme complète : ビールとワイン, ce sont ces deux-là. や laisse la liste ouverte. Pour une commande précise, emploie と avec les quantités : avec や, la personne qui sert ne saurait pas quoi apporter. や relie des noms, pas des verbes ni des phrases.",
-   "register": "や et など conviennent à une conversation polie comme à l'écrit. Dans la conversation, on entend aussi souvent とか à la place de や.",
+   "grammar": "quantite-avant-verbe",
+   "title": "La quantité se place avant le verbe",
+   "body": "Pour commander, dis la chose, puis を, puis la quantité, puis la demande : ビールを{二つ|ふたつ}ください. La quantité se glisse entre を et ください, sans particule à elle. Pour plusieurs choses, relie les paires avec と : ビールを{二つ|ふたつ}と、{焼き鳥|やきとり}を{六本|ろっぽん}ください.",
+   "trap": "Le français dit « deux bières », et la tentation est {二つ|ふたつ}のビール. Cette tournure existe, pour désigner « les deux bières » dont on parle, mais pour commander, le japonais met d'ordinaire la quantité après : ビールを{二つ|ふたつ}.",
+   "register": "お{願|ねが}いします peut remplacer ください sans rien changer au reste : {枝豆|えだまめ}を{一つ|ひとつ}お{願|ねが}いします. À l'oral, on entend aussi を disparaître, comme dans コーヒーふたつ{下|くだ}さい. Garde を tant que la phrase ne te vient pas toute seule.",
    "examples": [
-    "l19-tabemashou",
-    "l19-sashimi"
+    "l19-biiru2",
+    "l19-osake-futatsu",
+    "l19-chuumon"
+   ],
+   "refs": [
+    "https://imabi.org/native-numbers-the-counter-%ef%bd%9e%e3%81%a4/",
+    "https://www.tofugu.com/japanese/japanese-counter-tsu/"
+   ]
+  },
+  {
+   "grammar": "ya-nado",
+   "title": "Des exemples, pas toute la liste : や et など",
+   "body": "や relie des noms, comme と, mais laisse la liste ouverte : {焼き鳥|やきとり}や{刺身|さしみ}, « des brochettes, du sashimi, entre autres ». など, placé après le dernier nom, le souligne : {焼き鳥|やきとり}や{刺身|さしみ}など. La particule de la phrase vient ensuite : などがおいしいです.",
+   "trap": "と donne la liste complète, や donne des exemples. {日本酒|にほんしゅ}とワイン, c'est ces deux-là ; {日本酒|にほんしゅ}やワイン laisse entendre qu'il y a autre chose. Et や relie des noms : il ne sert pas à enchaîner deux actions.",
+   "register": "や et など sont corrects à l'oral, mais un peu soignés. Entre amis, on entend surtout とか : {焼き鳥|やきとり}とか{刺身|さしみ}とか.",
+   "examples": [
+    "l19-nado",
+    "l19-nihonshu",
+    "l19-sashimi-ya"
    ],
    "refs": [
     "https://www.tofugu.com/japanese-grammar/particle-ya/",
-    "https://imabi.org/the-particle-%e3%82%84/"
+    "https://imabi.org/the-particles-%e3%81%a8%e3%81%8b-%e3%81%aa%e3%81%a9-%e3%81%aa%e3%82%93%e3%81%8b/"
    ]
   }
  ],
  "guided": {
-  "sentence": "l19-sorekara",
-  "intro": "La bouteille et les verres sont commandés. Ajoute quatre brochettes et une portion d'edamame. On construit la phrase morceau par morceau.",
+  "sentence": "l19-biiru2",
+  "intro": "Tu commandes deux bières pour Ken et toi. On construit la phrase morceau par morceau.",
   "steps": [
    {
     "upto": 1,
-    "text": "それから, « et puis », annonce qu'on ajoute quelque chose."
+    "text": "Commence par la chose que tu veux : ビール."
+   },
+   {
+    "upto": 2,
+    "text": "を la marque comme ce que tu demandes."
+   },
+   {
+    "upto": 3,
+    "text": "Ajoute la quantité : {二つ|ふたつ}, ici écrit avec le chiffre, ２つ. Pas de の, pas d'autre particule."
    },
    {
     "upto": 4,
-    "text": "D'abord la chose : {焼き鳥|やきとり}, puis を."
-   },
-   {
-    "upto": 5,
-    "text": "La quantité vient ensuite : {四本|よんほん}, avec le compteur des objets longs, pour quatre brochettes."
-   },
-   {
-    "upto": 8,
-    "text": "と relie un second groupe : {枝豆|えだまめ}を. La liste est précise, on n'emploie donc pas や."
-   },
-   {
-    "upto": 9,
-    "text": "Sa quantité : {一つ|ひとつ}, une portion."
-   },
-   {
-    "upto": 10,
-    "text": "ください ferme la commande. Il vaut pour les deux groupes."
+    "text": "ください ferme la demande."
    }
   ]
  },
@@ -869,22 +822,22 @@
    "id": "l19-e1",
    "part": "A",
    "type": "choice",
-   "instruction": "Tu commandes des brochettes, et il en faut trois. Comment se dit « trois » avec le compteur des objets longs ?",
-   "because": "Après さん, le compteur se prononce ぼん : さんぼん.",
+   "instruction": "Dis au serveur : « Deux bières, s'il vous plaît. »",
+   "because": "La chose, を, la quantité avec 〜つ, puis ください.",
    "options": [
     {
-     "text": "さんほん",
+     "text": "ビールを二人ください。",
      "correct": false,
-     "why": "Le son de base ne reste pas après さん : on dit ぼん."
+     "why": "{二人|ふたり} compte des personnes, pas des verres."
     },
     {
-     "text": "さんぼん",
+     "text": "ビールを二つください。",
      "correct": true
     },
     {
-     "text": "さんぽん",
+     "text": "ビールは二つをください。",
      "correct": false,
-     "why": "ぽん s'entend dans いっぽん ou ろっぽん. Après さん, c'est ぼん."
+     "why": "を suit la chose demandée, pas la quantité : ビールを{二つ|ふたつ}."
     }
    ]
   },
@@ -892,27 +845,22 @@
    "id": "l19-e2",
    "part": "A",
    "type": "choice",
-   "instruction": "Au personnel, demande deux verres vides.",
-   "because": "La chose, を, puis la quantité : コップを{二つ|ふたつ}. Le verre, comme objet, se compte avec 〜つ.",
+   "instruction": "Comment dit-on « quatre personnes » ?",
+   "because": "Devant le compteur des personnes, quatre se dit よ : よにん.",
    "options": [
     {
-     "text": "コップを{二本|にほん}ください。",
-     "correct": false,
-     "why": "〜{本|ほん} compte ce qui est long et mince, comme une bouteille. Un verre se compte avec 〜つ."
-    },
-    {
-     "text": "{二つ|ふたつ}をコップください。",
-     "correct": false,
-     "why": "を suit la chose demandée, コップ ; la quantité vient après."
-    },
-    {
-     "text": "コップを{二人|ふたり}ください。",
-     "correct": false,
-     "why": "〜{人|にん} compte les gens : cela demanderait deux personnes."
-    },
-    {
-     "text": "コップを{二つ|ふたつ}ください。",
+     "text": "よにん",
      "correct": true
+    },
+    {
+     "text": "よんにん",
+     "correct": false,
+     "why": "Devant {人|にん}, on ne dit pas よん : c'est よにん."
+    },
+    {
+     "text": "しにん",
+     "correct": false,
+     "why": "しにん s'entend comme « un mort ». Quatre personnes, c'est よにん."
     }
    ]
   },
@@ -920,27 +868,22 @@
    "id": "l19-e3",
    "part": "A",
    "type": "choice",
-   "instruction": "À l'entrée, on te demande : {何名様|なんめいさま}ですか。 Vous êtes quatre.",
-   "because": "Quatre personnes : {四人|よにん}, avec よ.",
+   "instruction": "Complète : « Les brochettes, le sashimi et le reste sont bons. » {焼き鳥|やきとり}＿{刺身|さしみ}などがおいしいです。",
+   "because": "や relie les exemples d'une liste que など referme.",
    "options": [
     {
-     "text": "よにんです。",
+     "text": "を",
+     "correct": false,
+     "why": "を marque l'objet d'un verbe. Ici, il faut relier deux noms."
+    },
+    {
+     "text": "や",
      "correct": true
     },
     {
-     "text": "よんにんです。",
+     "text": "で",
      "correct": false,
-     "why": "Devant {人|にん}, quatre se dit よ, sans ん."
-    },
-    {
-     "text": "よっつです。",
-     "correct": false,
-     "why": "〜つ compte des objets, pas des gens."
-    },
-    {
-     "text": "よんほんです。",
-     "correct": false,
-     "why": "〜{本|ほん} compte ce qui est long et mince : cela dirait « quatre bouteilles » ou « quatre brochettes »."
+     "why": "で marque le lieu ou le moyen d'une action : il ne relie pas deux noms dans une liste."
     }
    ]
   },
@@ -948,21 +891,21 @@
    "id": "l19-e4",
    "part": "A",
    "type": "choice",
-   "instruction": "Dis à Ken qu'il y a, par exemple, du saké et du vin. Il y a aussi d'autres boissons.",
-   "because": "や cite des exemples et laisse la liste ouverte.",
+   "instruction": "Il manque une assiette. Demandes-en une au serveur.",
+   "because": "{一つ|ひとつ} compte un objet.",
    "options": [
     {
-     "text": "{日本酒|にほんしゅ}とワインがあります。",
+     "text": "お皿を一人ください。",
      "correct": false,
-     "why": "La phrase est juste, mais と présente la liste comme complète : on comprend qu'il y a ces deux boissons-là."
+     "why": "{一人|ひとり} compte une personne, pas une assiette."
     },
     {
-     "text": "{日本酒|にほんしゅ}やワインをあります。",
+     "text": "お皿をいちつください。",
      "correct": false,
-     "why": "あります prend が, pas を."
+     "why": "Avec 〜つ, « un » se dit ひとつ, jamais いち."
     },
     {
-     "text": "{日本酒|にほんしゅ}やワインがあります。",
+     "text": "お皿を一つください。",
      "correct": true
     }
    ]
@@ -971,22 +914,22 @@
    "id": "l19-e5",
    "part": "A",
    "type": "choice",
-   "instruction": "Tu veux savoir combien de brochettes Ken va manger. Complète : {焼き鳥|やきとり}は＿{食|た}べますか。",
-   "because": "{何本|なんぼん} demande combien d'objets longs. いくつ conviendrait aussi.",
+   "instruction": "Comment dit-on « six » brochettes, avec le compteur des choses longues ?",
+   "because": "Avec six, le compteur se prononce ぽん et le nombre se raccourcit : ろっぽん.",
    "options": [
     {
-     "text": "{何時|なんじ}に",
+     "text": "ろくほん",
      "correct": false,
-     "why": "{何時|なんじ}に demande à quelle heure, pas combien."
+     "why": "Les deux sons se soudent : ろっぽん."
     },
     {
-     "text": "{何本|なんぼん}",
+     "text": "ろっぽん",
      "correct": true
     },
     {
-     "text": "{何人|なんにん}",
+     "text": "むっぽん",
      "correct": false,
-     "why": "{何人|なんにん} demande un nombre de personnes."
+     "why": "むっ vient de la série {六つ|むっつ}. Devant ce compteur, six commence par ろっ."
     }
    ]
   },
@@ -994,29 +937,24 @@
    "id": "l19-e6",
    "part": "B",
    "type": "choice",
-   "instruction": "Écoute Léo. Qu'ajoute-t-il à la commande ?",
-   "because": "{焼き鳥|やきとり}を{四本|よんほん} : quatre brochettes. {枝豆|えだまめ}を{一つ|ひとつ} : une portion d'edamame.",
-   "sentence": "l19-sorekara",
+   "instruction": "Écoute Ken. Que dit-il de ce restaurant ?",
+   "because": "{焼き鳥|やきとり}や{刺身|さしみ}など : ce sont des exemples de ce qui est bon ici.",
+   "sentence": "l19-nado",
    "listen": true,
    "options": [
     {
-     "text": "Une brochette et quatre portions d'edamame.",
+     "text": "Il n'y a que des brochettes et du sashimi.",
      "correct": false,
-     "why": "Les quantités sont échangées : chacune suit la chose qu'elle compte."
+     "why": "や et など annoncent des exemples : la carte ne s'arrête pas là."
     },
     {
-     "text": "Quatre brochettes et quatre portions d'edamame.",
-     "correct": false,
-     "why": "Après les edamame, tu as entendu {一つ|ひとつ}, « un », et non {四つ|よっつ}."
-    },
-    {
-     "text": "Quatre brochettes et une portion d'edamame.",
+     "text": "Les brochettes, le sashimi, entre autres, y sont bons.",
      "correct": true
     },
     {
-     "text": "Quatre bouteilles de bière et une portion d'edamame.",
+     "text": "Les brochettes y sont meilleures que le sashimi.",
      "correct": false,
-     "why": "La phrase nomme {焼き鳥|やきとり}, des brochettes, pas la bière."
+     "why": "Il n'y a pas de より : il ne compare rien."
     }
    ]
   },
@@ -1024,24 +962,24 @@
    "id": "l19-e7",
    "part": "B",
    "type": "choice",
-   "instruction": "Ken demande à Léo ce qu'il voudrait manger. Écoute la réponse.",
-   "because": "や et など donnent des exemples : la liste reste ouverte.",
-   "sentence": "l19-sashimi",
+   "instruction": "Écoute Léo. Que commande-t-il ?",
+   "because": "{二つ|ふたつ} pour les bières, {六本|ろっぽん} pour les brochettes, {一つ|ひとつ} pour les edamame.",
+   "sentence": "l19-chuumon",
    "listen": true,
    "options": [
     {
-     "text": "Des choses comme du sashimi et des brochettes, par exemple.",
+     "text": "Deux bières, huit brochettes et une portion d'edamame.",
+     "correct": false,
+     "why": "Tu aurais entendu はっぽん. Il a dit ろっぽん, six."
+    },
+    {
+     "text": "Une bière, six brochettes et deux portions d'edamame.",
+     "correct": false,
+     "why": "Les quantités sont inversées : {二つ|ふたつ} va avec la bière, {一つ|ひとつ} avec les edamame."
+    },
+    {
+     "text": "Deux bières, six brochettes et une portion d'edamame.",
      "correct": true
-    },
-    {
-     "text": "Du sashimi et des brochettes, et rien d'autre.",
-     "correct": false,
-     "why": "Avec や et など, la liste n'est pas fermée."
-    },
-    {
-     "text": "Du sashimi, mais pas de brochettes.",
-     "correct": false,
-     "why": "Les brochettes sont citées comme le sashimi, sans négation."
     }
    ]
   },
@@ -1049,48 +987,36 @@
    "id": "l19-e8",
    "part": "B",
    "type": "order",
-   "instruction": "Commande une bouteille de bière et trois verres. Commence par la bière et place chaque quantité après を.",
-   "because": "Deux groupes « chose + を + quantité », reliés par と, puis ください.",
+   "instruction": "Tu montres un plat sur la carte et tu en commandes trois. Suis l'ordre de base : la chose, la quantité, la demande.",
+   "because": "これを, puis {三つ|みっつ}, puis ください.",
    "pieces": [
-    "{三つ|みっつ}",
-    "ビールを",
-    "と",
     "ください",
-    "コップを",
-    "{一本|いっぽん}"
+    "三つ",
+    "これを"
    ],
    "accepted": [
     [
-     "ビールを",
-     "{一本|いっぽん}",
-     "と",
-     "コップを",
-     "{三つ|みっつ}",
+     "これを",
+     "三つ",
      "ください"
     ]
    ],
    "mistakes": [
     {
      "order": [
-      "ビールを",
-      "{三つ|みっつ}",
-      "と",
-      "コップを",
-      "{一本|いっぽん}",
+      "三つ",
+      "これを",
       "ください"
      ],
-     "why": "Les quantités sont échangées. 〜{本|ほん} va à la bouteille, pas aux verres."
+     "why": "Cet ordre peut s'entendre, mais dans l'ordre de base la quantité vient après la chose et を."
     },
     {
      "order": [
-      "{一本|いっぽん}",
-      "ビールを",
-      "と",
-      "{三つ|みっつ}",
-      "コップを",
-      "ください"
+      "これを",
+      "ください",
+      "三つ"
      ],
-     "why": "C'est l'ordre français. La quantité vient après la chose et を."
+     "why": "La demande ferme la phrase : la quantité se place avant ください."
     }
    ]
   },
@@ -1098,48 +1024,32 @@
    "id": "l19-e9",
    "part": "B",
    "type": "order",
-   "instruction": "Propose à Ken de manger, entre autres, des edamame et du sashimi. Cite les edamame en premier.",
-   "because": "や entre les deux noms, など après le dernier, puis を et le verbe.",
+   "instruction": "Dis à Ken qu'il y a aussi du saké et du vin, entre autres. Commence par le saké.",
+   "because": "や après le premier nom, も après le dernier.",
+   "sentence": "l19-nihonshu",
    "pieces": [
-    "{刺身|さしみ}",
-    "など",
-    "{枝豆|えだまめ}",
-    "を",
-    "や",
-    "{食|た}べましょう"
+    "ワインも",
+    "よ",
+    "あります",
+    "{日本酒|にほんしゅ}や"
    ],
    "accepted": [
     [
-     "{枝豆|えだまめ}",
-     "や",
-     "{刺身|さしみ}",
-     "など",
-     "を",
-     "{食|た}べましょう"
+     "{日本酒|にほんしゅ}や",
+     "ワインも",
+     "あります",
+     "よ"
     ]
    ],
    "mistakes": [
     {
      "order": [
-      "{枝豆|えだまめ}",
-      "など",
-      "や",
-      "{刺身|さしみ}",
-      "を",
-      "{食|た}べましょう"
+      "ワインも",
+      "{日本酒|にほんしゅ}や",
+      "あります",
+      "よ"
      ],
-     "why": "など se place après le dernier nom cité."
-    },
-    {
-     "order": [
-      "{枝豆|えだまめ}",
-      "や",
-      "{刺身|さしみ}",
-      "を",
-      "など",
-      "{食|た}べましょう"
-     ],
-     "why": "を vient après など, qui fait partie du groupe."
+     "why": "や se place entre les deux noms, et も après le dernier : commence par {日本酒|にほんしゅ}や."
     }
    ]
   },
@@ -1147,93 +1057,26 @@
    "id": "l19-e10",
    "part": "B",
    "type": "input",
-   "instruction": "Tu arrives à l'izakaya avec Ken. On te demande : {何名様|なんめいさま}ですか。 Réponds.",
-   "because": "Deux personnes : {二人|ふたり}. On ajoute です.",
-   "sentence": "l19-futari",
+   "instruction": "Écoute et écris ce que tu entends.",
+   "because": "ビールを{二つ|ふたつ}ください : « deux bières, s'il vous plaît ».",
+   "sentence": "l19-biiru2",
+   "listen": true,
    "accepted": [
-    "二人です",
-    "二人で",
-    "二人",
-    "ふたりです",
-    "ふたりで",
-    "ふたり",
-    "2人です",
-    "2人で",
-    "2人",
-    "はい、二人です",
-    "はい、二人で",
-    "はい、二人",
-    "はい、ふたりです",
-    "はい、ふたりで",
-    "はい、ふたり",
-    "はい、2人です",
-    "はい、2人で",
-    "はい、2人",
-    "二人でお願いします",
-    "二人でおねがいします",
-    "ふたりでお願いします",
-    "ふたりでおねがいします",
-    "2人でお願いします",
-    "2人でおねがいします",
-    "二名です",
-    "にめいです",
-    "2名です",
-    "はい、二名です",
-    "はい、にめいです",
-    "はい、2名です",
-    "私たちは二人です",
-    "私たちはふたりです",
-    "私たちは2人です",
-    "わたしたちは二人です",
-    "わたしたちはふたりです",
-    "わたしたちは2人です",
-    "二名",
-    "二名で",
-    "二名でお願いします",
-    "二名でおねがいします",
-    "にめい",
-    "にめいで",
-    "にめいでお願いします",
-    "にめいでおねがいします",
-    "2名",
-    "2名で",
-    "2名でお願いします",
-    "2名でおねがいします",
-    "はい、二名",
-    "はい、二名で",
-    "はい、二名でお願いします",
-    "はい、二名でおねがいします",
-    "はい、にめい",
-    "はい、にめいで",
-    "はい、にめいでお願いします",
-    "はい、にめいでおねがいします",
-    "はい、2名",
-    "はい、2名で",
-    "はい、2名でお願いします",
-    "はい、2名でおねがいします",
-    "はい、二人でお願いします",
-    "はい、二人でおねがいします",
-    "はい、ふたりでお願いします",
-    "はい、ふたりでおねがいします",
-    "はい、2人でお願いします",
-    "はい、2人でおねがいします"
+    "ビールを２つください",
+    "ビールを２つ下さい",
+    "ビールを二つください",
+    "ビールを二つ下さい",
+    "ビールをふたつください",
+    "ビールをふたつ下さい"
    ],
    "mistakes": [
     {
-     "text": "二名様です",
-     "why": "{様|さま} honore les autres : on ne le dit pas de soi. Réponds {二人|ふたり}です."
+     "text": "ビールを二本ください",
+     "why": "Tu aurais entendu にほん. Ici, c'est ふたつ."
     },
     {
-     "text": "二つです",
-     "why": "〜つ compte des objets. Pour des gens : {二人|ふたり}."
-    },
-    {
-     "text": "ににんです",
-     "why": "Pour deux personnes, on dit ふたり, une forme à part."
-    },
-    {
-     "text": "二本です",
-     "why": "〜{本|ほん} compte ce qui est long et mince, pas des gens."
+     "text": "ビール二つください",
+     "why": "À l'oral, を peut tomber, mais Léo le prononce : écris-le."
     }
    ]
   },
@@ -1241,26 +1084,306 @@
    "id": "l19-e11",
    "part": "B",
    "type": "input",
-   "instruction": "Écoute et écris ce que tu entends.",
-   "because": "これを{三つ|みっつ}ください : la chose, を, la quantité, puis ください.",
-   "sentence": "l19-mittsu",
-   "listen": true,
+   "instruction": "Commande au serveur trois brochettes. Compte-les avec 本.",
+   "because": "{焼き鳥|やきとり}を{三本|さんぼん}ください. 三 fait passer 本 à ぼん. {三本|さんぼん}の{焼き鳥|やきとり} se comprend aussi, mais pour commander on met d'ordinaire la quantité après を.",
    "accepted": [
-    "これを三つください",
-    "これを三つ下さい",
-    "これをみっつください",
-    "これをみっつ下さい",
-    "これを3つください",
-    "これを3つ下さい"
+    "焼き鳥を三本ください",
+    "焼き鳥を三本下さい",
+    "焼き鳥を三本お願いします",
+    "焼き鳥を三本おねがいします",
+    "焼き鳥を3本ください",
+    "焼き鳥を3本下さい",
+    "焼き鳥を3本お願いします",
+    "焼き鳥を3本おねがいします",
+    "焼き鳥をさんぼんください",
+    "焼き鳥をさんぼん下さい",
+    "焼き鳥をさんぼんお願いします",
+    "焼き鳥をさんぼんおねがいします",
+    "焼き鳥三本ください",
+    "焼き鳥三本下さい",
+    "焼き鳥三本お願いします",
+    "焼き鳥三本おねがいします",
+    "焼き鳥3本ください",
+    "焼き鳥3本下さい",
+    "焼き鳥3本お願いします",
+    "焼き鳥3本おねがいします",
+    "焼き鳥さんぼんください",
+    "焼き鳥さんぼん下さい",
+    "焼き鳥さんぼんお願いします",
+    "焼き鳥さんぼんおねがいします",
+    "焼鳥を三本ください",
+    "焼鳥を三本下さい",
+    "焼鳥を三本お願いします",
+    "焼鳥を三本おねがいします",
+    "焼鳥を3本ください",
+    "焼鳥を3本下さい",
+    "焼鳥を3本お願いします",
+    "焼鳥を3本おねがいします",
+    "焼鳥をさんぼんください",
+    "焼鳥をさんぼん下さい",
+    "焼鳥をさんぼんお願いします",
+    "焼鳥をさんぼんおねがいします",
+    "焼鳥三本ください",
+    "焼鳥三本下さい",
+    "焼鳥三本お願いします",
+    "焼鳥三本おねがいします",
+    "焼鳥3本ください",
+    "焼鳥3本下さい",
+    "焼鳥3本お願いします",
+    "焼鳥3本おねがいします",
+    "焼鳥さんぼんください",
+    "焼鳥さんぼん下さい",
+    "焼鳥さんぼんお願いします",
+    "焼鳥さんぼんおねがいします",
+    "やきとりを三本ください",
+    "やきとりを三本下さい",
+    "やきとりを三本お願いします",
+    "やきとりを三本おねがいします",
+    "やきとりを3本ください",
+    "やきとりを3本下さい",
+    "やきとりを3本お願いします",
+    "やきとりを3本おねがいします",
+    "やきとりをさんぼんください",
+    "やきとりをさんぼん下さい",
+    "やきとりをさんぼんお願いします",
+    "やきとりをさんぼんおねがいします",
+    "やきとり三本ください",
+    "やきとり三本下さい",
+    "やきとり三本お願いします",
+    "やきとり三本おねがいします",
+    "やきとり3本ください",
+    "やきとり3本下さい",
+    "やきとり3本お願いします",
+    "やきとり3本おねがいします",
+    "やきとりさんぼんください",
+    "やきとりさんぼん下さい",
+    "やきとりさんぼんお願いします",
+    "やきとりさんぼんおねがいします",
+    "すみません、焼き鳥を三本ください",
+    "すみません、焼き鳥を三本下さい",
+    "すみません、焼き鳥を三本お願いします",
+    "すみません、焼き鳥を三本おねがいします",
+    "すみません、焼き鳥を3本ください",
+    "すみません、焼き鳥を3本下さい",
+    "すみません、焼き鳥を3本お願いします",
+    "すみません、焼き鳥を3本おねがいします",
+    "すみません、焼き鳥をさんぼんください",
+    "すみません、焼き鳥をさんぼん下さい",
+    "すみません、焼き鳥をさんぼんお願いします",
+    "すみません、焼き鳥をさんぼんおねがいします",
+    "すみません、焼き鳥三本ください",
+    "すみません、焼き鳥三本下さい",
+    "すみません、焼き鳥三本お願いします",
+    "すみません、焼き鳥三本おねがいします",
+    "すみません、焼き鳥3本ください",
+    "すみません、焼き鳥3本下さい",
+    "すみません、焼き鳥3本お願いします",
+    "すみません、焼き鳥3本おねがいします",
+    "すみません、焼き鳥さんぼんください",
+    "すみません、焼き鳥さんぼん下さい",
+    "すみません、焼き鳥さんぼんお願いします",
+    "すみません、焼き鳥さんぼんおねがいします",
+    "すみません、焼鳥を三本ください",
+    "すみません、焼鳥を三本下さい",
+    "すみません、焼鳥を三本お願いします",
+    "すみません、焼鳥を三本おねがいします",
+    "すみません、焼鳥を3本ください",
+    "すみません、焼鳥を3本下さい",
+    "すみません、焼鳥を3本お願いします",
+    "すみません、焼鳥を3本おねがいします",
+    "すみません、焼鳥をさんぼんください",
+    "すみません、焼鳥をさんぼん下さい",
+    "すみません、焼鳥をさんぼんお願いします",
+    "すみません、焼鳥をさんぼんおねがいします",
+    "すみません、焼鳥三本ください",
+    "すみません、焼鳥三本下さい",
+    "すみません、焼鳥三本お願いします",
+    "すみません、焼鳥三本おねがいします",
+    "すみません、焼鳥3本ください",
+    "すみません、焼鳥3本下さい",
+    "すみません、焼鳥3本お願いします",
+    "すみません、焼鳥3本おねがいします",
+    "すみません、焼鳥さんぼんください",
+    "すみません、焼鳥さんぼん下さい",
+    "すみません、焼鳥さんぼんお願いします",
+    "すみません、焼鳥さんぼんおねがいします",
+    "すみません、やきとりを三本ください",
+    "すみません、やきとりを三本下さい",
+    "すみません、やきとりを三本お願いします",
+    "すみません、やきとりを三本おねがいします",
+    "すみません、やきとりを3本ください",
+    "すみません、やきとりを3本下さい",
+    "すみません、やきとりを3本お願いします",
+    "すみません、やきとりを3本おねがいします",
+    "すみません、やきとりをさんぼんください",
+    "すみません、やきとりをさんぼん下さい",
+    "すみません、やきとりをさんぼんお願いします",
+    "すみません、やきとりをさんぼんおねがいします",
+    "すみません、やきとり三本ください",
+    "すみません、やきとり三本下さい",
+    "すみません、やきとり三本お願いします",
+    "すみません、やきとり三本おねがいします",
+    "すみません、やきとり3本ください",
+    "すみません、やきとり3本下さい",
+    "すみません、やきとり3本お願いします",
+    "すみません、やきとり3本おねがいします",
+    "すみません、やきとりさんぼんください",
+    "すみません、やきとりさんぼん下さい",
+    "すみません、やきとりさんぼんお願いします",
+    "すみません、やきとりさんぼんおねがいします",
+    "三本の焼き鳥をください",
+    "三本の焼き鳥を下さい",
+    "三本の焼き鳥をお願いします",
+    "三本の焼き鳥をおねがいします",
+    "三本の焼き鳥ください",
+    "三本の焼き鳥下さい",
+    "三本の焼き鳥お願いします",
+    "三本の焼き鳥おねがいします",
+    "三本の焼鳥をください",
+    "三本の焼鳥を下さい",
+    "三本の焼鳥をお願いします",
+    "三本の焼鳥をおねがいします",
+    "三本の焼鳥ください",
+    "三本の焼鳥下さい",
+    "三本の焼鳥お願いします",
+    "三本の焼鳥おねがいします",
+    "三本のやきとりをください",
+    "三本のやきとりを下さい",
+    "三本のやきとりをお願いします",
+    "三本のやきとりをおねがいします",
+    "三本のやきとりください",
+    "三本のやきとり下さい",
+    "三本のやきとりお願いします",
+    "三本のやきとりおねがいします",
+    "3本の焼き鳥をください",
+    "3本の焼き鳥を下さい",
+    "3本の焼き鳥をお願いします",
+    "3本の焼き鳥をおねがいします",
+    "3本の焼き鳥ください",
+    "3本の焼き鳥下さい",
+    "3本の焼き鳥お願いします",
+    "3本の焼き鳥おねがいします",
+    "3本の焼鳥をください",
+    "3本の焼鳥を下さい",
+    "3本の焼鳥をお願いします",
+    "3本の焼鳥をおねがいします",
+    "3本の焼鳥ください",
+    "3本の焼鳥下さい",
+    "3本の焼鳥お願いします",
+    "3本の焼鳥おねがいします",
+    "3本のやきとりをください",
+    "3本のやきとりを下さい",
+    "3本のやきとりをお願いします",
+    "3本のやきとりをおねがいします",
+    "3本のやきとりください",
+    "3本のやきとり下さい",
+    "3本のやきとりお願いします",
+    "3本のやきとりおねがいします",
+    "さんぼんの焼き鳥をください",
+    "さんぼんの焼き鳥を下さい",
+    "さんぼんの焼き鳥をお願いします",
+    "さんぼんの焼き鳥をおねがいします",
+    "さんぼんの焼き鳥ください",
+    "さんぼんの焼き鳥下さい",
+    "さんぼんの焼き鳥お願いします",
+    "さんぼんの焼き鳥おねがいします",
+    "さんぼんの焼鳥をください",
+    "さんぼんの焼鳥を下さい",
+    "さんぼんの焼鳥をお願いします",
+    "さんぼんの焼鳥をおねがいします",
+    "さんぼんの焼鳥ください",
+    "さんぼんの焼鳥下さい",
+    "さんぼんの焼鳥お願いします",
+    "さんぼんの焼鳥おねがいします",
+    "さんぼんのやきとりをください",
+    "さんぼんのやきとりを下さい",
+    "さんぼんのやきとりをお願いします",
+    "さんぼんのやきとりをおねがいします",
+    "さんぼんのやきとりください",
+    "さんぼんのやきとり下さい",
+    "さんぼんのやきとりお願いします",
+    "さんぼんのやきとりおねがいします",
+    "すみません、三本の焼き鳥をください",
+    "すみません、三本の焼き鳥を下さい",
+    "すみません、三本の焼き鳥をお願いします",
+    "すみません、三本の焼き鳥をおねがいします",
+    "すみません、三本の焼き鳥ください",
+    "すみません、三本の焼き鳥下さい",
+    "すみません、三本の焼き鳥お願いします",
+    "すみません、三本の焼き鳥おねがいします",
+    "すみません、三本の焼鳥をください",
+    "すみません、三本の焼鳥を下さい",
+    "すみません、三本の焼鳥をお願いします",
+    "すみません、三本の焼鳥をおねがいします",
+    "すみません、三本の焼鳥ください",
+    "すみません、三本の焼鳥下さい",
+    "すみません、三本の焼鳥お願いします",
+    "すみません、三本の焼鳥おねがいします",
+    "すみません、三本のやきとりをください",
+    "すみません、三本のやきとりを下さい",
+    "すみません、三本のやきとりをお願いします",
+    "すみません、三本のやきとりをおねがいします",
+    "すみません、三本のやきとりください",
+    "すみません、三本のやきとり下さい",
+    "すみません、三本のやきとりお願いします",
+    "すみません、三本のやきとりおねがいします",
+    "すみません、3本の焼き鳥をください",
+    "すみません、3本の焼き鳥を下さい",
+    "すみません、3本の焼き鳥をお願いします",
+    "すみません、3本の焼き鳥をおねがいします",
+    "すみません、3本の焼き鳥ください",
+    "すみません、3本の焼き鳥下さい",
+    "すみません、3本の焼き鳥お願いします",
+    "すみません、3本の焼き鳥おねがいします",
+    "すみません、3本の焼鳥をください",
+    "すみません、3本の焼鳥を下さい",
+    "すみません、3本の焼鳥をお願いします",
+    "すみません、3本の焼鳥をおねがいします",
+    "すみません、3本の焼鳥ください",
+    "すみません、3本の焼鳥下さい",
+    "すみません、3本の焼鳥お願いします",
+    "すみません、3本の焼鳥おねがいします",
+    "すみません、3本のやきとりをください",
+    "すみません、3本のやきとりを下さい",
+    "すみません、3本のやきとりをお願いします",
+    "すみません、3本のやきとりをおねがいします",
+    "すみません、3本のやきとりください",
+    "すみません、3本のやきとり下さい",
+    "すみません、3本のやきとりお願いします",
+    "すみません、3本のやきとりおねがいします",
+    "すみません、さんぼんの焼き鳥をください",
+    "すみません、さんぼんの焼き鳥を下さい",
+    "すみません、さんぼんの焼き鳥をお願いします",
+    "すみません、さんぼんの焼き鳥をおねがいします",
+    "すみません、さんぼんの焼き鳥ください",
+    "すみません、さんぼんの焼き鳥下さい",
+    "すみません、さんぼんの焼き鳥お願いします",
+    "すみません、さんぼんの焼き鳥おねがいします",
+    "すみません、さんぼんの焼鳥をください",
+    "すみません、さんぼんの焼鳥を下さい",
+    "すみません、さんぼんの焼鳥をお願いします",
+    "すみません、さんぼんの焼鳥をおねがいします",
+    "すみません、さんぼんの焼鳥ください",
+    "すみません、さんぼんの焼鳥下さい",
+    "すみません、さんぼんの焼鳥お願いします",
+    "すみません、さんぼんの焼鳥おねがいします",
+    "すみません、さんぼんのやきとりをください",
+    "すみません、さんぼんのやきとりを下さい",
+    "すみません、さんぼんのやきとりをお願いします",
+    "すみません、さんぼんのやきとりをおねがいします",
+    "すみません、さんぼんのやきとりください",
+    "すみません、さんぼんのやきとり下さい",
+    "すみません、さんぼんのやきとりお願いします",
+    "すみません、さんぼんのやきとりおねがいします"
    ],
    "mistakes": [
     {
-     "text": "これを六つください",
-     "why": "Tu as écrit « six ». Tu as entendu みっつ, « trois »."
+     "text": "焼き鳥を三つください",
+     "why": "{三つ|みっつ} se comprendrait, mais on te demande de compter avec 本 : {三本|さんぼん}."
     },
     {
-     "text": "これを三つをください",
-     "why": "La quantité ne prend pas de を."
+     "text": "焼き鳥を三人ください",
+     "why": "{三人|さんにん} compte des personnes."
     }
    ]
   },
@@ -1268,23 +1391,22 @@
    "id": "l19-e12",
    "part": "B",
    "type": "choice",
-   "instruction": "Le serveur est à ta table et tu hésites devant la carte. Demande-lui quel plat il conseille.",
-   "because": "おすすめ, « recommandation » : {おすすめの料理|おすすめのりょうり}, « le plat conseillé ».",
-   "sentence": "l19-osusume",
+   "instruction": "Au café, ta tasse est vide. Demande qu'on te resserve.",
+   "because": "おかわり : se faire resservir la même chose.",
    "options": [
     {
-     "text": "おすすめの{料理|りょうり}は{何|なん}ですか。",
+     "text": "コーヒーをもう一度ください。",
+     "correct": false,
+     "why": "もう{一度|いちど} porte sur une action qu'on refait, « encore une fois ». Pour être resservi, on dit おかわり."
+    },
+    {
+     "text": "コーヒーのおかわりをください。",
      "correct": true
     },
     {
-     "text": "{好|す}きな{料理|りょうり}は{何|なん}ですか。",
+     "text": "コーヒーを倍ください。",
      "correct": false,
-     "why": "Cela demande à l'autre quel est son plat préféré, pas ce que la maison conseille."
-    },
-    {
-     "text": "{料理|りょうり}を{注文|ちゅうもん}しますか。",
-     "correct": false,
-     "why": "Cela demande à l'autre s'il va commander à manger. C'est toi qui commandes."
+     "why": "{倍|ばい} veut dire « le double » : il ne demande pas un nouveau café."
     }
    ]
   },
@@ -1292,23 +1414,23 @@
    "id": "l19-r1",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Ken propose de boire du vin. Accepte et propose d'en commander une bouteille.",
-   "because": "Une bouteille : {一本|いっぽん}, entre ワインを et le verbe.",
-   "sentence": "l19-wain-ippon",
+   "instruction": "La carte sous les yeux, avec plusieurs boissons, demande à Ken laquelle il conseille.",
+   "because": "おすすめはどれですか : « lequel conseillez-vous ? ». どれ, parce que la carte propose plusieurs choses, trois ou plus. Entre deux seulement, on dirait どちら.",
+   "sentence": "l19-osusume",
    "options": [
     {
-     "text": "いいですね。じゃ、ワインを{一人|ひとり}{注文|ちゅうもん}しましょう。",
+     "text": "おすすめはいくらですか。",
      "correct": false,
-     "why": "〜{人|にん} compte les gens, pas les bouteilles."
+     "why": "Tu demandes le prix d'un conseil que tu n'as pas encore eu."
     },
     {
-     "text": "いいですね。じゃ、ワインを一本注文しましょう。",
+     "text": "おすすめはどれですか。",
      "correct": true
     },
     {
-     "text": "いいですね。じゃ、ワインを{一本|いっぽん}{注文|ちゅうもん}しませんでした。",
+     "text": "おすすめはどこですか。",
      "correct": false,
-     "why": "C'est le passé négatif : « nous n'avons pas commandé ». Tu veux proposer."
+     "why": "どこ demande un endroit. Pour choisir parmi des boissons, c'est どれ."
     }
    ]
   },
@@ -1316,23 +1438,23 @@
    "id": "l19-r2",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Ken te demande ce que tu voudrais manger. Cite le sashimi et les brochettes comme des exemples.",
-   "because": "や entre les deux, など après le dernier, et が devant いいです.",
-   "sentence": "l19-sashimi",
+   "instruction": "Appelle le serveur et commande deux verres du saké que Ken conseille.",
+   "because": "すみません pour appeler, puis このお{酒|さけ}を{二つ|ふたつ}ください.",
+   "sentence": "l19-osake-futatsu",
    "options": [
     {
-     "text": "刺身や焼き鳥などがいいです。",
+     "text": "すみません、このお酒を二人ください。",
+     "correct": false,
+     "why": "{二人|ふたり} compte des personnes."
+    },
+    {
+     "text": "すみません、このお酒は二つありますか。",
+     "correct": false,
+     "why": "Tu demandes s'il y en a deux, sans rien commander."
+    },
+    {
+     "text": "すみません、このお酒を二つください。",
      "correct": true
-    },
-    {
-     "text": "{刺身|さしみ}と{焼き鳥|やきとり}がいいです。",
-     "correct": false,
-     "why": "La phrase est juste, mais と ferme la liste : tu ne les donnes plus comme des exemples."
-    },
-    {
-     "text": "{刺身|さしみ}や{焼き鳥|やきとり}などをいいです。",
-     "correct": false,
-     "why": "いい est un adjectif : il prend が, pas を."
     }
    ]
   },
@@ -1340,23 +1462,23 @@
    "id": "l19-r3",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Ken te laisse commander. Demande au personnel une bouteille de vin, trois brochettes et une assiette de sashimi.",
-   "because": "La bouteille et les brochettes avec 〜{本|ほん}, l'assiette de sashimi avec 〜つ, chaque quantité après sa chose.",
-   "sentence": "l19-sanbon",
+   "instruction": "Ken demande ce que tu veux manger. Propose du sashimi, des edamame, ce genre de choses.",
+   "because": "や laisse la liste ouverte, はどうですか propose.",
+   "sentence": "l19-sashimi-ya",
    "options": [
     {
-     "text": "すみません。ワインを{三本|さんぼん}と、{焼き鳥|やきとり}を{一本|いっぽん}と、{刺身|さしみ}を{一つ|ひとつ}ください。",
-     "correct": false,
-     "why": "Deux quantités sont échangées : cela demande trois bouteilles de vin et une seule brochette."
-    },
-    {
-     "text": "すみません。ワインを{一本|いっぽん}と、{焼き鳥|やきとり}を{三本|さんぼん}と、{刺身|さしみ}を{一本|いっぽん}ください。",
-     "correct": false,
-     "why": "Une assiette de sashimi n'est pas un objet long : on la compte avec {一つ|ひとつ}."
-    },
-    {
-     "text": "すみません。ワインを一本と、焼き鳥を三本と、刺身を一つください。",
+     "text": "刺身や枝豆はどうですか。",
      "correct": true
+    },
+    {
+     "text": "刺身や枝豆はいくらですか。",
+     "correct": false,
+     "why": "Tu demandes le prix au lieu de proposer."
+    },
+    {
+     "text": "刺身や枝豆はどうでしたか。",
+     "correct": false,
+     "why": "どうでしたか porte sur le passé : « comment c'était ? »."
     }
    ]
   }
@@ -1364,30 +1486,34 @@
  "roleplay": [
   {
    "speaker": "ken",
-   "sentence": "l19-wain-nomimasen"
+   "sentence": "l19-nihonshu"
   },
   {
    "exercise": "l19-r1",
    "speaker": "leo",
-   "sentence": "l19-wain-ippon"
+   "sentence": "l19-osusume"
   },
   {
    "speaker": "ken",
-   "sentence": "l19-ryouri"
+   "sentence": "l19-kono-osake"
   },
   {
    "exercise": "l19-r2",
    "speaker": "leo",
-   "sentence": "l19-sashimi"
+   "sentence": "l19-osake-futatsu"
   },
   {
    "speaker": "ken",
-   "sentence": "l19-onegai"
+   "sentence": "l19-tabemono"
   },
   {
    "exercise": "l19-r3",
    "speaker": "leo",
-   "sentence": "l19-sanbon"
+   "sentence": "l19-sashimi-ya"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l19-sumimasen"
   }
  ]
 }

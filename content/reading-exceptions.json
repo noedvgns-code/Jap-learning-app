@@ -104,18 +104,102 @@
     "sudachi": "なん",
     "reason": "Devant を, 何 se lit なに : なにをしますか. なん s'emploie devant です et les compteurs."
   },
- {"sentence": "l16-shuumatsu", "segment": "何", "written": "なに", "sudachi": "なん", "reason": "Devant を, 何 se lit なに : なにをしましたか. なん s'emploie devant です et les compteurs."},
- {"sentence": "l16-doyoubi-nani", "segment": "何", "written": "なに", "sudachi": "なん", "reason": "Devant を, 何 se lit なに : なにをしましたか. なん s'emploie devant です et les compteurs."},
- {"sentence": "l18-niku-naka", "segment": "何", "written": "なに", "sudachi": "なん", "reason": "Devant が, 何 se lit なに : なにがいちばんすきですか. なん s'emploie devant です et les compteurs."},
- {"sentence": "*", "segment": "鶏肉", "written": "とりにく", "sudachi": "けいにく", "reason": "JMdict 1253020 donne とりにく en premier : lecture courante à la maison et au magasin. けいにく est surtout un terme de commerce."},
- {"sentence": "l23-nani", "segment": "何", "written": "なに", "sudachi": "なん", "reason": "Devant が, 何 se lit なに : なにがたべたいですか. なん s'emploie devant です et les compteurs."},
- {"sentence": "l23-kyou", "segment": "何", "written": "なに", "sudachi": "なん", "reason": "Devant を, 何 se lit なに : なにをしたいですか. なん s'emploie devant です et les compteurs."},
- {"sentence": "l22-nani", "segment": "何", "written": "なに", "sudachi": "なん", "reason": "Devant を, 何 se lit なに : なにをしていますか. なん s'emploie devant です et les compteurs."},
- {"sentence": "*", "segment": "一本", "written": "いっぽん", "sudachi": "いちぽん", "reason": "Tofugu, « counter 本 » : 一本 いっぽん, 二本 にほん, 三本 さんぼん, 四本 よんほん."},
- {"sentence": "*", "segment": "三本", "written": "さんぼん", "sudachi": "さんぽん", "reason": "Tofugu, « counter 本 » : 一本 いっぽん, 二本 にほん, 三本 さんぼん, 四本 よんほん."},
- {"sentence": "*", "segment": "四本", "written": "よんほん", "sudachi": "よんぽん", "reason": "Tofugu, « counter 本 » : 一本 いっぽん, 二本 にほん, 三本 さんぼん, 四本 よんほん."},
- {"sentence": "*", "segment": "二本", "written": "にほん", "sudachi": "にぽん", "reason": "Tofugu, « counter 本 » : 一本 いっぽん, 二本 にほん, 三本 さんぼん, 四本 よんほん."},
- {"sentence": "l24-nani-ni", "segment": "何", "written": "なに", "sudachi": "なん", "reason": "Devant に, 何 se lit なに : なににしますか. なん s'emploie devant です et les compteurs."},
- {"sentence": "l24-ryouri", "segment": "何", "written": "なに", "sudachi": "なん", "reason": "Devant に, 何 se lit なに : なににしますか. なん s'emploie devant です et les compteurs."},
- {"sentence": "s01-nani-suru", "segment": "何", "written": "なに", "sudachi": "なん", "reason": "Devant を, 何 se lit なに : なにをしますか. なん s'emploie devant です et les compteurs."}
+  {
+    "sentence": "l16-shuumatsu",
+    "segment": "何",
+    "written": "なに",
+    "sudachi": "なん",
+    "reason": "Devant を, 何 se lit なに : なにをしましたか. なん s'emploie devant です et les compteurs."
+  },
+  {
+    "sentence": "l16-doyoubi-nani",
+    "segment": "何",
+    "written": "なに",
+    "sudachi": "なん",
+    "reason": "Devant を, 何 se lit なに : なにをしましたか. なん s'emploie devant です et les compteurs."
+  },
+  {
+    "sentence": "l18-niku-naka",
+    "segment": "何",
+    "written": "なに",
+    "sudachi": "なん",
+    "reason": "Devant が, 何 se lit なに : なにがいちばんすきですか. なん s'emploie devant です et les compteurs."
+  },
+  {
+    "sentence": "*",
+    "segment": "鶏肉",
+    "written": "とりにく",
+    "sudachi": "けいにく",
+    "reason": "JMdict 1253020 donne とりにく en premier : lecture courante à la maison et au magasin. けいにく est surtout un terme de commerce."
+  },
+  {
+    "sentence": "*",
+    "segment": "一本",
+    "written": "いっぽん",
+    "sudachi": "いちぽん",
+    "reason": "Compteur 本 des objets longs : いっぽん, table de lecture de Tofugu (japanese-counter-hon). Sudachi colle deux lectures isolées."
+  },
+  {
+    "sentence": "*",
+    "segment": "二本",
+    "written": "にほん",
+    "sudachi": "にぽん",
+    "reason": "Compteur 本 des objets longs : にほん, table de lecture de Tofugu (japanese-counter-hon). Sudachi colle deux lectures isolées."
+  },
+  {
+    "sentence": "*",
+    "segment": "三本",
+    "written": "さんぼん",
+    "sudachi": "さんぽん",
+    "reason": "Compteur 本 des objets longs : さんぼん, table de lecture de Tofugu (japanese-counter-hon). Sudachi colle deux lectures isolées."
+  },
+  {
+    "sentence": "*",
+    "segment": "六本",
+    "written": "ろっぽん",
+    "sudachi": "ろくぽん",
+    "reason": "Compteur 本 des objets longs : ろっぽん, table de lecture de Tofugu (japanese-counter-hon). Sudachi colle deux lectures isolées."
+  },
+  {
+    "sentence": "l19-nani",
+    "segment": "何",
+    "written": "なに",
+    "sudachi": "なん",
+    "reason": "Devant を, 何 se lit なに. なん s'emploie devant です et les compteurs."
+  },
+  {
+    "sentence": "l22-nani",
+    "segment": "何",
+    "written": "なに",
+    "sudachi": "なん",
+    "reason": "Devant を, 何 se lit なに. なん s'emploie devant です et les compteurs."
+  },
+  {
+    "sentence": "l23-nani",
+    "segment": "何",
+    "written": "なに",
+    "sudachi": "なん",
+    "reason": "Devant が, 何 se lit なに. なん s'emploie devant です et les compteurs."
+  },
+  {
+    "sentence": "l23-natsu",
+    "segment": "何",
+    "written": "なに",
+    "sudachi": "なん",
+    "reason": "Devant を, 何 se lit なに. なん s'emploie devant です et les compteurs."
+  },
+  {
+    "sentence": "l24-nani",
+    "segment": "何",
+    "written": "なに",
+    "sudachi": "なん",
+    "reason": "Devant に, 何 se lit なに. なん s'emploie devant です et les compteurs."
+  },
+  {
+    "sentence": "l24-nomimono",
+    "segment": "何",
+    "written": "なに",
+    "sudachi": "なん",
+    "reason": "Devant に, 何 se lit なに. なん s'emploie devant です et les compteurs."
+  }
 ]

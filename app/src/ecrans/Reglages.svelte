@@ -1,8 +1,8 @@
 <script lang="ts">
+  import { va } from "../lib/route.svelte.ts";
   import Barre from "../lib/Barre.svelte";
   import { phrases } from "../lib/contenu.ts";
   import { etat, type Reglages } from "../lib/etat.svelte.ts";
-  import { va } from "../lib/route.svelte.ts";
 
   const CHOIX = [
     ["lectures", "Lectures au-dessus des kanji", [["toujours", "Toujours"], ["inconnus", "Mots inconnus"], ["jamais", "Jamais"]], "«\u00a0Mots inconnus\u00a0» cache la lecture des mots que tes révisions tiennent pour acquis."],
@@ -73,7 +73,7 @@
 
   <section>
     <h2>Mes progrès</h2>
-    <p>Ils restent sur cet appareil, sans compte. Enregistre une copie de temps en temps, ou pour passer du téléphone à l'iPad : importer ajoute ce qui manque, sans rien effacer.</p>
+    <p>Ils restent sur cet appareil, sans compte. Enregistre une copie de temps en temps, ou pour passer du téléphone à l'iPad&nbsp;: importer ajoute ce qui manque, sans rien effacer.</p>
     <div class="boutons"><button class="bouton second" onclick={exporte}>Exporter</button><label class="bouton second">Importer<input type="file" accept="application/json,.json" onchange={importe} /></label></div>
     <p class={erreur ? "non" : "oui"} role="status">{message}</p>
   </section>
@@ -89,7 +89,7 @@
   {#if !installee}
     <section>
       <h2>Installer l'app</h2>
-      <p>Sur iPhone ou iPad, dans Safari : bouton Partager, puis «&nbsp;Sur l'écran d'accueil&nbsp;». Sur Android, dans Chrome : menu, puis «&nbsp;Installer l'application&nbsp;». L'app s'ouvre alors en plein écran, même sans connexion, et tes progrès sont mieux protégés.</p>
+      <p>Sur iPhone ou iPad, dans Safari&nbsp;: bouton Partager, puis «&nbsp;Sur l'écran d'accueil&nbsp;». Sur Android, dans Chrome&nbsp;: menu, puis «&nbsp;Installer l'application&nbsp;». L'app s'ouvre alors en plein écran, même sans connexion, et tes progrès sont mieux protégés.</p>
     </section>
   {/if}
 

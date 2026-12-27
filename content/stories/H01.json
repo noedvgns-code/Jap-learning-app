@@ -1,0 +1,791 @@
+{
+ "id": "H01",
+ "after": "L06",
+ "place": "rue-de-quartier",
+ "title": "L'enfant de Mme Satō",
+ "pitch": "Mme Satō demande son âge à Léo, puis parle de son « enfant », qui a dix-neuf ans.",
+ "words": [
+  "1191740"
+ ],
+ "sentences": [
+  {
+   "id": "h01-nansai",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "学生",
+     "r": "がくせい",
+     "w": "1206900"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "何",
+     "r": "なん",
+     "w": "2846738"
+    },
+    {
+     "t": "歳",
+     "r": "さい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo, vous êtes étudiant, n'est-ce pas ? Vous avez quel âge ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h01-hatachi",
+   "seg": [
+    {
+     "t": "二十歳",
+     "r": "はたち",
+     "w": "1600790"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "w": "1413240"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "二年生",
+     "r": "にねんせい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Vingt ans. Je suis en deuxième année à l'université.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h01-juukyuu",
+   "seg": [
+    {
+     "t": "そう",
+     "w": "2137720"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "うち",
+     "w": "1191740"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "子",
+     "r": "こ",
+     "w": "1307770"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "十九",
+     "r": "じゅうきゅう"
+    },
+    {
+     "t": "歳",
+     "r": "さい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ah oui ? Mon petit à moi a dix-neuf ans.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h01-daigakusei",
+   "seg": [
+    {
+     "t": "十九",
+     "r": "じゅうきゅう"
+    },
+    {
+     "t": "歳",
+     "r": "さい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "大学生",
+     "r": "だいがくせい",
+     "w": "1413260"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Dix-neuf ans ! Il est étudiant à l'université ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h01-gakusei",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "学生",
+     "r": "がくせい",
+     "w": "1206900"
+    },
+    {
+     "t": "じゃ"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non, il n'est pas étudiant.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h01-kaishain",
+   "seg": [
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "会社員",
+     "r": "かいしゃいん",
+     "w": "1198560"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Alors, il est employé de bureau ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h01-chigau",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "会社員",
+     "r": "かいしゃいん",
+     "w": "1198560"
+    },
+    {
+     "t": "じゃ"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non, il n'est pas employé non plus.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h01-konoko",
+   "seg": [
+    {
+     "t": "この",
+     "w": "1582920"
+    },
+    {
+     "t": "子",
+     "r": "こ",
+     "w": "1307770"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "名前",
+     "r": "なまえ",
+     "w": "1531710"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "たろう",
+     "name": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Le voilà. Il s'appelle Tarō.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h01-neko",
+   "seg": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "… C'est un chat ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h01-uchineko",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "うち",
+     "w": "1191740"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "子",
+     "r": "こ",
+     "w": "1307770"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui. Mon petit, c'est un chat.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h01-hajimemashite",
+   "seg": [
+    {
+     "t": "たろう",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "はじめまして",
+     "w": "1625780"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Enchanté, Tarō. Moi, c'est Léo.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h01-kouhai",
+   "seg": [
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "たろう",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "後輩",
+     "r": "こうはい",
+     "w": "1270010"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Alors, Tarō, tu es mon cadet !",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h01-kyuujuuni",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "十九",
+     "r": "じゅうきゅう"
+    },
+    {
+     "t": "歳",
+     "r": "さい"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "人",
+     "r": "ひと",
+     "w": "1580640"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "九十二",
+     "r": "きゅうじゅうに"
+    },
+    {
+     "t": "歳",
+     "r": "さい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non. Dix-neuf ans pour un chat, ça en fait quatre-vingt-douze pour une personne.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h01-senpai",
+   "seg": [
+    {
+     "t": "九十二",
+     "r": "きゅうじゅうに"
+    },
+    {
+     "t": "歳",
+     "r": "さい"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "たろう",
+     "name": true
+    },
+    {
+     "t": "先輩",
+     "r": "せんぱい",
+     "w": "1388410"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "よろしくお願いします",
+     "r": "よろしくおねがいします",
+     "w": "2133750"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Quatre-vingt-douze ans ! … Tarō, mon aîné, je m'en remets à vous.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "sato",
+   "sentence": "h01-nansai",
+   "para": true
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h01-hatachi"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "h01-juukyuu"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h01-daigakusei"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "h01-gakusei"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h01-kaishain"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "h01-chigau"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "h01-konoko",
+   "para": true
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h01-neko"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "h01-uchineko"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h01-hajimemashite",
+   "para": true
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h01-kouhai"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "h01-kyuujuuni"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h01-senpai"
+  }
+ ],
+ "questions": [
+  {
+   "id": "h01-q1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Au début, à quoi Léo pense-t-il quand Mme Satō dit うちの子 ?",
+   "because": "うちの子, « le petit de chez moi », désigne d'abord un enfant, mais beaucoup de gens le disent aussi de leur animal. Léo demande donc s'il est étudiant : 大学生ですか。",
+   "options": [
+    {
+     "text": "À un enfant de Mme Satō, peut-être étudiant.",
+     "correct": true
+    },
+    {
+     "text": "À un chat.",
+     "correct": false,
+     "why": "Il ne le comprend qu'en le voyant : 猫ですか. Avant, il demande si c'est un étudiant ou un employé."
+    },
+    {
+     "text": "À un petit frère de Mme Satō.",
+     "correct": false,
+     "why": "子, c'est un enfant. Un petit frère se dit 弟 : Mme Satō n'emploie pas ce mot."
+    }
+   ]
+  },
+  {
+   "id": "h01-q2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Quel âge a Tarō ?",
+   "because": "うちの子は十九歳です : il a dix-neuf ans. Quatre-vingt-douze ans, c'est l'équivalent pour un être humain.",
+   "options": [
+    {
+     "text": "Dix-neuf ans.",
+     "correct": true
+    },
+    {
+     "text": "Vingt ans.",
+     "correct": false,
+     "why": "二十歳 est l'âge de Léo, pas celui de Tarō."
+    },
+    {
+     "text": "Quatre-vingt-douze ans.",
+     "correct": false,
+     "why": "猫の十九歳は、人の九十二歳です : 92 ans est l'équivalent pour une personne. Tarō, lui, a vécu dix-neuf ans."
+    }
+   ]
+  },
+  {
+   "id": "h01-q3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Pourquoi Léo finit-il par appeler le chat 先輩 ?",
+   "because": "Un 先輩 est arrivé avant toi dans la même école ou la même entreprise. Léo en joue : à l'âge d'une personne de 92 ans, Tarō passe devant Léo, qui le prenait d'abord pour son 後輩.",
+   "options": [
+    {
+     "text": "Parce qu'à l'échelle humaine, le chat est bien plus âgé que lui.",
+     "correct": true
+    },
+    {
+     "text": "Parce que le chat a étudié à la même université.",
+     "correct": false,
+     "why": "Non : 学生じゃないです. Léo emploie 先輩 pour plaisanter sur l'âge."
+    },
+    {
+     "text": "Parce que Mme Satō dit que le chat s'appelle Senpai.",
+     "correct": false,
+     "why": "Son nom est たろう : 名前はたろうです."
+    }
+   ]
+  },
+  {
+   "id": "h01-q4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu veux demander son âge à quelqu'un, comme Mme Satō au début. Quelle phrase ?",
+   "because": "何歳ですか : « quel âge ? ». {歳|さい} est le compteur des années d'âge.",
+   "options": [
+    {
+     "text": "何歳ですか。",
+     "correct": true
+    },
+    {
+     "text": "何年生ですか。",
+     "correct": false,
+     "why": "年生 compte les années d'études : tu demanderais « en quelle année êtes-vous ? »."
+    },
+    {
+     "text": "何ですか。",
+     "correct": false,
+     "why": "Tu demanderais « qu'est-ce que c'est ? » : il manque {歳|さい}."
+    }
+   ]
+  }
+ ]
+}

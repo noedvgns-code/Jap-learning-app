@@ -2,36 +2,12 @@
  "id": "L23",
  "title": "J'ai envie de…",
  "place": "festival",
- "goal": "Dire de quoi tu as envie et ce que tu comptes faire.",
+ "goal": "À la fête avec Yuki, dire ce que tu as envie de faire ou d'avoir, et ce que tu comptes faire.",
+ "able": "Tu sais dire une envie, demander celle d'un ami et annoncer un projet.",
  "sentences": [
   {
-   "id": "l23-nani",
+   "id": "l23-kakigoori",
    "seg": [
-    {
-     "t": "いろいろ",
-     "w": "1587850"
-    },
-    {
-     "t": "な"
-    },
-    {
-     "t": "屋台",
-     "r": "やたい",
-     "w": "1182720"
-    },
-    {
-     "t": "が"
-    },
-    {
-     "t": "あります",
-     "w": "1296400"
-    },
-    {
-     "t": "ね"
-    },
-    {
-     "t": "。"
-    },
     {
      "t": "レオ",
      "name": true
@@ -40,23 +16,20 @@
      "t": "さん"
     },
     {
-     "t": "は"
+     "t": "、"
     },
     {
-     "t": "何",
-     "r": "なに",
-     "w": "1577100"
+     "t": "かき氷",
+     "r": "かきごおり",
+     "w": "1399920"
     },
     {
-     "t": "が"
+     "t": "を"
     },
     {
-     "t": "食べたい",
-     "r": "たべたい",
+     "t": "食べません",
+     "r": "たべません",
      "w": "1358280"
-    },
-    {
-     "t": "です"
     },
     {
      "t": "か"
@@ -65,78 +38,16 @@
      "t": "。"
     }
    ],
-   "fr": "Il y a toutes sortes de stands. Léo, qu'est-ce que tu as envie de manger ?",
+   "fr": "Léo, ça te dit, une glace pilée ?",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
-   "shows": [
-    "tai"
-   ],
+   "shows": [],
    "review": "ok"
   },
   {
-   "id": "l23-kakigoori",
-   "seg": [
-    {
-     "t": "かき氷",
-     "r": "かきごおり",
-     "w": "1399920"
-    },
-    {
-     "t": "が"
-    },
-    {
-     "t": "食べたい",
-     "r": "たべたい",
-     "w": "1358280"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "今日",
-     "r": "きょう",
-     "w": "1579110"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "本当に",
-     "r": "ほんとうに",
-     "w": "1611580"
-    },
-    {
-     "t": "暑い",
-     "r": "あつい",
-     "w": "1343460"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "から"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "J'ai envie d'une glace pilée. Il fait vraiment chaud aujourd'hui.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "tai"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l23-ikimashou",
+   "id": "l23-yakitori",
    "seg": [
     {
      "t": "いい",
@@ -152,6 +63,39 @@
      "t": "。"
     },
     {
+     "t": "焼き鳥",
+     "r": "やきとり",
+     "w": "1605410"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "食べたい",
+     "r": "たべたい",
+     "w": "1358280"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Bonne idée. J'ai aussi envie de brochettes de poulet.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "tai"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l23-yatai",
+   "seg": [
+    {
      "t": "じゃ",
      "w": "1005900"
     },
@@ -159,11 +103,8 @@
      "t": "、"
     },
     {
-     "t": "あそこ",
-     "w": "1000320"
-    },
-    {
-     "t": "の"
+     "t": "あの",
+     "w": "1000420"
     },
     {
      "t": "屋台",
@@ -180,9 +121,35 @@
     },
     {
      "t": "。"
+    },
+    {
+     "t": "隣",
+     "r": "となり",
+     "w": "1555830"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "わたあめ",
+     "w": "1533350"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "売っています",
+     "r": "うっています",
+     "w": "1473950"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
     }
    ],
-   "fr": "Bonne idée. Alors, allons au stand là-bas.",
+   "fr": "Alors allons à ce stand, là-bas. Et juste à côté, ils vendent aussi de la barbe à papa.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -201,27 +168,20 @@
      "t": "さん"
     },
     {
-     "t": "、"
-    },
-    {
-     "t": "きれい",
-     "w": "1591900"
-    },
-    {
-     "t": "な"
-    },
-    {
-     "t": "色",
-     "r": "いろ",
-     "w": "1357600"
-    },
-    {
      "t": "の"
     },
     {
      "t": "浴衣",
      "r": "ゆかた",
      "w": "1584990"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "素敵",
+     "r": "すてき",
+     "w": "1397350"
     },
     {
      "t": "です"
@@ -249,7 +209,8 @@
      "t": "が"
     },
     {
-     "t": "ほしい",
+     "t": "欲しい",
+     "r": "ほしい",
      "w": "1547330"
     },
     {
@@ -259,7 +220,7 @@
      "t": "。"
     }
    ],
-   "fr": "Yuki, ton yukata a de belles couleurs. Moi aussi, je voudrais un yukata.",
+   "fr": "Ton yukata est très joli, Yuki. Moi aussi, j'aimerais un yukata.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -270,7 +231,7 @@
    "review": "ok"
   },
   {
-   "id": "l23-arigatou",
+   "id": "l23-kondo",
    "seg": [
     {
      "t": "ありがとうございます",
@@ -280,161 +241,19 @@
      "t": "。"
     },
     {
-     "t": "今日",
-     "r": "きょう",
-     "w": "1579110"
+     "t": "じゃ",
+     "w": "1005900"
     },
     {
-     "t": "は"
+     "t": "、"
     },
     {
-     "t": "花火",
-     "r": "はなび",
-     "w": "1194580"
+     "t": "今度",
+     "r": "こんど",
+     "w": "1289370"
     },
     {
-     "t": "も"
-    },
-    {
-     "t": "あります",
-     "w": "1296400"
-    },
-    {
-     "t": "よ"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Merci. Et aujourd'hui, il y a aussi un feu d'artifice.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "ok"
-  },
-  {
-   "id": "l23-hanabi",
-   "seg": [
-    {
-     "t": "花火",
-     "r": "はなび",
-     "w": "1194580"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "ぜひ",
-     "w": "1374530"
-    },
-    {
-     "t": "見たい",
-     "r": "みたい",
-     "w": "1259290"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "何時",
-     "r": "なんじ",
-     "w": "1188770"
-    },
-    {
-     "t": "から"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Un feu d'artifice ? J'ai très envie de le voir. Ça commence à quelle heure ?",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "tai"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l23-odoru",
-   "seg": [
-    {
-     "t": "八",
-     "r": "はち",
-     "w": "1583090"
-    },
-    {
-     "t": "時",
-     "r": "じ"
-    },
-    {
-     "t": "から"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "私",
-     "r": "わたし",
-     "w": "1311110"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "花火",
-     "r": "はなび",
-     "w": "1194580"
-    },
-    {
-     "t": "まで"
-    },
-    {
-     "t": "踊る",
-     "r": "おどる",
-     "w": "1538440"
-    },
-    {
-     "t": "つもり",
-     "w": "1382980"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "レオ",
-     "name": true
-    },
-    {
-     "t": "さん"
-    },
-    {
-     "t": "も"
+     "t": "、"
     },
     {
      "t": "一緒",
@@ -445,11 +264,114 @@
      "t": "に"
     },
     {
-     "t": "どう",
-     "w": "1008910"
+     "t": "買い",
+     "r": "かい",
+     "w": "1473740"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "行きましょう",
+     "r": "いきましょう",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Merci. Alors, un de ces jours, allons en acheter un ensemble.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "l23-rainen",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "ぜひ",
+     "w": "1374530"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "来年",
+     "r": "らいねん",
+     "w": "1548220"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "この",
+     "w": "1582920"
+    },
+    {
+     "t": "お祭り",
+     "r": "おまつり",
+     "w": "1604135"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "来たい",
+     "r": "きたい",
+     "w": "1547720"
     },
     {
      "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, avec grand plaisir. J'ai envie de revenir à cette fête l'an prochain aussi.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "tai"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l23-rainen-imasu",
+   "seg": [
+    {
+     "t": "来年",
+     "r": "らいねん",
+     "w": "1548220"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "日本",
+     "r": "にほん",
+     "w": "1582710"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "います",
+     "w": "1577980"
     },
     {
      "t": "か"
@@ -458,7 +380,48 @@
      "t": "。"
     }
    ],
-   "fr": "À huit heures. Moi, je compte danser jusqu'au feu d'artifice. Ça te dit de danser aussi ?",
+   "fr": "Tu seras encore au Japon l'an prochain ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "l23-iru-tsumori",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "来年",
+     "r": "らいねん",
+     "w": "1548220"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "いる",
+     "w": "1577980"
+    },
+    {
+     "t": "つもり",
+     "w": "1382980"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, je compte y être encore l'an prochain.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -469,83 +432,17 @@
    "review": "ok"
   },
   {
-   "id": "l23-chotto",
+   "id": "l23-nani",
    "seg": [
     {
-     "t": "踊り",
-     "r": "おどり",
-     "w": "1546880"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "ちょっと",
-     "w": "1163940"
-    },
-    {
-     "t": "……"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "でも",
-     "w": "1008460"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "ゆき",
+     "t": "レオ",
      "name": true
     },
     {
      "t": "さん"
     },
     {
-     "t": "の"
-    },
-    {
-     "t": "踊り",
-     "r": "おどり",
-     "w": "1546880"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "見たい",
-     "r": "みたい",
-     "w": "1259290"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Danser, moi… pas trop. Mais toi, j'ai envie de te voir danser.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "tai"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l23-kyou",
-   "seg": [
-    {
-     "t": "今日",
-     "r": "きょう",
-     "w": "1579110"
-    },
-    {
-     "t": "は"
+     "t": "、"
     },
     {
      "t": "何",
@@ -553,11 +450,12 @@
      "w": "1577100"
     },
     {
-     "t": "を"
+     "t": "が"
     },
     {
-     "t": "したい",
-     "w": "1157170"
+     "t": "飲みたい",
+     "r": "のみたい",
+     "w": "1169870"
     },
     {
      "t": "です"
@@ -569,50 +467,7 @@
      "t": "。"
     }
    ],
-   "fr": "Qu'est-ce que tu as envie de faire aujourd'hui ?",
-   "register": "poli",
-   "origin": {
-    "type": "tatoeba",
-    "id": "232046",
-    "author": "bunbuku"
-   },
-   "shows": [
-    "tai"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l23-taiko",
-   "seg": [
-    {
-     "t": "踊り",
-     "r": "おどり",
-     "w": "1546880"
-    },
-    {
-     "t": "を"
-    },
-    {
-     "t": "見",
-     "r": "み",
-     "w": "1259290"
-    },
-    {
-     "t": "に"
-    },
-    {
-     "t": "行きたい",
-     "r": "いきたい",
-     "w": "1578850"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "J'ai envie d'aller voir les danses.",
+   "fr": "Léo, tu as envie de boire quoi ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -620,69 +475,8 @@
    "shows": [
     "tai"
    ],
-   "review": "ok"
-  },
-  {
-   "id": "l23-nomimono",
-   "seg": [
-    {
-     "t": "いい",
-     "w": "2820690"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "ね"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "暑い",
-     "r": "あつい",
-     "w": "1343460"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "から"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "飲み物",
-     "r": "のみもの",
-     "w": "1600430"
-    },
-    {
-     "t": "が"
-    },
-    {
-     "t": "ほしい",
-     "w": "1547330"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "ね"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Bonne idée. Avec cette chaleur, on boirait bien quelque chose.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "ga-hoshii"
-   ],
-   "review": "ok"
+   "review": "ok",
+   "speaker": "yuki"
   },
   {
    "id": "l23-mizu",
@@ -717,45 +511,128 @@
    "shows": [
     "tai"
    ],
-   "review": "ok"
+   "review": "ok",
+   "speaker": "leo"
   },
   {
-   "id": "l23-rainen",
+   "id": "l23-hanabi",
    "seg": [
     {
-     "t": "レオ",
-     "name": true
+     "t": "花火",
+     "r": "はなび",
+     "w": "1194580"
     },
     {
-     "t": "さん"
+     "t": "は"
     },
     {
-     "t": "、"
+     "t": "八時",
+     "r": "はちじ"
     },
     {
-     "t": "来年",
-     "r": "らいねん",
-     "w": "1548220"
+     "t": "から"
     },
     {
-     "t": "も"
+     "t": "です"
     },
     {
-     "t": "この",
-     "w": "1582920"
+     "t": "。"
     },
     {
-     "t": "お祭り",
-     "r": "おまつり",
-     "w": "1604135"
+     "t": "一緒",
+     "r": "いっしょ",
+     "w": "1163400"
     },
     {
      "t": "に"
     },
     {
-     "t": "来る",
-     "r": "くる",
-     "w": "1547720"
+     "t": "見ません",
+     "r": "みません",
+     "w": "1259290"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Le feu d'artifice commence à huit heures. On le regarde ensemble ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok",
+   "speaker": "yuki"
+  },
+  {
+   "id": "l23-mitai",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "見たい",
+     "r": "みたい",
+     "w": "1259290"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "楽しみ",
+     "r": "たのしみ",
+     "w": "1207250"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, j'ai envie de le voir. J'ai hâte.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "tai"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l23-natsu",
+   "seg": [
+    {
+     "t": "夏休み",
+     "r": "なつやすみ",
+     "w": "1191420"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "何",
+     "r": "なに",
+     "w": "1577100"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "する",
+     "w": "1157170"
     },
     {
      "t": "つもり",
@@ -771,7 +648,7 @@
      "t": "。"
     }
    ],
-   "fr": "Léo, tu comptes revenir à cette fête l'an prochain ?",
+   "fr": "Et pendant les vacances d'été, qu'est-ce que tu comptes faire ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -779,22 +656,24 @@
    "shows": [
     "tsumori"
    ],
-   "review": "ok"
+   "review": "ok",
+   "speaker": "yuki"
   },
   {
-   "id": "l23-kuru",
+   "id": "l23-umi",
    "seg": [
     {
-     "t": "はい",
-     "w": "1010080"
+     "t": "海",
+     "r": "うみ",
+     "w": "1201190"
     },
     {
-     "t": "、"
+     "t": "に"
     },
     {
-     "t": "来る",
-     "r": "くる",
-     "w": "1547720"
+     "t": "行く",
+     "r": "いく",
+     "w": "1578850"
     },
     {
      "t": "つもり",
@@ -805,179 +684,117 @@
     },
     {
      "t": "。"
-    },
-    {
-     "t": "今度",
-     "r": "こんど",
-     "w": "1289370"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "浴衣",
-     "r": "ゆかた",
-     "w": "1584990"
-    },
-    {
-     "t": "で"
-    },
-    {
-     "t": "来たい",
-     "r": "きたい",
-     "w": "1547720"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
     }
    ],
-   "fr": "Oui, je compte bien revenir. La prochaine fois, j'aimerais venir en yukata.",
+   "fr": "Je compte aller à la mer.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [
-    "tsumori",
-    "tai"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l23-tanoshimi",
-   "seg": [
-    {
-     "t": "それ",
-     "w": "1006970"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "楽しみ",
-     "r": "たのしみ",
-     "w": "1207250"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "ね"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "J'ai hâte de voir ça.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "ok"
-  },
-  {
-   "id": "l23-hanami",
-   "seg": [
-    {
-     "t": "私",
-     "r": "わたし",
-     "w": "1311110"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "花見",
-     "r": "はなみ",
-     "w": "1194660"
-    },
-    {
-     "t": "に"
-    },
-    {
-     "t": "行きたい",
-     "r": "いきたい",
-     "w": "1578850"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "J'ai envie d'aller voir les cerisiers en fleurs.",
-   "register": "poli",
-   "origin": {
-    "type": "tatoeba",
-    "id": "10049584",
-    "author": "small_snow"
-   },
-   "shows": [
-    "tai"
+    "tsumori"
    ],
    "review": "ok",
    "speaker": "leo"
   },
   {
-   "id": "l23-kaini",
+   "id": "l23-gitaa",
    "seg": [
     {
-     "t": "じゃ",
-     "w": "1005900"
+     "t": "ギター",
+     "w": "1042820"
     },
     {
-     "t": "、"
+     "t": "が"
     },
     {
-     "t": "飲み物",
-     "r": "のみもの",
-     "w": "1600430"
+     "t": "欲しい",
+     "r": "ほしい",
+     "w": "1547330"
     },
     {
-     "t": "を"
-    },
-    {
-     "t": "買い",
-     "r": "かい",
-     "w": "1473740"
-    },
-    {
-     "t": "に"
-    },
-    {
-     "t": "行きましょう",
-     "r": "いきましょう",
-     "w": "1578850"
+     "t": "です"
     },
     {
      "t": "。"
     }
    ],
-   "fr": "Alors, allons acheter à boire.",
+   "fr": "J'aimerais une guitare.",
    "register": "poli",
    "origin": {
-    "type": "generated"
+    "type": "tatoeba",
+    "id": "226063",
+    "author": "bunbuku"
    },
-   "shows": [],
+   "shows": [
+    "ga-hoshii"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l23-shourai",
+   "seg": [
+    {
+     "t": "将来",
+     "r": "しょうらい",
+     "w": "1347710"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "フランス語",
+     "r": "ふらんすご",
+     "w": "1111590"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "もっと",
+     "w": "1012620"
+    },
+    {
+     "t": "使う",
+     "r": "つかう",
+     "w": "1305990"
+    },
+    {
+     "t": "つもり",
+     "w": "1382980"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "À l'avenir, je compte me servir davantage du français.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "9681199",
+    "author": "small_snow"
+   },
+   "shows": [
+    "tsumori"
+   ],
    "review": "ok"
   }
  ],
  "dialogue": [
   {
    "speaker": "yuki",
-   "sentence": "l23-nani"
-  },
-  {
-   "speaker": "leo",
    "sentence": "l23-kakigoori"
   },
   {
+   "speaker": "leo",
+   "sentence": "l23-yakitori"
+  },
+  {
    "speaker": "yuki",
-   "sentence": "l23-ikimashou"
+   "sentence": "l23-yatai"
   },
   {
    "speaker": "leo",
@@ -985,48 +802,48 @@
   },
   {
    "speaker": "yuki",
-   "sentence": "l23-arigatou"
+   "sentence": "l23-kondo"
   },
   {
    "speaker": "leo",
-   "sentence": "l23-hanabi"
+   "sentence": "l23-rainen"
   },
   {
    "speaker": "yuki",
-   "sentence": "l23-odoru"
+   "sentence": "l23-rainen-imasu"
   },
   {
    "speaker": "leo",
-   "sentence": "l23-chotto"
+   "sentence": "l23-iru-tsumori"
   }
  ],
  "explanations": [
   {
    "grammar": "tai",
-   "title": "Avoir envie de faire : 〜たい",
-   "body": "Prends la forme en ます, enlève ます et ajoute たいです : {食|た}べます → {食|た}べたいです, « j'ai envie de manger » ; {飲|の}みます → {飲|の}みたいです ; {見|み}ます → {見|み}たいです ; {行|い}きます → {行|い}きたいです ; します → したいです ; {来|き}ます → {来|き}たいです, avec une lecture différente de celle de {来|く}る. たい se conjugue ensuite comme un adjectif en い : {食|た}べたくないです, « je n'ai pas envie de manger » ; {食|た}べたかったです, « j'avais envie de manger ». La chose que le verbe prenait avec を peut aussi prendre が : かき氷を{食|た}べたいです et かき氷が{食|た}べたいです se disent tous les deux. Dans {踊|おど}りを{見|み}に{行|い}きたいです, garde を, qui dépend de {見|み}に. Les autres particules ne changent pas : {花見|はなみ}に{行|い}きたいです.",
-   "trap": "たい parle de ta propre envie, ou de celle de la personne à qui tu poses la question. Pour l'envie de quelqu'un d'autre, le japonais emploie d'ordinaire une autre forme, que tu verras plus tard : ne calque pas « Yuki a envie de danser » avec たいです. Règle simplifiée : dans un récit, par exemple, c'est plus souple. Autre piège : たい s'attache à un verbe, jamais directement à un nom. Pour une chose qu'on veut avoir, c'est ほしい.",
-   "register": "Avec です, la phrase est polie. Entre amis, comme Yuki et Léo, tu peux demander {食|た}べたいですか. Mais la question n'est pas une invitation : pour proposer de manger ensemble, garde {食|た}べませんか. Pour refuser une invitation, {行|い}きたくないです est très direct : ちょっと…… est bien plus doux.",
+   "title": "Avoir envie de faire : 〜たいです",
+   "body": "Prends la forme en ます, enlève ます et ajoute たいです : {食|た}べます donne {食|た}べたいです, « j'ai envie de manger » ; {飲|の}みます donne {飲|の}みたいです. La chose visée peut garder を ou prendre が : {水|みず}が{飲|の}みたいです, {水|みず}を{飲|の}みたいです. Ensuite, たい se conjugue comme un adjectif en い : {行|い}きたくないです, « je n'ai pas envie d'y aller » ; {行|い}きたかったです, « j'avais envie d'y aller ».",
+   "trap": "たい dit d'abord ta propre envie, ou demande celle de la personne à qui tu parles. L'affirmer pour quelqu'un d'autre, comme si tu lisais dans ses pensées, sonne étrange : d'ordinaire, on ne le dit pas tel quel. Et たい n'est pas une invitation : pour proposer, c'est 〜ませんか.",
+   "register": "Entre amis, {何|なに}が{食|た}べたいですか est naturel. Avec un professeur ou une personne plus âgée, demander son envie avec たいですか peut sembler direct : propose plutôt, par exemple お{茶|ちゃ}を{飲|の}みませんか.",
    "examples": [
-    "l23-kyou",
-    "l23-mizu",
-    "l23-hanami",
-    "l23-kakigoori"
+    "l23-yakitori",
+    "l23-rainen",
+    "l23-mizu"
    ],
    "refs": [
     "https://www.tofugu.com/japanese-grammar/tai-form/",
-    "https://imabi.org/personal-desire-%ef%bd%9e%e3%81%9f%e3%81%84/"
+    "https://imabi.org/personal-desire-%ef%bd%9e%e3%81%9f%e3%81%84/",
+    "https://guidetojapanese.org/learn/grammar/desire"
    ]
   },
   {
    "grammar": "ga-hoshii",
-   "title": "Vouloir quelque chose : 〜がほしい",
-   "body": "ほしい n'est pas un verbe mais un adjectif en い : il dit qu'une chose est désirée. La chose voulue prend が, comme avec {好|す}きです : {浴衣|ゆかた}がほしいです, « je voudrais un yukata ». Pour « moi aussi », も s'ajoute à la personne : {私|わたし}も{浴衣|ゆかた}がほしいです. ほしい se conjugue comme les autres adjectifs en い : ほしくないです, « je n'en veux pas » ; ほしかったです, « j'en voulais ».",
-   "trap": "« Vouloir une chose » et « vouloir faire » ne se disent pas pareil : {浴衣|ゆかた}がほしいです pour la chose, {浴衣|ゆかた}を{買|か}いたいです pour l'action. Et à un stand, ほしいです dit seulement ton envie : pour commander, on dit d'ordinaire かき氷をください.",
-   "register": "Comme たい, ほしい parle de ton envie, ou de celle de la personne que tu interroges. La phrase est polie grâce à です. Entre amis, {飲|の}み{物|もの}がほしいですね lance l'idée de boire quelque chose sans rien exiger.",
+   "title": "Avoir envie d'une chose : 〜が欲しいです",
+   "body": "{欲|ほ}しい n'est pas un verbe mais un adjectif en い. La chose désirée prend が : {浴衣|ゆかた}が{欲|ほ}しいです, mot à mot « un yukata est désirable ». La négation et le passé sont ceux d'un adjectif : {欲|ほ}しくないです, {欲|ほ}しかったです. Pour demander : {何|なに}が{欲|ほ}しいですか.",
+   "trap": "{欲|ほ}しい vise une chose, pas une action : « j'ai envie de manger » se dit {食|た}べたいです. Comme pour たい, il parle de ton envie, ou interroge celle de ton interlocuteur.",
+   "register": "{欲|ほ}しいです est poli. Avec un professeur ou une personne plus âgée, demander {欲|ほ}しいですか peut sembler trop direct, comme pour たい : {何|なに}がいいですか est plus neutre. Pour acheter ou commander, on dit plutôt 〜をください, ou 〜をお{願|ねが}いします.",
    "examples": [
     "l23-yukata",
-    "l23-nomimono"
+    "l23-gitaa"
    ],
    "refs": [
     "https://imabi.org/want-feeling-i-%ef%bd%9e%e3%81%9f%e3%81%84-%e3%81%bb%e3%81%97%e3%81%84/"
@@ -1034,101 +851,94 @@
   },
   {
    "grammar": "tsumori",
-   "title": "Dire ce qu'on compte faire : 〜つもり",
-   "body": "つもり est un nom qui veut dire « intention ». Devant lui, mets le verbe à la forme du dictionnaire, celle que montrent les fiches de mots : {踊|おど}る → {踊|おど}るつもりです, « je compte danser » ; {行|い}く → {行|い}くつもりです ; {来|く}る → {来|く}るつもりです ; する → するつもりです. Placé devant un nom, le verbe dit de quoi il s'agit : {踊|おど}るつもり, c'est « l'intention de danser ». C'est です, à la fin, qui rend la phrase polie. Pour confirmer, そのつもりです veut dire « c'est bien ce que je compte faire ».",
-   "trap": "つもりです annonce d'ordinaire ta propre intention, ou interroge celle de la personne en face. Pas de ます devant つもり : {踊|おど}りますつもり est faux. Et つもり n'est pas notre futur : c'est une intention déjà réfléchie. Ce que tu décides sur le moment, devant un stand, se dit plutôt avec ます ou ましょう. Un projet tout simple se dit d'ailleurs très bien avec ます seul : {来年|らいねん}も{来|き}ます.",
-   "register": "Avec です, la phrase est polie. La question {来|く}るつもりですか porte sur les intentions ; pour demander simplement si quelqu'un vient, {来|き}ますか suffit.",
+   "title": "Compter faire : 〜つもりです",
+   "body": "Mets le verbe sous sa forme du dictionnaire, celle des fiches ({行|い}く, {食|た}べる, する), puis ajoute つもりです : {海|うみ}に{行|い}くつもりです, « je compte aller à la mer ». Pour demander : {何|なに}をするつもりですか. À la question de Yuki, Léo répond ainsi qu'il compte rester : {来年|らいねん}もいるつもりです.",
+   "trap": "Pas de ます devant つもり : on ne dit pas {行|い}きますつもり. Ne confonds pas non plus envie et intention : {行|い}きたいです, « j'aimerais y aller » ; {行|い}くつもりです, « je compte y aller ». Pour dire qu'on compte ne pas faire quelque chose, il faut une autre forme du verbe, que tu n'as pas encore vue.",
+   "register": "La phrase est polie grâce à です. Avec un professeur ou une personne plus âgée, demander つもりですか peut sembler trop direct, comme pour たい : la question neutre {夏休|なつやす}みは{何|なに}をしますか passe mieux. Et つもり parle surtout de tes intentions ; pour une personne absente, on ajoute d'ordinaire une marque de prudence, que tu verras plus tard.",
    "examples": [
-    "l23-odoru",
-    "l23-rainen",
-    "l23-kuru"
+    "l23-iru-tsumori",
+    "l23-umi",
+    "l23-shourai",
+    "l23-natsu"
    ],
    "refs": [
-    "https://www.tofugu.com/japanese-grammar/tsumori/"
+    "https://www.tofugu.com/japanese-grammar/tsumori/",
+    "https://imabi.org/planning-%ef%bd%9e%e3%81%a4%e3%82%82%e3%82%8a%e3%81%a0/"
    ]
   }
  ],
  "guided": {
-  "sentence": "l23-taiko",
-  "intro": "Yuki te demande ce que tu as envie de faire. Tu veux aller voir les danses. On construit la phrase morceau par morceau.",
+  "sentence": "l23-yakitori",
+  "intro": "Yuki propose une glace pilée. Accepte, et dis que tu as aussi envie de brochettes. On construit la réponse morceau par morceau.",
   "steps": [
    {
-    "upto": 2,
-    "text": "Commence par ce que tu veux voir : {踊|おど}り, « la danse, les danses », puis を."
-   },
-   {
-    "upto": 4,
-    "text": "{見|み}に : « pour voir ». C'est {見|み}ます sans ます, suivi de に."
-   },
-   {
-    "upto": 5,
-    "text": "{行|い}きたい : {行|い}きます sans ます, puis たい. L'envie porte sur « aller »."
+    "upto": 3,
+    "text": "いいですね : « bonne idée ». Tu accueilles d'abord la proposition."
    },
    {
     "upto": 6,
-    "text": "です ferme la phrase poliment."
+    "text": "{焼|や}き{鳥|とり}, puis も : « les brochettes aussi »."
+   },
+   {
+    "upto": 7,
+    "text": "{食|た}べます perd ます et prend たい : {食|た}べたい, « j'ai envie de manger »."
+   },
+   {
+    "upto": 9,
+    "text": "です rend la phrase polie. たい est un adjectif : です peut le suivre."
    }
   ]
  },
  "roleplay": [
   {
    "speaker": "yuki",
-   "sentence": "l23-kyou"
+   "sentence": "l23-nani"
   },
   {
    "exercise": "l23-r1",
-   "speaker": "leo",
-   "sentence": "l23-taiko"
-  },
-  {
-   "speaker": "yuki",
-   "sentence": "l23-nomimono"
-  },
-  {
-   "exercise": "l23-r2",
    "speaker": "leo",
    "sentence": "l23-mizu"
   },
   {
    "speaker": "yuki",
-   "sentence": "l23-kaini"
+   "sentence": "l23-hanabi"
+  },
+  {
+   "exercise": "l23-r2",
+   "speaker": "leo",
+   "sentence": "l23-mitai"
   },
   {
    "speaker": "yuki",
-   "sentence": "l23-rainen"
+   "sentence": "l23-natsu"
   },
   {
    "exercise": "l23-r3",
    "speaker": "leo",
-   "sentence": "l23-kuru"
-  },
-  {
-   "speaker": "yuki",
-   "sentence": "l23-tanoshimi"
+   "sentence": "l23-umi"
   }
  ],
- "able": "Tu sais dire ce que tu as envie de faire ou d'avoir, et annoncer un projet.",
  "exercises": [
   {
    "id": "l23-e1",
    "part": "A",
    "type": "choice",
-   "instruction": "Tu dis à Yuki que tu as envie de manger du {焼|や}き{鳥|とり}. Complète : {焼|や}き{鳥|とり}が＿。",
-   "because": "{食|た}べます sans ます donne {食|た}べ, puis たいです.",
+   "instruction": "Dis à Yuki que tu as envie de boire de l'eau.",
+   "because": "{飲|の}みます perd ます, puis たいです : {飲|の}みたいです.",
    "options": [
     {
-     "text": "{食|た}べるたいです",
+     "text": "水が{飲|の}むたいです。",
      "correct": false,
-     "why": "たい ne se colle pas à la forme du dictionnaire : enlève ます à {食|た}べます."
+     "why": "たい s'accroche à ce qui reste quand on enlève ます : {飲|の}み, et non {飲|の}む."
     },
     {
-     "text": "{食|た}べたいです",
+     "text": "水が飲みたいです。",
      "correct": true
     },
     {
-     "text": "{食|た}べますたいです",
+     "text": "水が欲しいます。",
      "correct": false,
-     "why": "ます disparaît avant たい : {食|た}べ puis たい."
+     "why": "{欲|ほ}しい est un adjectif : il ne prend pas ます, et « boire » a disparu."
     }
    ]
   },
@@ -1136,22 +946,22 @@
    "id": "l23-e2",
    "part": "A",
    "type": "choice",
-   "instruction": "Tu racontes à M. Tanaka : « J'avais envie de voir le feu d'artifice. »",
-   "because": "たい se conjugue comme un adjectif en い : au passé, たかったです.",
+   "instruction": "Dis à Yuki que tu aimerais un kimono.",
+   "because": "Une chose désirée : が, puis {欲|ほ}しいです.",
    "options": [
     {
-     "text": "{花火|はなび}が{見|み}たかったです。",
+     "text": "{着物|きもの}が欲しいます。",
+     "correct": false,
+     "why": "{欲|ほ}しい est un adjectif : il se termine par です, pas par ます."
+    },
+    {
+     "text": "{着物|きもの}を{買|か}います。",
+     "correct": false,
+     "why": "Tu annonces que tu en achètes un : ce n'est pas dire que tu en as envie."
+    },
+    {
+     "text": "{着物|きもの}が欲しいです。",
      "correct": true
-    },
-    {
-     "text": "{花火|はなび}が{見|み}たいでした。",
-     "correct": false,
-     "why": "Le passé se met sur たい lui-même, comme pour un adjectif en い : たかったです, pas たいでした."
-    },
-    {
-     "text": "{花火|はなび}が{見|み}ましたかったです。",
-     "correct": false,
-     "why": "たい s'attache à {見|み}, sans ます ni ました. Seul たい passe au passé."
     }
    ]
   },
@@ -1159,22 +969,22 @@
    "id": "l23-e3",
    "part": "A",
    "type": "choice",
-   "instruction": "Tu aimerais avoir un yukata. Que dis-tu à Yuki ?",
-   "because": "Pour une chose qu'on veut avoir : la chose, が, puis ほしいです.",
+   "instruction": "Tu comptes aller voir le feu d'artifice. Annonce-le.",
+   "because": "Forme du dictionnaire {行|い}く, puis つもりです.",
    "options": [
     {
-     "text": "{浴衣|ゆかた}がたいです。",
+     "text": "花火を見に{行|い}きますつもりです。",
      "correct": false,
-     "why": "たい s'attache à un verbe, pas à un nom."
+     "why": "Devant つもり, le verbe prend sa forme du dictionnaire : {行|い}く."
     },
     {
-     "text": "{浴衣|ゆかた}がほしいます。",
-     "correct": false,
-     "why": "ほしい est un adjectif, pas un verbe : il ne prend pas ます. On ajoute です."
-    },
-    {
-     "text": "{浴衣|ゆかた}がほしいです。",
+     "text": "花火を見に行くつもりです。",
      "correct": true
+    },
+    {
+     "text": "花火を見に{行|い}きたいです。",
+     "correct": false,
+     "why": "La phrase est juste, mais elle dit une envie. Tu veux annoncer un projet."
     }
    ]
   },
@@ -1182,45 +992,51 @@
    "id": "l23-e4",
    "part": "A",
    "type": "choice",
-   "instruction": "Tu as décidé d'aller voir le feu d'artifice. Complète : {花火|はなび}を{見|み}に＿つもりです。",
-   "because": "Devant つもり, le verbe est à la forme du dictionnaire : {行|い}く.",
+   "instruction": "Un ami proche te demande si tu as envie de danser. Réponds franchement que non.",
+   "because": "{踊|おど}ります donne {踊|おど}りたい, qui se nie comme un adjectif. C'est direct : pour décliner une invitation, on dit plutôt ちょっと…….",
    "options": [
     {
-     "text": "{行|い}きます",
+     "text": "{踊|おど}るたくないです。",
      "correct": false,
-     "why": "Pas de ます devant つもり : la politesse est portée par です."
+     "why": "たい s'ajoute à {踊|おど}り, ce qui reste de {踊|おど}ります, et non à {踊|おど}る."
     },
     {
-     "text": "{行|い}く",
+     "text": "{踊|おど}りたいじゃないです。",
+     "correct": false,
+     "why": "たい est un adjectif en い : sa négation est たくないです. じゃないです sert aux noms et aux adjectifs en な."
+    },
+    {
+     "text": "{踊|おど}りたくないです。",
      "correct": true
-    },
-    {
-     "text": "{行|い}って",
-     "correct": false,
-     "why": "La forme en て sert à enchaîner des actions ; elle ne se place pas devant つもり."
     }
    ]
   },
   {
    "id": "l23-e5",
    "part": "A",
-   "type": "choice",
-   "instruction": "À la fête, invite M. Tanaka, ton professeur, à manger des yakitori avec toi.",
-   "because": "ませんか invite l'autre à faire quelque chose avec toi.",
-   "options": [
+   "type": "order",
+   "instruction": "Dis : « Moi aussi, j'aimerais un yukata. » Commence par {私|わたし}も.",
+   "because": "Celui qui désire, puis la chose avec が, puis {欲|ほ}しいです.",
+   "pieces": [
+    "{欲|ほ}しいです",
+    "{私|わたし}も",
+    "{浴衣|ゆかた}が"
+   ],
+   "accepted": [
+    [
+     "{私|わたし}も",
+     "{浴衣|ゆかた}が",
+     "{欲|ほ}しいです"
+    ]
+   ],
+   "mistakes": [
     {
-     "text": "{焼|や}き{鳥|とり}を{食|た}べましたか。",
-     "correct": false,
-     "why": "Tu lui demandes s'il en a mangé : c'est une question sur le passé, pas une invitation."
-    },
-    {
-     "text": "{焼|や}き{鳥|とり}を{食|た}べるつもりです。",
-     "correct": false,
-     "why": "Tu annonces ce que tu comptes faire, toi. Tu ne l'invites pas."
-    },
-    {
-     "text": "{焼|や}き{鳥|とり}を{食|た}べませんか。",
-     "correct": true
+     "order": [
+      "{私|わたし}も",
+      "{欲|ほ}しいです",
+      "{浴衣|ゆかた}が"
+     ],
+     "why": "{欲|ほ}しいです est l'adjectif qui ferme la phrase."
     }
    ]
   },
@@ -1228,24 +1044,24 @@
    "id": "l23-e6",
    "part": "B",
    "type": "choice",
-   "instruction": "Écoute Léo. De quoi a-t-il envie ?",
-   "because": "かき氷が{食|た}べたいです : il a envie d'une glace pilée, parce qu'il fait chaud.",
-   "sentence": "l23-kakigoori",
+   "instruction": "Yuki demande à Léo s'il sera encore au Japon l'an prochain. Écoute la réponse de Léo. Que dit-il ?",
+   "because": "{来年|らいねん}もいるつもりです : il compte y être encore.",
+   "sentence": "l23-iru-tsumori",
    "listen": true,
    "options": [
     {
-     "text": "De boire quelque chose de frais.",
+     "text": "Qu'il a envie de rester, sans avoir rien décidé.",
      "correct": false,
-     "why": "Il ne parle pas de boisson : tu as entendu {食|た}べたい, « envie de manger »."
+     "why": "つもり annonce une intention. Pour une simple envie, il aurait dit いたいです."
     },
     {
-     "text": "De manger une glace pilée.",
+     "text": "Qu'il compte y être encore.",
      "correct": true
     },
     {
-     "text": "De manger des brochettes de poulet.",
+     "text": "Qu'il y était déjà l'an dernier.",
      "correct": false,
-     "why": "Les brochettes se disent {焼|や}き{鳥|とり}. Tu as entendu かき氷."
+     "why": "Tu as entendu {来年|らいねん}, l'an prochain, et non {去年|きょねん}."
     }
    ]
   },
@@ -1253,24 +1069,24 @@
    "id": "l23-e7",
    "part": "B",
    "type": "choice",
-   "instruction": "Écoute Yuki. Que compte-t-elle faire ?",
-   "because": "{花火|はなび}まで{踊|おど}るつもりです : danser jusqu'au feu d'artifice.",
-   "sentence": "l23-odoru",
+   "instruction": "Écoute. Qu'est-ce que la personne compte faire à l'avenir ?",
+   "because": "フランス{語|ご}をもっと{使|つか}うつもりです : se servir davantage du français.",
+   "sentence": "l23-shourai",
    "listen": true,
    "options": [
     {
-     "text": "Danser jusqu'au feu d'artifice.",
+     "text": "Se servir davantage du français.",
      "correct": true
     },
     {
-     "text": "Danser après le feu d'artifice.",
+     "text": "Aller en France.",
      "correct": false,
-     "why": "まで veut dire « jusqu'à » : la danse s'arrête quand le feu d'artifice arrive."
+     "why": "Tu as entendu フランス{語|ご}, la langue, et le verbe {使|つか}う, « se servir de »."
     },
     {
-     "text": "Regarder les autres danser jusqu'à huit heures.",
+     "text": "Se servir moins du français.",
      "correct": false,
-     "why": "Elle dit {踊|おど}る, « danser », et parle d'elle avec {私|わたし}は. {八時|はちじ}から est l'heure du feu d'artifice."
+     "why": "もっと veut dire « davantage »."
     }
    ]
   },
@@ -1278,40 +1094,31 @@
    "id": "l23-e8",
    "part": "B",
    "type": "order",
-   "instruction": "Dis à Yuki : « L'an prochain aussi, je compte venir à la fête. » Commence par {来年|らいねん}も.",
-   "because": "Le lieu avec に, puis le verbe à la forme du dictionnaire, et つもりです à la fin.",
+   "instruction": "Demande à Yuki ce qu'elle compte faire pendant les vacances d'été. Commence par {夏休|なつやす}みは.",
+   "because": "Le thème, la question {何|なに}を, puis する devant つもりですか.",
    "pieces": [
-    "つもりです",
-    "お{祭|まつ}りに",
-    "{来年|らいねん}も",
-    "{来|く}る"
+    "する",
+    "{何|なに}を",
+    "{夏休|なつやす}みは",
+    "つもりですか"
    ],
    "accepted": [
     [
-     "{来年|らいねん}も",
-     "お{祭|まつ}りに",
-     "{来|く}る",
-     "つもりです"
+     "{夏休|なつやす}みは",
+     "{何|なに}を",
+     "する",
+     "つもりですか"
     ]
    ],
    "mistakes": [
     {
      "order": [
-      "{来年|らいねん}も",
-      "お{祭|まつ}りに",
-      "つもりです",
-      "{来|く}る"
+      "{夏休|なつやす}みは",
+      "{何|なに}を",
+      "つもりですか",
+      "する"
      ],
-     "why": "Le verbe se place avant つもり : il dit de quelle intention il s'agit."
-    },
-    {
-     "order": [
-      "{来年|らいねん}も",
-      "{来|く}る",
-      "お{祭|まつ}りに",
-      "つもりです"
-     ],
-     "why": "お{祭|まつ}りに complète {来|く}る : il se place avant le verbe, et rien ne sépare {来|く}る de つもり."
+     "why": "Le verbe se place devant つもり : するつもりですか."
     }
    ]
   },
@@ -1319,40 +1126,31 @@
    "id": "l23-e9",
    "part": "B",
    "type": "order",
-   "instruction": "Dis à Yuki : « Moi aussi, j'ai envie d'aller voir le feu d'artifice. » Commence par {私|わたし}も et suis l'ordre de base.",
-   "because": "Ce qu'on voit avec を, puis {見|み}に pour le but, et {行|い}きたいです à la fin.",
+   "instruction": "Dis : « J'ai envie de revenir à cette fête l'an prochain aussi. » Commence par {来年|らいねん}も.",
+   "because": "Le moment, puis le lieu avec に, puis {来|き}たいです.",
    "pieces": [
-    "{見|み}に",
-    "{行|い}きたいです",
-    "{私|わたし}も",
-    "{花火|はなび}を"
+    "お{祭|まつ}りに",
+    "この",
+    "{来|き}たいです",
+    "{来年|らいねん}も"
    ],
    "accepted": [
     [
-     "{私|わたし}も",
-     "{花火|はなび}を",
-     "{見|み}に",
-     "{行|い}きたいです"
+     "{来年|らいねん}も",
+     "この",
+     "お{祭|まつ}りに",
+     "{来|き}たいです"
     ]
    ],
    "mistakes": [
     {
      "order": [
-      "{私|わたし}も",
-      "{見|み}に",
-      "{花火|はなび}を",
-      "{行|い}きたいです"
+      "{来年|らいねん}も",
+      "お{祭|まつ}りに",
+      "この",
+      "{来|き}たいです"
      ],
-     "why": "{花火|はなび}を est ce qu'on voit : il se place avant {見|み}に."
-    },
-    {
-     "order": [
-      "{私|わたし}も",
-      "{行|い}きたいです",
-      "{花火|はなび}を",
-      "{見|み}に"
-     ],
-     "why": "{行|い}きたいです ferme la phrase ; le but se place avant lui."
+     "why": "この se place devant le nom : このお{祭|まつ}り."
     }
    ]
   },
@@ -1360,24 +1158,182 @@
    "id": "l23-e10",
    "part": "B",
    "type": "input",
-   "instruction": "Écoute et écris ce que tu entends.",
-   "because": "{水|みず}が{飲|の}みたいです : {飲|の}みます sans ます, puis たい.",
-   "sentence": "l23-mizu",
-   "listen": true,
+   "instruction": "Yuki te demande : {何|なに}が{食|た}べたいですか。 Réponds que tu as envie de brochettes de poulet, avec {食|た}べたい.",
+   "because": "{焼|や}き{鳥|とり}が{食|た}べたいです. Avec を, c'est juste aussi.",
    "accepted": [
-    "水が飲みたいです",
-    "水がのみたいです",
-    "みずが飲みたいです",
-    "みずがのみたいです"
+    "私は焼き鳥が食べたいですよ",
+    "私は焼き鳥が食べたいです",
+    "私は焼き鳥がたべたいですよ",
+    "私は焼き鳥がたべたいです",
+    "私は焼き鳥を食べたいですよ",
+    "私は焼き鳥を食べたいです",
+    "私は焼き鳥をたべたいですよ",
+    "私は焼き鳥をたべたいです",
+    "私は焼鳥が食べたいですよ",
+    "私は焼鳥が食べたいです",
+    "私は焼鳥がたべたいですよ",
+    "私は焼鳥がたべたいです",
+    "私は焼鳥を食べたいですよ",
+    "私は焼鳥を食べたいです",
+    "私は焼鳥をたべたいですよ",
+    "私は焼鳥をたべたいです",
+    "私は焼きとりが食べたいですよ",
+    "私は焼きとりが食べたいです",
+    "私は焼きとりがたべたいですよ",
+    "私は焼きとりがたべたいです",
+    "私は焼きとりを食べたいですよ",
+    "私は焼きとりを食べたいです",
+    "私は焼きとりをたべたいですよ",
+    "私は焼きとりをたべたいです",
+    "私はやきとりが食べたいですよ",
+    "私はやきとりが食べたいです",
+    "私はやきとりがたべたいですよ",
+    "私はやきとりがたべたいです",
+    "私はやきとりを食べたいですよ",
+    "私はやきとりを食べたいです",
+    "私はやきとりをたべたいですよ",
+    "私はやきとりをたべたいです",
+    "わたしは焼き鳥が食べたいですよ",
+    "わたしは焼き鳥が食べたいです",
+    "わたしは焼き鳥がたべたいですよ",
+    "わたしは焼き鳥がたべたいです",
+    "わたしは焼き鳥を食べたいですよ",
+    "わたしは焼き鳥を食べたいです",
+    "わたしは焼き鳥をたべたいですよ",
+    "わたしは焼き鳥をたべたいです",
+    "わたしは焼鳥が食べたいですよ",
+    "わたしは焼鳥が食べたいです",
+    "わたしは焼鳥がたべたいですよ",
+    "わたしは焼鳥がたべたいです",
+    "わたしは焼鳥を食べたいですよ",
+    "わたしは焼鳥を食べたいです",
+    "わたしは焼鳥をたべたいですよ",
+    "わたしは焼鳥をたべたいです",
+    "わたしは焼きとりが食べたいですよ",
+    "わたしは焼きとりが食べたいです",
+    "わたしは焼きとりがたべたいですよ",
+    "わたしは焼きとりがたべたいです",
+    "わたしは焼きとりを食べたいですよ",
+    "わたしは焼きとりを食べたいです",
+    "わたしは焼きとりをたべたいですよ",
+    "わたしは焼きとりをたべたいです",
+    "わたしはやきとりが食べたいですよ",
+    "わたしはやきとりが食べたいです",
+    "わたしはやきとりがたべたいですよ",
+    "わたしはやきとりがたべたいです",
+    "わたしはやきとりを食べたいですよ",
+    "わたしはやきとりを食べたいです",
+    "わたしはやきとりをたべたいですよ",
+    "わたしはやきとりをたべたいです",
+    "僕は焼き鳥が食べたいですよ",
+    "僕は焼き鳥が食べたいです",
+    "僕は焼き鳥がたべたいですよ",
+    "僕は焼き鳥がたべたいです",
+    "僕は焼き鳥を食べたいですよ",
+    "僕は焼き鳥を食べたいです",
+    "僕は焼き鳥をたべたいですよ",
+    "僕は焼き鳥をたべたいです",
+    "僕は焼鳥が食べたいですよ",
+    "僕は焼鳥が食べたいです",
+    "僕は焼鳥がたべたいですよ",
+    "僕は焼鳥がたべたいです",
+    "僕は焼鳥を食べたいですよ",
+    "僕は焼鳥を食べたいです",
+    "僕は焼鳥をたべたいですよ",
+    "僕は焼鳥をたべたいです",
+    "僕は焼きとりが食べたいですよ",
+    "僕は焼きとりが食べたいです",
+    "僕は焼きとりがたべたいですよ",
+    "僕は焼きとりがたべたいです",
+    "僕は焼きとりを食べたいですよ",
+    "僕は焼きとりを食べたいです",
+    "僕は焼きとりをたべたいですよ",
+    "僕は焼きとりをたべたいです",
+    "僕はやきとりが食べたいですよ",
+    "僕はやきとりが食べたいです",
+    "僕はやきとりがたべたいですよ",
+    "僕はやきとりがたべたいです",
+    "僕はやきとりを食べたいですよ",
+    "僕はやきとりを食べたいです",
+    "僕はやきとりをたべたいですよ",
+    "僕はやきとりをたべたいです",
+    "ぼくは焼き鳥が食べたいですよ",
+    "ぼくは焼き鳥が食べたいです",
+    "ぼくは焼き鳥がたべたいですよ",
+    "ぼくは焼き鳥がたべたいです",
+    "ぼくは焼き鳥を食べたいですよ",
+    "ぼくは焼き鳥を食べたいです",
+    "ぼくは焼き鳥をたべたいですよ",
+    "ぼくは焼き鳥をたべたいです",
+    "ぼくは焼鳥が食べたいですよ",
+    "ぼくは焼鳥が食べたいです",
+    "ぼくは焼鳥がたべたいですよ",
+    "ぼくは焼鳥がたべたいです",
+    "ぼくは焼鳥を食べたいですよ",
+    "ぼくは焼鳥を食べたいです",
+    "ぼくは焼鳥をたべたいですよ",
+    "ぼくは焼鳥をたべたいです",
+    "ぼくは焼きとりが食べたいですよ",
+    "ぼくは焼きとりが食べたいです",
+    "ぼくは焼きとりがたべたいですよ",
+    "ぼくは焼きとりがたべたいです",
+    "ぼくは焼きとりを食べたいですよ",
+    "ぼくは焼きとりを食べたいです",
+    "ぼくは焼きとりをたべたいですよ",
+    "ぼくは焼きとりをたべたいです",
+    "ぼくはやきとりが食べたいですよ",
+    "ぼくはやきとりが食べたいです",
+    "ぼくはやきとりがたべたいですよ",
+    "ぼくはやきとりがたべたいです",
+    "ぼくはやきとりを食べたいですよ",
+    "ぼくはやきとりを食べたいです",
+    "ぼくはやきとりをたべたいですよ",
+    "ぼくはやきとりをたべたいです",
+    "焼き鳥が食べたいですよ",
+    "焼き鳥が食べたいです",
+    "焼き鳥がたべたいですよ",
+    "焼き鳥がたべたいです",
+    "焼き鳥を食べたいですよ",
+    "焼き鳥を食べたいです",
+    "焼き鳥をたべたいですよ",
+    "焼き鳥をたべたいです",
+    "焼鳥が食べたいですよ",
+    "焼鳥が食べたいです",
+    "焼鳥がたべたいですよ",
+    "焼鳥がたべたいです",
+    "焼鳥を食べたいですよ",
+    "焼鳥を食べたいです",
+    "焼鳥をたべたいですよ",
+    "焼鳥をたべたいです",
+    "焼きとりが食べたいですよ",
+    "焼きとりが食べたいです",
+    "焼きとりがたべたいですよ",
+    "焼きとりがたべたいです",
+    "焼きとりを食べたいですよ",
+    "焼きとりを食べたいです",
+    "焼きとりをたべたいですよ",
+    "焼きとりをたべたいです",
+    "やきとりが食べたいですよ",
+    "やきとりが食べたいです",
+    "やきとりがたべたいですよ",
+    "やきとりがたべたいです",
+    "やきとりを食べたいですよ",
+    "やきとりを食べたいです",
+    "やきとりをたべたいですよ",
+    "やきとりをたべたいです"
    ],
    "mistakes": [
     {
-     "text": "水が飲みたいですか",
-     "why": "Écoute la fin : ce n'est pas une question, il n'y a pas de か."
+     "text": "焼き鳥が食べるたいです",
+     "why": "たい s'ajoute à {食|た}べ, sans る : {食|た}べたい."
     },
     {
-     "text": "水が飲みたくないです",
-     "why": "Tu as écrit « je n'ai pas envie ». La phrase entendue est affirmative."
+     "text": "焼き鳥が欲しいです",
+     "why": "La phrase dit que tu veux des brochettes. On te demande ici d'employer {食|た}べたい."
+    },
+    {
+     "text": "焼き鳥を食べます",
+     "why": "Tu annonces que tu vas en manger : l'envie n'est pas dite."
     }
    ]
   },
@@ -1385,492 +1341,902 @@
    "id": "l23-e11",
    "part": "B",
    "type": "input",
-   "instruction": "Yuki t'interroge sur tes projets d'avenir. Dis-lui : « Plus tard, j'ai envie de travailler au Japon. » Dis-le comme une envie.",
-   "because": "{将来|しょうらい}, « plus tard », puis le lieu avec で, et {働|はたら}きます sans ます suivi de たいです.",
+   "instruction": "Dis que tu comptes travailler au Japon, avec つもり.",
+   "because": "{働|はたら}く, à la forme du dictionnaire, puis つもりです.",
    "accepted": [
-    "将来は日本で働きたいです",
-    "将来は日本ではたらきたいです",
-    "将来は日本で仕事がしたいです",
-    "将来は日本で仕事をしたいです",
-    "将来は日本で仕事したいです",
-    "将来は日本でしごとがしたいです",
-    "将来は日本でしごとをしたいです",
-    "将来は日本でしごとしたいです",
-    "将来はにほんで働きたいです",
-    "将来はにほんではたらきたいです",
-    "将来はにほんで仕事がしたいです",
-    "将来はにほんで仕事をしたいです",
-    "将来はにほんで仕事したいです",
-    "将来はにほんでしごとがしたいです",
-    "将来はにほんでしごとをしたいです",
-    "将来はにほんでしごとしたいです",
-    "しょうらいは日本で働きたいです",
-    "しょうらいは日本ではたらきたいです",
-    "しょうらいは日本で仕事がしたいです",
-    "しょうらいは日本で仕事をしたいです",
-    "しょうらいは日本で仕事したいです",
-    "しょうらいは日本でしごとがしたいです",
-    "しょうらいは日本でしごとをしたいです",
-    "しょうらいは日本でしごとしたいです",
-    "しょうらいはにほんで働きたいです",
-    "しょうらいはにほんではたらきたいです",
-    "しょうらいはにほんで仕事がしたいです",
-    "しょうらいはにほんで仕事をしたいです",
-    "しょうらいはにほんで仕事したいです",
-    "しょうらいはにほんでしごとがしたいです",
-    "しょうらいはにほんでしごとをしたいです",
-    "しょうらいはにほんでしごとしたいです",
-    "将来日本で働きたいです",
-    "将来日本ではたらきたいです",
-    "将来日本で仕事がしたいです",
-    "将来日本で仕事をしたいです",
-    "将来日本で仕事したいです",
-    "将来日本でしごとがしたいです",
-    "将来日本でしごとをしたいです",
-    "将来日本でしごとしたいです",
-    "将来にほんで働きたいです",
-    "将来にほんではたらきたいです",
-    "将来にほんで仕事がしたいです",
-    "将来にほんで仕事をしたいです",
-    "将来にほんで仕事したいです",
-    "将来にほんでしごとがしたいです",
-    "将来にほんでしごとをしたいです",
-    "将来にほんでしごとしたいです",
-    "しょうらい日本で働きたいです",
-    "しょうらい日本ではたらきたいです",
-    "しょうらい日本で仕事がしたいです",
-    "しょうらい日本で仕事をしたいです",
-    "しょうらい日本で仕事したいです",
-    "しょうらい日本でしごとがしたいです",
-    "しょうらい日本でしごとをしたいです",
-    "しょうらい日本でしごとしたいです",
-    "しょうらいにほんで働きたいです",
-    "しょうらいにほんではたらきたいです",
-    "しょうらいにほんで仕事がしたいです",
-    "しょうらいにほんで仕事をしたいです",
-    "しょうらいにほんで仕事したいです",
-    "しょうらいにほんでしごとがしたいです",
-    "しょうらいにほんでしごとをしたいです",
-    "しょうらいにほんでしごとしたいです",
-    "私は将来は日本で働きたいです",
-    "私は将来は日本ではたらきたいです",
-    "私は将来は日本で仕事がしたいです",
-    "私は将来は日本で仕事をしたいです",
-    "私は将来は日本で仕事したいです",
-    "私は将来は日本でしごとがしたいです",
-    "私は将来は日本でしごとをしたいです",
-    "私は将来は日本でしごとしたいです",
-    "私は将来はにほんで働きたいです",
-    "私は将来はにほんではたらきたいです",
-    "私は将来はにほんで仕事がしたいです",
-    "私は将来はにほんで仕事をしたいです",
-    "私は将来はにほんで仕事したいです",
-    "私は将来はにほんでしごとがしたいです",
-    "私は将来はにほんでしごとをしたいです",
-    "私は将来はにほんでしごとしたいです",
-    "私はしょうらいは日本で働きたいです",
-    "私はしょうらいは日本ではたらきたいです",
-    "私はしょうらいは日本で仕事がしたいです",
-    "私はしょうらいは日本で仕事をしたいです",
-    "私はしょうらいは日本で仕事したいです",
-    "私はしょうらいは日本でしごとがしたいです",
-    "私はしょうらいは日本でしごとをしたいです",
-    "私はしょうらいは日本でしごとしたいです",
-    "私はしょうらいはにほんで働きたいです",
-    "私はしょうらいはにほんではたらきたいです",
-    "私はしょうらいはにほんで仕事がしたいです",
-    "私はしょうらいはにほんで仕事をしたいです",
-    "私はしょうらいはにほんで仕事したいです",
-    "私はしょうらいはにほんでしごとがしたいです",
-    "私はしょうらいはにほんでしごとをしたいです",
-    "私はしょうらいはにほんでしごとしたいです",
-    "私は将来日本で働きたいです",
-    "私は将来日本ではたらきたいです",
-    "私は将来日本で仕事がしたいです",
-    "私は将来日本で仕事をしたいです",
-    "私は将来日本で仕事したいです",
-    "私は将来日本でしごとがしたいです",
-    "私は将来日本でしごとをしたいです",
-    "私は将来日本でしごとしたいです",
-    "私は将来にほんで働きたいです",
-    "私は将来にほんではたらきたいです",
-    "私は将来にほんで仕事がしたいです",
-    "私は将来にほんで仕事をしたいです",
-    "私は将来にほんで仕事したいです",
-    "私は将来にほんでしごとがしたいです",
-    "私は将来にほんでしごとをしたいです",
-    "私は将来にほんでしごとしたいです",
-    "私はしょうらい日本で働きたいです",
-    "私はしょうらい日本ではたらきたいです",
-    "私はしょうらい日本で仕事がしたいです",
-    "私はしょうらい日本で仕事をしたいです",
-    "私はしょうらい日本で仕事したいです",
-    "私はしょうらい日本でしごとがしたいです",
-    "私はしょうらい日本でしごとをしたいです",
-    "私はしょうらい日本でしごとしたいです",
-    "私はしょうらいにほんで働きたいです",
-    "私はしょうらいにほんではたらきたいです",
-    "私はしょうらいにほんで仕事がしたいです",
-    "私はしょうらいにほんで仕事をしたいです",
-    "私はしょうらいにほんで仕事したいです",
-    "私はしょうらいにほんでしごとがしたいです",
-    "私はしょうらいにほんでしごとをしたいです",
-    "私はしょうらいにほんでしごとしたいです",
-    "わたしは将来は日本で働きたいです",
-    "わたしは将来は日本ではたらきたいです",
-    "わたしは将来は日本で仕事がしたいです",
-    "わたしは将来は日本で仕事をしたいです",
-    "わたしは将来は日本で仕事したいです",
-    "わたしは将来は日本でしごとがしたいです",
-    "わたしは将来は日本でしごとをしたいです",
-    "わたしは将来は日本でしごとしたいです",
-    "わたしは将来はにほんで働きたいです",
-    "わたしは将来はにほんではたらきたいです",
-    "わたしは将来はにほんで仕事がしたいです",
-    "わたしは将来はにほんで仕事をしたいです",
-    "わたしは将来はにほんで仕事したいです",
-    "わたしは将来はにほんでしごとがしたいです",
-    "わたしは将来はにほんでしごとをしたいです",
-    "わたしは将来はにほんでしごとしたいです",
-    "わたしはしょうらいは日本で働きたいです",
-    "わたしはしょうらいは日本ではたらきたいです",
-    "わたしはしょうらいは日本で仕事がしたいです",
-    "わたしはしょうらいは日本で仕事をしたいです",
-    "わたしはしょうらいは日本で仕事したいです",
-    "わたしはしょうらいは日本でしごとがしたいです",
-    "わたしはしょうらいは日本でしごとをしたいです",
-    "わたしはしょうらいは日本でしごとしたいです",
-    "わたしはしょうらいはにほんで働きたいです",
-    "わたしはしょうらいはにほんではたらきたいです",
-    "わたしはしょうらいはにほんで仕事がしたいです",
-    "わたしはしょうらいはにほんで仕事をしたいです",
-    "わたしはしょうらいはにほんで仕事したいです",
-    "わたしはしょうらいはにほんでしごとがしたいです",
-    "わたしはしょうらいはにほんでしごとをしたいです",
-    "わたしはしょうらいはにほんでしごとしたいです",
-    "わたしは将来日本で働きたいです",
-    "わたしは将来日本ではたらきたいです",
-    "わたしは将来日本で仕事がしたいです",
-    "わたしは将来日本で仕事をしたいです",
-    "わたしは将来日本で仕事したいです",
-    "わたしは将来日本でしごとがしたいです",
-    "わたしは将来日本でしごとをしたいです",
-    "わたしは将来日本でしごとしたいです",
-    "わたしは将来にほんで働きたいです",
-    "わたしは将来にほんではたらきたいです",
-    "わたしは将来にほんで仕事がしたいです",
-    "わたしは将来にほんで仕事をしたいです",
-    "わたしは将来にほんで仕事したいです",
-    "わたしは将来にほんでしごとがしたいです",
-    "わたしは将来にほんでしごとをしたいです",
-    "わたしは将来にほんでしごとしたいです",
-    "わたしはしょうらい日本で働きたいです",
-    "わたしはしょうらい日本ではたらきたいです",
-    "わたしはしょうらい日本で仕事がしたいです",
-    "わたしはしょうらい日本で仕事をしたいです",
-    "わたしはしょうらい日本で仕事したいです",
-    "わたしはしょうらい日本でしごとがしたいです",
-    "わたしはしょうらい日本でしごとをしたいです",
-    "わたしはしょうらい日本でしごとしたいです",
-    "わたしはしょうらいにほんで働きたいです",
-    "わたしはしょうらいにほんではたらきたいです",
-    "わたしはしょうらいにほんで仕事がしたいです",
-    "わたしはしょうらいにほんで仕事をしたいです",
-    "わたしはしょうらいにほんで仕事したいです",
-    "わたしはしょうらいにほんでしごとがしたいです",
-    "わたしはしょうらいにほんでしごとをしたいです",
-    "わたしはしょうらいにほんでしごとしたいです",
-    "僕は将来は日本で働きたいです",
-    "僕は将来は日本ではたらきたいです",
-    "僕は将来は日本で仕事がしたいです",
-    "僕は将来は日本で仕事をしたいです",
-    "僕は将来は日本で仕事したいです",
-    "僕は将来は日本でしごとがしたいです",
-    "僕は将来は日本でしごとをしたいです",
-    "僕は将来は日本でしごとしたいです",
-    "僕は将来はにほんで働きたいです",
-    "僕は将来はにほんではたらきたいです",
-    "僕は将来はにほんで仕事がしたいです",
-    "僕は将来はにほんで仕事をしたいです",
-    "僕は将来はにほんで仕事したいです",
-    "僕は将来はにほんでしごとがしたいです",
-    "僕は将来はにほんでしごとをしたいです",
-    "僕は将来はにほんでしごとしたいです",
-    "僕はしょうらいは日本で働きたいです",
-    "僕はしょうらいは日本ではたらきたいです",
-    "僕はしょうらいは日本で仕事がしたいです",
-    "僕はしょうらいは日本で仕事をしたいです",
-    "僕はしょうらいは日本で仕事したいです",
-    "僕はしょうらいは日本でしごとがしたいです",
-    "僕はしょうらいは日本でしごとをしたいです",
-    "僕はしょうらいは日本でしごとしたいです",
-    "僕はしょうらいはにほんで働きたいです",
-    "僕はしょうらいはにほんではたらきたいです",
-    "僕はしょうらいはにほんで仕事がしたいです",
-    "僕はしょうらいはにほんで仕事をしたいです",
-    "僕はしょうらいはにほんで仕事したいです",
-    "僕はしょうらいはにほんでしごとがしたいです",
-    "僕はしょうらいはにほんでしごとをしたいです",
-    "僕はしょうらいはにほんでしごとしたいです",
-    "僕は将来日本で働きたいです",
-    "僕は将来日本ではたらきたいです",
-    "僕は将来日本で仕事がしたいです",
-    "僕は将来日本で仕事をしたいです",
-    "僕は将来日本で仕事したいです",
-    "僕は将来日本でしごとがしたいです",
-    "僕は将来日本でしごとをしたいです",
-    "僕は将来日本でしごとしたいです",
-    "僕は将来にほんで働きたいです",
-    "僕は将来にほんではたらきたいです",
-    "僕は将来にほんで仕事がしたいです",
-    "僕は将来にほんで仕事をしたいです",
-    "僕は将来にほんで仕事したいです",
-    "僕は将来にほんでしごとがしたいです",
-    "僕は将来にほんでしごとをしたいです",
-    "僕は将来にほんでしごとしたいです",
-    "僕はしょうらい日本で働きたいです",
-    "僕はしょうらい日本ではたらきたいです",
-    "僕はしょうらい日本で仕事がしたいです",
-    "僕はしょうらい日本で仕事をしたいです",
-    "僕はしょうらい日本で仕事したいです",
-    "僕はしょうらい日本でしごとがしたいです",
-    "僕はしょうらい日本でしごとをしたいです",
-    "僕はしょうらい日本でしごとしたいです",
-    "僕はしょうらいにほんで働きたいです",
-    "僕はしょうらいにほんではたらきたいです",
-    "僕はしょうらいにほんで仕事がしたいです",
-    "僕はしょうらいにほんで仕事をしたいです",
-    "僕はしょうらいにほんで仕事したいです",
-    "僕はしょうらいにほんでしごとがしたいです",
-    "僕はしょうらいにほんでしごとをしたいです",
-    "僕はしょうらいにほんでしごとしたいです",
-    "ぼくは将来は日本で働きたいです",
-    "ぼくは将来は日本ではたらきたいです",
-    "ぼくは将来は日本で仕事がしたいです",
-    "ぼくは将来は日本で仕事をしたいです",
-    "ぼくは将来は日本で仕事したいです",
-    "ぼくは将来は日本でしごとがしたいです",
-    "ぼくは将来は日本でしごとをしたいです",
-    "ぼくは将来は日本でしごとしたいです",
-    "ぼくは将来はにほんで働きたいです",
-    "ぼくは将来はにほんではたらきたいです",
-    "ぼくは将来はにほんで仕事がしたいです",
-    "ぼくは将来はにほんで仕事をしたいです",
-    "ぼくは将来はにほんで仕事したいです",
-    "ぼくは将来はにほんでしごとがしたいです",
-    "ぼくは将来はにほんでしごとをしたいです",
-    "ぼくは将来はにほんでしごとしたいです",
-    "ぼくはしょうらいは日本で働きたいです",
-    "ぼくはしょうらいは日本ではたらきたいです",
-    "ぼくはしょうらいは日本で仕事がしたいです",
-    "ぼくはしょうらいは日本で仕事をしたいです",
-    "ぼくはしょうらいは日本で仕事したいです",
-    "ぼくはしょうらいは日本でしごとがしたいです",
-    "ぼくはしょうらいは日本でしごとをしたいです",
-    "ぼくはしょうらいは日本でしごとしたいです",
-    "ぼくはしょうらいはにほんで働きたいです",
-    "ぼくはしょうらいはにほんではたらきたいです",
-    "ぼくはしょうらいはにほんで仕事がしたいです",
-    "ぼくはしょうらいはにほんで仕事をしたいです",
-    "ぼくはしょうらいはにほんで仕事したいです",
-    "ぼくはしょうらいはにほんでしごとがしたいです",
-    "ぼくはしょうらいはにほんでしごとをしたいです",
-    "ぼくはしょうらいはにほんでしごとしたいです",
-    "ぼくは将来日本で働きたいです",
-    "ぼくは将来日本ではたらきたいです",
-    "ぼくは将来日本で仕事がしたいです",
-    "ぼくは将来日本で仕事をしたいです",
-    "ぼくは将来日本で仕事したいです",
-    "ぼくは将来日本でしごとがしたいです",
-    "ぼくは将来日本でしごとをしたいです",
-    "ぼくは将来日本でしごとしたいです",
-    "ぼくは将来にほんで働きたいです",
-    "ぼくは将来にほんではたらきたいです",
-    "ぼくは将来にほんで仕事がしたいです",
-    "ぼくは将来にほんで仕事をしたいです",
-    "ぼくは将来にほんで仕事したいです",
-    "ぼくは将来にほんでしごとがしたいです",
-    "ぼくは将来にほんでしごとをしたいです",
-    "ぼくは将来にほんでしごとしたいです",
-    "ぼくはしょうらい日本で働きたいです",
-    "ぼくはしょうらい日本ではたらきたいです",
-    "ぼくはしょうらい日本で仕事がしたいです",
-    "ぼくはしょうらい日本で仕事をしたいです",
-    "ぼくはしょうらい日本で仕事したいです",
-    "ぼくはしょうらい日本でしごとがしたいです",
-    "ぼくはしょうらい日本でしごとをしたいです",
-    "ぼくはしょうらい日本でしごとしたいです",
-    "ぼくはしょうらいにほんで働きたいです",
-    "ぼくはしょうらいにほんではたらきたいです",
-    "ぼくはしょうらいにほんで仕事がしたいです",
-    "ぼくはしょうらいにほんで仕事をしたいです",
-    "ぼくはしょうらいにほんで仕事したいです",
-    "ぼくはしょうらいにほんでしごとがしたいです",
-    "ぼくはしょうらいにほんでしごとをしたいです",
-    "ぼくはしょうらいにほんでしごとしたいです",
-    "将来は私は日本で働きたいです",
-    "将来は私は日本ではたらきたいです",
-    "将来は私はにほんで働きたいです",
-    "将来は私はにほんではたらきたいです",
-    "将来はわたしは日本で働きたいです",
-    "将来はわたしは日本ではたらきたいです",
-    "将来はわたしはにほんで働きたいです",
-    "将来はわたしはにほんではたらきたいです",
-    "将来は僕は日本で働きたいです",
-    "将来は僕は日本ではたらきたいです",
-    "将来は僕はにほんで働きたいです",
-    "将来は僕はにほんではたらきたいです",
-    "将来はぼくは日本で働きたいです",
-    "将来はぼくは日本ではたらきたいです",
-    "将来はぼくはにほんで働きたいです",
-    "将来はぼくはにほんではたらきたいです",
-    "しょうらいは私は日本で働きたいです",
-    "しょうらいは私は日本ではたらきたいです",
-    "しょうらいは私はにほんで働きたいです",
-    "しょうらいは私はにほんではたらきたいです",
-    "しょうらいはわたしは日本で働きたいです",
-    "しょうらいはわたしは日本ではたらきたいです",
-    "しょうらいはわたしはにほんで働きたいです",
-    "しょうらいはわたしはにほんではたらきたいです",
-    "しょうらいは僕は日本で働きたいです",
-    "しょうらいは僕は日本ではたらきたいです",
-    "しょうらいは僕はにほんで働きたいです",
-    "しょうらいは僕はにほんではたらきたいです",
-    "しょうらいはぼくは日本で働きたいです",
-    "しょうらいはぼくは日本ではたらきたいです",
-    "しょうらいはぼくはにほんで働きたいです",
-    "しょうらいはぼくはにほんではたらきたいです",
-    "将来私は日本で働きたいです",
-    "将来私は日本ではたらきたいです",
-    "将来私はにほんで働きたいです",
-    "将来私はにほんではたらきたいです",
-    "将来わたしは日本で働きたいです",
-    "将来わたしは日本ではたらきたいです",
-    "将来わたしはにほんで働きたいです",
-    "将来わたしはにほんではたらきたいです",
-    "将来僕は日本で働きたいです",
-    "将来僕は日本ではたらきたいです",
-    "将来僕はにほんで働きたいです",
-    "将来僕はにほんではたらきたいです",
-    "将来ぼくは日本で働きたいです",
-    "将来ぼくは日本ではたらきたいです",
-    "将来ぼくはにほんで働きたいです",
-    "将来ぼくはにほんではたらきたいです",
-    "しょうらい私は日本で働きたいです",
-    "しょうらい私は日本ではたらきたいです",
-    "しょうらい私はにほんで働きたいです",
-    "しょうらい私はにほんではたらきたいです",
-    "しょうらいわたしは日本で働きたいです",
-    "しょうらいわたしは日本ではたらきたいです",
-    "しょうらいわたしはにほんで働きたいです",
-    "しょうらいわたしはにほんではたらきたいです",
-    "しょうらい僕は日本で働きたいです",
-    "しょうらい僕は日本ではたらきたいです",
-    "しょうらい僕はにほんで働きたいです",
-    "しょうらい僕はにほんではたらきたいです",
-    "しょうらいぼくは日本で働きたいです",
-    "しょうらいぼくは日本ではたらきたいです",
-    "しょうらいぼくはにほんで働きたいです",
-    "しょうらいぼくはにほんではたらきたいです",
-    "いつか日本で働きたいです",
-    "いつか日本ではたらきたいです",
-    "いつか日本で仕事をしたいです",
-    "いつか日本で仕事がしたいです",
-    "いつか日本で仕事したいです",
-    "いつかにほんで働きたいです",
-    "いつかにほんではたらきたいです",
-    "いつかにほんで仕事をしたいです",
-    "いつかにほんで仕事がしたいです",
-    "いつかにほんで仕事したいです",
-    "私はいつか日本で働きたいです",
-    "私はいつか日本ではたらきたいです",
-    "私はいつか日本で仕事をしたいです",
-    "私はいつか日本で仕事がしたいです",
-    "私はいつか日本で仕事したいです",
-    "私はいつかにほんで働きたいです",
-    "私はいつかにほんではたらきたいです",
-    "私はいつかにほんで仕事をしたいです",
-    "私はいつかにほんで仕事がしたいです",
-    "私はいつかにほんで仕事したいです",
-    "わたしはいつか日本で働きたいです",
-    "わたしはいつか日本ではたらきたいです",
-    "わたしはいつか日本で仕事をしたいです",
-    "わたしはいつか日本で仕事がしたいです",
-    "わたしはいつか日本で仕事したいです",
-    "わたしはいつかにほんで働きたいです",
-    "わたしはいつかにほんではたらきたいです",
-    "わたしはいつかにほんで仕事をしたいです",
-    "わたしはいつかにほんで仕事がしたいです",
-    "わたしはいつかにほんで仕事したいです",
-    "僕はいつか日本で働きたいです",
-    "僕はいつか日本ではたらきたいです",
-    "僕はいつか日本で仕事をしたいです",
-    "僕はいつか日本で仕事がしたいです",
-    "僕はいつか日本で仕事したいです",
-    "僕はいつかにほんで働きたいです",
-    "僕はいつかにほんではたらきたいです",
-    "僕はいつかにほんで仕事をしたいです",
-    "僕はいつかにほんで仕事がしたいです",
-    "僕はいつかにほんで仕事したいです",
-    "ぼくはいつか日本で働きたいです",
-    "ぼくはいつか日本ではたらきたいです",
-    "ぼくはいつか日本で仕事をしたいです",
-    "ぼくはいつか日本で仕事がしたいです",
-    "ぼくはいつか日本で仕事したいです",
-    "ぼくはいつかにほんで働きたいです",
-    "ぼくはいつかにほんではたらきたいです",
-    "ぼくはいつかにほんで仕事をしたいです",
-    "ぼくはいつかにほんで仕事がしたいです",
-    "ぼくはいつかにほんで仕事したいです",
-    "将来日本で働きたいと思います",
-    "将来日本で働きたいとおもいます",
-    "将来日本で働きたいと思っています",
-    "将来日本で働きたいとおもっています",
-    "将来日本ではたらきたいと思います",
-    "将来日本ではたらきたいとおもいます",
-    "将来日本ではたらきたいと思っています",
-    "将来日本ではたらきたいとおもっています",
-    "将来にほんで働きたいと思います",
-    "将来にほんで働きたいとおもいます",
-    "将来にほんで働きたいと思っています",
-    "将来にほんで働きたいとおもっています",
-    "将来にほんではたらきたいと思います",
-    "将来にほんではたらきたいとおもいます",
-    "将来にほんではたらきたいと思っています",
-    "将来にほんではたらきたいとおもっています",
-    "将来は日本で働きたいと思います",
-    "将来は日本で働きたいとおもいます",
-    "将来は日本で働きたいと思っています",
-    "将来は日本で働きたいとおもっています",
-    "将来は日本ではたらきたいと思います",
-    "将来は日本ではたらきたいとおもいます",
-    "将来は日本ではたらきたいと思っています",
-    "将来は日本ではたらきたいとおもっています",
-    "将来はにほんで働きたいと思います",
-    "将来はにほんで働きたいとおもいます",
-    "将来はにほんで働きたいと思っています",
-    "将来はにほんで働きたいとおもっています",
-    "将来はにほんではたらきたいと思います",
-    "将来はにほんではたらきたいとおもいます",
-    "将来はにほんではたらきたいと思っています",
-    "将来はにほんではたらきたいとおもっています"
+    "私は日本で働くつもりですよ",
+    "私は日本で働くつもりです",
+    "私は日本で働く積もりですよ",
+    "私は日本で働く積もりです",
+    "私は日本ではたらくつもりですよ",
+    "私は日本ではたらくつもりです",
+    "私は日本ではたらく積もりですよ",
+    "私は日本ではたらく積もりです",
+    "私はにほんで働くつもりですよ",
+    "私はにほんで働くつもりです",
+    "私はにほんで働く積もりですよ",
+    "私はにほんで働く積もりです",
+    "私はにほんではたらくつもりですよ",
+    "私はにほんではたらくつもりです",
+    "私はにほんではたらく積もりですよ",
+    "私はにほんではたらく積もりです",
+    "わたしは日本で働くつもりですよ",
+    "わたしは日本で働くつもりです",
+    "わたしは日本で働く積もりですよ",
+    "わたしは日本で働く積もりです",
+    "わたしは日本ではたらくつもりですよ",
+    "わたしは日本ではたらくつもりです",
+    "わたしは日本ではたらく積もりですよ",
+    "わたしは日本ではたらく積もりです",
+    "わたしはにほんで働くつもりですよ",
+    "わたしはにほんで働くつもりです",
+    "わたしはにほんで働く積もりですよ",
+    "わたしはにほんで働く積もりです",
+    "わたしはにほんではたらくつもりですよ",
+    "わたしはにほんではたらくつもりです",
+    "わたしはにほんではたらく積もりですよ",
+    "わたしはにほんではたらく積もりです",
+    "僕は日本で働くつもりですよ",
+    "僕は日本で働くつもりです",
+    "僕は日本で働く積もりですよ",
+    "僕は日本で働く積もりです",
+    "僕は日本ではたらくつもりですよ",
+    "僕は日本ではたらくつもりです",
+    "僕は日本ではたらく積もりですよ",
+    "僕は日本ではたらく積もりです",
+    "僕はにほんで働くつもりですよ",
+    "僕はにほんで働くつもりです",
+    "僕はにほんで働く積もりですよ",
+    "僕はにほんで働く積もりです",
+    "僕はにほんではたらくつもりですよ",
+    "僕はにほんではたらくつもりです",
+    "僕はにほんではたらく積もりですよ",
+    "僕はにほんではたらく積もりです",
+    "ぼくは日本で働くつもりですよ",
+    "ぼくは日本で働くつもりです",
+    "ぼくは日本で働く積もりですよ",
+    "ぼくは日本で働く積もりです",
+    "ぼくは日本ではたらくつもりですよ",
+    "ぼくは日本ではたらくつもりです",
+    "ぼくは日本ではたらく積もりですよ",
+    "ぼくは日本ではたらく積もりです",
+    "ぼくはにほんで働くつもりですよ",
+    "ぼくはにほんで働くつもりです",
+    "ぼくはにほんで働く積もりですよ",
+    "ぼくはにほんで働く積もりです",
+    "ぼくはにほんではたらくつもりですよ",
+    "ぼくはにほんではたらくつもりです",
+    "ぼくはにほんではたらく積もりですよ",
+    "ぼくはにほんではたらく積もりです",
+    "日本で働くつもりですよ",
+    "日本で働くつもりです",
+    "日本で働く積もりですよ",
+    "日本で働く積もりです",
+    "日本ではたらくつもりですよ",
+    "日本ではたらくつもりです",
+    "日本ではたらく積もりですよ",
+    "日本ではたらく積もりです",
+    "にほんで働くつもりですよ",
+    "にほんで働くつもりです",
+    "にほんで働く積もりですよ",
+    "にほんで働く積もりです",
+    "にほんではたらくつもりですよ",
+    "にほんではたらくつもりです",
+    "にほんではたらく積もりですよ",
+    "にほんではたらく積もりです",
+    "将来は日本で働くつもりですよ",
+    "将来は日本で働くつもりです",
+    "将来は日本で働く積もりですよ",
+    "将来は日本で働く積もりです",
+    "将来は日本ではたらくつもりですよ",
+    "将来は日本ではたらくつもりです",
+    "将来は日本ではたらく積もりですよ",
+    "将来は日本ではたらく積もりです",
+    "将来はにほんで働くつもりですよ",
+    "将来はにほんで働くつもりです",
+    "将来はにほんで働く積もりですよ",
+    "将来はにほんで働く積もりです",
+    "将来はにほんではたらくつもりですよ",
+    "将来はにほんではたらくつもりです",
+    "将来はにほんではたらく積もりですよ",
+    "将来はにほんではたらく積もりです",
+    "将来日本で働くつもりですよ",
+    "将来日本で働くつもりです",
+    "将来日本で働く積もりですよ",
+    "将来日本で働く積もりです",
+    "将来日本ではたらくつもりですよ",
+    "将来日本ではたらくつもりです",
+    "将来日本ではたらく積もりですよ",
+    "将来日本ではたらく積もりです",
+    "将来にほんで働くつもりですよ",
+    "将来にほんで働くつもりです",
+    "将来にほんで働く積もりですよ",
+    "将来にほんで働く積もりです",
+    "将来にほんではたらくつもりですよ",
+    "将来にほんではたらくつもりです",
+    "将来にほんではたらく積もりですよ",
+    "将来にほんではたらく積もりです",
+    "しょうらいは日本で働くつもりですよ",
+    "しょうらいは日本で働くつもりです",
+    "しょうらいは日本で働く積もりですよ",
+    "しょうらいは日本で働く積もりです",
+    "しょうらいは日本ではたらくつもりですよ",
+    "しょうらいは日本ではたらくつもりです",
+    "しょうらいは日本ではたらく積もりですよ",
+    "しょうらいは日本ではたらく積もりです",
+    "しょうらいはにほんで働くつもりですよ",
+    "しょうらいはにほんで働くつもりです",
+    "しょうらいはにほんで働く積もりですよ",
+    "しょうらいはにほんで働く積もりです",
+    "しょうらいはにほんではたらくつもりですよ",
+    "しょうらいはにほんではたらくつもりです",
+    "しょうらいはにほんではたらく積もりですよ",
+    "しょうらいはにほんではたらく積もりです",
+    "しょうらい日本で働くつもりですよ",
+    "しょうらい日本で働くつもりです",
+    "しょうらい日本で働く積もりですよ",
+    "しょうらい日本で働く積もりです",
+    "しょうらい日本ではたらくつもりですよ",
+    "しょうらい日本ではたらくつもりです",
+    "しょうらい日本ではたらく積もりですよ",
+    "しょうらい日本ではたらく積もりです",
+    "しょうらいにほんで働くつもりですよ",
+    "しょうらいにほんで働くつもりです",
+    "しょうらいにほんで働く積もりですよ",
+    "しょうらいにほんで働く積もりです",
+    "しょうらいにほんではたらくつもりですよ",
+    "しょうらいにほんではたらくつもりです",
+    "しょうらいにほんではたらく積もりですよ",
+    "しょうらいにほんではたらく積もりです",
+    "将来は日本で仕事をするつもりですよ",
+    "将来は日本で仕事をするつもりです",
+    "将来は日本で仕事するつもりですよ",
+    "将来は日本で仕事するつもりです",
+    "将来は日本でしごとをするつもりですよ",
+    "将来は日本でしごとをするつもりです",
+    "将来は日本でしごとするつもりですよ",
+    "将来は日本でしごとするつもりです",
+    "将来はにほんで仕事をするつもりですよ",
+    "将来はにほんで仕事をするつもりです",
+    "将来はにほんで仕事するつもりですよ",
+    "将来はにほんで仕事するつもりです",
+    "将来はにほんでしごとをするつもりですよ",
+    "将来はにほんでしごとをするつもりです",
+    "将来はにほんでしごとするつもりですよ",
+    "将来はにほんでしごとするつもりです",
+    "将来日本で仕事をするつもりですよ",
+    "将来日本で仕事をするつもりです",
+    "将来日本で仕事するつもりですよ",
+    "将来日本で仕事するつもりです",
+    "将来日本でしごとをするつもりですよ",
+    "将来日本でしごとをするつもりです",
+    "将来日本でしごとするつもりですよ",
+    "将来日本でしごとするつもりです",
+    "将来にほんで仕事をするつもりですよ",
+    "将来にほんで仕事をするつもりです",
+    "将来にほんで仕事するつもりですよ",
+    "将来にほんで仕事するつもりです",
+    "将来にほんでしごとをするつもりですよ",
+    "将来にほんでしごとをするつもりです",
+    "将来にほんでしごとするつもりですよ",
+    "将来にほんでしごとするつもりです",
+    "しょうらいは日本で仕事をするつもりですよ",
+    "しょうらいは日本で仕事をするつもりです",
+    "しょうらいは日本で仕事するつもりですよ",
+    "しょうらいは日本で仕事するつもりです",
+    "しょうらいは日本でしごとをするつもりですよ",
+    "しょうらいは日本でしごとをするつもりです",
+    "しょうらいは日本でしごとするつもりですよ",
+    "しょうらいは日本でしごとするつもりです",
+    "しょうらいはにほんで仕事をするつもりですよ",
+    "しょうらいはにほんで仕事をするつもりです",
+    "しょうらいはにほんで仕事するつもりですよ",
+    "しょうらいはにほんで仕事するつもりです",
+    "しょうらいはにほんでしごとをするつもりですよ",
+    "しょうらいはにほんでしごとをするつもりです",
+    "しょうらいはにほんでしごとするつもりですよ",
+    "しょうらいはにほんでしごとするつもりです",
+    "しょうらい日本で仕事をするつもりですよ",
+    "しょうらい日本で仕事をするつもりです",
+    "しょうらい日本で仕事するつもりですよ",
+    "しょうらい日本で仕事するつもりです",
+    "しょうらい日本でしごとをするつもりですよ",
+    "しょうらい日本でしごとをするつもりです",
+    "しょうらい日本でしごとするつもりですよ",
+    "しょうらい日本でしごとするつもりです",
+    "しょうらいにほんで仕事をするつもりですよ",
+    "しょうらいにほんで仕事をするつもりです",
+    "しょうらいにほんで仕事するつもりですよ",
+    "しょうらいにほんで仕事するつもりです",
+    "しょうらいにほんでしごとをするつもりですよ",
+    "しょうらいにほんでしごとをするつもりです",
+    "しょうらいにほんでしごとするつもりですよ",
+    "しょうらいにほんでしごとするつもりです",
+    "私は日本で仕事をするつもりですよ",
+    "私は日本で仕事をするつもりです",
+    "私は日本で仕事をする積もりですよ",
+    "私は日本で仕事をする積もりです",
+    "私は日本で仕事するつもりですよ",
+    "私は日本で仕事するつもりです",
+    "私は日本で仕事する積もりですよ",
+    "私は日本で仕事する積もりです",
+    "私は日本でしごとをするつもりですよ",
+    "私は日本でしごとをするつもりです",
+    "私は日本でしごとをする積もりですよ",
+    "私は日本でしごとをする積もりです",
+    "私は日本でしごとするつもりですよ",
+    "私は日本でしごとするつもりです",
+    "私は日本でしごとする積もりですよ",
+    "私は日本でしごとする積もりです",
+    "私はにほんで仕事をするつもりですよ",
+    "私はにほんで仕事をするつもりです",
+    "私はにほんで仕事をする積もりですよ",
+    "私はにほんで仕事をする積もりです",
+    "私はにほんで仕事するつもりですよ",
+    "私はにほんで仕事するつもりです",
+    "私はにほんで仕事する積もりですよ",
+    "私はにほんで仕事する積もりです",
+    "私はにほんでしごとをするつもりですよ",
+    "私はにほんでしごとをするつもりです",
+    "私はにほんでしごとをする積もりですよ",
+    "私はにほんでしごとをする積もりです",
+    "私はにほんでしごとするつもりですよ",
+    "私はにほんでしごとするつもりです",
+    "私はにほんでしごとする積もりですよ",
+    "私はにほんでしごとする積もりです",
+    "わたしは日本で仕事をするつもりですよ",
+    "わたしは日本で仕事をするつもりです",
+    "わたしは日本で仕事をする積もりですよ",
+    "わたしは日本で仕事をする積もりです",
+    "わたしは日本で仕事するつもりですよ",
+    "わたしは日本で仕事するつもりです",
+    "わたしは日本で仕事する積もりですよ",
+    "わたしは日本で仕事する積もりです",
+    "わたしは日本でしごとをするつもりですよ",
+    "わたしは日本でしごとをするつもりです",
+    "わたしは日本でしごとをする積もりですよ",
+    "わたしは日本でしごとをする積もりです",
+    "わたしは日本でしごとするつもりですよ",
+    "わたしは日本でしごとするつもりです",
+    "わたしは日本でしごとする積もりですよ",
+    "わたしは日本でしごとする積もりです",
+    "わたしはにほんで仕事をするつもりですよ",
+    "わたしはにほんで仕事をするつもりです",
+    "わたしはにほんで仕事をする積もりですよ",
+    "わたしはにほんで仕事をする積もりです",
+    "わたしはにほんで仕事するつもりですよ",
+    "わたしはにほんで仕事するつもりです",
+    "わたしはにほんで仕事する積もりですよ",
+    "わたしはにほんで仕事する積もりです",
+    "わたしはにほんでしごとをするつもりですよ",
+    "わたしはにほんでしごとをするつもりです",
+    "わたしはにほんでしごとをする積もりですよ",
+    "わたしはにほんでしごとをする積もりです",
+    "わたしはにほんでしごとするつもりですよ",
+    "わたしはにほんでしごとするつもりです",
+    "わたしはにほんでしごとする積もりですよ",
+    "わたしはにほんでしごとする積もりです",
+    "僕は日本で仕事をするつもりですよ",
+    "僕は日本で仕事をするつもりです",
+    "僕は日本で仕事をする積もりですよ",
+    "僕は日本で仕事をする積もりです",
+    "僕は日本で仕事するつもりですよ",
+    "僕は日本で仕事するつもりです",
+    "僕は日本で仕事する積もりですよ",
+    "僕は日本で仕事する積もりです",
+    "僕は日本でしごとをするつもりですよ",
+    "僕は日本でしごとをするつもりです",
+    "僕は日本でしごとをする積もりですよ",
+    "僕は日本でしごとをする積もりです",
+    "僕は日本でしごとするつもりですよ",
+    "僕は日本でしごとするつもりです",
+    "僕は日本でしごとする積もりですよ",
+    "僕は日本でしごとする積もりです",
+    "僕はにほんで仕事をするつもりですよ",
+    "僕はにほんで仕事をするつもりです",
+    "僕はにほんで仕事をする積もりですよ",
+    "僕はにほんで仕事をする積もりです",
+    "僕はにほんで仕事するつもりですよ",
+    "僕はにほんで仕事するつもりです",
+    "僕はにほんで仕事する積もりですよ",
+    "僕はにほんで仕事する積もりです",
+    "僕はにほんでしごとをするつもりですよ",
+    "僕はにほんでしごとをするつもりです",
+    "僕はにほんでしごとをする積もりですよ",
+    "僕はにほんでしごとをする積もりです",
+    "僕はにほんでしごとするつもりですよ",
+    "僕はにほんでしごとするつもりです",
+    "僕はにほんでしごとする積もりですよ",
+    "僕はにほんでしごとする積もりです",
+    "ぼくは日本で仕事をするつもりですよ",
+    "ぼくは日本で仕事をするつもりです",
+    "ぼくは日本で仕事をする積もりですよ",
+    "ぼくは日本で仕事をする積もりです",
+    "ぼくは日本で仕事するつもりですよ",
+    "ぼくは日本で仕事するつもりです",
+    "ぼくは日本で仕事する積もりですよ",
+    "ぼくは日本で仕事する積もりです",
+    "ぼくは日本でしごとをするつもりですよ",
+    "ぼくは日本でしごとをするつもりです",
+    "ぼくは日本でしごとをする積もりですよ",
+    "ぼくは日本でしごとをする積もりです",
+    "ぼくは日本でしごとするつもりですよ",
+    "ぼくは日本でしごとするつもりです",
+    "ぼくは日本でしごとする積もりですよ",
+    "ぼくは日本でしごとする積もりです",
+    "ぼくはにほんで仕事をするつもりですよ",
+    "ぼくはにほんで仕事をするつもりです",
+    "ぼくはにほんで仕事をする積もりですよ",
+    "ぼくはにほんで仕事をする積もりです",
+    "ぼくはにほんで仕事するつもりですよ",
+    "ぼくはにほんで仕事するつもりです",
+    "ぼくはにほんで仕事する積もりですよ",
+    "ぼくはにほんで仕事する積もりです",
+    "ぼくはにほんでしごとをするつもりですよ",
+    "ぼくはにほんでしごとをするつもりです",
+    "ぼくはにほんでしごとをする積もりですよ",
+    "ぼくはにほんでしごとをする積もりです",
+    "ぼくはにほんでしごとするつもりですよ",
+    "ぼくはにほんでしごとするつもりです",
+    "ぼくはにほんでしごとする積もりですよ",
+    "ぼくはにほんでしごとする積もりです",
+    "日本で仕事をするつもりですよ",
+    "日本で仕事をするつもりです",
+    "日本で仕事をする積もりですよ",
+    "日本で仕事をする積もりです",
+    "日本で仕事するつもりですよ",
+    "日本で仕事するつもりです",
+    "日本で仕事する積もりですよ",
+    "日本で仕事する積もりです",
+    "日本でしごとをするつもりですよ",
+    "日本でしごとをするつもりです",
+    "日本でしごとをする積もりですよ",
+    "日本でしごとをする積もりです",
+    "日本でしごとするつもりですよ",
+    "日本でしごとするつもりです",
+    "日本でしごとする積もりですよ",
+    "日本でしごとする積もりです",
+    "にほんで仕事をするつもりですよ",
+    "にほんで仕事をするつもりです",
+    "にほんで仕事をする積もりですよ",
+    "にほんで仕事をする積もりです",
+    "にほんで仕事するつもりですよ",
+    "にほんで仕事するつもりです",
+    "にほんで仕事する積もりですよ",
+    "にほんで仕事する積もりです",
+    "にほんでしごとをするつもりですよ",
+    "にほんでしごとをするつもりです",
+    "にほんでしごとをする積もりですよ",
+    "にほんでしごとをする積もりです",
+    "にほんでしごとするつもりですよ",
+    "にほんでしごとするつもりです",
+    "にほんでしごとする積もりですよ",
+    "にほんでしごとする積もりです",
+    "私は将来は日本で働くつもりですよ",
+    "私は将来は日本で働くつもりです",
+    "私は将来は日本で働く積もりですよ",
+    "私は将来は日本で働く積もりです",
+    "私は将来は日本ではたらくつもりですよ",
+    "私は将来は日本ではたらくつもりです",
+    "私は将来は日本ではたらく積もりですよ",
+    "私は将来は日本ではたらく積もりです",
+    "私は将来はにほんで働くつもりですよ",
+    "私は将来はにほんで働くつもりです",
+    "私は将来はにほんで働く積もりですよ",
+    "私は将来はにほんで働く積もりです",
+    "私は将来はにほんではたらくつもりですよ",
+    "私は将来はにほんではたらくつもりです",
+    "私は将来はにほんではたらく積もりですよ",
+    "私は将来はにほんではたらく積もりです",
+    "私は将来日本で働くつもりですよ",
+    "私は将来日本で働くつもりです",
+    "私は将来日本で働く積もりですよ",
+    "私は将来日本で働く積もりです",
+    "私は将来日本ではたらくつもりですよ",
+    "私は将来日本ではたらくつもりです",
+    "私は将来日本ではたらく積もりですよ",
+    "私は将来日本ではたらく積もりです",
+    "私は将来にほんで働くつもりですよ",
+    "私は将来にほんで働くつもりです",
+    "私は将来にほんで働く積もりですよ",
+    "私は将来にほんで働く積もりです",
+    "私は将来にほんではたらくつもりですよ",
+    "私は将来にほんではたらくつもりです",
+    "私は将来にほんではたらく積もりですよ",
+    "私は将来にほんではたらく積もりです",
+    "私はしょうらいは日本で働くつもりですよ",
+    "私はしょうらいは日本で働くつもりです",
+    "私はしょうらいは日本で働く積もりですよ",
+    "私はしょうらいは日本で働く積もりです",
+    "私はしょうらいは日本ではたらくつもりですよ",
+    "私はしょうらいは日本ではたらくつもりです",
+    "私はしょうらいは日本ではたらく積もりですよ",
+    "私はしょうらいは日本ではたらく積もりです",
+    "私はしょうらいはにほんで働くつもりですよ",
+    "私はしょうらいはにほんで働くつもりです",
+    "私はしょうらいはにほんで働く積もりですよ",
+    "私はしょうらいはにほんで働く積もりです",
+    "私はしょうらいはにほんではたらくつもりですよ",
+    "私はしょうらいはにほんではたらくつもりです",
+    "私はしょうらいはにほんではたらく積もりですよ",
+    "私はしょうらいはにほんではたらく積もりです",
+    "私はしょうらい日本で働くつもりですよ",
+    "私はしょうらい日本で働くつもりです",
+    "私はしょうらい日本で働く積もりですよ",
+    "私はしょうらい日本で働く積もりです",
+    "私はしょうらい日本ではたらくつもりですよ",
+    "私はしょうらい日本ではたらくつもりです",
+    "私はしょうらい日本ではたらく積もりですよ",
+    "私はしょうらい日本ではたらく積もりです",
+    "私はしょうらいにほんで働くつもりですよ",
+    "私はしょうらいにほんで働くつもりです",
+    "私はしょうらいにほんで働く積もりですよ",
+    "私はしょうらいにほんで働く積もりです",
+    "私はしょうらいにほんではたらくつもりですよ",
+    "私はしょうらいにほんではたらくつもりです",
+    "私はしょうらいにほんではたらく積もりですよ",
+    "私はしょうらいにほんではたらく積もりです",
+    "わたしは将来は日本で働くつもりですよ",
+    "わたしは将来は日本で働くつもりです",
+    "わたしは将来は日本で働く積もりですよ",
+    "わたしは将来は日本で働く積もりです",
+    "わたしは将来は日本ではたらくつもりですよ",
+    "わたしは将来は日本ではたらくつもりです",
+    "わたしは将来は日本ではたらく積もりですよ",
+    "わたしは将来は日本ではたらく積もりです",
+    "わたしは将来はにほんで働くつもりですよ",
+    "わたしは将来はにほんで働くつもりです",
+    "わたしは将来はにほんで働く積もりですよ",
+    "わたしは将来はにほんで働く積もりです",
+    "わたしは将来はにほんではたらくつもりですよ",
+    "わたしは将来はにほんではたらくつもりです",
+    "わたしは将来はにほんではたらく積もりですよ",
+    "わたしは将来はにほんではたらく積もりです",
+    "わたしは将来日本で働くつもりですよ",
+    "わたしは将来日本で働くつもりです",
+    "わたしは将来日本で働く積もりですよ",
+    "わたしは将来日本で働く積もりです",
+    "わたしは将来日本ではたらくつもりですよ",
+    "わたしは将来日本ではたらくつもりです",
+    "わたしは将来日本ではたらく積もりですよ",
+    "わたしは将来日本ではたらく積もりです",
+    "わたしは将来にほんで働くつもりですよ",
+    "わたしは将来にほんで働くつもりです",
+    "わたしは将来にほんで働く積もりですよ",
+    "わたしは将来にほんで働く積もりです",
+    "わたしは将来にほんではたらくつもりですよ",
+    "わたしは将来にほんではたらくつもりです",
+    "わたしは将来にほんではたらく積もりですよ",
+    "わたしは将来にほんではたらく積もりです",
+    "わたしはしょうらいは日本で働くつもりですよ",
+    "わたしはしょうらいは日本で働くつもりです",
+    "わたしはしょうらいは日本で働く積もりですよ",
+    "わたしはしょうらいは日本で働く積もりです",
+    "わたしはしょうらいは日本ではたらくつもりですよ",
+    "わたしはしょうらいは日本ではたらくつもりです",
+    "わたしはしょうらいは日本ではたらく積もりですよ",
+    "わたしはしょうらいは日本ではたらく積もりです",
+    "わたしはしょうらいはにほんで働くつもりですよ",
+    "わたしはしょうらいはにほんで働くつもりです",
+    "わたしはしょうらいはにほんで働く積もりですよ",
+    "わたしはしょうらいはにほんで働く積もりです",
+    "わたしはしょうらいはにほんではたらくつもりですよ",
+    "わたしはしょうらいはにほんではたらくつもりです",
+    "わたしはしょうらいはにほんではたらく積もりですよ",
+    "わたしはしょうらいはにほんではたらく積もりです",
+    "わたしはしょうらい日本で働くつもりですよ",
+    "わたしはしょうらい日本で働くつもりです",
+    "わたしはしょうらい日本で働く積もりですよ",
+    "わたしはしょうらい日本で働く積もりです",
+    "わたしはしょうらい日本ではたらくつもりですよ",
+    "わたしはしょうらい日本ではたらくつもりです",
+    "わたしはしょうらい日本ではたらく積もりですよ",
+    "わたしはしょうらい日本ではたらく積もりです",
+    "わたしはしょうらいにほんで働くつもりですよ",
+    "わたしはしょうらいにほんで働くつもりです",
+    "わたしはしょうらいにほんで働く積もりですよ",
+    "わたしはしょうらいにほんで働く積もりです",
+    "わたしはしょうらいにほんではたらくつもりですよ",
+    "わたしはしょうらいにほんではたらくつもりです",
+    "わたしはしょうらいにほんではたらく積もりですよ",
+    "わたしはしょうらいにほんではたらく積もりです",
+    "僕は将来は日本で働くつもりですよ",
+    "僕は将来は日本で働くつもりです",
+    "僕は将来は日本で働く積もりですよ",
+    "僕は将来は日本で働く積もりです",
+    "僕は将来は日本ではたらくつもりですよ",
+    "僕は将来は日本ではたらくつもりです",
+    "僕は将来は日本ではたらく積もりですよ",
+    "僕は将来は日本ではたらく積もりです",
+    "僕は将来はにほんで働くつもりですよ",
+    "僕は将来はにほんで働くつもりです",
+    "僕は将来はにほんで働く積もりですよ",
+    "僕は将来はにほんで働く積もりです",
+    "僕は将来はにほんではたらくつもりですよ",
+    "僕は将来はにほんではたらくつもりです",
+    "僕は将来はにほんではたらく積もりですよ",
+    "僕は将来はにほんではたらく積もりです",
+    "僕は将来日本で働くつもりですよ",
+    "僕は将来日本で働くつもりです",
+    "僕は将来日本で働く積もりですよ",
+    "僕は将来日本で働く積もりです",
+    "僕は将来日本ではたらくつもりですよ",
+    "僕は将来日本ではたらくつもりです",
+    "僕は将来日本ではたらく積もりですよ",
+    "僕は将来日本ではたらく積もりです",
+    "僕は将来にほんで働くつもりですよ",
+    "僕は将来にほんで働くつもりです",
+    "僕は将来にほんで働く積もりですよ",
+    "僕は将来にほんで働く積もりです",
+    "僕は将来にほんではたらくつもりですよ",
+    "僕は将来にほんではたらくつもりです",
+    "僕は将来にほんではたらく積もりですよ",
+    "僕は将来にほんではたらく積もりです",
+    "僕はしょうらいは日本で働くつもりですよ",
+    "僕はしょうらいは日本で働くつもりです",
+    "僕はしょうらいは日本で働く積もりですよ",
+    "僕はしょうらいは日本で働く積もりです",
+    "僕はしょうらいは日本ではたらくつもりですよ",
+    "僕はしょうらいは日本ではたらくつもりです",
+    "僕はしょうらいは日本ではたらく積もりですよ",
+    "僕はしょうらいは日本ではたらく積もりです",
+    "僕はしょうらいはにほんで働くつもりですよ",
+    "僕はしょうらいはにほんで働くつもりです",
+    "僕はしょうらいはにほんで働く積もりですよ",
+    "僕はしょうらいはにほんで働く積もりです",
+    "僕はしょうらいはにほんではたらくつもりですよ",
+    "僕はしょうらいはにほんではたらくつもりです",
+    "僕はしょうらいはにほんではたらく積もりですよ",
+    "僕はしょうらいはにほんではたらく積もりです",
+    "僕はしょうらい日本で働くつもりですよ",
+    "僕はしょうらい日本で働くつもりです",
+    "僕はしょうらい日本で働く積もりですよ",
+    "僕はしょうらい日本で働く積もりです",
+    "僕はしょうらい日本ではたらくつもりですよ",
+    "僕はしょうらい日本ではたらくつもりです",
+    "僕はしょうらい日本ではたらく積もりですよ",
+    "僕はしょうらい日本ではたらく積もりです",
+    "僕はしょうらいにほんで働くつもりですよ",
+    "僕はしょうらいにほんで働くつもりです",
+    "僕はしょうらいにほんで働く積もりですよ",
+    "僕はしょうらいにほんで働く積もりです",
+    "僕はしょうらいにほんではたらくつもりですよ",
+    "僕はしょうらいにほんではたらくつもりです",
+    "僕はしょうらいにほんではたらく積もりですよ",
+    "僕はしょうらいにほんではたらく積もりです",
+    "ぼくは将来は日本で働くつもりですよ",
+    "ぼくは将来は日本で働くつもりです",
+    "ぼくは将来は日本で働く積もりですよ",
+    "ぼくは将来は日本で働く積もりです",
+    "ぼくは将来は日本ではたらくつもりですよ",
+    "ぼくは将来は日本ではたらくつもりです",
+    "ぼくは将来は日本ではたらく積もりですよ",
+    "ぼくは将来は日本ではたらく積もりです",
+    "ぼくは将来はにほんで働くつもりですよ",
+    "ぼくは将来はにほんで働くつもりです",
+    "ぼくは将来はにほんで働く積もりですよ",
+    "ぼくは将来はにほんで働く積もりです",
+    "ぼくは将来はにほんではたらくつもりですよ",
+    "ぼくは将来はにほんではたらくつもりです",
+    "ぼくは将来はにほんではたらく積もりですよ",
+    "ぼくは将来はにほんではたらく積もりです",
+    "ぼくは将来日本で働くつもりですよ",
+    "ぼくは将来日本で働くつもりです",
+    "ぼくは将来日本で働く積もりですよ",
+    "ぼくは将来日本で働く積もりです",
+    "ぼくは将来日本ではたらくつもりですよ",
+    "ぼくは将来日本ではたらくつもりです",
+    "ぼくは将来日本ではたらく積もりですよ",
+    "ぼくは将来日本ではたらく積もりです",
+    "ぼくは将来にほんで働くつもりですよ",
+    "ぼくは将来にほんで働くつもりです",
+    "ぼくは将来にほんで働く積もりですよ",
+    "ぼくは将来にほんで働く積もりです",
+    "ぼくは将来にほんではたらくつもりですよ",
+    "ぼくは将来にほんではたらくつもりです",
+    "ぼくは将来にほんではたらく積もりですよ",
+    "ぼくは将来にほんではたらく積もりです",
+    "ぼくはしょうらいは日本で働くつもりですよ",
+    "ぼくはしょうらいは日本で働くつもりです",
+    "ぼくはしょうらいは日本で働く積もりですよ",
+    "ぼくはしょうらいは日本で働く積もりです",
+    "ぼくはしょうらいは日本ではたらくつもりですよ",
+    "ぼくはしょうらいは日本ではたらくつもりです",
+    "ぼくはしょうらいは日本ではたらく積もりですよ",
+    "ぼくはしょうらいは日本ではたらく積もりです",
+    "ぼくはしょうらいはにほんで働くつもりですよ",
+    "ぼくはしょうらいはにほんで働くつもりです",
+    "ぼくはしょうらいはにほんで働く積もりですよ",
+    "ぼくはしょうらいはにほんで働く積もりです",
+    "ぼくはしょうらいはにほんではたらくつもりですよ",
+    "ぼくはしょうらいはにほんではたらくつもりです",
+    "ぼくはしょうらいはにほんではたらく積もりですよ",
+    "ぼくはしょうらいはにほんではたらく積もりです",
+    "ぼくはしょうらい日本で働くつもりですよ",
+    "ぼくはしょうらい日本で働くつもりです",
+    "ぼくはしょうらい日本で働く積もりですよ",
+    "ぼくはしょうらい日本で働く積もりです",
+    "ぼくはしょうらい日本ではたらくつもりですよ",
+    "ぼくはしょうらい日本ではたらくつもりです",
+    "ぼくはしょうらい日本ではたらく積もりですよ",
+    "ぼくはしょうらい日本ではたらく積もりです",
+    "ぼくはしょうらいにほんで働くつもりですよ",
+    "ぼくはしょうらいにほんで働くつもりです",
+    "ぼくはしょうらいにほんで働く積もりですよ",
+    "ぼくはしょうらいにほんで働く積もりです",
+    "ぼくはしょうらいにほんではたらくつもりですよ",
+    "ぼくはしょうらいにほんではたらくつもりです",
+    "ぼくはしょうらいにほんではたらく積もりですよ",
+    "ぼくはしょうらいにほんではたらく積もりです",
+    "私は将来は日本で仕事をするつもりですよ",
+    "私は将来は日本で仕事をするつもりです",
+    "私は将来は日本で仕事するつもりですよ",
+    "私は将来は日本で仕事するつもりです",
+    "私は将来は日本でしごとをするつもりですよ",
+    "私は将来は日本でしごとをするつもりです",
+    "私は将来は日本でしごとするつもりですよ",
+    "私は将来は日本でしごとするつもりです",
+    "私は将来はにほんで仕事をするつもりですよ",
+    "私は将来はにほんで仕事をするつもりです",
+    "私は将来はにほんで仕事するつもりですよ",
+    "私は将来はにほんで仕事するつもりです",
+    "私は将来はにほんでしごとをするつもりですよ",
+    "私は将来はにほんでしごとをするつもりです",
+    "私は将来はにほんでしごとするつもりですよ",
+    "私は将来はにほんでしごとするつもりです",
+    "私は将来日本で仕事をするつもりですよ",
+    "私は将来日本で仕事をするつもりです",
+    "私は将来日本で仕事するつもりですよ",
+    "私は将来日本で仕事するつもりです",
+    "私は将来日本でしごとをするつもりですよ",
+    "私は将来日本でしごとをするつもりです",
+    "私は将来日本でしごとするつもりですよ",
+    "私は将来日本でしごとするつもりです",
+    "私は将来にほんで仕事をするつもりですよ",
+    "私は将来にほんで仕事をするつもりです",
+    "私は将来にほんで仕事するつもりですよ",
+    "私は将来にほんで仕事するつもりです",
+    "私は将来にほんでしごとをするつもりですよ",
+    "私は将来にほんでしごとをするつもりです",
+    "私は将来にほんでしごとするつもりですよ",
+    "私は将来にほんでしごとするつもりです",
+    "私はしょうらいは日本で仕事をするつもりですよ",
+    "私はしょうらいは日本で仕事をするつもりです",
+    "私はしょうらいは日本で仕事するつもりですよ",
+    "私はしょうらいは日本で仕事するつもりです",
+    "私はしょうらいは日本でしごとをするつもりですよ",
+    "私はしょうらいは日本でしごとをするつもりです",
+    "私はしょうらいは日本でしごとするつもりですよ",
+    "私はしょうらいは日本でしごとするつもりです",
+    "私はしょうらいはにほんで仕事をするつもりですよ",
+    "私はしょうらいはにほんで仕事をするつもりです",
+    "私はしょうらいはにほんで仕事するつもりですよ",
+    "私はしょうらいはにほんで仕事するつもりです",
+    "私はしょうらいはにほんでしごとをするつもりですよ",
+    "私はしょうらいはにほんでしごとをするつもりです",
+    "私はしょうらいはにほんでしごとするつもりですよ",
+    "私はしょうらいはにほんでしごとするつもりです",
+    "私はしょうらい日本で仕事をするつもりですよ",
+    "私はしょうらい日本で仕事をするつもりです",
+    "私はしょうらい日本で仕事するつもりですよ",
+    "私はしょうらい日本で仕事するつもりです",
+    "私はしょうらい日本でしごとをするつもりですよ",
+    "私はしょうらい日本でしごとをするつもりです",
+    "私はしょうらい日本でしごとするつもりですよ",
+    "私はしょうらい日本でしごとするつもりです",
+    "私はしょうらいにほんで仕事をするつもりですよ",
+    "私はしょうらいにほんで仕事をするつもりです",
+    "私はしょうらいにほんで仕事するつもりですよ",
+    "私はしょうらいにほんで仕事するつもりです",
+    "私はしょうらいにほんでしごとをするつもりですよ",
+    "私はしょうらいにほんでしごとをするつもりです",
+    "私はしょうらいにほんでしごとするつもりですよ",
+    "私はしょうらいにほんでしごとするつもりです",
+    "わたしは将来は日本で仕事をするつもりですよ",
+    "わたしは将来は日本で仕事をするつもりです",
+    "わたしは将来は日本で仕事するつもりですよ",
+    "わたしは将来は日本で仕事するつもりです",
+    "わたしは将来は日本でしごとをするつもりですよ",
+    "わたしは将来は日本でしごとをするつもりです",
+    "わたしは将来は日本でしごとするつもりですよ",
+    "わたしは将来は日本でしごとするつもりです",
+    "わたしは将来はにほんで仕事をするつもりですよ",
+    "わたしは将来はにほんで仕事をするつもりです",
+    "わたしは将来はにほんで仕事するつもりですよ",
+    "わたしは将来はにほんで仕事するつもりです",
+    "わたしは将来はにほんでしごとをするつもりですよ",
+    "わたしは将来はにほんでしごとをするつもりです",
+    "わたしは将来はにほんでしごとするつもりですよ",
+    "わたしは将来はにほんでしごとするつもりです",
+    "わたしは将来日本で仕事をするつもりですよ",
+    "わたしは将来日本で仕事をするつもりです",
+    "わたしは将来日本で仕事するつもりですよ",
+    "わたしは将来日本で仕事するつもりです",
+    "わたしは将来日本でしごとをするつもりですよ",
+    "わたしは将来日本でしごとをするつもりです",
+    "わたしは将来日本でしごとするつもりですよ",
+    "わたしは将来日本でしごとするつもりです",
+    "わたしは将来にほんで仕事をするつもりですよ",
+    "わたしは将来にほんで仕事をするつもりです",
+    "わたしは将来にほんで仕事するつもりですよ",
+    "わたしは将来にほんで仕事するつもりです",
+    "わたしは将来にほんでしごとをするつもりですよ",
+    "わたしは将来にほんでしごとをするつもりです",
+    "わたしは将来にほんでしごとするつもりですよ",
+    "わたしは将来にほんでしごとするつもりです",
+    "わたしはしょうらいは日本で仕事をするつもりですよ",
+    "わたしはしょうらいは日本で仕事をするつもりです",
+    "わたしはしょうらいは日本で仕事するつもりですよ",
+    "わたしはしょうらいは日本で仕事するつもりです",
+    "わたしはしょうらいは日本でしごとをするつもりですよ",
+    "わたしはしょうらいは日本でしごとをするつもりです",
+    "わたしはしょうらいは日本でしごとするつもりですよ",
+    "わたしはしょうらいは日本でしごとするつもりです",
+    "わたしはしょうらいはにほんで仕事をするつもりですよ",
+    "わたしはしょうらいはにほんで仕事をするつもりです",
+    "わたしはしょうらいはにほんで仕事するつもりですよ",
+    "わたしはしょうらいはにほんで仕事するつもりです",
+    "わたしはしょうらいはにほんでしごとをするつもりですよ",
+    "わたしはしょうらいはにほんでしごとをするつもりです",
+    "わたしはしょうらいはにほんでしごとするつもりですよ",
+    "わたしはしょうらいはにほんでしごとするつもりです",
+    "わたしはしょうらい日本で仕事をするつもりですよ",
+    "わたしはしょうらい日本で仕事をするつもりです",
+    "わたしはしょうらい日本で仕事するつもりですよ",
+    "わたしはしょうらい日本で仕事するつもりです",
+    "わたしはしょうらい日本でしごとをするつもりですよ",
+    "わたしはしょうらい日本でしごとをするつもりです",
+    "わたしはしょうらい日本でしごとするつもりですよ",
+    "わたしはしょうらい日本でしごとするつもりです",
+    "わたしはしょうらいにほんで仕事をするつもりですよ",
+    "わたしはしょうらいにほんで仕事をするつもりです",
+    "わたしはしょうらいにほんで仕事するつもりですよ",
+    "わたしはしょうらいにほんで仕事するつもりです",
+    "わたしはしょうらいにほんでしごとをするつもりですよ",
+    "わたしはしょうらいにほんでしごとをするつもりです",
+    "わたしはしょうらいにほんでしごとするつもりですよ",
+    "わたしはしょうらいにほんでしごとするつもりです",
+    "僕は将来は日本で仕事をするつもりですよ",
+    "僕は将来は日本で仕事をするつもりです",
+    "僕は将来は日本で仕事するつもりですよ",
+    "僕は将来は日本で仕事するつもりです",
+    "僕は将来は日本でしごとをするつもりですよ",
+    "僕は将来は日本でしごとをするつもりです",
+    "僕は将来は日本でしごとするつもりですよ",
+    "僕は将来は日本でしごとするつもりです",
+    "僕は将来はにほんで仕事をするつもりですよ",
+    "僕は将来はにほんで仕事をするつもりです",
+    "僕は将来はにほんで仕事するつもりですよ",
+    "僕は将来はにほんで仕事するつもりです",
+    "僕は将来はにほんでしごとをするつもりですよ",
+    "僕は将来はにほんでしごとをするつもりです",
+    "僕は将来はにほんでしごとするつもりですよ",
+    "僕は将来はにほんでしごとするつもりです",
+    "僕は将来日本で仕事をするつもりですよ",
+    "僕は将来日本で仕事をするつもりです",
+    "僕は将来日本で仕事するつもりですよ",
+    "僕は将来日本で仕事するつもりです",
+    "僕は将来日本でしごとをするつもりですよ",
+    "僕は将来日本でしごとをするつもりです",
+    "僕は将来日本でしごとするつもりですよ",
+    "僕は将来日本でしごとするつもりです",
+    "僕は将来にほんで仕事をするつもりですよ",
+    "僕は将来にほんで仕事をするつもりです",
+    "僕は将来にほんで仕事するつもりですよ",
+    "僕は将来にほんで仕事するつもりです",
+    "僕は将来にほんでしごとをするつもりですよ",
+    "僕は将来にほんでしごとをするつもりです",
+    "僕は将来にほんでしごとするつもりですよ",
+    "僕は将来にほんでしごとするつもりです",
+    "僕はしょうらいは日本で仕事をするつもりですよ",
+    "僕はしょうらいは日本で仕事をするつもりです",
+    "僕はしょうらいは日本で仕事するつもりですよ",
+    "僕はしょうらいは日本で仕事するつもりです",
+    "僕はしょうらいは日本でしごとをするつもりですよ",
+    "僕はしょうらいは日本でしごとをするつもりです",
+    "僕はしょうらいは日本でしごとするつもりですよ",
+    "僕はしょうらいは日本でしごとするつもりです",
+    "僕はしょうらいはにほんで仕事をするつもりですよ",
+    "僕はしょうらいはにほんで仕事をするつもりです",
+    "僕はしょうらいはにほんで仕事するつもりですよ",
+    "僕はしょうらいはにほんで仕事するつもりです",
+    "僕はしょうらいはにほんでしごとをするつもりですよ",
+    "僕はしょうらいはにほんでしごとをするつもりです",
+    "僕はしょうらいはにほんでしごとするつもりですよ",
+    "僕はしょうらいはにほんでしごとするつもりです",
+    "僕はしょうらい日本で仕事をするつもりですよ",
+    "僕はしょうらい日本で仕事をするつもりです",
+    "僕はしょうらい日本で仕事するつもりですよ",
+    "僕はしょうらい日本で仕事するつもりです",
+    "僕はしょうらい日本でしごとをするつもりですよ",
+    "僕はしょうらい日本でしごとをするつもりです",
+    "僕はしょうらい日本でしごとするつもりですよ",
+    "僕はしょうらい日本でしごとするつもりです",
+    "僕はしょうらいにほんで仕事をするつもりですよ",
+    "僕はしょうらいにほんで仕事をするつもりです",
+    "僕はしょうらいにほんで仕事するつもりですよ",
+    "僕はしょうらいにほんで仕事するつもりです",
+    "僕はしょうらいにほんでしごとをするつもりですよ",
+    "僕はしょうらいにほんでしごとをするつもりです",
+    "僕はしょうらいにほんでしごとするつもりですよ",
+    "僕はしょうらいにほんでしごとするつもりです",
+    "ぼくは将来は日本で仕事をするつもりですよ",
+    "ぼくは将来は日本で仕事をするつもりです",
+    "ぼくは将来は日本で仕事するつもりですよ",
+    "ぼくは将来は日本で仕事するつもりです",
+    "ぼくは将来は日本でしごとをするつもりですよ",
+    "ぼくは将来は日本でしごとをするつもりです",
+    "ぼくは将来は日本でしごとするつもりですよ",
+    "ぼくは将来は日本でしごとするつもりです",
+    "ぼくは将来はにほんで仕事をするつもりですよ",
+    "ぼくは将来はにほんで仕事をするつもりです",
+    "ぼくは将来はにほんで仕事するつもりですよ",
+    "ぼくは将来はにほんで仕事するつもりです",
+    "ぼくは将来はにほんでしごとをするつもりですよ",
+    "ぼくは将来はにほんでしごとをするつもりです",
+    "ぼくは将来はにほんでしごとするつもりですよ",
+    "ぼくは将来はにほんでしごとするつもりです",
+    "ぼくは将来日本で仕事をするつもりですよ",
+    "ぼくは将来日本で仕事をするつもりです",
+    "ぼくは将来日本で仕事するつもりですよ",
+    "ぼくは将来日本で仕事するつもりです",
+    "ぼくは将来日本でしごとをするつもりですよ",
+    "ぼくは将来日本でしごとをするつもりです",
+    "ぼくは将来日本でしごとするつもりですよ",
+    "ぼくは将来日本でしごとするつもりです",
+    "ぼくは将来にほんで仕事をするつもりですよ",
+    "ぼくは将来にほんで仕事をするつもりです",
+    "ぼくは将来にほんで仕事するつもりですよ",
+    "ぼくは将来にほんで仕事するつもりです",
+    "ぼくは将来にほんでしごとをするつもりですよ",
+    "ぼくは将来にほんでしごとをするつもりです",
+    "ぼくは将来にほんでしごとするつもりですよ",
+    "ぼくは将来にほんでしごとするつもりです",
+    "ぼくはしょうらいは日本で仕事をするつもりですよ",
+    "ぼくはしょうらいは日本で仕事をするつもりです",
+    "ぼくはしょうらいは日本で仕事するつもりですよ",
+    "ぼくはしょうらいは日本で仕事するつもりです",
+    "ぼくはしょうらいは日本でしごとをするつもりですよ",
+    "ぼくはしょうらいは日本でしごとをするつもりです",
+    "ぼくはしょうらいは日本でしごとするつもりですよ",
+    "ぼくはしょうらいは日本でしごとするつもりです",
+    "ぼくはしょうらいはにほんで仕事をするつもりですよ",
+    "ぼくはしょうらいはにほんで仕事をするつもりです",
+    "ぼくはしょうらいはにほんで仕事するつもりですよ",
+    "ぼくはしょうらいはにほんで仕事するつもりです",
+    "ぼくはしょうらいはにほんでしごとをするつもりですよ",
+    "ぼくはしょうらいはにほんでしごとをするつもりです",
+    "ぼくはしょうらいはにほんでしごとするつもりですよ",
+    "ぼくはしょうらいはにほんでしごとするつもりです",
+    "ぼくはしょうらい日本で仕事をするつもりですよ",
+    "ぼくはしょうらい日本で仕事をするつもりです",
+    "ぼくはしょうらい日本で仕事するつもりですよ",
+    "ぼくはしょうらい日本で仕事するつもりです",
+    "ぼくはしょうらい日本でしごとをするつもりですよ",
+    "ぼくはしょうらい日本でしごとをするつもりです",
+    "ぼくはしょうらい日本でしごとするつもりですよ",
+    "ぼくはしょうらい日本でしごとするつもりです",
+    "ぼくはしょうらいにほんで仕事をするつもりですよ",
+    "ぼくはしょうらいにほんで仕事をするつもりです",
+    "ぼくはしょうらいにほんで仕事するつもりですよ",
+    "ぼくはしょうらいにほんで仕事するつもりです",
+    "ぼくはしょうらいにほんでしごとをするつもりですよ",
+    "ぼくはしょうらいにほんでしごとをするつもりです",
+    "ぼくはしょうらいにほんでしごとするつもりですよ",
+    "ぼくはしょうらいにほんでしごとするつもりです"
    ],
    "mistakes": [
     {
-     "text": "将来は日本に働きたいです",
-     "why": "Le lieu où se passe l'action prend で, pas に."
+     "text": "日本で働きますつもりです",
+     "why": "Pas de ます devant つもり : {働|はたら}くつもりです."
     },
     {
-     "text": "将来は日本で働くたいです",
-     "why": "たい suit la forme en ます sans ます : {働|はたら}きたい."
+     "text": "日本で働きたいです",
+     "why": "La phrase dit une envie. On te demande d'annoncer une intention, avec つもり."
     },
     {
-     "text": "将来は日本で働くつもりです",
-     "why": "La phrase est juste, mais annonce une intention décidée. On te demande de dire une envie."
-    },
-    {
-     "text": "後で日本で働きたいです",
-     "why": "{後|あと}で veut dire « plus tard » au sens de « tout à l'heure ». Pour l'avenir, c'est {将来|しょうらい}."
+     "text": "日本に働くつもりです",
+     "why": "Le lieu où l'on travaille, comme pour une action, prend で."
     }
    ]
   },
@@ -1878,253 +2244,22 @@
    "id": "l23-e12",
    "part": "B",
    "type": "input",
-   "instruction": "Yuki te demande : {来年|らいねん}もこのお{祭|まつ}りに{来|く}るつもりですか。 Réponds que oui, c'est bien ton intention. Emploie つもり.",
-   "because": "はい、{来|く}るつもりです. はい、そのつもりです se dit aussi : « c'est bien ce que je compte faire ».",
+   "instruction": "Écoute et écris ce que tu entends.",
+   "because": "ギターが{欲|ほ}しいです : « j'aimerais une guitare ».",
+   "sentence": "l23-gitaa",
+   "listen": true,
    "accepted": [
-    "来るつもりです",
-    "くるつもりです",
-    "そのつもりです",
-    "来年も来るつもりです",
-    "らいねんも来るつもりです",
-    "来年もくるつもりです",
-    "らいねんもくるつもりです",
-    "このお祭りに来るつもりです",
-    "このおまつりにくるつもりです",
-    "来年もこのお祭りに来るつもりです",
-    "らいねんもこのおまつりにくるつもりです",
-    "はい来るつもりです",
-    "はいくるつもりです",
-    "はいそのつもりです",
-    "はい来年も来るつもりです",
-    "はいらいねんも来るつもりです",
-    "はい来年もくるつもりです",
-    "はいらいねんもくるつもりです",
-    "はいこのお祭りに来るつもりです",
-    "はいこのおまつりにくるつもりです",
-    "はい来年もこのお祭りに来るつもりです",
-    "はいらいねんもこのおまつりにくるつもりです",
-    "ええ来るつもりです",
-    "ええくるつもりです",
-    "ええそのつもりです",
-    "ええ来年も来るつもりです",
-    "ええらいねんも来るつもりです",
-    "ええ来年もくるつもりです",
-    "ええらいねんもくるつもりです",
-    "ええこのお祭りに来るつもりです",
-    "ええこのおまつりにくるつもりです",
-    "ええ来年もこのお祭りに来るつもりです",
-    "ええらいねんもこのおまつりにくるつもりです",
-    "はい私は来るつもりです",
-    "はい私はくるつもりです",
-    "はい私はそのつもりです",
-    "はいわたしは来るつもりです",
-    "はいわたしはくるつもりです",
-    "はいわたしはそのつもりです",
-    "はい僕は来るつもりです",
-    "はい僕はくるつもりです",
-    "はい僕はそのつもりです",
-    "はいぼくは来るつもりです",
-    "はいぼくはくるつもりです",
-    "はいぼくはそのつもりです",
-    "ええ私は来るつもりです",
-    "ええ私はくるつもりです",
-    "ええ私はそのつもりです",
-    "ええわたしは来るつもりです",
-    "ええわたしはくるつもりです",
-    "ええわたしはそのつもりです",
-    "ええ僕は来るつもりです",
-    "ええ僕はくるつもりです",
-    "ええ僕はそのつもりです",
-    "ええぼくは来るつもりです",
-    "ええぼくはくるつもりです",
-    "ええぼくはそのつもりです",
-    "私は来るつもりです",
-    "私はくるつもりです",
-    "私はそのつもりです",
-    "わたしは来るつもりです",
-    "わたしはくるつもりです",
-    "わたしはそのつもりです",
-    "僕は来るつもりです",
-    "僕はくるつもりです",
-    "僕はそのつもりです",
-    "ぼくは来るつもりです",
-    "ぼくはくるつもりです",
-    "ぼくはそのつもりです",
-    "私は来年も来るつもりです",
-    "私は来年もくるつもりです",
-    "私はらいねんも来るつもりです",
-    "私はらいねんもくるつもりです",
-    "私は来年もお祭りに来るつもりです",
-    "私は来年もお祭りにくるつもりです",
-    "私はらいねんもおまつりに来るつもりです",
-    "私はらいねんもおまつりにくるつもりです",
-    "私は来年もこのお祭りに来るつもりです",
-    "私は来年もこのお祭りにくるつもりです",
-    "わたしは来年も来るつもりです",
-    "わたしは来年もくるつもりです",
-    "わたしはらいねんも来るつもりです",
-    "わたしはらいねんもくるつもりです",
-    "わたしは来年もお祭りに来るつもりです",
-    "わたしは来年もお祭りにくるつもりです",
-    "わたしはらいねんもおまつりに来るつもりです",
-    "わたしはらいねんもおまつりにくるつもりです",
-    "わたしは来年もこのお祭りに来るつもりです",
-    "わたしは来年もこのお祭りにくるつもりです",
-    "もちろん来年も来るつもりです",
-    "もちろん来年もくるつもりです",
-    "もちろんらいねんも来るつもりです",
-    "もちろんらいねんもくるつもりです",
-    "もちろん来年もお祭りに来るつもりです",
-    "もちろん来年もお祭りにくるつもりです",
-    "もちろんらいねんもおまつりに来るつもりです",
-    "もちろんらいねんもおまつりにくるつもりです",
-    "もちろん来年もこのお祭りに来るつもりです",
-    "もちろん来年もこのお祭りにくるつもりです",
-    "もちろん来るつもりです",
-    "もちろんくるつもりです",
-    "また来年も来るつもりです",
-    "また来年もくるつもりです",
-    "またらいねんも来るつもりです",
-    "またらいねんもくるつもりです",
-    "また来年もお祭りに来るつもりです",
-    "また来年もお祭りにくるつもりです",
-    "またらいねんもおまつりに来るつもりです",
-    "またらいねんもおまつりにくるつもりです",
-    "また来年もこのお祭りに来るつもりです",
-    "また来年もこのお祭りにくるつもりです",
-    "また来るつもりです",
-    "またくるつもりです",
-    "来年もお祭りに来るつもりです",
-    "来年もお祭りにくるつもりです",
-    "らいねんもおまつりに来るつもりです",
-    "らいねんもおまつりにくるつもりです",
-    "来年もこのお祭りにくるつもりです",
-    "はい私は来年も来るつもりです",
-    "はい私は来年もくるつもりです",
-    "はい私はらいねんも来るつもりです",
-    "はい私はらいねんもくるつもりです",
-    "はい私は来年もお祭りに来るつもりです",
-    "はい私は来年もお祭りにくるつもりです",
-    "はい私はらいねんもおまつりに来るつもりです",
-    "はい私はらいねんもおまつりにくるつもりです",
-    "はい私は来年もこのお祭りに来るつもりです",
-    "はい私は来年もこのお祭りにくるつもりです",
-    "はいわたしは来年も来るつもりです",
-    "はいわたしは来年もくるつもりです",
-    "はいわたしはらいねんも来るつもりです",
-    "はいわたしはらいねんもくるつもりです",
-    "はいわたしは来年もお祭りに来るつもりです",
-    "はいわたしは来年もお祭りにくるつもりです",
-    "はいわたしはらいねんもおまつりに来るつもりです",
-    "はいわたしはらいねんもおまつりにくるつもりです",
-    "はいわたしは来年もこのお祭りに来るつもりです",
-    "はいわたしは来年もこのお祭りにくるつもりです",
-    "はいもちろん来年も来るつもりです",
-    "はいもちろん来年もくるつもりです",
-    "はいもちろんらいねんも来るつもりです",
-    "はいもちろんらいねんもくるつもりです",
-    "はいもちろん来年もお祭りに来るつもりです",
-    "はいもちろん来年もお祭りにくるつもりです",
-    "はいもちろんらいねんもおまつりに来るつもりです",
-    "はいもちろんらいねんもおまつりにくるつもりです",
-    "はいもちろん来年もこのお祭りに来るつもりです",
-    "はいもちろん来年もこのお祭りにくるつもりです",
-    "はいもちろん来るつもりです",
-    "はいもちろんくるつもりです",
-    "はいまた来年も来るつもりです",
-    "はいまた来年もくるつもりです",
-    "はいまたらいねんも来るつもりです",
-    "はいまたらいねんもくるつもりです",
-    "はいまた来年もお祭りに来るつもりです",
-    "はいまた来年もお祭りにくるつもりです",
-    "はいまたらいねんもおまつりに来るつもりです",
-    "はいまたらいねんもおまつりにくるつもりです",
-    "はいまた来年もこのお祭りに来るつもりです",
-    "はいまた来年もこのお祭りにくるつもりです",
-    "はいまた来るつもりです",
-    "はいまたくるつもりです",
-    "はい来年もお祭りに来るつもりです",
-    "はい来年もお祭りにくるつもりです",
-    "はいらいねんもおまつりに来るつもりです",
-    "はいらいねんもおまつりにくるつもりです",
-    "はい来年もこのお祭りにくるつもりです",
-    "ええ私は来年も来るつもりです",
-    "ええ私は来年もくるつもりです",
-    "ええ私はらいねんも来るつもりです",
-    "ええ私はらいねんもくるつもりです",
-    "ええ私は来年もお祭りに来るつもりです",
-    "ええ私は来年もお祭りにくるつもりです",
-    "ええ私はらいねんもおまつりに来るつもりです",
-    "ええ私はらいねんもおまつりにくるつもりです",
-    "ええ私は来年もこのお祭りに来るつもりです",
-    "ええ私は来年もこのお祭りにくるつもりです",
-    "ええわたしは来年も来るつもりです",
-    "ええわたしは来年もくるつもりです",
-    "ええわたしはらいねんも来るつもりです",
-    "ええわたしはらいねんもくるつもりです",
-    "ええわたしは来年もお祭りに来るつもりです",
-    "ええわたしは来年もお祭りにくるつもりです",
-    "ええわたしはらいねんもおまつりに来るつもりです",
-    "ええわたしはらいねんもおまつりにくるつもりです",
-    "ええわたしは来年もこのお祭りに来るつもりです",
-    "ええわたしは来年もこのお祭りにくるつもりです",
-    "ええもちろん来年も来るつもりです",
-    "ええもちろん来年もくるつもりです",
-    "ええもちろんらいねんも来るつもりです",
-    "ええもちろんらいねんもくるつもりです",
-    "ええもちろん来年もお祭りに来るつもりです",
-    "ええもちろん来年もお祭りにくるつもりです",
-    "ええもちろんらいねんもおまつりに来るつもりです",
-    "ええもちろんらいねんもおまつりにくるつもりです",
-    "ええもちろん来年もこのお祭りに来るつもりです",
-    "ええもちろん来年もこのお祭りにくるつもりです",
-    "ええもちろん来るつもりです",
-    "ええもちろんくるつもりです",
-    "ええまた来年も来るつもりです",
-    "ええまた来年もくるつもりです",
-    "ええまたらいねんも来るつもりです",
-    "ええまたらいねんもくるつもりです",
-    "ええまた来年もお祭りに来るつもりです",
-    "ええまた来年もお祭りにくるつもりです",
-    "ええまたらいねんもおまつりに来るつもりです",
-    "ええまたらいねんもおまつりにくるつもりです",
-    "ええまた来年もこのお祭りに来るつもりです",
-    "ええまた来年もこのお祭りにくるつもりです",
-    "ええまた来るつもりです",
-    "ええまたくるつもりです",
-    "ええ来年もお祭りに来るつもりです",
-    "ええ来年もお祭りにくるつもりです",
-    "ええらいねんもおまつりに来るつもりです",
-    "ええらいねんもおまつりにくるつもりです",
-    "ええ来年もこのお祭りにくるつもりです",
-    "もちろんそのつもりです",
-    "はいもちろんそのつもりです",
-    "ええもちろんそのつもりです",
-    "来年もまた来るつもりです",
-    "来年もまたくるつもりです",
-    "らいねんもまた来るつもりです",
-    "らいねんもまたくるつもりです",
-    "はい来年もまた来るつもりです",
-    "はい来年もまたくるつもりです",
-    "はいらいねんもまた来るつもりです",
-    "はいらいねんもまたくるつもりです",
-    "ええ来年もまた来るつもりです",
-    "ええ来年もまたくるつもりです",
-    "ええらいねんもまた来るつもりです",
-    "ええらいねんもまたくるつもりです"
+    "ギターが欲しいです",
+    "ギターがほしいです"
    ],
    "mistakes": [
     {
-     "text": "はい、来ますつもりです",
-     "why": "Pas de ます devant つもり : {来|く}るつもりです."
+     "text": "ギターを欲しいです",
+     "why": "Avec {欲|ほ}しい, la chose désirée prend が."
     },
     {
-     "text": "はい、来てつもりです",
-     "why": "La forme en て ne se place pas devant つもり : il faut {来|く}る."
-    },
-    {
-     "text": "はい、来るつもりでした",
-     "why": "Au passé, cela veut dire « je comptais venir » : on croirait que tu as changé d'avis."
+     "text": "ギターが欲しいます",
+     "why": "{欲|ほ}しい se termine par です, pas par ます."
     }
    ]
   },
@@ -2132,28 +2267,23 @@
    "id": "l23-r1",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Yuki te demande ce que tu as envie de faire. Tu veux aller voir les danses.",
-   "because": "{見|み}に dit le but, et {行|い}きたいです dit l'envie d'y aller.",
-   "sentence": "l23-taiko",
+   "instruction": "Yuki te demande ce que tu as envie de boire. Il fait chaud : tu veux de l'eau.",
+   "because": "La chose, が, puis {飲|の}みたいです.",
+   "sentence": "l23-mizu",
    "options": [
     {
-     "text": "{踊|おど}りを{見|み}るに{行|い}きたいです。",
+     "text": "{水|みず}が{食|た}べたいです。",
      "correct": false,
-     "why": "Devant に, pas de forme du dictionnaire : {見|み}に."
+     "why": "{食|た}べたい parle de manger : l'eau se boit, {飲|の}みたい."
     },
     {
-     "text": "踊りを見に行きたいです。",
+     "text": "水が飲みたいです。",
      "correct": true
     },
     {
-     "text": "{踊|おど}りを{見|み}に{行|い}くたいです。",
+     "text": "{水|みず}を{飲|の}みました。",
      "correct": false,
-     "why": "たい ne suit pas {行|い}く, mais {行|い}きます sans ます : {行|い}きたい."
-    },
-    {
-     "text": "{踊|おど}りを{見|み}に{行|い}きたかったです。",
-     "correct": false,
-     "why": "C'est au passé, « j'avais envie ». Yuki parle de maintenant."
+     "why": "C'est un passé : tu dis avoir déjà bu."
     }
    ]
   },
@@ -2161,22 +2291,22 @@
    "id": "l23-r2",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Yuki dit qu'on boirait bien quelque chose. Toi, tu as envie d'eau.",
-   "because": "{水|みず}が{飲|の}みたいです : la chose, が, puis {飲|の}み et たいです.",
-   "sentence": "l23-mizu",
+   "instruction": "Elle propose de regarder le feu d'artifice ensemble. Tu en as envie et tu as hâte.",
+   "because": "{見|み}たいです, puis {楽|たの}しみです, « j'ai hâte ».",
+   "sentence": "l23-mitai",
    "options": [
     {
-     "text": "{水|みず}が{飲|の}みたくないです。",
+     "text": "ええ、{見|み}るたいです。楽しみです。",
      "correct": false,
-     "why": "Cela veut dire que tu n'as pas envie d'eau."
+     "why": "たい s'ajoute à {見|み}, sans る : {見|み}たい."
     },
     {
-     "text": "{水|みず}が{飲|の}むたいです。",
+     "text": "いいえ、{見|み}たくないです。",
      "correct": false,
-     "why": "たい suit {飲|の}みます sans ます : {飲|の}みたい."
+     "why": "Tu refuses, alors que tu as envie de le voir."
     },
     {
-     "text": "水が飲みたいです。",
+     "text": "ええ、見たいです。楽しみです。",
      "correct": true
     }
    ]
@@ -2185,28 +2315,23 @@
    "id": "l23-r3",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Yuki te demande si tu comptes revenir l'an prochain. Réponds oui, et dis que la prochaine fois tu aimerais venir en yukata.",
-   "because": "{来|く}るつもりです pour l'intention, puis {来|き}たいです pour l'envie.",
-   "sentence": "l23-kuru",
+   "instruction": "Elle te demande ce que tu comptes faire cet été. Tu comptes aller à la mer.",
+   "because": "{行|い}く, à la forme du dictionnaire, puis つもりです.",
+   "sentence": "l23-umi",
    "options": [
     {
-     "text": "はい、来るつもりです。今度は浴衣で来たいです。",
+     "text": "海に行くつもりです。",
      "correct": true
     },
     {
-     "text": "はい、{来|き}ますつもりです。{今度|こんど}は{浴衣|ゆかた}で{来|き}たいです。",
+     "text": "{海|うみ}に{行|い}きますつもりです。",
      "correct": false,
-     "why": "Pas de ます devant つもり : {来|く}るつもりです."
+     "why": "Devant つもり, pas de ます : {行|い}くつもりです."
     },
     {
-     "text": "はい、{来|く}るつもりです。{今度|こんど}は{浴衣|ゆかた}で{来|く}るたいです。",
+     "text": "{海|うみ}に{行|い}きました。",
      "correct": false,
-     "why": "たい suit la forme en ます sans ます : {来|き}たい."
-    },
-    {
-     "text": "はい、{来|く}るつもりです。{今度|こんど}は{浴衣|ゆかた}がほしいです。",
-     "correct": false,
-     "why": "Cela dit que tu voudrais un yukata, pas que tu aimerais venir en le portant."
+     "why": "C'est un passé, alors qu'on te demande un projet."
     }
    ]
   }

@@ -1,0 +1,1003 @@
+{
+ "id": "H04",
+ "after": "L15",
+ "place": "temple",
+ "title": "J'adore la montagne",
+ "pitch": "Ken demande à Léo s'il aime la montagne. Léo répond un peu trop vite.",
+ "words": [
+  "2271230"
+ ],
+ "sentences": [
+  {
+   "id": "h04-yamasuki",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "山",
+     "r": "やま",
+     "w": "1302680"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo, vous aimez la montagne ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-daisuki",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "大好き",
+     "r": "だいすき",
+     "w": "1413660"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "fr": "Oui, j'adore !",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-hontou",
+   "seg": [
+    {
+     "t": "本当",
+     "r": "ほんとう",
+     "w": "1523060"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "海",
+     "r": "うみ",
+     "w": "1201190"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "En vérité, Léo aime la mer.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-otera",
+   "seg": [
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "w": "1464900"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "一緒",
+     "r": "いっしょ",
+     "w": "1163400"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "お寺",
+     "r": "おてら",
+     "w": "2271230"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "行きません",
+     "r": "いきません",
+     "w": "1578850"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "山",
+     "r": "やま",
+     "w": "1302680"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "お寺",
+     "r": "おてら",
+     "w": "2271230"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Alors, dimanche, ça vous dit d'aller ensemble à un temple ? Un temple de montagne.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-yohou",
+   "seg": [
+    {
+     "t": "天気予報",
+     "r": "てんきよほう",
+     "w": "1438770"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "晴れ",
+     "r": "はれ",
+     "w": "1376460"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "La météo annonçait du beau temps.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-ame",
+   "seg": [
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "w": "1464900"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "山",
+     "r": "やま",
+     "w": "1302680"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "雨",
+     "r": "あめ",
+     "w": "1171900"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Dimanche, dans la montagne, il a plu.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-aruita",
+   "seg": [
+    {
+     "t": "二人",
+     "r": "ふたり",
+     "w": "1582670"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "お寺",
+     "r": "おてら",
+     "w": "2271230"
+    },
+    {
+     "t": "まで"
+    },
+    {
+     "t": "二",
+     "r": "に",
+     "w": "1461140"
+    },
+    {
+     "t": "時間",
+     "r": "じかん",
+     "w": "1315920"
+    },
+    {
+     "t": "歩きました",
+     "r": "あるきました",
+     "w": "1514320"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Tous les deux ont marché deux heures jusqu'au temple.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-samui",
+   "seg": [
+    {
+     "t": "とても",
+     "w": "1008630"
+    },
+    {
+     "t": "寒かった",
+     "r": "さむかった",
+     "w": "1210360"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il faisait très froid.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-kumo",
+   "seg": [
+    {
+     "t": "山",
+     "r": "やま",
+     "w": "1302680"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "上",
+     "r": "うえ",
+     "w": "1352130"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "雲",
+     "r": "くも",
+     "w": "1173100"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "中",
+     "r": "なか",
+     "w": "1423310"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Là-haut, on était dans les nuages.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-kireina",
+   "seg": [
+    {
+     "t": "きれい",
+     "w": "1591900"
+    },
+    {
+     "t": "な"
+    },
+    {
+     "t": "雲",
+     "r": "くも",
+     "w": "1173100"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "fr": "Quels beaux nuages !",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-sou",
+   "seg": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "そう",
+     "w": "2137720"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "… Oui, c'est vrai.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-dou",
+   "seg": [
+    {
+     "t": "今日",
+     "r": "きょう",
+     "w": "1579110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どう",
+     "w": "1008910"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Alors, comment c'était, aujourd'hui ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-tanoshikatta",
+   "seg": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "楽しかった",
+     "r": "たのしかった",
+     "w": "1207240"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "… C'était sympa.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-raishuu",
+   "seg": [
+    {
+     "t": "よかった",
+     "r": "よかった",
+     "w": "1605820"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "来週",
+     "r": "らいしゅう",
+     "w": "1548010"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "行きましょう",
+     "r": "いきましょう",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Tant mieux ! Alors, retournons-y la semaine prochaine !",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-tenki",
+   "seg": [
+    {
+     "t": "来週",
+     "r": "らいしゅう",
+     "w": "1548010"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "天気",
+     "r": "てんき",
+     "w": "1438690"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どう",
+     "w": "1008910"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Quel temps fera-t-il, la semaine prochaine ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-yuki",
+   "seg": [
+    {
+     "t": "雪",
+     "r": "ゆき",
+     "w": "1386500"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "雪",
+     "r": "ゆき",
+     "w": "1386500"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "山",
+     "r": "やま",
+     "w": "1302680"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "最高",
+     "r": "さいこう",
+     "w": "1293850"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "fr": "De la neige. La montagne sous la neige, c'est ce qu'il y a de mieux !",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-umi",
+   "seg": [
+    {
+     "t": "ケン",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "本当",
+     "r": "ほんとう",
+     "w": "1523060"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "海",
+     "r": "うみ",
+     "w": "1201190"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "好き",
+     "r": "すき",
+     "w": "1277450"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ken… en vérité, moi, j'aime la mer.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h04-oyogu",
+   "seg": [
+    {
+     "t": "海",
+     "r": "うみ",
+     "w": "1201190"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "来週",
+     "r": "らいしゅう",
+     "w": "1548010"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "冬",
+     "r": "ふゆ",
+     "w": "1446070"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "海",
+     "r": "うみ",
+     "w": "1201190"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "泳ぎましょう",
+     "r": "およぎましょう",
+     "w": "1174340"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "fr": "La mer ? Très bonne idée ! Alors, la semaine prochaine, allons nager dans la mer en hiver !",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "ken",
+   "sentence": "h04-yamasuki",
+   "para": true
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h04-daisuki"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h04-hontou"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "h04-otera"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h04-yohou",
+   "para": true
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h04-ame"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h04-aruita"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h04-samui"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h04-kumo"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "h04-kireina"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h04-sou"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "h04-dou",
+   "para": true
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h04-tanoshikatta"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "h04-raishuu"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h04-tenki"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "h04-yuki"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h04-umi"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "h04-oyogu"
+  }
+ ],
+ "questions": [
+  {
+   "id": "h04-q1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Qu'est-ce que Léo préfère vraiment ?",
+   "because": "本当は、レオさんは海が好きです : « en vérité, Léo aime la mer ».",
+   "options": [
+    {
+     "text": "La mer.",
+     "correct": true
+    },
+    {
+     "text": "La montagne.",
+     "correct": false,
+     "why": "Il dit 大好きです à Ken, mais le récit précise juste après que c'est la mer qu'il aime."
+    },
+    {
+     "text": "Les temples.",
+     "correct": false,
+     "why": "Il suit Ken au temple : le texte ne dit nulle part qu'il aime les temples."
+    }
+   ]
+  },
+  {
+   "id": "h04-q2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Quel temps a-t-il fait dimanche dans la montagne ?",
+   "because": "La météo annonçait 晴れ, mais 日曜日の山は雨でした.",
+   "options": [
+    {
+     "text": "Il a plu.",
+     "correct": true
+    },
+    {
+     "text": "Il a fait beau.",
+     "correct": false,
+     "why": "C'est ce qu'annonçait la météo : 天気予報は晴れでした. La montagne a eu 雨."
+    },
+    {
+     "text": "Il a neigé.",
+     "correct": false,
+     "why": "雪, la neige, est annoncée pour la semaine suivante."
+    }
+   ]
+  },
+  {
+   "id": "h04-q3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Que voyait-on là-haut ?",
+   "because": "山の上は雲の中でした : le sommet était dans les nuages.",
+   "options": [
+    {
+     "text": "Des nuages : ils étaient dedans.",
+     "correct": true
+    },
+    {
+     "text": "La mer.",
+     "correct": false,
+     "why": "La mer n'apparaît que dans les goûts de Léo et le projet de Ken."
+    },
+    {
+     "text": "Un beau paysage sous le soleil.",
+     "correct": false,
+     "why": "雲の中, « dans les nuages ». Ken trouve les nuages beaux, mais il n'y a pas de soleil."
+    }
+   ]
+  },
+  {
+   "id": "h04-q4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "À la fin, que propose Ken pour la semaine suivante ?",
+   "because": "冬の海で泳ぎましょう : « allons nager dans la mer en hiver ».",
+   "options": [
+    {
+     "text": "Nager dans la mer, en plein hiver.",
+     "correct": true
+    },
+    {
+     "text": "Retourner au temple sous la neige.",
+     "correct": false,
+     "why": "C'était sa première idée. Depuis que Léo a parlé de la mer, il en propose une autre."
+    },
+    {
+     "text": "Aller voir la mer au printemps.",
+     "correct": false,
+     "why": "冬, c'est l'hiver, et 泳ぎましょう veut dire « nageons »."
+    }
+   ]
+  },
+  {
+   "id": "h04-q5",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu es Ken : tu demandes à Léo comment était sa journée. Quelle phrase ?",
+   "because": "どうでしたか : « c'était comment ? ».",
+   "options": [
+    {
+     "text": "今日はどうでしたか。",
+     "correct": true
+    },
+    {
+     "text": "今日はどうですか。",
+     "correct": false,
+     "why": "Sans でした, la question porte sur maintenant : « et aujourd'hui, ça va comment ? »."
+    },
+    {
+     "text": "今日はどこでしたか。",
+     "correct": false,
+     "why": "どこ veut dire « où » : tu demanderais à quel endroit c'était."
+    }
+   ]
+  }
+ ]
+}

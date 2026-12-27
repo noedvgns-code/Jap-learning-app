@@ -81,22 +81,41 @@ Aucune faute de japonais bloquante à la relecture finale, mais des dialogues à
 29. **Dis ce que la forme ne fait pas** quand le français pousse à l'erreur : ます n'est pas « en train de ».
 30. **何 se lit なに devant を, が, に, も.** Le contrôle F06 refuse なん.
 
-## Vérités apprises sur le module 4
+## Vérités apprises sur le module 3
 
-Aucune faute de japonais bloquante à la première relecture, mais des explications trop sûres d'elles et des scènes qui se contredisent.
+31. **L'énoncé nomme la forme attendue** quand plusieurs se disent : « avec より », « en deux phrases ». Sinon, accepte toutes les autres.
+32. **Un homme peut dire 僕は.** Une saisie qui accepte 私は accepte aussi 僕は et la phrase sans sujet.
+33. **Le jeu de rôle s'enchaîne** : relis-le d'une traite, sans les énoncés. La réplique de l'élève doit appeler la suivante.
+34. **Deux phrases différentes n'ont pas la même traduction**, et la même phrase se traduit partout pareil.
+35. **Les contrôles ne connaissent que ce qu'on leur a appris.** S'ils refusent un mot juste, change le mot ou signale-le ; ne contourne pas.
+36. **Rien qui touche à la santé ne se présente comme sûr.** Une phrase apprise ne protège pas d'une allergie : dis-le en tête, avec le bon réflexe (fiche écrite, vérification en cuisine, renoncer au moindre doute).
+37. **L'élève ne lance pas une forme qu'on lui dit seulement de reconnaître.** 〜てはいけません se lit sur un panneau ou sort de la bouche d'un responsable, pas de la sienne.
+38. **お devant ce qui touche à l'autre** (お名前, お友達, お会計) : sans lui, une question polie devient sèche. À partir de L22, il s'écrit en segment à part devant un mot connu.
+39. **Le compteur ne change pas en route** : si la vendeuse compte en 本, la réponse aussi.
+40. **La vie des personnages est fixée par les leçons** (Léo a vingt ans et est en deuxième année, Mme Satō est sa voisine) : cherche avant d'inventer un détail.
 
-31. **La consigne n'est pas une source.** « Maladroit envers un aîné », « sonne comme un reproche » : même si la consigne le souffle, sans page qui le dise, la nuance sort, et l'exercice qui compte faux sur cette seule base aussi.
-32. **Relis la scène avec une montre.** こんにちは puis « avez-vous déjà dîné ? » ne tiennent pas ensemble.
-33. **Un mot compté d'une façon l'est partout.** Si la leçon commande des brochettes avec 〜本, l'explication ne dit pas もう一つ.
-34. **Réagis avant de changer de sujet** : そうですか, いいですね. C'est le défaut le plus fréquent du jeu de rôle.
-35. **« 〜てください » n'est pas une question.** Traduis « répétez, s'il vous plaît », pas « vous pouvez répéter ? », sinon l'élève croit poser une question.
-36. **« Ne marche que pour… » se vérifie sur toute la conjugaison** : remplacer ます par て marche pour le groupe 2, mais aussi pour 話します et します.
+## Petites histoires
 
-## Histoires et jeux de rôle à embranchements
+Référence : `content/stories/H06.json`. Champs : `after` (la leçon après laquelle on la lit), `pitch` (une ou deux phrases, sans la fin), `words` (0 à 5 mots nouveaux), `sentences`, `lines` (`speaker: "recit"` pour le narrateur, `para: true` pour ouvrir un paragraphe), `questions`.
 
-- **Histoire** (`content/histoires/`, schéma `Story`) : 8 à 12 phrases, une situation, un imprévu, une fin. Un seul mot nouveau par phrase, annoncé dans `news` (contrôle H01). Au moins trois questions de compréhension en français.
-- **Jeu de rôle** (`content/scenarios/`, schéma `Scenario`) : chaque réponse proposée est juste et polie, elle change seulement la suite. Relis chaque chemin du début à la fin. Le contrôle J01 refuse une étape perdue, une boucle ou une fin unique.
-- Même parcours de relecture qu'une leçon, avec `npm run relecture -- H01 dossier`.
+- 12 à 20 phrases courtes. Tout est connu à la leçon `after`, sauf `words` : **un seul mot nouveau par phrase**, et chacun revient au moins deux fois. Son sens se devine presque.
+- **Une vraie petite histoire** : une habitude, un accroc, une chute. Pas une description, pas une leçon de morale. Ce qui arrive se comprend par le texte, pas par la traduction.
+- La chute repose sur le japonais (un nom, un mot à deux sens, une réponse inattendue) quand c'est naturel.
+- 3 ou 4 questions en français, en choix : ce qui se passe, pourquoi, puis une réplique à trouver. Chaque mauvaise réponse part d'une vraie confusion de lecture et l'explique.
+- Un mot écrit en kana qui a un jumeau de même son (はし) : signale-le, son accent se règle à la main.
+- は pour ce dont on parle déjà, が pour ce qui apparaît : c'est la première faute à chercher dans un récit.
+
+## Scènes à embranchements
+
+Référence : `content/encounters/J01.json`. L'élève joue Léo et choisit ses répliques ; chaque réponse change la suite. Champs : `after`, `pitch` (qui, où, ce qu'on veut), `role`, `sentences`, `steps`. Une étape contient des répliques (`says`), puis **un seul** des trois : `choices` (2 ou 3, chacun avec `to` et `note`), `to`, ou `end`.
+
+- **Aucun mot ni forme nouveaux** : c'est la mise en pratique de ce qui est su à la leçon `after`.
+- **Toutes les répliques proposées sont du bon japonais**, dites par une vraie personne dans cette situation. Elles diffèrent par ce qu'elles produisent : accepter ou décliner, donner une raison ou non, demander de répéter ou faire semblant. Jamais une « mauvaise réponse » déguisée.
+- `note` dit ce que cette réplique fait à l'autre, en une ou deux phrases. Elle explique le japonais, pas l'intrigue.
+- Au moins deux fins vraiment différentes, au moins deux choix sur chaque chemin, 14 à 24 phrases. Une fin moins heureuse dit ce qui aurait changé la suite, sans gronder.
+- Au moins une branche s'entraîne à se débrouiller : ne pas comprendre, faire répéter, vérifier un chiffre.
+- Relis **chaque chemin d'une traite** : quand deux branches se rejoignent, la réplique commune doit répondre aux deux.
+- Choix courts : une ou deux phrases. Trois choix de trois lignes ne tiennent pas sur un téléphone.
 
 ## Vocabulaire et grammaire
 

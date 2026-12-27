@@ -1,0 +1,1099 @@
+{
+ "id": "J01",
+ "after": "L12",
+ "place": "salle-de-classe",
+ "title": "L'invitation de Yuki",
+ "pitch": "Le cours est fini. Yuki te propose quelque chose pour le week-end. Tu joues Léo : accepte, décline ou propose un autre jour.",
+ "role": "leo",
+ "sentences": [
+  {
+   "id": "j01-sanpo",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "一緒",
+     "r": "いっしょ",
+     "w": "1163400"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "散歩",
+     "r": "さんぽ",
+     "w": "1303620"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "しません",
+     "w": "1157170"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo, ça te dit qu'on aille se promener ensemble, samedi ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "masen-ka"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "j01-nanji",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "ぜひ",
+     "w": "1374530"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "何時",
+     "r": "なんじ",
+     "w": "1188770"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "会いましょう",
+     "r": "あいましょう",
+     "w": "1198180"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, avec plaisir. On se retrouve à quelle heure ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashou"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "j01-chotto",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "ちょっと",
+     "w": "1163940"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Désolé, samedi, ça tombe mal…",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "j01-kawari",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "アルバイト",
+     "w": "1019420"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "w": "1464900"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "行きません",
+     "r": "いきません",
+     "w": "1578850"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Désolé, samedi, j'ai mon job. On y va plutôt dimanche ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "masen-ka"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "j01-juuji",
+   "seg": [
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "10",
+     "r": "じゅう"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "駅",
+     "r": "えき",
+     "w": "1175140"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "w": "1392580"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "会いましょう",
+     "r": "あいましょう",
+     "w": "1198180"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Alors, on se retrouve à dix heures devant la gare.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashou"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "j01-wakarimashita",
+   "seg": [
+    {
+     "t": "10",
+     "r": "じゅう"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "わかりました",
+     "w": "1606560"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "À dix heures, d'accord.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "j01-gogo",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "午前",
+     "r": "ごぜん",
+     "w": "1269060"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "アルバイト",
+     "w": "1019420"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "午後",
+     "r": "ごご",
+     "w": "1268990"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "大丈夫",
+     "r": "だいじょうぶ",
+     "w": "1414150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Désolé, le matin, j'ai mon job. L'après-midi, ça te va ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "j01-niji",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "大丈夫",
+     "r": "だいじょうぶ",
+     "w": "1414150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "2",
+     "r": "に"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "会いましょう",
+     "r": "あいましょう",
+     "w": "1198180"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, ça me va. Alors, on se retrouve à deux heures.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashou"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "j01-nichiyou",
+   "seg": [
+    {
+     "t": "そう",
+     "w": "2137720"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "w": "1464900"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "fr": "Ah, d'accord. Et dimanche, alors ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "j01-daijoubu",
+   "seg": [
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "w": "1464900"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "大丈夫",
+     "r": "だいじょうぶ",
+     "w": "1414150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Dimanche, ça me va.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "j01-mo-chotto",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "w": "1464900"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "ちょっと",
+     "w": "1163940"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Désolé, dimanche aussi, ça tombe mal…",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "j01-raishuu",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "w": "1464900"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "アルバイト",
+     "w": "1019420"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "来週",
+     "r": "らいしゅう",
+     "w": "1548010"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "行きません",
+     "r": "いきません",
+     "w": "1578850"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Désolé, dimanche, j'ai mon job. On y va samedi de la semaine prochaine ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "masen-ka"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "j01-sou",
+   "seg": [
+    {
+     "t": "わかりました",
+     "w": "1606560"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "月曜日",
+     "r": "げつようび",
+     "w": "1255890"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "w": "1413240"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "会いましょう",
+     "r": "あいましょう",
+     "w": "1198180"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "D'accord. Alors, on se voit lundi à la fac.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashou"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "j01-raishuu-ne",
+   "seg": [
+    {
+     "t": "来週",
+     "r": "らいしゅう",
+     "w": "1548010"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "大丈夫",
+     "r": "だいじょうぶ",
+     "w": "1414150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Samedi de la semaine prochaine, donc. Oui, ça me va.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "j01-dokode",
+   "seg": [
+    {
+     "t": "わかりました",
+     "w": "1606560"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "w": "1464900"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "行きましょう",
+     "r": "いきましょう",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "どこ",
+     "w": "1577140"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "会いましょう",
+     "r": "あいましょう",
+     "w": "1198180"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "D'accord. Alors, allons-y dimanche. On se retrouve où ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashou"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "j01-ekimae",
+   "seg": [
+    {
+     "t": "駅",
+     "r": "えき",
+     "w": "1175140"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "w": "1392580"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "会いましょう",
+     "r": "あいましょう",
+     "w": "1198180"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "On se retrouve devant la gare.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashou"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "j01-daigaku",
+   "seg": [
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "w": "1413240"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "w": "1392580"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "会いません",
+     "r": "あいません",
+     "w": "1198180"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Et si on se retrouvait devant la fac ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "masen-ka"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "j01-daigaku-ne",
+   "seg": [
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "w": "1413240"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "w": "1392580"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "わかりました",
+     "w": "1606560"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Devant la fac, d'accord.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "j01-ekimae-ne",
+   "seg": [
+    {
+     "t": "駅",
+     "r": "えき",
+     "w": "1175140"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "w": "1392580"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "わかりました",
+     "w": "1606560"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Devant la gare, d'accord.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  }
+ ],
+ "steps": [
+  {
+   "id": "debut",
+   "says": [
+    {
+     "speaker": "yuki",
+     "sentence": "j01-sanpo"
+    }
+   ],
+   "choices": [
+    {
+     "sentence": "j01-nanji",
+     "to": "samedi",
+     "note": "Tu dis oui tout de suite, et tu fais avancer : ぜひ montre que ça te fait plaisir, la question lance l'organisation."
+    },
+    {
+     "sentence": "j01-chotto",
+     "to": "refus",
+     "note": "ちょっと…… suffit pour dire non. Tu ne donnes pas de raison, et Yuki n'en demandera pas. À elle de relancer, si elle veut."
+    },
+    {
+     "sentence": "j01-kawari",
+     "to": "dimanche",
+     "note": "Une raison, puis un autre jour : tu refuses la date, pas l'invitation. C'est la réponse la plus sûre quand tu as vraiment envie d'y aller."
+    }
+   ]
+  },
+  {
+   "id": "samedi",
+   "says": [
+    {
+     "speaker": "yuki",
+     "sentence": "j01-juuji"
+    }
+   ],
+   "choices": [
+    {
+     "sentence": "j01-wakarimashita",
+     "to": "fin-samedi",
+     "note": "Tu répètes l'heure avec ですね avant de dire わかりました. Si tu as mal entendu, Yuki te corrigera tout de suite."
+    },
+    {
+     "sentence": "j01-gogo",
+     "to": "apres-midi",
+     "note": "Tu dis ce qui te bloque, puis tu demandes si l'après-midi lui va. 大丈夫ですか marche pour un jour comme pour une heure."
+    }
+   ]
+  },
+  {
+   "id": "apres-midi",
+   "says": [
+    {
+     "speaker": "yuki",
+     "sentence": "j01-niji"
+    }
+   ],
+   "to": "fin-samedi"
+  },
+  {
+   "id": "refus",
+   "says": [
+    {
+     "speaker": "yuki",
+     "sentence": "j01-nichiyou"
+    }
+   ],
+   "choices": [
+    {
+     "sentence": "j01-daijoubu",
+     "to": "dimanche",
+     "note": "大丈夫です veut dire ici que le jour te convient. は met dimanche en face de samedi : samedi non, dimanche oui."
+    },
+    {
+     "sentence": "j01-mo-chotto",
+     "to": "fin-non",
+     "note": "Deux ちょっと de suite, sans rien proposer : Yuki risque de comprendre que tu n'as pas envie. Elle n'insiste pas."
+    },
+    {
+     "sentence": "j01-raishuu",
+     "to": "semaine-prochaine",
+     "note": "Deux refus, mais une raison et une nouvelle date : Yuki voit que tu veux vraiment y aller."
+    }
+   ]
+  },
+  {
+   "id": "dimanche",
+   "says": [
+    {
+     "speaker": "yuki",
+     "sentence": "j01-dokode"
+    }
+   ],
+   "choices": [
+    {
+     "sentence": "j01-ekimae",
+     "to": "gare",
+     "note": "会いましょう propose sans hésiter. Yuki t'a demandé un lieu, tu en donnes un."
+    },
+    {
+     "sentence": "j01-daigaku",
+     "to": "fac",
+     "note": "会いませんか laisse plus de place à l'autre que 会いましょう : tu lui demandes son avis."
+    }
+   ]
+  },
+  {
+   "id": "gare",
+   "says": [
+    {
+     "speaker": "yuki",
+     "sentence": "j01-ekimae-ne"
+    }
+   ],
+   "to": "fin-dimanche"
+  },
+  {
+   "id": "fac",
+   "says": [
+    {
+     "speaker": "yuki",
+     "sentence": "j01-daigaku-ne"
+    }
+   ],
+   "to": "fin-dimanche"
+  },
+  {
+   "id": "semaine-prochaine",
+   "says": [
+    {
+     "speaker": "yuki",
+     "sentence": "j01-raishuu-ne"
+    }
+   ],
+   "to": "fin-plus-tard"
+  },
+  {
+   "id": "fin-samedi",
+   "says": [],
+   "end": {
+    "title": "Rendez-vous samedi",
+    "text": "La promenade est fixée : le jour, l'heure, et devant la gare. Il ne reste qu'à arriver à l'heure."
+   }
+  },
+  {
+   "id": "fin-dimanche",
+   "says": [],
+   "end": {
+    "title": "Rendez-vous dimanche",
+    "text": "Tu n'étais pas libre samedi, et tu l'as dit. Vous vous verrez quand même, un jour plus tard. Il reste à fixer l'heure : 何時に会いましょうか。"
+   }
+  },
+  {
+   "id": "fin-plus-tard",
+   "says": [],
+   "end": {
+    "title": "Ce sera la semaine prochaine",
+    "text": "Tu as refusé deux dates, mais la troisième vient de toi. C'est ce qui a tout changé. Il reste à fixer l'heure et le lieu."
+   }
+  },
+  {
+   "id": "fin-non",
+   "says": [
+    {
+     "speaker": "yuki",
+     "sentence": "j01-sou"
+    }
+   ],
+   "end": {
+    "title": "Pas de promenade",
+    "text": "Si tu n'avais pas envie d'y aller, c'est dit, et poliment. Si tu en avais envie, il manquait une raison ou une autre date."
+   }
+  }
+ ]
+}

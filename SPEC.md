@@ -150,7 +150,7 @@ Le contenu dérivé de ces sources sera publié en CC BY-SA 4.0. L'intonation de
 - **Une leçon** suit les six temps de `PROMPT.md`. Séance A : situation, explication, exemple guidé, premiers exercices. Séance B : production, écoute, écriture, jeu de rôle court.
 - **Révisions** : FSRS, rétention 90 % réglable. Reconnaissance et production séparées ; la carte de production n'apparaît qu'une fois le mot reconnu. Un plafond quotidien protège les 25 min : s'il est atteint, les nouveautés attendent.
 - **Réponses libres** : comparaison après normalisation (kana ou kanji, ponctuation, particules facultatives), avec la liste des variantes. Une réponse inconnue n'est pas déclarée fausse : l'app dit « je ne sais pas juger cette réponse » et permet de la signaler.
-- **Lecture i+1** : une histoire se débloque quand tous ses mots sauf les nouveautés annoncées sont connus.
+- **Lecture i+1** : une histoire se lit après une leçon donnée, dont tous les mots sauf les nouveautés annoncées sont connus. Elle reste en accès libre ; l'accueil dit combien de ses mots sont déjà sus.
 - **Voix haute** : écouter, s'enregistrer, comparer à l'oreille. Pas de note automatique, elle serait trompeuse.
 - **Tests** : un par module, un bilan par niveau, un examen blanc N5 et un N4 en V1, un N3 en V2, avec des questions originales.
 - **Progrès** : exprimés en capacités (« tu sais demander ton chemin »), jamais en points ni en jours consécutifs.
@@ -187,9 +187,9 @@ Sans romaji : le son vient de l'audio. Les mots d'exemple sont ceux des premièr
 - **K4** · や行・ら行・わ行・ん : premier contrôle de lecture
 - **K5** · dakuten, handakuten, petit っ, voyelles longues : entendre la différence avant de la lire
 - **K6** · combinaisons きゃ・しゅ・ちょ… : bilan des hiragana
-- **K7** · ア à ト : les mots empruntés
+- **K7** · ア à ト, avec ー, ゛ et ッ : les mots empruntés
 - **K8** · ナ à ン : pays et prénoms, dont le mien
-- **K9** · ー, ッ, combinaisons, ティ・ファ… : lire un menu et des enseignes
+- **K9** · combinaisons, petites voyelles ティ・ファ… : lire un menu
 
 ### V1, niveaux N5 et N4
 
@@ -271,7 +271,7 @@ Lecture : **titre** (lieu), situation, grammaire, kanji.
 - **L19 · À l'izakaya** (ruelle d'izakaya). Commander pour deux, avec les quantités.
   - Grammaire : compteurs 〜つ・〜人・〜本 ; quantité placée avant le verbe ; や・など (liste ouverte)
   - Kanji : 料 理 味 飯 品
-- **L20 · Un petit service** (yatai). Demander un service et remercier.
+- **L20 · Attendez, s'il vous plaît** (yatai). Demander un service et remercier.
   - Grammaire : 〜てください ; すみません・ありがとうございます (nuances) ; もう一度
   - Kanji : 手 口 目 耳 足
 - **L21 · Je peux ?** (temple de montagne). Demander une permission, comprendre une interdiction.

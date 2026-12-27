@@ -3,17 +3,18 @@
  * Le sommaire est là dès l'ouverture. Les paquets des leçons s'ajoutent à la demande : voir chargement.svelte.ts.
  */
 import type { Lesson, Sentence } from "../../../schema/content.ts";
-import type { Fiche, Kanji, Paquet, PaquetSuite, PaquetTest, Vocabulaire } from "../../../schema/paquet.ts";
+import type { Fiche, Kanji, Paquet, PaquetHistoire, PaquetRencontre, PaquetTest, Vocabulaire } from "../../../schema/paquet.ts";
 import { sommaire } from "virtual:contenu";
 
-export type { Apercu, Fiche, Kanji, Paquet, PaquetSuite, PaquetTest, Plan, Sommaire, Suite, Theme, Vocabulaire } from "../../../schema/paquet.ts";
+export type { Apercu, ApercuHistoire, Fiche, Kanji, Paquet, PaquetHistoire, PaquetRencontre, PaquetTest, Plan, Sommaire, Theme, Vocabulaire } from "../../../schema/paquet.ts";
 
-export const { dico, lecons, modules, suites, tests, themes, lieux, personnages, aEcrire, kana: kanas } = sommaire;
+export const { dico, lecons, modules, tests, histoires, rencontres, themes, lieux, personnages, aEcrire, kana: kanas, sons } = sommaire;
 export const connus = new Set([...sommaire.ajoutables, ...themes.flatMap((t) => t.mots), ...lecons.flatMap((l) => l.bases.flatMap((b) => (b.startsWith("mot:") ? [b.slice(4)] : [])))]);
 
 export const paquets = new Map<string, Paquet>();
 export const paquetsTests = new Map<string, PaquetTest>();
-export const paquetsSuites = new Map<string, PaquetSuite>();
+export const paquetsHistoires = new Map<string, PaquetHistoire>();
+export const paquetsRencontres = new Map<string, PaquetRencontre>();
 /** Thème, nature et exemple de chaque mot de vocabulaire. */
 export const infos: Vocabulaire["mots"] = {};
 export const fiches: Record<string, Fiche> = {};
@@ -24,21 +25,27 @@ export const phrases = new Map<string, Sentence>();
 /** Points de grammaire, avec la leçon qui les explique. */
 export const points = new Map<string, Lesson["explanations"][number] & { lecon: Lesson }>();
 
-export function ajoute(p: Paquet | PaquetTest | PaquetSuite | Vocabulaire) {
-  if ("histoire" in p || "jeu" in p) {
-    const s = "histoire" in p ? p.histoire : p.jeu;
-    paquetsSuites.set(s.id, p);
-    for (const [id, f] of Object.entries(p.fiches)) fiches[id] ??= f;
-    Object.assign(audio, p.audio);
-    for (const x of s.sentences) phrases.set(x.id, x);
-    return;
-  }
+export function ajoute(p: Paquet | PaquetTest | PaquetHistoire | PaquetRencontre | Vocabulaire) {
   if ("mots" in p) {
     Object.assign(infos, p.mots);
     // La fiche d'une leçon porte une note en plus : elle passe toujours devant.
     for (const [id, f] of Object.entries(p.fiches)) fiches[id] ??= f;
     Object.assign(audio, p.audio);
     for (const s of p.phrases) phrases.set(s.id, s);
+    return;
+  }
+  if ("histoire" in p) {
+    paquetsHistoires.set(p.histoire.id, p);
+    for (const [id, f] of Object.entries(p.fiches)) fiches[id] ??= f;
+    Object.assign(audio, p.audio);
+    for (const s of p.histoire.sentences) phrases.set(s.id, s);
+    return;
+  }
+  if ("rencontre" in p) {
+    paquetsRencontres.set(p.rencontre.id, p);
+    for (const [id, f] of Object.entries(p.fiches)) fiches[id] ??= f;
+    Object.assign(audio, p.audio);
+    for (const s of p.rencontre.sentences) phrases.set(s.id, s);
     return;
   }
   if ("test" in p) {

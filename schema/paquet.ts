@@ -1,5 +1,5 @@
 /** Ce que la construction remet à l'app : un sommaire, et un paquet par leçon. */
-import type { Kana, Lesson, ModuleTest, Place, Scenario, Sentence, Speaker, Story } from "./content.ts";
+import type { Encounter, Kana, Lesson, ModuleTest, Place, Sentence, SoundFamily, Speaker, Story } from "./content.ts";
 import type { Lexique } from "./lectures.ts";
 
 export interface Fiche { id: string; kanji: string[]; kana: string[]; usually_kana: boolean; fr: string[]; fr_source: "jmdict" | "generated" | null; level: string | null; note?: string }
@@ -16,10 +16,12 @@ export interface Sommaire {
   themes: Theme[];
   /** Séances de kana relues, et ce qui distingue les signes voisins. */
   kana: Kana;
+  /** Paires de mots qu'un seul son sépare. */
+  sons: SoundFamily[];
   /** Tests de module : la leçon que vérifie chaque question. */
   tests: Record<string, { place: string; questions: Record<string, string> }>;
-  /** Histoires et jeux de rôle, dans l'ordre des leçons qu'ils suivent. */
-  suites: Suite[];
+  histoires: ApercuHistoire[];
+  rencontres: ApercuRencontre[];
   lieux: Record<string, Place>;
   /** Mots qui ont une fiche sans être au programme : objets des décors. */
   ajoutables: string[];
@@ -45,7 +47,9 @@ export interface Vocabulaire {
   phrases: Sentence[];
   audio: Record<string, string>;
 }
-export interface Suite { id: string; genre: "histoire" | "jeu"; module: string; title: string; place: string; after: string; intro: string; /** Mots employés, nouveaux compris. */ mots: string[] }
-/** Une histoire ou un jeu de rôle, avec les fiches de ses mots nouveaux. */
-export type PaquetSuite = { fiches: Record<string, Fiche>; audio: Record<string, string>; lexique: Lexique } & ({ histoire: Story } | { jeu: Scenario });
+/** `mots` : tous ceux du texte, pour dire à l'élève ce qu'il en connaît déjà. `neufs` : ceux que l'histoire apporte. */
+export interface ApercuHistoire { id: string; module: string; apres: string; titre: string; place: string; accroche: string; mots: string[]; neufs: string[] }
+export interface PaquetHistoire { histoire: Story; audio: Record<string, string>; fiches: Record<string, Fiche>; lexique: Lexique }
+export interface ApercuRencontre { id: string; module: string; apres: string; titre: string; place: string; accroche: string; fins: string[] }
+export interface PaquetRencontre { rencontre: Encounter; audio: Record<string, string>; fiches: Record<string, Fiche> }
 export interface PaquetTest { test: ModuleTest; audio: Record<string, string>; lexique: Lexique }

@@ -1,0 +1,835 @@
+{
+ "id": "H05",
+ "after": "L16",
+ "place": "salle-de-classe",
+ "title": "Un week-end tranquille",
+ "pitch": "M. Tanaka l'a décidé : ce week-end, il se repose.",
+ "words": [],
+ "sentences": [
+  {
+   "id": "h05-yukkuri",
+   "seg": [
+    {
+     "t": "この",
+     "w": "1582920"
+    },
+    {
+     "t": "週末",
+     "r": "しゅうまつ",
+     "w": "1333520"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "家",
+     "r": "いえ",
+     "w": "1191730"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "ゆっくり",
+     "w": "1013050"
+    },
+    {
+     "t": "休みます",
+     "r": "やすみます",
+     "w": "1227560"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ce week-end, je vais me reposer tranquillement à la maison.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h05-okoshimashita",
+   "seg": [
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "朝",
+     "r": "あさ",
+     "w": "1428280"
+    },
+    {
+     "t": "六",
+     "r": "ろく",
+     "w": "1585310"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "子供",
+     "r": "こども",
+     "w": "1307850"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "田中",
+     "r": "たなか",
+     "name": true
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "w": "1387990"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "起こしました",
+     "r": "おこしました",
+     "w": "1223660"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Samedi, à six heures du matin, ses enfants ont réveillé M. Tanaka.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h05-asagohan",
+   "seg": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "w": "1387990"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "起きて",
+     "r": "おきて",
+     "w": "1223640"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "朝ごはん",
+     "r": "あさごはん",
+     "w": "1586330"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "作りました",
+     "r": "つくりました",
+     "w": "1597890"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il s'est levé et a préparé le petit déjeuner.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h05-kouen",
+   "seg": [
+    {
+     "t": "それから",
+     "w": "1006980"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "子供",
+     "r": "こども",
+     "w": "1307850"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "公園",
+     "r": "こうえん",
+     "w": "1273270"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "遊び",
+     "r": "あそび",
+     "w": "1542160"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "行きました",
+     "r": "いきました",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ensuite, il est allé jouer au parc avec les enfants.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h05-kaimono",
+   "seg": [
+    {
+     "t": "午後",
+     "r": "ごご",
+     "w": "1268990"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "デパート",
+     "w": "1083590"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "買い物",
+     "r": "かいもの",
+     "w": "1589730"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "行きました",
+     "r": "いきました",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "L'après-midi, il est allé faire des courses au grand magasin.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h05-nichiyoubi",
+   "seg": [
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "w": "1464900"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "洗濯",
+     "r": "せんたく",
+     "w": "1390980"
+    },
+    {
+     "t": "して",
+     "w": "1157170"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "掃除",
+     "r": "そうじ",
+     "w": "1399790"
+    },
+    {
+     "t": "して",
+     "w": "1157170"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "それから",
+     "w": "1006980"
+    },
+    {
+     "t": "動物園",
+     "r": "どうぶつえん",
+     "w": "1451490"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "行きました",
+     "r": "いきました",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Dimanche, il a fait la lessive, le ménage, puis il est allé au zoo.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h05-dobutsu",
+   "seg": [
+    {
+     "t": "子供",
+     "r": "こども",
+     "w": "1307850"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "動物",
+     "r": "どうぶつ",
+     "w": "1451470"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "見ました",
+     "r": "みました",
+     "w": "1259290"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "w": "1387990"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "椅子",
+     "r": "いす",
+     "w": "1157070"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "寝ました",
+     "r": "ねました",
+     "w": "1360010"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Les enfants ont regardé les animaux. Le professeur, lui, a dormi sur une chaise.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h05-yoru",
+   "seg": [
+    {
+     "t": "夜",
+     "r": "よる",
+     "w": "1536350"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "料理",
+     "r": "りょうり",
+     "w": "1554310"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "作って",
+     "r": "つくって",
+     "w": "1597890"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "子供",
+     "r": "こども",
+     "w": "1307850"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "遊んで",
+     "r": "あそんで",
+     "w": "1542160"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "十二",
+     "r": "じゅうに"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "寝ました",
+     "r": "ねました",
+     "w": "1360010"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Le soir, il a cuisiné, joué avec les enfants et s'est couché à minuit.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h05-getsuyoubi",
+   "seg": [
+    {
+     "t": "月曜日",
+     "r": "げつようび",
+     "w": "1255890"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "朝",
+     "r": "あさ",
+     "w": "1428280"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "w": "1387990"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "起きて",
+     "r": "おきて",
+     "w": "1223640"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "w": "1413240"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "行きました",
+     "r": "いきました",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Lundi matin, il s'est levé et il est allé à l'université.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h05-ohayou",
+   "seg": [
+    {
+     "t": "先生",
+     "r": "せんせい",
+     "w": "1387990"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "おはようございます",
+     "w": "1612820"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "週末",
+     "r": "しゅうまつ",
+     "w": "1333520"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どう",
+     "w": "1008910"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Bonjour, monsieur. Comment s'est passé votre week-end ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h05-tsukare",
+   "seg": [
+    {
+     "t": "とても",
+     "w": "1008630"
+    },
+    {
+     "t": "疲れました",
+     "r": "つかれました",
+     "w": "1483740"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je suis très fatigué.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h05-taihen",
+   "seg": [
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "今日",
+     "r": "きょう",
+     "w": "1579110"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "大変",
+     "r": "たいへん",
+     "w": "1415000"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Alors aujourd'hui aussi, ça va être dur.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h05-yasumi",
+   "seg": [
+    {
+     "t": "大丈夫",
+     "r": "だいじょうぶ",
+     "w": "1414150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "今日",
+     "r": "きょう",
+     "w": "1579110"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "w": "1413240"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "ゆっくり",
+     "w": "1013050"
+    },
+    {
+     "t": "休みます",
+     "r": "やすみます",
+     "w": "1227560"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ça ira. À partir d'aujourd'hui, je vais me reposer tranquillement à l'université.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "tanaka",
+   "sentence": "h05-yukkuri",
+   "para": true
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h05-okoshimashita",
+   "para": true
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h05-asagohan"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h05-kouen"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h05-kaimono"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h05-nichiyoubi",
+   "para": true
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h05-dobutsu"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h05-yoru"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h05-getsuyoubi",
+   "para": true
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "h05-ohayou"
+  },
+  {
+   "speaker": "tanaka",
+   "sentence": "h05-tsukare"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "h05-taihen"
+  },
+  {
+   "speaker": "tanaka",
+   "sentence": "h05-yasumi"
+  }
+ ],
+ "questions": [
+  {
+   "id": "h05-q1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Qui réveille M. Tanaka samedi ?",
+   "because": "子供が田中先生を起こしました : が marque celui qui agit, を celui qu'on réveille.",
+   "options": [
+    {
+     "text": "Ses enfants.",
+     "correct": true
+    },
+    {
+     "text": "Yuki.",
+     "correct": false,
+     "why": "Yuki n'apparaît que le lundi, à l'université."
+    },
+    {
+     "text": "Personne : c'est lui qui réveille les enfants.",
+     "correct": false,
+     "why": "Ici 子供 porte が et 先生 porte を : ce sont les enfants qui le réveillent."
+    }
+   ]
+  },
+  {
+   "id": "h05-q2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Dans quel ordre passe son dimanche ?",
+   "because": "洗濯して、掃除して、それから動物園へ : les actions se suivent dans l'ordre où elles sont dites.",
+   "options": [
+    {
+     "text": "Lessive, ménage, puis zoo.",
+     "correct": true
+    },
+    {
+     "text": "Zoo, puis lessive et ménage.",
+     "correct": false,
+     "why": "それから veut dire « ensuite » : le zoo vient après."
+    },
+    {
+     "text": "Lessive, puis courses au grand magasin.",
+     "correct": false,
+     "why": "Les courses, 買い物, sont le samedi après-midi."
+    }
+   ]
+  },
+  {
+   "id": "h05-q3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Où M. Tanaka compte-t-il enfin se reposer ?",
+   "because": "大学でゆっくり休みます : « je vais me reposer tranquillement à l'université ». で marque le lieu de l'action.",
+   "options": [
+    {
+     "text": "À l'université.",
+     "correct": true
+    },
+    {
+     "text": "À la maison.",
+     "correct": false,
+     "why": "C'était son projet au début : 家でゆっくり休みます. Il n'y est pas arrivé."
+    },
+    {
+     "text": "Au zoo.",
+     "correct": false,
+     "why": "Il y a dormi sur une chaise dimanche, mais à la fin il parle de 大学, l'université."
+    }
+   ]
+  },
+  {
+   "id": "h05-q4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Comment le récit dit-il qu'il est allé « jouer » au parc ?",
+   "because": "遊びに行きました : le radical 遊び, puis に et 行きました, « aller pour jouer ».",
+   "options": [
+    {
+     "text": "公園へ遊びに行きました。",
+     "correct": true
+    },
+    {
+     "text": "公園へ散歩に行きました。",
+     "correct": false,
+     "why": "散歩に行く, c'est « aller se promener » : le récit parle de jouer, 遊ぶ."
+    },
+    {
+     "text": "公園で遊んで、寝ました。",
+     "correct": false,
+     "why": "Cette phrase veut dire « il a joué au parc et a dormi » : ce n'est pas ce que dit le récit."
+    }
+   ]
+  }
+ ]
+}

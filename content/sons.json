@@ -1,0 +1,213 @@
+[
+ {
+  "id": "longue",
+  "title": "Voyelle courte ou longue",
+  "text": "Une voyelle longue compte pour deux : tiens-la deux fois plus longtemps, sans changer de son. En français, la durée ne change presque jamais le mot. Ici, elle sépare un immeuble d'une bière.",
+  "pairs": [
+   [
+    "2796520",
+    "1106010"
+   ],
+   [
+    "1002330",
+    "2261500"
+   ],
+   [
+    "1002320",
+    "2261490"
+   ],
+   [
+    "1036400",
+    "1206110"
+   ],
+   [
+    "1049000",
+    "1313580"
+   ],
+   [
+    "1077330",
+    "1421290"
+   ],
+   [
+    "1432920",
+    "1430250"
+   ],
+   [
+    "1430280",
+    "1430250"
+   ],
+   [
+    "1413140",
+    "1365040"
+   ],
+   [
+    "1547330",
+    "1376310"
+   ],
+   [
+    "1355810",
+    "1473230"
+   ],
+   [
+    "1039140",
+    "1483070"
+   ],
+   [
+    "1070280",
+    "1397350"
+   ],
+   [
+    "1056700",
+    "1297510"
+   ],
+   [
+    "1583250",
+    "1191730"
+   ],
+   [
+    "1270810",
+    "1576870"
+   ],
+   [
+    "1433030",
+    "1298790"
+   ],
+   [
+    "1576760",
+    "1042610"
+   ]
+  ]
+ },
+ {
+  "id": "petit-tsu",
+  "title": "Le petit っ",
+  "text": "Un petit っ se tient en silence, le temps d'un kana : la bouche se bloque, puis la consonne éclate. Tape chaque kana du doigt : さっき en a trois, さき en a deux.",
+  "pairs": [
+   [
+    "1297510",
+    "1297110"
+   ],
+   [
+    "1128430",
+    "1603990"
+   ],
+   [
+    "1005180",
+    "1387210"
+   ],
+   [
+    "1496480",
+    "1576900"
+   ]
+  ]
+ },
+ {
+  "id": "n",
+  "title": "Le ん",
+  "text": "Un ん compte autant qu'un kana entier. Ne le colle pas à la voyelle comme dans « bon » ou « vin » : la voyelle d'abord, puis ん, qui a son propre temps.",
+  "pairs": [
+   [
+    "1176430",
+    "1175140"
+   ],
+   [
+    "1213170",
+    "1193950"
+   ],
+   [
+    "1302090",
+    "1297110"
+   ],
+   [
+    "1213990",
+    "1208910"
+   ],
+   [
+    "1156530",
+    "1421700"
+   ],
+   [
+    "1165970",
+    "1308300"
+   ]
+  ]
+ },
+ {
+  "id": "h",
+  "title": "Le h, ou rien",
+  "text": "En français, le h est muet. En japonais, au début d'un mot, il s'entend : un souffle léger avant la voyelle. Si tu l'oublies, はる, le printemps, devient ある.",
+  "pairs": [
+   [
+    "1476410",
+    "1404630"
+   ],
+   [
+    "1580640",
+    "1311450"
+   ],
+   [
+    "1577280",
+    "1288850"
+   ],
+   [
+    "1341000",
+    "1296400"
+   ],
+   [
+    "1376460",
+    "1000580"
+   ],
+   [
+    "1512070",
+    "1175570"
+   ],
+   [
+    "1295510",
+    "1421970"
+   ],
+   [
+    "1501620",
+    "1390930"
+   ],
+   [
+    "1484350",
+    "1155090"
+   ],
+   [
+    "1426250",
+    "1546640"
+   ]
+  ]
+ },
+ {
+  "id": "tsu",
+  "title": "つ ou す",
+  "text": "つ commence comme « ts » dans « tsar », langue contre les dents. す glisse tout de suite. Leur voyelle s'efface parfois presque, comme dans すき : écoute surtout le début.",
+  "pairs": [
+   [
+    "1255430",
+    "1277450"
+   ],
+   [
+    "1188760",
+    "1157070"
+   ],
+   [
+    "1346150",
+    "1411160"
+   ],
+   [
+    "1422970",
+    "1586265"
+   ],
+   [
+    "1597040",
+    "1404700"
+   ],
+   [
+    "1434120",
+    "1157170"
+   ]
+  ]
+ }
+]

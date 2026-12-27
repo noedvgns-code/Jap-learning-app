@@ -2,514 +2,9 @@
  "id": "L22",
  "title": "Où habites-tu ?",
  "place": "rue-de-quartier",
- "goal": "Dire où tu habites et ce que tu es en train de faire.",
+ "goal": "Dans la rue, dire à une voisine où tu habites et ce que tu es en train de faire.",
+ "able": "Tu sais dire où tu vis, ce que tu es en train de faire, et répondre « c'est déjà fait » ou « pas encore ».",
  "sentences": [
-  {
-   "id": "l22-sanpo",
-   "seg": [
-    {
-     "t": "こんにちは",
-     "w": "1289400"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "レオ",
-     "name": true
-    },
-    {
-     "t": "さん"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "散歩",
-     "r": "さんぽ",
-     "w": "1303620"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Bonjour, Léo. Tu te promènes ?",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "ok"
-  },
-  {
-   "id": "l22-matte",
-   "seg": [
-    {
-     "t": "いいえ",
-     "w": "1583250"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "友達",
-     "r": "ともだち",
-     "w": "1540170"
-    },
-    {
-     "t": "を"
-    },
-    {
-     "t": "待って",
-     "r": "まって",
-     "w": "1410590"
-    },
-    {
-     "t": "います"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "ゆき",
-     "name": true
-    },
-    {
-     "t": "さん"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "ケン",
-     "name": true
-    },
-    {
-     "t": "さん"
-    },
-    {
-     "t": "を"
-    },
-    {
-     "t": "知って",
-     "r": "しって",
-     "w": "1420470"
-    },
-    {
-     "t": "います"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Non, j'attends un ami. Tu connais Ken, Yuki ?",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "te-iru-action",
-    "te-iru-etat"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l22-shirimasen",
-   "seg": [
-    {
-     "t": "いいえ",
-     "w": "1583250"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "知りません",
-     "r": "しりません",
-     "w": "1420470"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "レオ",
-     "name": true
-    },
-    {
-     "t": "さん"
-    },
-    {
-     "t": "の"
-    },
-    {
-     "t": "友達",
-     "r": "ともだち",
-     "w": "1540170"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Non, je ne le connais pas. C'est un ami à toi ?",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "ok"
-  },
-  {
-   "id": "l22-onaji",
-   "seg": [
-    {
-     "t": "はい",
-     "w": "1010080"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "同じ",
-     "r": "おなじ",
-     "w": "1451750"
-    },
-    {
-     "t": "アパート",
-     "w": "1017760"
-    },
-    {
-     "t": "に"
-    },
-    {
-     "t": "住んで",
-     "r": "すんで",
-     "w": "1334040"
-    },
-    {
-     "t": "います"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "ゆき",
-     "name": true
-    },
-    {
-     "t": "さん"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "どこ",
-     "w": "1577140"
-    },
-    {
-     "t": "に"
-    },
-    {
-     "t": "住んで",
-     "r": "すんで",
-     "w": "1334040"
-    },
-    {
-     "t": "います"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Oui. Il habite dans le même immeuble que moi. Et toi, Yuki, où habites-tu ?",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "te-iru-etat"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l22-kougai",
-   "seg": [
-    {
-     "t": "郊外",
-     "r": "こうがい",
-     "w": "1282490"
-    },
-    {
-     "t": "に"
-    },
-    {
-     "t": "住んで",
-     "r": "すんで",
-     "w": "1334040"
-    },
-    {
-     "t": "います"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "今",
-     "r": "いま",
-     "w": "1288850"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "この",
-     "w": "1582920"
-    },
-    {
-     "t": "辺",
-     "r": "へん",
-     "w": "1512070"
-    },
-    {
-     "t": "の"
-    },
-    {
-     "t": "本屋",
-     "r": "ほんや",
-     "w": "1522240"
-    },
-    {
-     "t": "で"
-    },
-    {
-     "t": "アルバイト",
-     "w": "1019420"
-    },
-    {
-     "t": "を"
-    },
-    {
-     "t": "して",
-     "w": "1157170"
-    },
-    {
-     "t": "います"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "J'habite en banlieue. Maintenant, j'ai un petit boulot dans une librairie du coin.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "te-iru-etat",
-    "te-iru-action"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l22-hirugohan",
-   "seg": [
-    {
-     "t": "そう",
-     "w": "2137720"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "もう",
-     "w": "1012480"
-    },
-    {
-     "t": "昼ご飯",
-     "r": "ひるごはん",
-     "w": "1602340"
-    },
-    {
-     "t": "を"
-    },
-    {
-     "t": "食べました",
-     "r": "たべました",
-     "w": "1358280"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Ah oui ? Tu as déjà déjeuné ?",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "mada-mou"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l22-mada-desu",
-   "seg": [
-    {
-     "t": "いいえ",
-     "w": "1583250"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "まだ",
-     "w": "1527110"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Non, pas encore.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "mada-mou"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l22-issho",
-   "seg": [
-    {
-     "t": "これから",
-     "w": "1004790"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "ケン",
-     "name": true
-    },
-    {
-     "t": "さん"
-    },
-    {
-     "t": "と"
-    },
-    {
-     "t": "食堂",
-     "r": "しょくどう",
-     "w": "1358550"
-    },
-    {
-     "t": "に"
-    },
-    {
-     "t": "行きます",
-     "r": "いきます",
-     "w": "1578850"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "一緒",
-     "r": "いっしょ",
-     "w": "1163400"
-    },
-    {
-     "t": "に"
-    },
-    {
-     "t": "行きません",
-     "r": "いきません",
-     "w": "1578850"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Je vais aller manger avec Ken dans un petit restaurant. Tu viens avec nous ?",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "ok"
-  },
-  {
-   "id": "l22-ikimashou",
-   "seg": [
-    {
-     "t": "はい",
-     "w": "1010080"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "行きましょう",
-     "r": "いきましょう",
-     "w": "1578850"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Oui, allons-y.",
-   "register": "poli",
-   "origin": {
-    "type": "tatoeba",
-    "id": "198378",
-    "author": "small_snow"
-   },
-   "shows": [],
-   "review": "ok"
-  },
   {
    "id": "l22-nani",
    "seg": [
@@ -524,8 +19,8 @@
      "t": "、"
     },
     {
-     "t": "こんばんは",
-     "w": "1289480"
+     "t": "こんにちは",
+     "w": "1289400"
     },
     {
      "t": "。"
@@ -539,11 +34,8 @@
      "t": "を"
     },
     {
-     "t": "して",
+     "t": "しています",
      "w": "1157170"
-    },
-    {
-     "t": "います"
     },
     {
      "t": "か"
@@ -552,7 +44,7 @@
      "t": "。"
     }
    ],
-   "fr": "Léo, bonsoir. Qu'est-ce que vous faites là ?",
+   "fr": "Bonjour, Léo. Qu'est-ce que vous faites là ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -563,33 +55,36 @@
    "review": "ok"
   },
   {
-   "id": "l22-basu",
+   "id": "l22-matteiru",
    "seg": [
     {
-     "t": "バス",
-     "w": "1098390"
+     "t": "こんにちは",
+     "w": "1289400"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "友達",
+     "r": "ともだち",
+     "w": "1540170"
     },
     {
      "t": "を"
     },
     {
-     "t": "待って",
-     "r": "まって",
+     "t": "待っています",
+     "r": "まっています",
      "w": "1410590"
-    },
-    {
-     "t": "います"
     },
     {
      "t": "。"
     }
    ],
-   "fr": "J'attends le bus.",
+   "fr": "Bonjour. J'attends un ami.",
    "register": "poli",
    "origin": {
-    "type": "tatoeba",
-    "id": "159112",
-    "author": "KK_kaku_"
+    "type": "generated"
    },
    "shows": [
     "te-iru-action"
@@ -597,119 +92,7 @@
    "review": "ok"
   },
   {
-   "id": "l22-kekkon",
-   "seg": [
-    {
-     "t": "そう",
-     "w": "2137720"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "ケン",
-     "name": true
-    },
-    {
-     "t": "さん"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "結婚",
-     "r": "けっこん",
-     "w": "1254790"
-    },
-    {
-     "t": "して",
-     "w": "1157170"
-    },
-    {
-     "t": "います"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Ah, d'accord. Il est marié, Ken ?",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "te-iru-etat"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l22-dokushin",
-   "seg": [
-    {
-     "t": "いいえ",
-     "w": "1583250"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "独身",
-     "r": "どくしん",
-     "w": "1455850"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "自動車",
-     "r": "じどうしゃ",
-     "w": "1318400"
-    },
-    {
-     "t": "の"
-    },
-    {
-     "t": "会社",
-     "r": "かいしゃ",
-     "w": "1198550"
-    },
-    {
-     "t": "に"
-    },
-    {
-     "t": "勤めて",
-     "r": "つとめて",
-     "w": "1240825"
-    },
-    {
-     "t": "います"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Non, il est célibataire. Il travaille dans une société automobile.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "ok"
-  },
-  {
-   "id": "l22-yuuhan",
+   "id": "l22-doko",
    "seg": [
     {
      "t": "そう",
@@ -732,24 +115,321 @@
      "t": "さん"
     },
     {
+     "t": "は"
+    },
+    {
      "t": "、"
     },
     {
-     "t": "夕飯",
-     "r": "ゆうはん",
-     "w": "1584910"
+     "t": "今",
+     "r": "いま",
+     "w": "1288850"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "どこ",
+     "w": "1577140"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "住んでいます",
+     "r": "すんでいます",
+     "w": "1334040"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ah, d'accord. Et où habitez-vous, en ce moment ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "te-iru-etat"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l22-apaato",
+   "seg": [
+    {
+     "t": "駅",
+     "r": "えき",
+     "w": "1175140"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "近く",
+     "r": "ちかく",
+     "w": "1242160"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "アパート",
+     "w": "1017760"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "住んでいます",
+     "r": "すんでいます",
+     "w": "1334040"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "先月",
+     "r": "せんげつ",
+     "w": "1387500"
+    },
+    {
+     "t": "引っ越しました",
+     "r": "ひっこしました",
+     "w": "1169340"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "J'habite un appartement près de la gare. J'ai déménagé le mois dernier.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "te-iru-etat"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l22-hitori",
+   "seg": [
+    {
+     "t": "へえ",
+     "w": "2019590"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "一人暮らし",
+     "r": "ひとりぐらし",
+     "w": "1613340"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ah oui ? Vous vivez tout seul ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "l22-uchi",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "うち",
+     "w": "1191740"
     },
     {
      "t": "は"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "あの",
+     "w": "1000420"
+    },
+    {
+     "t": "本屋",
+     "r": "ほんや",
+     "w": "1522240"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "隣",
+     "r": "となり",
+     "w": "1555830"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui. C'est juste à côté de la librairie, là-bas.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "l22-honya",
+   "seg": [
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "この",
+     "w": "1582920"
+    },
+    {
+     "t": "辺",
+     "r": "へん",
+     "w": "1512070"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "お"
+    },
+    {
+     "t": "友達",
+     "r": "ともだち",
+     "w": "1540170"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "まだ",
+     "w": "1527110"
+    },
+    {
+     "t": "来ません",
+     "r": "きません",
+     "w": "1547720"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Alors, c'est dans le coin. Dites, votre ami n'est toujours pas là.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mada-mou"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l22-denwa",
+   "seg": [
+    {
+     "t": "そう",
+     "w": "2137720"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "ちょっと",
+     "w": "1163940"
+    },
+    {
+     "t": "電話",
+     "r": "でんわ",
+     "w": "1443840"
+    },
+    {
+     "t": "します",
+     "w": "1157170"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "En effet. Je vais lui passer un coup de fil.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "l22-hikkoshi",
+   "seg": [
+    {
+     "t": "こんにちは",
+     "w": "1289400"
+    },
+    {
+     "t": "。"
     },
     {
      "t": "もう",
      "w": "1012480"
     },
     {
-     "t": "食べました",
-     "r": "たべました",
-     "w": "1358280"
+     "t": "引っ越しました",
+     "r": "ひっこしました",
+     "w": "1169340"
     },
     {
      "t": "か"
@@ -758,7 +438,7 @@
      "t": "。"
     }
    ],
-   "fr": "Je vois. Et vous, Léo, vous avez déjà dîné ?",
+   "fr": "Bonjour. Alors, ce déménagement, c'est déjà fait ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -769,32 +449,29 @@
    "review": "ok"
   },
   {
-   "id": "l22-tabeteimasen",
+   "id": "l22-hai",
    "seg": [
     {
-     "t": "いいえ",
-     "w": "1583250"
+     "t": "はい",
+     "w": "1010080"
     },
     {
      "t": "、"
     },
     {
-     "t": "まだ",
-     "w": "1527110"
+     "t": "もう",
+     "w": "1012480"
     },
     {
-     "t": "食べて",
-     "r": "たべて",
-     "w": "1358280"
-    },
-    {
-     "t": "いません"
+     "t": "引っ越しました",
+     "r": "ひっこしました",
+     "w": "1169340"
     },
     {
      "t": "。"
     }
    ],
-   "fr": "Non, je n'ai pas encore mangé.",
+   "fr": "Oui, j'ai déjà déménagé.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -802,88 +479,95 @@
    "shows": [
     "mada-mou"
    ],
-   "review": "ok"
+   "review": "ok",
+   "speaker": "leo"
   },
   {
-   "id": "l22-ame",
+   "id": "l22-doko-ima",
    "seg": [
     {
-     "t": "まだ",
-     "w": "1527110"
+     "t": "どこ",
+     "w": "1577140"
     },
     {
-     "t": "雨",
-     "r": "あめ",
-     "w": "1171900"
+     "t": "に"
     },
     {
-     "t": "は"
-    },
-    {
-     "t": "降って",
-     "r": "ふって",
-     "w": "1282790"
-    },
-    {
-     "t": "います"
+     "t": "住んでいます",
+     "r": "すんでいます",
+     "w": "1334040"
     },
     {
      "t": "か"
     },
     {
-     "t": "。"
+     "t": "？"
     }
    ],
-   "fr": "Est-ce qu'il pleut encore ?",
+   "fr": "Et où habitez-vous ?",
    "register": "poli",
    "origin": {
     "type": "tatoeba",
-    "id": "195470",
-    "author": "bunbuku"
+    "id": "48302",
+    "author": "KK_kaku_"
    },
    "shows": [
-    "te-iru-action",
-    "mada-mou"
+    "te-iru-etat"
    ],
-   "review": "ok"
+   "review": "ok",
+   "speaker": "sato"
   },
   {
-   "id": "l22-ken-matte",
+   "id": "l22-daigaku",
    "seg": [
     {
-     "t": "ケン",
-     "name": true
+     "t": "大学",
+     "r": "だいがく",
+     "w": "1413240"
     },
     {
-     "t": "さん"
+     "t": "の"
     },
     {
-     "t": "を"
+     "t": "近く",
+     "r": "ちかく",
+     "w": "1242160"
     },
     {
-     "t": "待って",
-     "r": "まって",
-     "w": "1410590"
+     "t": "に"
     },
     {
-     "t": "います"
+     "t": "住んでいます",
+     "r": "すんでいます",
+     "w": "1334040"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "一人暮らし",
+     "r": "ひとりぐらし",
+     "w": "1613340"
+    },
+    {
+     "t": "です"
     },
     {
      "t": "。"
     }
    ],
-   "fr": "J'attends Ken.",
+   "fr": "J'habite près de la fac. Je vis seul.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [
-    "te-iru-action"
+    "te-iru-etat"
    ],
    "review": "ok"
   },
   {
-   "id": "l22-kimashita",
+   "id": "l22-kurashi",
    "seg": [
     {
      "t": "そう",
@@ -899,214 +583,376 @@
      "t": "。"
     },
     {
-     "t": "ケン",
-     "name": true
+     "t": "一人暮らし",
+     "r": "ひとりぐらし",
+     "w": "1613340"
     },
     {
-     "t": "さん"
+     "t": "は"
     },
     {
-     "t": "が"
+     "t": "どう",
+     "w": "1008910"
     },
     {
-     "t": "来ました",
-     "r": "きました",
-     "w": "1547720"
+     "t": "です"
     },
     {
-     "t": "よ"
+     "t": "か"
     },
     {
      "t": "。"
     }
    ],
-   "fr": "Je vois. Tiens, voilà Ken qui arrive.",
+   "fr": "Ah bon. Et la vie tout seul, ça se passe comment ?",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [],
    "review": "ok"
+  },
+  {
+   "id": "l22-ryouri",
+   "seg": [
+    {
+     "t": "楽しい",
+     "r": "たのしい",
+     "w": "1207240"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "でも",
+     "w": "1008460"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "料理",
+     "r": "りょうり",
+     "w": "1554310"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "まだ",
+     "w": "1527110"
+    },
+    {
+     "t": "難しい",
+     "r": "むずかしい",
+     "w": "1460850"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "C'est agréable. Mais la cuisine, c'est encore difficile.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mada-mou"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l22-kodomo",
+   "seg": [
+    {
+     "t": "うち",
+     "w": "1191740"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "子供",
+     "r": "こども",
+     "w": "1307850"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "もう",
+     "w": "1012480"
+    },
+    {
+     "t": "結婚",
+     "r": "けっこん",
+     "w": "1254790"
+    },
+    {
+     "t": "しています",
+     "w": "1157170"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "今",
+     "r": "いま",
+     "w": "1288850"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "東京",
+     "r": "とうきょう",
+     "name": true
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "会社",
+     "r": "かいしゃ",
+     "w": "1198550"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "勤めています",
+     "r": "つとめています",
+     "w": "1240825"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Mon enfant est déjà marié. Il travaille maintenant dans une entreprise à Tokyo.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "te-iru-etat",
+    "mada-mou"
+   ],
+   "review": "ok",
+   "speaker": "sato"
+  },
+  {
+   "id": "l22-juusho",
+   "seg": [
+    {
+     "t": "佐藤",
+     "r": "さとう",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "住所",
+     "r": "じゅうしょ",
+     "w": "1334080"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "知っています",
+     "r": "しっています",
+     "w": "1420470"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Tu connais l'adresse de Mme Satō ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "te-iru-etat"
+   ],
+   "review": "ok"
   }
  ],
  "dialogue": [
   {
-   "speaker": "yuki",
-   "sentence": "l22-sanpo"
+   "speaker": "sato",
+   "sentence": "l22-nani"
   },
   {
    "speaker": "leo",
-   "sentence": "l22-matte"
+   "sentence": "l22-matteiru"
   },
   {
-   "speaker": "yuki",
-   "sentence": "l22-shirimasen"
-  },
-  {
-   "speaker": "leo",
-   "sentence": "l22-onaji"
-  },
-  {
-   "speaker": "yuki",
-   "sentence": "l22-kougai"
+   "speaker": "sato",
+   "sentence": "l22-doko"
   },
   {
    "speaker": "leo",
-   "sentence": "l22-hirugohan"
+   "sentence": "l22-apaato"
   },
   {
-   "speaker": "yuki",
-   "sentence": "l22-mada-desu"
+   "speaker": "sato",
+   "sentence": "l22-hitori"
   },
   {
    "speaker": "leo",
-   "sentence": "l22-issho"
+   "sentence": "l22-uchi"
   },
   {
-   "speaker": "yuki",
-   "sentence": "l22-ikimashou"
+   "speaker": "sato",
+   "sentence": "l22-honya"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l22-denwa"
   }
  ],
  "explanations": [
   {
    "grammar": "te-iru-action",
-   "title": "〜ている : en train de, en ce moment",
-   "body": "Prends la forme en て du verbe et ajoute います, la forme polie de いる : {待|ま}つ, « attendre » → {待|ま}って → {待|ま}っています, « j'attends ». Pour demander à quelqu'un ce qu'il fait : {何|なに}をしていますか. La négation porte sur いる : いいえ、{待|ま}っていません, « non, je n'attends pas ». La même forme couvre aussi une activité qui dure sur une période, même si tu ne la fais pas à la seconde où tu parles : {今|いま}は、この{辺|へん}の{本屋|ほんや}でアルバイトをしています, « maintenant, j'ai un petit boulot dans une librairie du coin ». Et une habitude suivie : {大学|だいがく}に{通|かよ}っています, « je vais à la fac ».",
-   "trap": "Le français dit « j'attends » aussi bien pour maintenant que pour plus tard. En japonais, {友達|ともだち}を{待|ま}ちます annonce plutôt ce que tu vas faire, ou ce que tu fais d'habitude ; ce qui se passe en ce moment demande {待|ま}っています. Attention aussi à l'inverse : avec {行|い}く et {来|く}る, la forme ne veut le plus souvent pas dire « en train d'aller » ou « en train de venir ». En dehors d'une habitude, {行|い}っています se comprend « il y est allé et il y est », et {来|き}ています « il est venu, il est là ».",
-   "register": "ています est la forme polie. Entre proches, on dit ている, et à l'oral le い disparaît souvent : {待|ま}ってる. Pour l'instant, contente-toi de le reconnaître.",
+   "title": "Être en train de : 〜ています",
+   "body": "Mets le verbe à la forme en て, puis ajoute います : {待|ま}つ donne {待|ま}っています, « j'attends, je suis en train d'attendre ». La forme en て est celle que tu connais : {読|よ}む donne ainsi {読|よ}んでいます, « je suis en train de lire ». Pour demander : {何|なに}をしていますか. C'est いる, à la fin, qui porte la négation et le passé : {待|ま}っていません, {待|ま}っていました.",
+   "trap": "La forme en ます seule ne veut pas dire « en train de » : テレビを{見|み}ます parle d'une habitude ou de ce que tu vas faire. Pour ce qui se passe au moment où tu parles, il faut テレビを{見|み}ています. Le présent français cache la différence : demande-toi si l'action est en cours.",
+   "register": "ています est poli. À l'oral, entre proches, le い tombe souvent (してる) : sache le reconnaître, mais garde しています pour l'instant. Dans la rue, tu entendras aussi {何|なに}をしているんですか, plus courant pour montrer qu'on s'intéresse.",
    "examples": [
-    "l22-matte",
-    "l22-basu",
     "l22-nani",
-    "l22-kougai"
+    "l22-matteiru"
    ],
    "refs": [
     "https://www.tofugu.com/japanese-grammar/verb-continuous-form-teiru/",
-    "https://imabi.org/the-progressive-continued-state-te-iru-%ef%bd%9e%e3%81%a6%e3%81%84%e3%82%8b/",
-    "https://guidetojapanese.org/learn/grammar/teform"
+    "https://imabi.org/the-progressive-continued-state-te-iru-%ef%bd%9e%e3%81%a6%e3%81%84%e3%82%8b/"
    ]
   },
   {
    "grammar": "te-iru-etat",
-   "title": "〜ている : une situation qui dure",
-   "body": "Avec certains verbes, 〜ています ne montre pas un geste en cours mais la situation où l'on se trouve, souvent depuis un moment ou un changement passé. {住|す}む, « habiter » → {住|す}んでいます, « j'habite » : pour dire où tu vis, c'est la forme à employer. {知|し}る, « apprendre, découvrir » → {知|し}っています, « je sais, je connais ». {結婚|けっこん}する, « se marier » → {結婚|けっこん}しています, « être marié ». De la même façon, {会社|かいしゃ}に{勤|つと}めています dit où l'on travaille. Le lieu où tu habites prend に : {郊外|こうがい}に{住|す}んでいます.",
-   "trap": "Avec {住|す}む, pas de で : で marque le lieu d'une action, comme {本屋|ほんや}でアルバイトをしています, alors que l'endroit où l'on habite prend に. Au présent, « je connais » ne se dit pas {知|し}ります. Et la réponse négative à {知|し}っていますか est {知|し}りません, sans ている : はい、{知|し}っています, mais いいえ、{知|し}りません. Enfin, {結婚|けっこん}します annonce un futur mariage ; pour « je suis marié », c'est {結婚|けっこん}しています.",
-   "register": "Les formes polies sont {住|す}んでいます et {知|し}っています. {結婚|けっこん}していますか est une question personnelle : évite de la poser à quelqu'un que tu connais à peine.",
+   "title": "Un état qui dure : 住んでいます, 知っています",
+   "body": "La même forme dit aussi un état, souvent le résultat d'un changement : {住|す}んでいます, « j'habite » ; {結婚|けっこん}しています, « je suis marié » (le mariage a eu lieu, et on en est là) ; {知|し}っています, « je sais, je connais ». Le français met un simple présent, le japonais met ている. Avec {住|す}む, le lieu prend に : {駅|えき}の{近|ちか}くに{住|す}んでいます. {勤|つと}めています, « je travaille (chez un employeur) », suit la même logique.",
+   "trap": "{住|す}みます ne dit pas où tu habites en ce moment : il parle le plus souvent d'un projet, « je vais habiter ». Autre piège : « je sais » se dit {知|し}っています, mais « je ne sais pas » se dit d'ordinaire {知|し}りません, sans ている.",
+   "register": "{独身|どくしん}です, « je suis célibataire », et {結婚|けっこん}していますか sont des phrases polies. La question reste personnelle, comme en français.",
    "examples": [
-    "l22-onaji",
-    "l22-matte",
-    "l22-kekkon"
+    "l22-doko",
+    "l22-apaato",
+    "l22-kodomo",
+    "l22-juusho"
    ],
    "refs": [
     "https://www.tofugu.com/japanese-grammar/verb-continuous-form-teiru/",
-    "https://imabi.org/%e7%9f%a5%e3%82%8b-vs-%e5%88%86%e3%81%8b%e3%82%8b/",
-    "https://guidetojapanese.org/learn/grammar/teform"
+    "https://imabi.org/the-progressive-continued-state-te-iru-%ef%bd%9e%e3%81%a6%e3%81%84%e3%82%8b/"
    ]
   },
   {
    "grammar": "mada-mou",
-   "title": "もう « déjà », まだ « pas encore » ou « encore »",
-   "body": "もう, avec un verbe au passé, veut dire « déjà » : {夕飯|ゆうはん}はもう{食|た}べましたか, « vous avez déjà dîné ? ». Si oui : はい、もう{食|た}べました. Si ce n'est pas fait : いいえ、まだです, « non, pas encore », ou en phrase complète いいえ、まだ{食|た}べていません. Attention : まだです, seul, veut dire « pas encore », mais devant un verbe à l'affirmatif, まだ veut dire « encore, toujours » : まだ{雨|あめ}は{降|ふ}っていますか, « est-ce qu'il pleut encore ? ».",
-   "trap": "À la question もう{食|た}べましたか, ne réponds pas {食|た}べませんでした tant que le repas reste possible : cela dit que le moment est passé et que tu n'as pas mangé. « Je n'ai pas encore mangé », c'est まだ{食|た}べていません, avec 〜ていません et non un passé. La règle est simplifiée : もう a d'autres sens, comme dans もう{一度|いちど}, « encore une fois ».",
-   "register": "まだです et まだ{食|た}べていません sont polis. Entre proches, まだ tout seul suffit.",
+   "title": "Déjà, pas encore : もう et まだ",
+   "body": "Dans une phrase affirmative au passé ou en ている, もう veut dire « déjà » : もう{引|ひ}っ{越|こ}しました, « j'ai déjà déménagé ». まだ veut dire « encore » : まだ{難|むずか}しいです. Avec une négation, まだ donne « pas encore » ({友達|ともだち}はまだ{来|き}ません, « mon ami n'est pas encore là ») et もう donne « ne… plus » (もうここに{住|す}んでいません, « je n'habite plus ici »). Pour ce qui reste à faire, « pas encore » se dit d'ordinaire まだ〜ていません : まだ{食|た}べていません, « je n'ai pas encore mangé ». À la question もう…ましたか, la réponse courte « pas encore » est いいえ、まだです.",
+   "trap": "« Non, pas encore » ne se dit pas avec もう. Et à もう{引|ひ}っ{越|こ}しましたか, ne réponds pas par un passé négatif, {引|ひ}っ{越|こ}しませんでした : on comprendrait plutôt que l'affaire est close et que tu n'as pas déménagé. Dis まだです, ou まだ{引|ひ}っ{越|こ}していません.",
+   "register": "もう et まだ ne sont ni familiers ni soutenus. まだです suffit comme réponse polie. Dans le dialogue, Mme Satō dit お{友達|ともだち} : ce お rend plus poli un mot qui touche à ton interlocuteur. Pour ton ami à toi, dis {友達|ともだち}, sans お.",
    "examples": [
-    "l22-hirugohan",
-    "l22-mada-desu",
-    "l22-tabeteimasen",
-    "l22-ame"
+    "l22-honya",
+    "l22-hikkoshi",
+    "l22-hai",
+    "l22-ryouri",
+    "l22-kodomo"
    ],
    "refs": [
     "https://www.tofugu.com/japanese-grammar/mada/",
-    "https://imabi.org/adverbs-i/"
+    "https://imabi.org/adverbs-iii/"
    ]
   }
  ],
  "guided": {
-  "sentence": "l22-onaji",
-  "intro": "Yuki te demande si Ken est un ami à toi. Réponds oui, dis qu'il habite dans le même immeuble que toi, puis demande à Yuki où elle habite. On construit la réponse morceau par morceau.",
+  "sentence": "l22-daigaku",
+  "intro": "Mme Satō te demande où tu habites. Réponds que tu habites près de la fac et que tu vis seul. On construit la réponse morceau par morceau.",
   "steps": [
    {
-    "upto": 4,
-    "text": "はい répond à la question. {同|おな}じアパート : « le même immeuble ». {同|おな}じ se colle au nom, sans の ni な."
+    "upto": 3,
+    "text": "{大学|だいがく}の{近|ちか}く : « près de la fac ». の relie le repère à {近|ちか}く : d'abord la fac, ensuite « près »."
    },
    {
-    "upto": 5,
+    "upto": 4,
     "text": "に marque le lieu où l'on habite."
    },
    {
-    "upto": 8,
-    "text": "{住|す}んでいます : « il habite ». On vient de parler de Ken : on ne répète pas son nom."
+    "upto": 5,
+    "text": "{住|す}んでいます : « j'habite ». C'est {住|す}む à la forme en て, puis います."
    },
    {
-    "upto": 12,
-    "text": "ゆきさんは、 : « et toi, Yuki ». On se sert du prénom plutôt que de あなた."
-   },
-   {
-    "upto": 18,
-    "text": "どこに{住|す}んでいますか : « où habites-tu ? ». どこ prend le même に que la réponse."
+    "upto": 9,
+    "text": "{一人暮|ひとりぐ}らしです : « je vis seul ». C'est un nom, qui prend です."
    }
   ]
  },
  "roleplay": [
   {
    "speaker": "sato",
-   "sentence": "l22-nani"
+   "sentence": "l22-hikkoshi"
   },
   {
    "exercise": "l22-r1",
    "speaker": "leo",
-   "sentence": "l22-ken-matte"
+   "sentence": "l22-hai"
   },
   {
    "speaker": "sato",
-   "sentence": "l22-kekkon"
+   "sentence": "l22-doko-ima"
   },
   {
    "exercise": "l22-r2",
    "speaker": "leo",
-   "sentence": "l22-dokushin"
+   "sentence": "l22-daigaku"
   },
   {
    "speaker": "sato",
-   "sentence": "l22-yuuhan"
+   "sentence": "l22-kurashi"
   },
   {
    "exercise": "l22-r3",
    "speaker": "leo",
-   "sentence": "l22-tabeteimasen"
-  },
-  {
-   "speaker": "sato",
-   "sentence": "l22-kimashita"
+   "sentence": "l22-ryouri"
   }
  ],
- "able": "Tu sais dire où tu habites, ce que tu fais en ce moment et si quelque chose est déjà fait ou pas encore.",
  "exercises": [
   {
    "id": "l22-e1",
    "part": "A",
    "type": "choice",
-   "instruction": "Tu es devant la gare. Yuki te demande ce que tu fais là. Dis-lui : « J'attends un ami. »",
-   "because": "L'attente a lieu maintenant : forme en て + います.",
+   "instruction": "Mme Satō te demande où tu habites. Réponds que tu habites près de la gare.",
+   "because": "Ton logement actuel est un état qui dure : {住|す}んでいます, avec に après le lieu.",
    "options": [
     {
-     "text": "{友達|ともだち}を{待|ま}ちます。",
+     "text": "駅の近くに{住|す}みます。",
      "correct": false,
-     "why": "{待|ま}ちます annonce ce que tu vas faire. Tu attends déjà : {待|ま}っています."
+     "why": "{住|す}みます parle de l'avenir : « je vais habiter près de la gare »."
     },
     {
-     "text": "友達が待っています。",
-     "correct": false,
-     "why": "が ferait de ton ami celui qui attend : « mon ami attend »."
-    },
-    {
-     "text": "友達を待っています。",
+     "text": "駅の近くに住んでいます。",
      "correct": true
     },
     {
-     "text": "{友達|ともだち}を{待|ま}ちました。",
+     "text": "駅の近くで住んでいます。",
      "correct": false,
-     "why": "C'est un passé : « j'ai attendu un ami »."
+     "why": "Avec {住|す}む, le lieu prend に, pas で."
     }
    ]
   },
@@ -1114,22 +960,22 @@
    "id": "l22-e2",
    "part": "A",
    "type": "choice",
-   "instruction": "M. Tanaka te demande où tu habites. Réponds : « J'habite à la campagne. »",
-   "because": "{住|す}む prend に pour le lieu, et la situation actuelle se dit {住|す}んでいます.",
+   "instruction": "Yuki t'appelle pendant que tu manges. Dis-lui ce que tu es en train de faire.",
+   "because": "L'action est en cours : forme en て puis います.",
    "options": [
     {
-     "text": "田舎に住んでいます。",
+     "text": "ご飯を食べています。",
      "correct": true
     },
     {
-     "text": "田舎で住んでいます。",
+     "text": "ご飯を食べます。",
      "correct": false,
-     "why": "Avec {住|す}む, le lieu prend に. で marque le lieu d'une action."
+     "why": "Sans ている, la phrase annonce une habitude ou ce que tu vas faire."
     },
     {
-     "text": "{田舎|いなか}に{住|す}みます。",
+     "text": "ご飯を食べました。",
      "correct": false,
-     "why": "{住|す}みます annonce d'ordinaire une installation à venir : « je vais habiter à la campagne »."
+     "why": "C'est un passé : le repas serait fini."
     }
    ]
   },
@@ -1137,22 +983,22 @@
    "id": "l22-e3",
    "part": "A",
    "type": "choice",
-   "instruction": "M. Tanaka te demande : ケンさんを{知|し}っていますか。 Tu ne le connais pas.",
-   "because": "La réponse négative à {知|し}っていますか est {知|し}りません.",
+   "instruction": "On te demande : {佐藤|さとう}さんの{住所|じゅうしょ}を{知|し}っていますか。 Tu ne connais pas cette adresse. Réponds.",
+   "because": "La question est en ている, mais « je ne sais pas » se dit {知|し}りません.",
    "options": [
     {
-     "text": "いいえ、知っていません。",
+     "text": "いいえ、{知|し}っていません。",
      "correct": false,
-     "why": "La négation de {知|し}っています est d'ordinaire {知|し}りません, sans ている."
+     "why": "« Je ne sais pas » se dit d'ordinaire {知|し}りません, sans ている."
     },
     {
-     "text": "いいえ、知りません。",
+     "text": "いいえ、{知|し}りません。",
      "correct": true
     },
     {
-     "text": "いいえ、知りませんでした。",
+     "text": "はい、知っています。",
      "correct": false,
-     "why": "Au passé, cela se dit quand on vient d'apprendre quelque chose : « je ne savais pas ». On te demande si tu le connais."
+     "why": "Tu dis que tu connais l'adresse."
     }
    ]
   },
@@ -1160,50 +1006,54 @@
    "id": "l22-e4",
    "part": "A",
    "type": "choice",
-   "instruction": "Yuki te demande : {宿題|しゅくだい}はもう{終|お}わりましたか。 Tu as fini tes devoirs. Réponds-lui.",
-   "because": "もう avec un passé : « oui, c'est déjà fini ».",
+   "instruction": "Complète : ＿{引|ひ}っ{越|こ}していません。 « Je n'ai pas encore déménagé. »",
+   "because": "Avec une négation, まだ veut dire « pas encore ».",
    "options": [
     {
-     "text": "はい、まだ{終|お}わりました。",
+     "text": "もう",
      "correct": false,
-     "why": "まだ ne va pas avec « c'est fait » : « déjà » se dit もう."
+     "why": "もう avec une négation veut dire « ne… plus », pas « pas encore »."
     },
     {
-     "text": "はい、まだです。",
+     "text": "ちょっと",
      "correct": false,
-     "why": "はい puis まだです se contredit : まだです veut dire « pas encore »."
+     "why": "ちょっと veut dire « un peu » : il ne dit pas que la chose reste à faire."
     },
     {
-     "text": "はい、もう{終|お}わりました。",
+     "text": "まだ",
      "correct": true
-    },
-    {
-     "text": "はい、もう{終|お}わります。",
-     "correct": false,
-     "why": "もう{終|お}わります annonce la suite : « ça va bientôt finir ». Tu as déjà fini."
     }
    ]
   },
   {
    "id": "l22-e5",
    "part": "A",
-   "type": "choice",
-   "instruction": "Dis à Mme Satō : « Mon ami est marié. »",
-   "because": "« Être marié », c'est la situation après le mariage : {結婚|けっこん}しています.",
-   "options": [
+   "type": "order",
+   "instruction": "Dis qu'un de tes aînés à la fac est déjà marié. Commence par {先輩|せんぱい}は.",
+   "because": "Le thème, puis もう, « déjà », puis le verbe entier : {結婚|けっこん}しています.",
+   "pieces": [
+    "います",
+    "{先輩|せんぱい}は",
+    "{結婚|けっこん}して",
+    "もう"
+   ],
+   "accepted": [
+    [
+     "{先輩|せんぱい}は",
+     "もう",
+     "{結婚|けっこん}して",
+     "います"
+    ]
+   ],
+   "mistakes": [
     {
-     "text": "友達は結婚します。",
-     "correct": false,
-     "why": "{結婚|けっこん}します annonce un mariage à venir : « mon ami va se marier »."
-    },
-    {
-     "text": "友達は独身です。",
-     "correct": false,
-     "why": "{独身|どくしん} veut dire « célibataire » : tu dis le contraire."
-    },
-    {
-     "text": "友達は結婚しています。",
-     "correct": true
+     "order": [
+      "{先輩|せんぱい}は",
+      "{結婚|けっこん}して",
+      "もう",
+      "います"
+     ],
+     "why": "して et います vont ensemble : もう se place avant le tout."
     }
    ]
   },
@@ -1211,24 +1061,24 @@
    "id": "l22-e6",
    "part": "B",
    "type": "choice",
-   "instruction": "Yuki est dans le quartier de Léo. Écoute-la. Où a-t-elle un petit boulot ?",
-   "because": "この{辺|へん}の{本屋|ほんや}で : dans une librairie du coin. {郊外|こうがい} est l'endroit où elle habite.",
-   "sentence": "l22-kougai",
+   "instruction": "Écoute Léo. Où habite-t-il ?",
+   "because": "{駅|えき}の{近|ちか}くのアパート : un appartement près de la gare.",
+   "sentence": "l22-apaato",
    "listen": true,
    "options": [
     {
-     "text": "Dans une librairie de banlieue, près de chez elle.",
+     "text": "Dans un appartement près de la fac.",
      "correct": false,
-     "why": "{郊外|こうがい}に{住|す}んでいます dit où elle habite. La librairie est この{辺|へん}の, « du coin »."
+     "why": "Tu as entendu {駅|えき}, la gare, et non {大学|だいがく}."
     },
     {
-     "text": "À l'université.",
-     "correct": false,
-     "why": "Elle ne parle pas d'université : on entend {本屋|ほんや}, « librairie »."
-    },
-    {
-     "text": "Dans une librairie du coin.",
+     "text": "Dans un appartement près de la gare.",
      "correct": true
+    },
+    {
+     "text": "Dans un appartement à côté de la librairie.",
+     "correct": false,
+     "why": "C'est Mme Satō qui habite à côté de la librairie."
     }
    ]
   },
@@ -1236,24 +1086,24 @@
    "id": "l22-e7",
    "part": "B",
    "type": "choice",
-   "instruction": "Écoute. Que veut savoir la personne ?",
-   "because": "まだ devant un verbe à l'affirmatif veut dire « encore » : est-ce que la pluie continue ?",
-   "sentence": "l22-ame",
+   "instruction": "Écoute Mme Satō. Que dit-elle de son enfant ?",
+   "because": "もう{結婚|けっこん}しています : il est déjà marié. {東京|とうきょう}の{会社|かいしゃ}に{勤|つと}めています : il travaille dans une entreprise de Tokyo.",
+   "sentence": "l22-kodomo",
    "listen": true,
    "options": [
     {
-     "text": "S'il a déjà commencé à pleuvoir.",
+     "text": "Il n'est pas encore marié.",
      "correct": false,
-     "why": "« Déjà » se dirait もう. Ici on entend まだ, « encore »."
+     "why": "Tu as entendu もう, « déjà », et une phrase affirmative."
     },
     {
-     "text": "S'il pleut encore.",
+     "text": "Il est marié et travaille à Tokyo.",
      "correct": true
     },
     {
-     "text": "S'il va pleuvoir plus tard.",
+     "text": "Il a arrêté de travailler à Tokyo.",
      "correct": false,
-     "why": "{降|ふ}っています parle de ce qui se passe maintenant, pas de la suite."
+     "why": "{勤|つと}めています dit qu'il y travaille en ce moment."
     }
    ]
   },
@@ -1261,40 +1111,46 @@
    "id": "l22-e8",
    "part": "B",
    "type": "order",
-   "instruction": "Dis à Yuki : « Ken travaille dans une société automobile. » Commence par la personne et suis l'ordre de base.",
-   "because": "Le thème, puis « une société automobile » avec に, et {勤|つと}めています à la fin.",
+   "instruction": "Tu appelles Yuki au téléphone. Demande-lui ce qu'elle fait en ce moment.",
+   "because": "{今|いま} et {何|なに}を peuvent changer de place ; して et いますか restent ensemble, à la fin.",
    "pieces": [
-    "{会社|かいしゃ}に",
-    "ケンさんは",
-    "{勤|つと}めています",
-    "{自動車|じどうしゃ}の"
+    "して",
+    "{何|なに}を",
+    "いますか",
+    "{今|いま}"
    ],
    "accepted": [
     [
-     "ケンさんは",
-     "{自動車|じどうしゃ}の",
-     "{会社|かいしゃ}に",
-     "{勤|つと}めています"
+     "{今|いま}",
+     "{何|なに}を",
+     "して",
+     "いますか"
+    ],
+    [
+     "{何|なに}を",
+     "{今|いま}",
+     "して",
+     "いますか"
     ]
    ],
    "mistakes": [
     {
      "order": [
-      "ケンさんは",
-      "{会社|かいしゃ}に",
-      "{自動車|じどうしゃ}の",
-      "{勤|つと}めています"
+      "{今|いま}",
+      "して",
+      "{何|なに}を",
+      "いますか"
      ],
-     "why": "{自動車|じどうしゃ}の précise le nom qui suit : il se place devant {会社|かいしゃ}."
+     "why": "して et いますか forment un seul bloc : {何|なに}を se place avant."
     },
     {
      "order": [
-      "ケンさんは",
-      "{勤|つと}めています",
-      "{自動車|じどうしゃ}の",
-      "{会社|かいしゃ}に"
+      "{今|いま}",
+      "{何|なに}を",
+      "いますか",
+      "して"
      ],
-     "why": "C'est l'ordre français. Le verbe ferme la phrase."
+     "why": "La forme en て vient d'abord, puis いますか."
     }
    ]
   },
@@ -1302,37 +1158,31 @@
    "id": "l22-e9",
    "part": "B",
    "type": "order",
-   "instruction": "Dis à Mme Satō : « Tous les jours, je vais à la fac en train. » Commence par 毎日.",
-   "because": "{通|かよ}っています dit un trajet régulier. で marque le moyen, に la destination.",
+   "instruction": "Dis à Yuki : « J'habite dans un appartement près de la fac. »",
+   "because": "Le repère d'abord ({大学|だいがく}の), puis « près » ({近|ちか}くの), puis le logement et le verbe.",
    "pieces": [
-    "{通|かよ}っています",
-    "{大学|だいがく}に",
-    "{毎日|まいにち}",
-    "{電車|でんしゃ}で"
+    "アパートに",
+    "{近|ちか}くの",
+    "{住|す}んでいます",
+    "{大学|だいがく}の"
    ],
    "accepted": [
     [
-     "{毎日|まいにち}",
-     "{電車|でんしゃ}で",
-     "{大学|だいがく}に",
-     "{通|かよ}っています"
-    ],
-    [
-     "{毎日|まいにち}",
-     "{大学|だいがく}に",
-     "{電車|でんしゃ}で",
-     "{通|かよ}っています"
+     "{大学|だいがく}の",
+     "{近|ちか}くの",
+     "アパートに",
+     "{住|す}んでいます"
     ]
    ],
    "mistakes": [
     {
      "order": [
-      "{毎日|まいにち}",
-      "{通|かよ}っています",
-      "{大学|だいがく}に",
-      "{電車|でんしゃ}で"
+      "{近|ちか}くの",
+      "{大学|だいがく}の",
+      "アパートに",
+      "{住|す}んでいます"
      ],
-     "why": "Le verbe ferme la phrase : le moyen et la destination viennent avant."
+     "why": "Cela parle d'un appartement d'une université située tout près. Le repère, {大学|だいがく}の, vient avant {近|ちか}くの."
     }
    ]
   },
@@ -1341,21 +1191,25 @@
    "part": "B",
    "type": "input",
    "instruction": "Écoute et écris ce que tu entends.",
-   "because": "まだ + 〜ていません : « je n'ai pas encore mangé ».",
-   "sentence": "l22-tabeteimasen",
+   "because": "{待|ま}っています : « j'attends ». C'est {待|ま}つ à la forme en て, puis います.",
+   "sentence": "l22-matteiru",
    "listen": true,
    "accepted": [
-    "いいえ、まだ食べていません",
-    "いいえ、まだたべていません"
+    "こんにちは。友達を待っています",
+    "こんにちは。友達をまっています",
+    "こんにちは。友だちを待っています",
+    "こんにちは。友だちをまっています",
+    "こんにちは。ともだちを待っています",
+    "こんにちは。ともだちをまっています"
    ],
    "mistakes": [
     {
-     "text": "いいえ、まだ食べません",
-     "why": "Il manque てい : まだ{食|た}べません parle de ce que tu ne vas pas faire tout de suite. Tu as entendu まだ{食|た}べていません."
+     "text": "こんにちは。友達を持っています",
+     "why": "{持|も}っています veut dire « je tiens, j'ai ». Tu as entendu {待|ま}っています, avec « ma »."
     },
     {
-     "text": "いいえ、もう食べていません",
-     "why": "Tu as entendu まだ, « pas encore », et non もう."
+     "text": "こんにちは。友達を待ちます",
+     "why": "Il manque ている : la phrase ne dit plus que tu es en train d'attendre."
     }
    ]
   },
@@ -1363,128 +1217,134 @@
    "id": "l22-e11",
    "part": "B",
    "type": "input",
-   "instruction": "Yuki te demande : どこに{住|す}んでいますか。 Réponds que tu habites en banlieue.",
-   "because": "Le lieu avec に, puis {住|す}んでいます.",
+   "instruction": "Mme Satō te demande : もう{引|ひ}っ{越|こ}しましたか。 Réponds poliment que non, pas encore.",
+   "because": "まだです suffit. La réponse complète est まだ{引|ひ}っ{越|こ}していません.",
    "accepted": [
-    "郊外に住んでいます",
-    "郊外にすんでいます",
-    "郊外に住んでます",
-    "郊外にすんでます",
-    "郊外です",
-    "こうがいに住んでいます",
-    "こうがいにすんでいます",
-    "こうがいに住んでます",
-    "こうがいにすんでます",
-    "こうがいです",
-    "私は郊外に住んでいます",
-    "私は郊外にすんでいます",
-    "私は郊外に住んでます",
-    "私は郊外にすんでます",
-    "私は郊外です",
-    "私はこうがいに住んでいます",
-    "私はこうがいにすんでいます",
-    "私はこうがいに住んでます",
-    "私はこうがいにすんでます",
-    "私はこうがいです",
-    "わたしは郊外に住んでいます",
-    "わたしは郊外にすんでいます",
-    "わたしは郊外に住んでます",
-    "わたしは郊外にすんでます",
-    "わたしは郊外です",
-    "わたしはこうがいに住んでいます",
-    "わたしはこうがいにすんでいます",
-    "わたしはこうがいに住んでます",
-    "わたしはこうがいにすんでます",
-    "わたしはこうがいです",
-    "家は郊外です",
-    "家はこうがいです",
-    "家は郊外にあります",
-    "家はこうがいにあります",
-    "うちは郊外です",
-    "うちはこうがいです",
-    "うちは郊外にあります",
-    "うちはこうがいにあります",
-    "私の家は郊外です",
-    "私の家はこうがいです",
-    "私の家は郊外にあります",
-    "私の家はこうがいにあります",
-    "わたしの家は郊外です",
-    "わたしの家はこうがいです",
-    "わたしの家は郊外にあります",
-    "わたしの家はこうがいにあります",
-    "僕は郊外に住んでいます",
-    "ぼくは郊外に住んでいます",
-    "僕は郊外にすんでいます",
-    "ぼくは郊外にすんでいます",
-    "僕は郊外に住んでます",
-    "ぼくは郊外に住んでます",
-    "僕は郊外にすんでます",
-    "ぼくは郊外にすんでます",
-    "僕は郊外です",
-    "ぼくは郊外です",
-    "僕はこうがいに住んでいます",
-    "ぼくはこうがいに住んでいます",
-    "僕はこうがいにすんでいます",
-    "ぼくはこうがいにすんでいます",
-    "僕はこうがいに住んでます",
-    "ぼくはこうがいに住んでます",
-    "僕はこうがいにすんでます",
-    "ぼくはこうがいにすんでます",
-    "僕はこうがいです",
-    "ぼくはこうがいです",
-    "僕の家は郊外です",
-    "ぼくの家は郊外です",
-    "僕の家はこうがいです",
-    "ぼくの家はこうがいです",
-    "僕の家は郊外にあります",
-    "ぼくの家は郊外にあります",
-    "僕の家はこうがいにあります",
-    "ぼくの家はこうがいにあります",
-    "私のうちは郊外です",
-    "私のうちは郊外にあります",
-    "私のうちはこうがいです",
-    "私のうちはこうがいにあります",
-    "私のいえは郊外です",
-    "私のいえは郊外にあります",
-    "私のいえはこうがいです",
-    "私のいえはこうがいにあります",
-    "わたしのうちは郊外です",
-    "わたしのうちは郊外にあります",
-    "わたしのうちはこうがいです",
-    "わたしのうちはこうがいにあります",
-    "わたしのいえは郊外です",
-    "わたしのいえは郊外にあります",
-    "わたしのいえはこうがいです",
-    "わたしのいえはこうがいにあります",
-    "僕のうちは郊外です",
-    "僕のうちは郊外にあります",
-    "僕のうちはこうがいです",
-    "僕のうちはこうがいにあります",
-    "僕のいえは郊外です",
-    "僕のいえは郊外にあります",
-    "僕のいえはこうがいです",
-    "僕のいえはこうがいにあります",
-    "ぼくのうちは郊外です",
-    "ぼくのうちは郊外にあります",
-    "ぼくのうちはこうがいです",
-    "ぼくのうちはこうがいにあります",
-    "ぼくのいえは郊外です",
-    "ぼくのいえは郊外にあります",
-    "ぼくのいえはこうがいです",
-    "ぼくのいえはこうがいにあります",
-    "いえは郊外です",
-    "いえは郊外にあります",
-    "いえはこうがいです",
-    "いえはこうがいにあります"
+    "いいえまだですよ",
+    "いいえまだです",
+    "いえまだですよ",
+    "いえまだです",
+    "まだですよ",
+    "まだです",
+    "いいえまだしていませんよ",
+    "いいえまだしていません",
+    "いえまだしていませんよ",
+    "いえまだしていません",
+    "まだしていませんよ",
+    "まだしていません",
+    "いいえまだ引っ越していませんよ",
+    "いいえまだ引っ越していません",
+    "いいえまだひっこしていませんよ",
+    "いいえまだひっこしていません",
+    "いいえまだ引越していませんよ",
+    "いいえまだ引越していません",
+    "いえまだ引っ越していませんよ",
+    "いえまだ引っ越していません",
+    "いえまだひっこしていませんよ",
+    "いえまだひっこしていません",
+    "いえまだ引越していませんよ",
+    "いえまだ引越していません",
+    "まだ引っ越していませんよ",
+    "まだ引っ越していません",
+    "まだひっこしていませんよ",
+    "まだひっこしていません",
+    "まだ引越していませんよ",
+    "まだ引越していません",
+    "いいえまだです。まだ引っ越していませんよ",
+    "いいえまだです。まだ引っ越していません",
+    "いいえまだです。まだひっこしていませんよ",
+    "いいえまだです。まだひっこしていません",
+    "いいえまだです。まだ引越していませんよ",
+    "いいえまだです。まだ引越していません",
+    "いえまだです。まだ引っ越していませんよ",
+    "いえまだです。まだ引っ越していません",
+    "いえまだです。まだひっこしていませんよ",
+    "いえまだです。まだひっこしていません",
+    "いえまだです。まだ引越していませんよ",
+    "いえまだです。まだ引越していません",
+    "まだ引っ越ししていません",
+    "まだ引っ越ししていませんよ",
+    "まだ引っ越しをしていません",
+    "まだ引っ越しをしていませんよ",
+    "まだひっこししていません",
+    "まだひっこししていませんよ",
+    "まだひっこしをしていません",
+    "まだひっこしをしていませんよ",
+    "まだ引越ししていません",
+    "まだ引越ししていませんよ",
+    "まだ引越しをしていません",
+    "まだ引越しをしていませんよ",
+    "まだ引越をしていません",
+    "まだ引越をしていませんよ",
+    "いいえまだ引っ越ししていません",
+    "いいえまだ引っ越ししていませんよ",
+    "いいえまだ引っ越しをしていません",
+    "いいえまだ引っ越しをしていませんよ",
+    "いいえまだひっこししていません",
+    "いいえまだひっこししていませんよ",
+    "いいえまだひっこしをしていません",
+    "いいえまだひっこしをしていませんよ",
+    "いいえまだ引越ししていません",
+    "いいえまだ引越ししていませんよ",
+    "いいえまだ引越しをしていません",
+    "いいえまだ引越しをしていませんよ",
+    "いいえまだ引越をしていません",
+    "いいえまだ引越をしていませんよ",
+    "いえまだ引っ越ししていません",
+    "いえまだ引っ越ししていませんよ",
+    "いえまだ引っ越しをしていません",
+    "いえまだ引っ越しをしていませんよ",
+    "いえまだひっこししていません",
+    "いえまだひっこししていませんよ",
+    "いえまだひっこしをしていません",
+    "いえまだひっこしをしていませんよ",
+    "いえまだ引越ししていません",
+    "いえまだ引越ししていませんよ",
+    "いえまだ引越しをしていません",
+    "いえまだ引越しをしていませんよ",
+    "いえまだ引越をしていません",
+    "いえまだ引越をしていませんよ",
+    "いいえまだです。まだ引っ越ししていません",
+    "いいえまだです。まだ引っ越ししていませんよ",
+    "いいえまだです。まだ引っ越しをしていません",
+    "いいえまだです。まだ引っ越しをしていませんよ",
+    "いいえまだです。まだひっこししていません",
+    "いいえまだです。まだひっこししていませんよ",
+    "いいえまだです。まだひっこしをしていません",
+    "いいえまだです。まだひっこしをしていませんよ",
+    "いいえまだです。まだ引越ししていません",
+    "いいえまだです。まだ引越ししていませんよ",
+    "いいえまだです。まだ引越しをしていません",
+    "いいえまだです。まだ引越しをしていませんよ",
+    "いいえまだです。まだ引越をしていません",
+    "いいえまだです。まだ引越をしていませんよ",
+    "いえまだです。まだ引っ越ししていません",
+    "いえまだです。まだ引っ越ししていませんよ",
+    "いえまだです。まだ引っ越しをしていません",
+    "いえまだです。まだ引っ越しをしていませんよ",
+    "いえまだです。まだひっこししていません",
+    "いえまだです。まだひっこししていませんよ",
+    "いえまだです。まだひっこしをしていません",
+    "いえまだです。まだひっこしをしていませんよ",
+    "いえまだです。まだ引越ししていません",
+    "いえまだです。まだ引越ししていませんよ",
+    "いえまだです。まだ引越しをしていません",
+    "いえまだです。まだ引越しをしていませんよ",
+    "いえまだです。まだ引越をしていません",
+    "いえまだです。まだ引越をしていませんよ"
    ],
    "mistakes": [
     {
-     "text": "郊外で住んでいます",
-     "why": "Avec {住|す}む, le lieu prend に, pas で."
+     "text": "いいえ、もうです",
+     "why": "もう veut dire « déjà ». « Pas encore » se dit まだ."
     },
     {
-     "text": "郊外に住みます",
-     "why": "{住|す}みます annonce d'ordinaire une installation à venir. Pour l'endroit où tu vis, dis {住|す}んでいます."
+     "text": "いいえ、引っ越しませんでした",
+     "why": "Cela dit que tu n'as pas déménagé, comme si l'affaire était close. « Pas encore » demande まだ."
+    },
+    {
+     "text": "いいえ、もう引っ越していません",
+     "why": "もう avec une négation veut dire « ne… plus »."
     }
    ]
   },
@@ -1492,115 +1352,218 @@
    "id": "l22-e12",
    "part": "B",
    "type": "input",
-   "instruction": "Demande à Yuki si elle connaît Ken. Parle de lui comme dans la scène.",
-   "because": "« Connaître » au présent : {知|し}っていますか. La personne connue prend を.",
+   "instruction": "Dis à Mme Satō que tu habites à la campagne, avec {住|す}む.",
+   "because": "{田舎|いなか}に, puis {住|す}んでいます.",
    "accepted": [
-    "ケンさんを知っていますか",
-    "ケンさんをしっていますか",
-    "ケンさんを知ってますか",
-    "ケンさんをしってますか",
-    "ケンさんのことを知っていますか",
-    "ケンさんのことをしっていますか",
-    "ケンさんのことを知ってますか",
-    "ケンさんのことをしってますか",
-    "ゆきさんはケンさんを知っていますか",
-    "ゆきさんはケンさんをしっていますか",
-    "ゆきさんはケンさんを知ってますか",
-    "ゆきさんはケンさんをしってますか",
-    "ゆきさんはケンさんのことを知っていますか",
-    "ゆきさんはケンさんのことをしっていますか",
-    "ゆきさんはケンさんのことを知ってますか",
-    "ゆきさんはケンさんのことをしってますか",
-    "ゆきさんケンさんを知っていますか",
-    "ゆきさんケンさんをしっていますか",
-    "ゆきさんケンさんを知ってますか",
-    "ゆきさんケンさんをしってますか",
-    "ゆきさんケンさんのことを知っていますか",
-    "ゆきさんケンさんのことをしっていますか",
-    "ゆきさんケンさんのことを知ってますか",
-    "ゆきさんケンさんのことをしってますか",
-    "ケンさん知っていますか",
-    "ケンさんしっていますか",
-    "ケンさん知ってますか",
-    "ケンさんしってますか",
-    "ケンさんをご存じですか",
-    "ケンさんをご存知ですか",
-    "ケンさんをごぞんじですか",
-    "ゆきさんはケンさん知っていますか",
-    "ゆきさんはケンさんしっていますか",
-    "ゆきさんはケンさん知ってますか",
-    "ゆきさんはケンさんしってますか",
-    "ゆきさんはケンさんをご存じですか",
-    "ゆきさんはケンさんをご存知ですか",
-    "ゆきさんはケンさんをごぞんじですか",
-    "ゆきさんケンさん知っていますか",
-    "ゆきさんケンさんしっていますか",
-    "ゆきさんケンさん知ってますか",
-    "ゆきさんケンさんしってますか",
-    "ゆきさんケンさんをご存じですか",
-    "ゆきさんケンさんをご存知ですか",
-    "ゆきさんケンさんをごぞんじですか",
-    "ケンさんという人を知っていますか",
-    "ケンさんという人をしっていますか",
-    "ケンさんという人を知ってますか",
-    "ケンさんという人をしってますか",
-    "ケンさんというひとを知っていますか",
-    "ケンさんというひとをしっていますか",
-    "ケンさんというひとを知ってますか",
-    "ケンさんというひとをしってますか",
-    "ケンさんと言う人を知っていますか",
-    "ケンさんと言う人をしっていますか",
-    "ケンさんと言う人を知ってますか",
-    "ケンさんと言う人をしってますか",
-    "ケンさんと言うひとを知っていますか",
-    "ケンさんと言うひとをしっていますか",
-    "ケンさんと言うひとを知ってますか",
-    "ケンさんと言うひとをしってますか",
-    "ゆきさんはケンさんという人を知っていますか",
-    "ゆきさんはケンさんという人をしっていますか",
-    "ゆきさんはケンさんという人を知ってますか",
-    "ゆきさんはケンさんという人をしってますか",
-    "ゆきさんはケンさんというひとを知っていますか",
-    "ゆきさんはケンさんというひとをしっていますか",
-    "ゆきさんはケンさんというひとを知ってますか",
-    "ゆきさんはケンさんというひとをしってますか",
-    "ゆきさんはケンさんと言う人を知っていますか",
-    "ゆきさんはケンさんと言う人をしっていますか",
-    "ゆきさんはケンさんと言う人を知ってますか",
-    "ゆきさんはケンさんと言う人をしってますか",
-    "ゆきさんはケンさんと言うひとを知っていますか",
-    "ゆきさんはケンさんと言うひとをしっていますか",
-    "ゆきさんはケンさんと言うひとを知ってますか",
-    "ゆきさんはケンさんと言うひとをしってますか",
-    "ゆきさんケンさんという人を知っていますか",
-    "ゆきさんケンさんという人をしっていますか",
-    "ゆきさんケンさんという人を知ってますか",
-    "ゆきさんケンさんという人をしってますか",
-    "ゆきさんケンさんというひとを知っていますか",
-    "ゆきさんケンさんというひとをしっていますか",
-    "ゆきさんケンさんというひとを知ってますか",
-    "ゆきさんケンさんというひとをしってますか",
-    "ゆきさんケンさんと言う人を知っていますか",
-    "ゆきさんケンさんと言う人をしっていますか",
-    "ゆきさんケンさんと言う人を知ってますか",
-    "ゆきさんケンさんと言う人をしってますか",
-    "ゆきさんケンさんと言うひとを知っていますか",
-    "ゆきさんケンさんと言うひとをしっていますか",
-    "ゆきさんケンさんと言うひとを知ってますか",
-    "ゆきさんケンさんと言うひとをしってますか"
+    "私は今田舎に住んでいますよ",
+    "私は今田舎に住んでいます",
+    "私は今田舎にすんでいますよ",
+    "私は今田舎にすんでいます",
+    "私は今いなかに住んでいますよ",
+    "私は今いなかに住んでいます",
+    "私は今いなかにすんでいますよ",
+    "私は今いなかにすんでいます",
+    "私はいま田舎に住んでいますよ",
+    "私はいま田舎に住んでいます",
+    "私はいま田舎にすんでいますよ",
+    "私はいま田舎にすんでいます",
+    "私はいまいなかに住んでいますよ",
+    "私はいまいなかに住んでいます",
+    "私はいまいなかにすんでいますよ",
+    "私はいまいなかにすんでいます",
+    "私は田舎に住んでいますよ",
+    "私は田舎に住んでいます",
+    "私は田舎にすんでいますよ",
+    "私は田舎にすんでいます",
+    "私はいなかに住んでいますよ",
+    "私はいなかに住んでいます",
+    "私はいなかにすんでいますよ",
+    "私はいなかにすんでいます",
+    "わたしは今田舎に住んでいますよ",
+    "わたしは今田舎に住んでいます",
+    "わたしは今田舎にすんでいますよ",
+    "わたしは今田舎にすんでいます",
+    "わたしは今いなかに住んでいますよ",
+    "わたしは今いなかに住んでいます",
+    "わたしは今いなかにすんでいますよ",
+    "わたしは今いなかにすんでいます",
+    "わたしはいま田舎に住んでいますよ",
+    "わたしはいま田舎に住んでいます",
+    "わたしはいま田舎にすんでいますよ",
+    "わたしはいま田舎にすんでいます",
+    "わたしはいまいなかに住んでいますよ",
+    "わたしはいまいなかに住んでいます",
+    "わたしはいまいなかにすんでいますよ",
+    "わたしはいまいなかにすんでいます",
+    "わたしは田舎に住んでいますよ",
+    "わたしは田舎に住んでいます",
+    "わたしは田舎にすんでいますよ",
+    "わたしは田舎にすんでいます",
+    "わたしはいなかに住んでいますよ",
+    "わたしはいなかに住んでいます",
+    "わたしはいなかにすんでいますよ",
+    "わたしはいなかにすんでいます",
+    "僕は今田舎に住んでいますよ",
+    "僕は今田舎に住んでいます",
+    "僕は今田舎にすんでいますよ",
+    "僕は今田舎にすんでいます",
+    "僕は今いなかに住んでいますよ",
+    "僕は今いなかに住んでいます",
+    "僕は今いなかにすんでいますよ",
+    "僕は今いなかにすんでいます",
+    "僕はいま田舎に住んでいますよ",
+    "僕はいま田舎に住んでいます",
+    "僕はいま田舎にすんでいますよ",
+    "僕はいま田舎にすんでいます",
+    "僕はいまいなかに住んでいますよ",
+    "僕はいまいなかに住んでいます",
+    "僕はいまいなかにすんでいますよ",
+    "僕はいまいなかにすんでいます",
+    "僕は田舎に住んでいますよ",
+    "僕は田舎に住んでいます",
+    "僕は田舎にすんでいますよ",
+    "僕は田舎にすんでいます",
+    "僕はいなかに住んでいますよ",
+    "僕はいなかに住んでいます",
+    "僕はいなかにすんでいますよ",
+    "僕はいなかにすんでいます",
+    "ぼくは今田舎に住んでいますよ",
+    "ぼくは今田舎に住んでいます",
+    "ぼくは今田舎にすんでいますよ",
+    "ぼくは今田舎にすんでいます",
+    "ぼくは今いなかに住んでいますよ",
+    "ぼくは今いなかに住んでいます",
+    "ぼくは今いなかにすんでいますよ",
+    "ぼくは今いなかにすんでいます",
+    "ぼくはいま田舎に住んでいますよ",
+    "ぼくはいま田舎に住んでいます",
+    "ぼくはいま田舎にすんでいますよ",
+    "ぼくはいま田舎にすんでいます",
+    "ぼくはいまいなかに住んでいますよ",
+    "ぼくはいまいなかに住んでいます",
+    "ぼくはいまいなかにすんでいますよ",
+    "ぼくはいまいなかにすんでいます",
+    "ぼくは田舎に住んでいますよ",
+    "ぼくは田舎に住んでいます",
+    "ぼくは田舎にすんでいますよ",
+    "ぼくは田舎にすんでいます",
+    "ぼくはいなかに住んでいますよ",
+    "ぼくはいなかに住んでいます",
+    "ぼくはいなかにすんでいますよ",
+    "ぼくはいなかにすんでいます",
+    "今田舎に住んでいますよ",
+    "今田舎に住んでいます",
+    "今田舎にすんでいますよ",
+    "今田舎にすんでいます",
+    "今いなかに住んでいますよ",
+    "今いなかに住んでいます",
+    "今いなかにすんでいますよ",
+    "今いなかにすんでいます",
+    "いま田舎に住んでいますよ",
+    "いま田舎に住んでいます",
+    "いま田舎にすんでいますよ",
+    "いま田舎にすんでいます",
+    "いまいなかに住んでいますよ",
+    "いまいなかに住んでいます",
+    "いまいなかにすんでいますよ",
+    "いまいなかにすんでいます",
+    "田舎に住んでいますよ",
+    "田舎に住んでいます",
+    "田舎にすんでいますよ",
+    "田舎にすんでいます",
+    "いなかに住んでいますよ",
+    "いなかに住んでいます",
+    "いなかにすんでいますよ",
+    "いなかにすんでいます",
+    "今は田舎に住んでいますよ",
+    "今は田舎に住んでいます",
+    "今は田舎にすんでいますよ",
+    "今は田舎にすんでいます",
+    "今はいなかに住んでいますよ",
+    "今はいなかに住んでいます",
+    "今はいなかにすんでいますよ",
+    "今はいなかにすんでいます",
+    "いまは田舎に住んでいますよ",
+    "いまは田舎に住んでいます",
+    "いまは田舎にすんでいますよ",
+    "いまは田舎にすんでいます",
+    "いまはいなかに住んでいますよ",
+    "いまはいなかに住んでいます",
+    "いまはいなかにすんでいますよ",
+    "いまはいなかにすんでいます",
+    "今私は田舎に住んでいますよ",
+    "今私は田舎に住んでいます",
+    "今私は田舎にすんでいますよ",
+    "今私は田舎にすんでいます",
+    "今私はいなかに住んでいますよ",
+    "今私はいなかに住んでいます",
+    "今私はいなかにすんでいますよ",
+    "今私はいなかにすんでいます",
+    "今わたしは田舎に住んでいますよ",
+    "今わたしは田舎に住んでいます",
+    "今わたしは田舎にすんでいますよ",
+    "今わたしは田舎にすんでいます",
+    "今わたしはいなかに住んでいますよ",
+    "今わたしはいなかに住んでいます",
+    "今わたしはいなかにすんでいますよ",
+    "今わたしはいなかにすんでいます",
+    "今僕は田舎に住んでいますよ",
+    "今僕は田舎に住んでいます",
+    "今僕は田舎にすんでいますよ",
+    "今僕は田舎にすんでいます",
+    "今僕はいなかに住んでいますよ",
+    "今僕はいなかに住んでいます",
+    "今僕はいなかにすんでいますよ",
+    "今僕はいなかにすんでいます",
+    "今ぼくは田舎に住んでいますよ",
+    "今ぼくは田舎に住んでいます",
+    "今ぼくは田舎にすんでいますよ",
+    "今ぼくは田舎にすんでいます",
+    "今ぼくはいなかに住んでいますよ",
+    "今ぼくはいなかに住んでいます",
+    "今ぼくはいなかにすんでいますよ",
+    "今ぼくはいなかにすんでいます",
+    "いま私は田舎に住んでいますよ",
+    "いま私は田舎に住んでいます",
+    "いま私は田舎にすんでいますよ",
+    "いま私は田舎にすんでいます",
+    "いま私はいなかに住んでいますよ",
+    "いま私はいなかに住んでいます",
+    "いま私はいなかにすんでいますよ",
+    "いま私はいなかにすんでいます",
+    "いまわたしは田舎に住んでいますよ",
+    "いまわたしは田舎に住んでいます",
+    "いまわたしは田舎にすんでいますよ",
+    "いまわたしは田舎にすんでいます",
+    "いまわたしはいなかに住んでいますよ",
+    "いまわたしはいなかに住んでいます",
+    "いまわたしはいなかにすんでいますよ",
+    "いまわたしはいなかにすんでいます",
+    "いま僕は田舎に住んでいますよ",
+    "いま僕は田舎に住んでいます",
+    "いま僕は田舎にすんでいますよ",
+    "いま僕は田舎にすんでいます",
+    "いま僕はいなかに住んでいますよ",
+    "いま僕はいなかに住んでいます",
+    "いま僕はいなかにすんでいますよ",
+    "いま僕はいなかにすんでいます",
+    "いまぼくは田舎に住んでいますよ",
+    "いまぼくは田舎に住んでいます",
+    "いまぼくは田舎にすんでいますよ",
+    "いまぼくは田舎にすんでいます",
+    "いまぼくはいなかに住んでいますよ",
+    "いまぼくはいなかに住んでいます",
+    "いまぼくはいなかにすんでいますよ",
+    "いまぼくはいなかにすんでいます"
    ],
    "mistakes": [
     {
-     "text": "ケンを知っていますか",
-     "why": "Il manque さん. Léo dit toujours ケンさん : sans さん, d'ordinaire, on parle de quelqu'un de très proche."
+     "text": "田舎に住みます",
+     "why": "{住|す}みます parle de l'avenir : « je vais habiter à la campagne »."
     },
     {
-     "text": "ケンさんを知りますか",
-     "why": "{知|し}ります ne sert pas à dire qu'on connaît quelqu'un : demande {知|し}っていますか."
-    },
-    {
-     "text": "ケンさんに知っていますか",
-     "why": "La personne qu'on connaît prend を, pas に."
+     "text": "田舎で住んでいます",
+     "why": "Avec {住|す}む, le lieu prend に, pas で."
     }
    ]
   },
@@ -1608,23 +1571,23 @@
    "id": "l22-r1",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Le soir, devant chez toi, tu regardes au bout de la rue. Mme Satō te demande ce que tu fais. Tu attends Ken.",
-   "because": "Ce que tu fais en ce moment : {待|ま}っています.",
-   "sentence": "l22-ken-matte",
+   "instruction": "Mme Satō te demande si tu as déjà déménagé. C'est fait. Réponds-lui.",
+   "because": "もう avec un passé affirmatif : « j'ai déjà déménagé ».",
+   "sentence": "l22-hai",
    "options": [
     {
-     "text": "ケンさんを{待|ま}ちました。",
+     "text": "はい、まだ引っ越しました。",
      "correct": false,
-     "why": "C'est un passé : « j'ai attendu Ken ». Tu l'attends encore."
+     "why": "まだ veut dire « encore » ou « pas encore ». Pour « déjà », c'est もう."
     },
     {
-     "text": "ケンさんを待っています。",
+     "text": "はい、もう引っ越しました。",
      "correct": true
     },
     {
-     "text": "ケンさんが{待|ま}っています。",
+     "text": "いいえ、まだです。",
      "correct": false,
-     "why": "が fait de Ken celui qui attend : « Ken attend »."
+     "why": "Tu réponds que ce n'est pas encore fait, alors que tu as déménagé."
     }
    ]
   },
@@ -1632,23 +1595,23 @@
    "id": "l22-r2",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Mme Satō connaît Ken de vue et demande s'il est marié. Il est célibataire et travaille dans une société automobile.",
-   "because": "{独身|どくしん}です, puis {勤|つと}めています pour son travail actuel.",
-   "sentence": "l22-dokushin",
+   "instruction": "Elle te demande où tu habites. Tu habites près de la fac et tu vis seul.",
+   "because": "{住|す}んでいます pour ton logement actuel, puis {一人暮|ひとりぐ}らしです.",
+   "sentence": "l22-daigaku",
    "options": [
     {
-     "text": "はい、結婚しています。自動車の会社に勤めています。",
-     "correct": false,
-     "why": "はい、{結婚|けっこん}しています dit qu'il est marié. Ken est célibataire."
-    },
-    {
-     "text": "いいえ、独身です。自動車の会社に{勤|つと}めます。",
-     "correct": false,
-     "why": "{勤|つと}めます annonce d'ordinaire un emploi à venir. Il y travaille déjà : {勤|つと}めています."
-    },
-    {
-     "text": "いいえ、独身です。自動車の会社に勤めています。",
+     "text": "大学の近くに住んでいます。一人暮らしです。",
      "correct": true
+    },
+    {
+     "text": "大学の近くに{住|す}みます。一人暮らしです。",
+     "correct": false,
+     "why": "{住|す}みます parle de l'avenir, alors que tu y habites déjà."
+    },
+    {
+     "text": "大学の近くに住んでいます。結婚しています。",
+     "correct": false,
+     "why": "La fin annonce que tu es marié : ce n'est pas dire que tu vis seul."
     }
    ]
   },
@@ -1656,23 +1619,23 @@
    "id": "l22-r3",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Elle te demande si tu as déjà dîné. Tu n'as pas encore mangé.",
-   "because": "« Pas encore » : まだ, avec 〜ていません.",
-   "sentence": "l22-tabeteimasen",
+   "instruction": "Elle veut savoir comment ça se passe. C'est agréable, mais la cuisine reste difficile.",
+   "because": "まだ{難|むずか}しいです : « c'est encore difficile ».",
+   "sentence": "l22-ryouri",
    "options": [
     {
-     "text": "いいえ、もう食べました。",
+     "text": "楽しいですよ。でも、料理はもう難しいです。",
      "correct": false,
-     "why": "もう{食|た}べました veut dire « j'ai déjà mangé », et いいえ le contredit."
+     "why": "もう ne veut pas dire « encore » : pour ce qui dure toujours, c'est まだ."
     },
     {
-     "text": "いいえ、まだ食べていません。",
+     "text": "楽しかったですよ。でも、料理はまだ難しいです。",
+     "correct": false,
+     "why": "{楽|たの}しかったです est au passé, alors que tu vis toujours seul."
+    },
+    {
+     "text": "楽しいですよ。でも、料理はまだ難しいです。",
      "correct": true
-    },
-    {
-     "text": "いいえ、食べませんでした。",
-     "correct": false,
-     "why": "Cela dit que le repas est passé et que tu n'as pas mangé. La soirée n'est pas finie : まだ{食|た}べていません."
     }
    ]
   }

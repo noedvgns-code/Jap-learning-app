@@ -12,7 +12,7 @@ const VOYELLES: Record<string, string> = {
 };
 const voyelle = (k: string | null | undefined) => (k ? Object.keys(VOYELLES).find((v) => VOYELLES[v]!.includes(k)) : undefined);
 /** Vrai si ce kana ne fait qu'allonger le précédent : せんせい, おとうさん, ノート. */
-export const allonge = (avant: string | null | undefined, k: string) => {
+const allonge = (avant: string | null | undefined, k: string) => {
   const v = voyelle(avant);
   return !!v && (k === "ー" || { a: "あ", i: "い", u: "う", e: "えい", o: "おう" }[v]!.includes(k));
 };

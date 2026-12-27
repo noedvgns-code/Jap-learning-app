@@ -35,7 +35,7 @@ export const sansMarques = (t: string) => parties(t).map(([x]) => x).join("");
 export function surTextes<T extends Unit>(l: T, f: (t: string, ou: string) => string): T {
   return {
     ...l,
-    ...(l.textes && { textes: Object.fromEntries(Object.entries(l.textes).map(([ou, t]) => [ou, f(t, ou)])) }),
+    ...(l.libres && { libres: l.libres.map((x) => ({ ...x, t: f(x.t, x.ou) })) }),
     explanations: l.explanations.map((e) => ({ ...e, title: f(e.title, `${e.grammar}/title`), body: f(e.body, `${e.grammar}/body`), trap: f(e.trap, `${e.grammar}/trap`), register: f(e.register, `${e.grammar}/register`) })),
     guided: l.guided && { ...l.guided, intro: f(l.guided.intro, "guide/intro"), steps: l.guided.steps.map((s, i) => ({ ...s, text: f(s.text, `guide/${i + 1}`) })) },
     exercises: l.exercises.map((e) => {

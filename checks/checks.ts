@@ -2,7 +2,7 @@
  * Contrôles bloquants. Une leçon ne sort que si la liste rendue est vide.
  * Chaque code a au moins une erreur volontaire dans tests/checks/.
  */
-import { estLecon, EVERYWHERE, Lesson, ModuleTest, Scenario, Story, unitOf, unitOfScenario, unitOfStory, type Exercise, type Segment, type Unit } from "../schema/content.ts";
+import { Encounter, EVERYWHERE, Lesson, ModuleTest, Story, unitOf, unitOfEncounter, unitOfStory, type Exercise, type Segment, type Unit } from "../schema/content.ts";
 import { hasKanji, isNumber, matchesWord, normalize, numberReadings, readingOf, textOf, toHiragana } from "./japanese.ts";
 import { annote, lexiqueDe, parties, surTextes } from "../schema/lectures.ts";
 import type { Analyse, Input, Issue, Token } from "./types.ts";
@@ -49,37 +49,53 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
     if (input.published.includes(t.id)) for (const p of module) if (!input.published.includes(p.id)) add("T01", t.id, `test publié avant la leçon ${p.id}`);
   }
 
-  /** Une histoire ou un jeu de rôle vient juste après la leçon qu'il annonce. */
-  const place = (id: string, after: string) => {
-    const r = rank.get(after);
-    if (r === undefined) add("I01", id, `leçon inconnue : ${after}`); else rank.set(id, r);
-    if (input.published.includes(id) && !input.published.includes(after)) add("H01", id, `publié avant la leçon ${after}`);
-  };
-  const lis = <T>(schema: { safeParse: (x: unknown) => { success: true; data: T } | { success: false; error: { issues: { path: PropertyKey[]; message: string }[] } } }, raw: unknown, nom: string): T | null => {
-    const r = schema.safeParse(raw);
-    if (r.success) return r.data;
-    for (const e of r.error.issues) add("S01", String((raw as { id?: unknown } | null)?.id ?? nom), `${e.path.join(".")} : ${e.message}`);
-    return null;
-  };
+  /** Mots nouveaux de chaque histoire : les seuls qu'elle a le droit d'employer avant leur leçon. */
+  const nouveaux = new Map<string, readonly string[]>();
+  const wordLesson = new Map(input.programme.flatMap((l) => l.words.map((w) => [w, l.id] as const)));
   for (const [i, raw] of input.stories.entries()) {
-    const h = lis<Story>(Story, raw, `histoire n° ${i + 1}`);
-    if (!h) continue;
-    place(h.id, h.after);
+    const r = Story.safeParse(raw);
+    if (!r.success) {
+      const id = (raw as { id?: unknown } | null)?.id;
+      for (const e of r.error.issues) add("S01", String(id ?? `histoire n° ${i + 1}`), `${e.path.join(".")} : ${e.message}`);
+      continue;
+    }
+    const h = r.data, ici = rank.get(h.after);
+    if (ici === undefined) { add("I01", h.id, `leçon inconnue : ${h.after}`); continue; }
+    rank.set(h.id, ici);
+    nouveaux.set(h.id, h.words);
     units.push(unitOfStory(h));
-    checkStory(h, input, rank, add);
+    const texte = h.lines.flatMap((l) => h.sentences.filter((s) => s.id === l.sentence));
+    for (const s of texte) {
+      const n = new Set(s.seg.flatMap((g) => (g.w && h.words.includes(g.w) ? [g.w] : [])));
+      if (n.size > 1) add("H01", `${h.id}/${s.id}`, "deux mots nouveaux dans la même phrase");
+    }
+    for (const w of h.words) {
+      if ((rank.get(wordLesson.get(w) ?? "") ?? Infinity) <= ici) add("H02", h.id, `mot annoncé nouveau, mais déjà enseigné : ${w}`);
+      if (texte.filter((s) => s.seg.some((g) => g.w === w)).length < 2) add("H02", h.id, `mot nouveau lu moins de deux fois : ${w}`);
+      if (!input.mots.get(w)?.fr?.length) add("H02", h.id, `mot nouveau sans traduction française : ${w}`);
+    }
+    for (const s of h.sentences) if (!h.lines.some((l) => l.sentence === s.id)) add("H03", `${h.id}/${s.id}`, "phrase absente du texte");
+    if (input.published.includes(h.id) && !input.published.includes(h.after)) add("H03", h.id, `histoire publiée avant la leçon ${h.after}`);
   }
-  for (const [i, raw] of input.scenarios.entries()) {
-    const s = lis<Scenario>(Scenario, raw, `jeu de rôle n° ${i + 1}`);
-    if (!s) continue;
-    place(s.id, s.after);
-    units.push(unitOfScenario(s));
-    checkScenario(s, add);
+
+  for (const [i, raw] of input.encounters.entries()) {
+    const r = Encounter.safeParse(raw);
+    if (!r.success) {
+      const id = (raw as { id?: unknown } | null)?.id;
+      for (const e of r.error.issues) add("S01", String(id ?? `scène n° ${i + 1}`), `${e.path.join(".")} : ${e.message}`);
+      continue;
+    }
+    const j = r.data, ici = rank.get(j.after);
+    if (ici === undefined) { add("I01", j.id, `leçon inconnue : ${j.after}`); continue; }
+    rank.set(j.id, ici);
+    units.push(unitOfEncounter(j));
+    chemins(j, add);
+    if (input.published.includes(j.id) && !input.published.includes(j.after)) add("J02", j.id, `scène publiée avant la leçon ${j.after}`);
   }
 
   duplicates(input, units, add);
 
   const grammar = new Map(input.grammar.map((g) => [g.id, g]));
-  const wordLesson = new Map(input.programme.flatMap((l) => l.words.map((w) => [w, l.id] as const)));
   const cited = units.flatMap((l) => citations(l, units, input, rank));
   const analysis = analyse({
     sentences: [...units.flatMap((l) => l.sentences.map((s) => ({ id: s.id, text: textOf(s.seg) }))), ...cited.map((c, i) => ({ id: `cite:${i}`, text: c.text }))],
@@ -106,8 +122,8 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
   }
 
   for (const lesson of units) {
-    const here = rank.get(lesson.id), isTest = lesson.id.startsWith("M");
-    const plan = here === undefined ? undefined : !estLecon(lesson.id) ? { words: lesson.news ?? [], grammar: [] } : input.programme[here];
+    const here = rank.get(lesson.id), isTest = /^[MHJ]/.test(lesson.id), neufs = nouveaux.get(lesson.id) ?? [];
+    const plan = here === undefined ? undefined : isTest ? { words: neufs, grammar: [] } : input.programme[here];
     if (here === undefined || !plan) {
       add("I01", lesson.id, isTest ? "module absent du programme" : "leçon absente du programme");
       continue;
@@ -208,7 +224,7 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
         else if (!matchesWord(seg, inside, word.pairs)) {
           add("M02", at, `${seg.t} (${seg.r ?? toHiragana(seg.t)}) n'est pas une forme de ${word.pairs[0]?.[0]} « ${word.gloss} »`);
         }
-        if (!isKnown(wordLesson.get(seg.w)) && !lesson.news?.includes(seg.w)) add("V01", at, `mot pas encore vu : ${seg.t} (${wordLesson.get(seg.w) ?? "hors programme"})`);
+        if (!isKnown(wordLesson.get(seg.w)) && !neufs.includes(seg.w)) add("V01", at, `mot pas encore vu : ${seg.t} (${wordLesson.get(seg.w) ?? "hors programme"})`);
       } else {
         const inForm = new Set(
           analysis.sentences[sid]!.grammar.filter((h) => isKnown(grammar.get(h.id)?.lesson)).flatMap((h) => h.literal),
@@ -278,8 +294,36 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
   return issues;
 }
 
-/** Phrases qui donnent leurs lectures aux textes de cette page : les leçons déjà vues, et les siennes. Un test n'influence jamais une leçon. */
-export const vuesDe = <T extends { id: string }>(ici: T, toutes: readonly T[], rank: ReadonlyMap<string, number>) => toutes.filter((l) => l.id === ici.id || (estLecon(l.id) && (rank.get(l.id) ?? Infinity) <= rank.get(ici.id)!));
+/** Une scène à embranchements mène toujours à une fin, sans tourner en rond, et ses choix comptent vraiment. */
+function chemins(j: Encounter, add: Add) {
+  const etapes = new Map(j.steps.map((e) => [e.id, e])), vues = new Set<string>(), longueurs: number[] = [];
+  if (etapes.size < j.steps.length) add("J01", j.id, "deux étapes portent le même nom");
+  for (const e of j.steps) {
+    const at = `${j.id}/${e.id}`;
+    if ([e.choices, e.to, e.end].filter(Boolean).length !== 1) add("J01", at, "une étape finit par des choix, un renvoi ou une fin, et un seul des trois");
+    for (const c of e.choices ?? []) if (e.choices!.some((x) => x !== c && x.sentence === c.sentence)) add("J01", at, "deux choix identiques");
+    if (e.choices && new Set(e.choices.map((c) => c.to)).size < 2) add("J01", at, "tous les choix mènent au même endroit");
+    if (e.says.some((l) => l.speaker === j.role) && e.choices) add("J01", at, `${j.role} parle avant de choisir`);
+  }
+  const suit = (id: string, passe: readonly string[], choix: number): void => {
+    const e = etapes.get(id);
+    if (!e) { add("J01", `${j.id}/${passe.at(-1)}`, `étape inconnue : ${id}`); return; }
+    if (passe.includes(id)) { add("J01", `${j.id}/${id}`, "la scène tourne en rond"); return; }
+    vues.add(id);
+    if (e.end) longueurs.push(choix);
+    if (e.to) suit(e.to, [...passe, id], choix);
+    for (const c of e.choices ?? []) suit(c.to, [...passe, id], choix + 1);
+  };
+  suit(j.steps[0]!.id, [], 0);
+  for (const e of j.steps) if (!vues.has(e.id)) add("J01", `${j.id}/${e.id}`, "étape jamais atteinte");
+  if (j.steps.filter((e) => e.end).length < 2) add("J01", j.id, "une seule fin");
+  if (Math.min(...longueurs) < 2) add("J01", j.id, "un chemin compte moins de deux choix");
+  const dites = new Set(unitOfEncounter(j).dialogue.map((l) => l.sentence));
+  for (const s of j.sentences) if (!dites.has(s.id)) add("J02", `${j.id}/${s.id}`, "phrase jamais dite");
+}
+
+/** Phrases qui donnent leurs lectures aux textes de cette page : les leçons déjà vues, et les siennes. Un test ou une histoire n'influence jamais une leçon. */
+export const vuesDe = <T extends { id: string }>(ici: T, toutes: readonly T[], rank: ReadonlyMap<string, number>) => toutes.filter((l) => l.id === ici.id || (!/^[MH]/.test(l.id) && (rank.get(l.id) ?? Infinity) <= rank.get(ici.id)!));
 
 /** 何 se lit なん devant です et les compteurs, なに devant ces particules. Ni l'analyse ni les leçons passées ne le garantissent. */
 const nanFaux = (t: string, r: string | undefined, suite: string) => t === "何" && r === "なん" && /^[をがにも]/.test(suite);
@@ -330,48 +374,6 @@ function checkRoleplay(lesson: Unit, add: Add) {
   for (const e of lesson.exercises) if (e.part === "jeu" && !used.has(e.id)) add("I01", `${lesson.id}/${e.id}`, "réplique jamais jouée");
 }
 
-/** Un mot nouveau par phrase, jamais deux ; chacun sert, et a une fiche en français. */
-function checkStory(h: Story, input: Input, rank: Map<string, number>, add: Add) {
-  const vus = new Set(input.programme.slice(0, (rank.get(h.after) ?? -1) + 1).flatMap((p) => p.words)), arrives: string[] = [];
-  for (const s of h.sentences) {
-    const neufs = [...new Set(s.seg.flatMap((g) => (g.w && h.news.includes(g.w) && !arrives.includes(g.w) ? [g.w] : [])))];
-    if (neufs.length > 1) add("H01", `${h.id}/${s.id}`, `${neufs.length} mots nouveaux dans la même phrase`);
-    arrives.push(...neufs);
-  }
-  for (const w of h.news) {
-    if (vus.has(w)) add("H01", h.id, `mot annoncé nouveau, mais déjà vu : ${w}`);
-    if (!arrives.includes(w)) add("H01", h.id, `mot nouveau jamais employé : ${w}`);
-    if (!input.mots.get(w)?.fr?.length) add("H01", h.id, `mot nouveau sans fiche en français : ${w}`);
-  }
-  if (h.questions.length < 3) add("H01", h.id, "moins de trois questions de compréhension");
-}
-
-/** Toutes les étapes s'atteignent, aucune ne tourne en rond, chacune finit par un choix ou par une fin. */
-function checkScenario(s: Scenario, add: Add) {
-  const etapes = new Map(s.steps.map((e) => [e.id, e])), vues = new Set<string>(), ids = new Set(s.sentences.map((x) => x.id));
-  if (etapes.size < s.steps.length) add("J01", s.id, "deux étapes portent le même nom");
-  const suit = (id: string, chemin: string[]) => {
-    const e = etapes.get(id);
-    if (!e) return add("J01", s.id, `étape inconnue : ${id}`);
-    if (chemin.includes(id)) return add("J01", `${s.id}/${id}`, "la conversation tourne en rond");
-    if (vues.has(id)) return;
-    vues.add(id);
-    for (const c of e.choices ?? []) suit(c.next, [...chemin, id]);
-  };
-  suit(s.steps[0]!.id, []);
-  for (const e of s.steps) {
-    const at = `${s.id}/${e.id}`;
-    if (!vues.has(e.id)) add("J01", at, "étape jamais atteinte");
-    if (!e.choices === !e.end) add("J01", at, "une étape finit par des réponses au choix, ou par une fin");
-    if (e.choices && e.choices.length < 2) add("J01", at, "un seul choix n'en est pas un");
-    if (e.choices && new Set(e.choices.map((c) => c.sentence)).size < e.choices.length) add("J01", at, "deux fois la même réponse");
-    if (e.lines.at(-1)!.speaker === s.role && e.choices) add("J01", at, "l'élève répond à sa propre réplique");
-  }
-  if (s.steps.filter((e) => e.end).length < 2) add("J01", s.id, "une seule fin : les choix ne changent rien");
-  const dites = new Set(s.steps.flatMap((e) => [...e.lines, ...(e.choices ?? [])].map((l) => l.sentence)));
-  for (const i of ids) if (!dites.has(i)) add("J01", `${s.id}/${i}`, "phrase jamais dite");
-}
-
 type Add = (code: string, where: string, message: string) => void;
 
 function checkExercise(ex: Exercise, at: string, add: Add) {
@@ -394,6 +396,8 @@ function checkExercise(ex: Exercise, at: string, add: Add) {
     return;
   }
   if (ex.accepted.length === 0) add("E01", at, "aucune réponse acceptée");
+  // Des milliers de variantes ne se relisent pas : une réponse absente de la liste est dite « inconnue », jamais fausse.
+  if (ex.accepted.length > 1200) add("E06", at, `trop de réponses acceptées : ${ex.accepted.length}`);
   const key = (v: string | string[]) => normalize(typeof v === "string" ? v : v.join(""));
   const accepted = new Set(ex.accepted.map(key));
   if (accepted.size < ex.accepted.length) add("E02", at, "deux réponses acceptées identiques");
@@ -419,10 +423,7 @@ function duplicates(input: Input, lessons: Unit[], add: Add) {
   };
   once("leçon", lessons.map((l) => l.id));
   once("phrase", lessons.flatMap((l) => l.sentences.map((s) => s.id)));
-  const textes = (l: Unit) => l.sentences.map((s) => normalize(textOf(s.seg)));
-  once("texte", lessons.filter((l) => !/^[HS]/.test(l.id)).flatMap(textes));
-  // Une réplique courte de leçon (そうですか) se redit dans une histoire ou un jeu de rôle, mais jamais deux fois dans le même.
-  for (const l of lessons) if (/^[HS]/.test(l.id)) once("texte", textes(l));
+  once("texte", lessons.flatMap((l) => l.sentences.map((s) => normalize(textOf(s.seg)))));
   once("exercice", lessons.flatMap((l) => l.exercises.map((e) => e.id)));
   once("audio", input.audio.map((a) => a.id));
   once("mot du programme", input.programme.flatMap((l) => l.words));

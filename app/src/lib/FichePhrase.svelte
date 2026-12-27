@@ -17,7 +17,7 @@
   <p class="discret">
     {#if p.origin.type === "tatoeba"}Phrase de {p.origin.author}, prise sur <a href={`https://tatoeba.org/fr/sentences/show/${p.origin.id}`} target="_blank" rel="noreferrer">Tatoeba</a>, CC BY 2.0 FR.
     {:else}Phrase écrite pour cette leçon par une IA, contrôlée par des outils puis relue par une seconde IA. Aucun natif ne l'a relue.{/if}
-    {#if audio[`phrase:${p.id}`]}Voix de synthèse : VOICEVOX Nemo. L'intonation est calculée, ce n'est pas un modèle parfait.{/if}
+    {#if audio[`phrase:${p.id}`]}Voix de synthèse&nbsp;: VOICEVOX Nemo. L'intonation est calculée, ce n'est pas un modèle parfait.{/if}
   </p>
   {#if garde}<p class="oui" role="status">C'est noté. Tu retrouveras tes signalements dans les réglages, pour les montrer à un natif.</p>
   {:else}

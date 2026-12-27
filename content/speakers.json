@@ -40,5 +40,12 @@
    "style": 10003,
    "label": "VOICEVOX Nemo, voix féminine 4"
   }
+ },
+ "recit": {
+  "name": "Récit",
+  "voice": {
+   "style": 10007,
+   "label": "VOICEVOX Nemo, voix féminine 2"
+  }
  }
 }

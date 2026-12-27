@@ -1,19 +1,29 @@
 {
  "id": "L20",
- "title": "Un petit service",
+ "title": "Attendez, s'il vous plaît",
  "place": "yatai",
- "goal": "Demander un petit service à un stand et remercier comme il faut.",
- "able": "Tu sais demander qu'on répète, qu'on attende ou qu'on te passe quelque chose, et remercier.",
+ "goal": "Demander un service, faire répéter et remercier.",
+ "able": "Tu sais demander un service, faire répéter ou ralentir, et remercier.",
  "sentences": [
   {
-   "id": "l20-chuumon",
+   "id": "l20-yakitori",
    "seg": [
     {
-     "t": "すみません",
-     "w": "1295060"
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
     },
     {
      "t": "、"
+    },
+    {
+     "t": "こんばんは",
+     "w": "1289480"
+    },
+    {
+     "t": "。"
     },
     {
      "t": "焼き鳥",
@@ -21,11 +31,50 @@
      "w": "1605410"
     },
     {
-     "t": "を"
+     "t": "、"
     },
     {
-     "t": "二本",
-     "r": "にほん"
+     "t": "おいしい",
+     "w": "1486650"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo, bonsoir ! Les brochettes sont bonnes, vous savez.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "l20-sanbon",
+   "seg": [
+    {
+     "t": "こんばんは",
+     "w": "1289480"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "三本",
+     "r": "さんぼん"
     },
     {
      "t": "ください",
@@ -35,43 +84,70 @@
      "t": "。"
     }
    ],
-   "fr": "Excusez-moi, deux brochettes de poulet, s'il vous plaît.",
+   "fr": "Bonsoir. Alors, j'en prends trois.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
-   "shows": [
-    "sumimasen-arigatou"
-   ],
+   "shows": [],
    "review": "ok"
   },
   {
-   "id": "l20-nedan",
+   "id": "l20-matte",
    "seg": [
     {
-     "t": "はい",
-     "w": "1010080"
+     "t": "ちょっと",
+     "w": "1163940"
     },
     {
-     "t": "、"
+     "t": "待って",
+     "r": "まって",
+     "w": "1410590"
     },
     {
-     "t": "350",
-     "r": "さんびゃくごじゅう"
+     "t": "ください",
+     "w": "1184270"
     },
     {
-     "t": "円",
-     "r": "えん",
-     "w": "1175570"
-    },
-    {
-     "t": "です"
+     "t": "ね"
     },
     {
      "t": "。"
     }
    ],
-   "fr": "Oui, ça fait 350 yens.",
+   "fr": "Attendez un petit instant, s'il vous plaît.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "te-kudasai"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "l20-sara",
+   "seg": [
+    {
+     "t": "お皿",
+     "r": "おさら",
+     "w": "1299685"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "いります",
+     "w": "1546640"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Vous voulez une assiette ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -111,7 +187,7 @@
      "t": "。"
     }
    ],
-   "fr": "Excusez-moi, répétez lentement, s'il vous plaît.",
+   "fr": "Excusez-moi, redites-le lentement, s'il vous plaît.",
    "register": "poli",
    "origin": {
     "type": "tatoeba",
@@ -120,242 +196,44 @@
    },
    "shows": [
     "te-kudasai",
-    "mou-ichido"
+    "mou-ichido",
+    "sumimasen-arigatou"
    ],
    "review": "ok"
   },
   {
-   "id": "l20-yakitori",
+   "id": "l20-osara-wa",
    "seg": [
-    {
-     "t": "350",
-     "r": "さんびゃくごじゅう"
-    },
-    {
-     "t": "円",
-     "r": "えん",
-     "w": "1175570"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "……"
-    },
     {
      "t": "はい",
      "w": "1010080"
     },
     {
-     "t": "、"
-    },
-    {
-     "t": "焼き鳥",
-     "r": "やきとり",
-     "w": "1605410"
-    },
-    {
-     "t": "です"
-    },
-    {
      "t": "。"
     },
     {
-     "t": "どうぞ",
-     "w": "1189130"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Ça fait 350 yens. … Et voilà vos brochettes.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "ok"
-  },
-  {
-   "id": "l20-ippon",
-   "seg": [
-    {
-     "t": "ゆき",
-     "name": true
-    },
-    {
-     "t": "さん"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "一本",
-     "r": "いっぽん"
-    },
-    {
-     "t": "どうぞ",
-     "w": "1189130"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "食べて",
-     "r": "たべて",
-     "w": "1358280"
-    },
-    {
-     "t": "ください",
-     "w": "1184270"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Yuki, prends-en une. Vas-y, mange.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "te-kudasai"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l20-yatai",
-   "seg": [
-    {
-     "t": "ありがとうございます",
-     "w": "1586820"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "……"
-    },
-    {
-     "t": "この",
-     "w": "1582920"
-    },
-    {
-     "t": "屋台",
-     "r": "やたい",
-     "w": "1182720"
-    },
-    {
-     "t": "の"
-    },
-    {
-     "t": "焼き鳥",
-     "r": "やきとり",
-     "w": "1605410"
+     "t": "お皿",
+     "r": "おさら",
+     "w": "1299685"
     },
     {
      "t": "は"
     },
     {
-     "t": "おいしい",
-     "w": "1486650"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "ね"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Merci. … Elles sont bonnes, les brochettes de ce stand.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "sumimasen-arigatou"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l20-hankachi",
-   "seg": [
-    {
-     "t": "すみません",
-     "w": "1295060"
-    },
-    {
      "t": "、"
     },
     {
-     "t": "手",
-     "r": "て",
-     "w": "1327190"
+     "t": "いります",
+     "w": "1546640"
     },
     {
-     "t": "が"
-    },
-    {
-     "t": "……"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "ハンカチ",
-     "w": "1096420"
-    },
-    {
-     "t": "を"
-    },
-    {
-     "t": "貸して",
-     "r": "かして",
-     "w": "1411160"
-    },
-    {
-     "t": "ください",
-     "w": "1184270"
+     "t": "か"
     },
     {
      "t": "。"
     }
    ],
-   "fr": "Désolé, mes mains… Prête-moi un mouchoir, s'il te plaît.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "te-kudasai"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l20-ee-douzo",
-   "seg": [
-    {
-     "t": "ええ",
-     "w": "1001140"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "どうぞ",
-     "w": "1189130"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Oui, tiens.",
+   "fr": "Oui. Une assiette, vous en voulez une ?",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -364,159 +242,7 @@
    "review": "ok"
   },
   {
-   "id": "l20-orei",
-   "seg": [
-    {
-     "t": "すみません",
-     "w": "1295060"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "ありがとうございます",
-     "w": "1586820"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Désolé pour le dérangement. Merci.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "sumimasen-arigatou"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l20-tetsudatte",
-   "seg": [
-    {
-     "t": "ちょっと",
-     "w": "1163940"
-    },
-    {
-     "t": "手伝って",
-     "r": "てつだって",
-     "w": "1328190"
-    },
-    {
-     "t": "ください",
-     "w": "1184270"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Donne-moi un coup de main, s'il te plaît.",
-   "register": "poli",
-   "origin": {
-    "type": "tatoeba",
-    "id": "202753",
-    "author": "small_snow"
-   },
-   "shows": [
-    "te-kudasai"
-   ],
-   "review": "ok",
-   "speaker": "leo"
-  },
-  {
-   "id": "l20-misete",
-   "seg": [
-    {
-     "t": "もう一度",
-     "r": "もういちど",
-     "w": "2005860"
-    },
-    {
-     "t": "見せて",
-     "r": "みせて",
-     "w": "1259210"
-    },
-    {
-     "t": "ください",
-     "w": "1184270"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Montre encore une fois, s'il te plaît.",
-   "register": "poli",
-   "origin": {
-    "type": "tatoeba",
-    "id": "9725102",
-    "author": "small_snow"
-   },
-   "shows": [
-    "te-kudasai",
-    "mou-ichido"
-   ],
-   "review": "ok",
-   "speaker": "leo"
-  },
-  {
-   "id": "l20-irasshai",
-   "seg": [
-    {
-     "t": "いらっしゃいませ",
-     "w": "1000930"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Bienvenue !",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "ok"
-  },
-  {
-   "id": "l20-matte",
-   "seg": [
-    {
-     "t": "すみません",
-     "w": "1295060"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "ちょっと",
-     "w": "1163940"
-    },
-    {
-     "t": "待って",
-     "r": "まって",
-     "w": "1410590"
-    },
-    {
-     "t": "ください",
-     "w": "1184270"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Excusez-moi, un instant, s'il vous plaît.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "te-kudasai"
-   ],
-   "review": "ok"
-  },
-  {
-   "id": "l20-iidesuyo",
+   "id": "l20-ohashi",
    "seg": [
     {
      "t": "はい",
@@ -526,36 +252,30 @@
      "t": "、"
     },
     {
-     "t": "いい",
-     "w": "2820690"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "よ"
+     "t": "お願いします",
+     "r": "おねがいします",
+     "w": "1001720"
     },
     {
      "t": "。"
-    }
-   ],
-   "fr": "Oui, bien sûr.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "ok"
-  },
-  {
-   "id": "l20-shio",
-   "seg": [
+    },
+    {
+     "t": "それから",
+     "w": "1006980"
+    },
+    {
+     "t": "、"
+    },
     {
      "t": "すみません",
      "w": "1295060"
     },
     {
      "t": "、"
+    },
+    {
+     "t": "その",
+     "w": "1006830"
     },
     {
      "t": "塩",
@@ -578,7 +298,7 @@
      "t": "。"
     }
    ],
-   "fr": "Excusez-moi, passez-moi le sel, s'il vous plaît.",
+   "fr": "Oui, s'il vous plaît. Et puis, excusez-moi, passez-moi le sel, s'il vous plaît.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -589,22 +309,17 @@
    "review": "ok"
   },
   {
-   "id": "l20-shio-douzo",
+   "id": "l20-douzo",
    "seg": [
     {
-     "t": "はい",
-     "w": "1010080"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "塩",
-     "r": "しお",
-     "w": "1576630"
+     "t": "いい",
+     "w": "2820690"
     },
     {
      "t": "です"
+    },
+    {
+     "t": "よ"
     },
     {
      "t": "。"
@@ -617,7 +332,7 @@
      "t": "。"
     }
    ],
-   "fr": "Oui, voilà le sel. Tenez.",
+   "fr": "Bien sûr. Tenez.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -626,12 +341,8 @@
    "review": "ok"
   },
   {
-   "id": "l20-doumo",
+   "id": "l20-arigatou",
    "seg": [
-    {
-     "t": "どうも",
-     "w": "1009000"
-    },
     {
      "t": "ありがとうございます",
      "w": "1586820"
@@ -643,9 +354,7 @@
    "fr": "Merci beaucoup.",
    "register": "poli",
    "origin": {
-    "type": "tatoeba",
-    "id": "11831589",
-    "author": "small_snow"
+    "type": "generated"
    },
    "shows": [
     "sumimasen-arigatou"
@@ -653,7 +362,316 @@
    "review": "ok"
   },
   {
-   "id": "l20-hai-arigatou",
+   "id": "l20-irasshai",
+   "seg": [
+    {
+     "t": "いらっしゃいませ",
+     "w": "1000930"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "焼き鳥",
+     "r": "やきとり",
+     "w": "1605410"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "一本",
+     "r": "いっぽん"
+    },
+    {
+     "t": "百五十",
+     "r": "ひゃくごじゅう"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "w": "1175570"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Bienvenue ! Les brochettes sont à cent cinquante yens pièce.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok",
+   "speaker": "mori"
+  },
+  {
+   "id": "l20-onegai",
+   "seg": [
+    {
+     "t": "もう一度",
+     "r": "もういちど",
+     "w": "2005860"
+    },
+    {
+     "t": "お願いします",
+     "r": "おねがいします",
+     "w": "1001720"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Encore une fois, s'il vous plaît.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "214165",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "mou-ichido"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l20-hyaku",
+   "seg": [
+    {
+     "t": "一本",
+     "r": "いっぽん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "百五十",
+     "r": "ひゃくごじゅう"
+    },
+    {
+     "t": "円",
+     "r": "えん",
+     "w": "1175570"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Cent cinquante yens la brochette.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok",
+   "speaker": "mori"
+  },
+  {
+   "id": "l20-akete",
+   "seg": [
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "二本",
+     "r": "にほん"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "それから",
+     "w": "1006980"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "この",
+     "w": "1582920"
+    },
+    {
+     "t": "ジュース",
+     "w": "1065950"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "開けて",
+     "r": "あけて",
+     "w": "1202450"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Alors, deux, s'il vous plaît. Et puis, excusez-moi, ouvrez-moi ce jus de fruits, s'il vous plaît.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "te-kudasai"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l20-eki-michi",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "駅",
+     "r": "えき",
+     "w": "1175140"
+    },
+    {
+     "t": "まで"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "道",
+     "r": "みち",
+     "w": "1454080"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "教えて",
+     "r": "おしえて",
+     "w": "1236900"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Excusez-moi, indiquez-moi le chemin de la gare, s'il vous plaît.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "te-kudasai",
+    "sumimasen-arigatou"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l20-yukkuri",
+   "seg": [
+    {
+     "t": "もっと",
+     "w": "1012620"
+    },
+    {
+     "t": "ゆっくり",
+     "w": "1013050"
+    },
+    {
+     "t": "話して",
+     "r": "はなして",
+     "w": "1562350"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Parlez plus lentement, s'il vous plaît.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "10044332",
+    "author": "bunbuku"
+   },
+   "shows": [
+    "te-kudasai"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l20-tetsudatte",
+   "seg": [
+    {
+     "t": "ちょっと",
+     "w": "1163940"
+    },
+    {
+     "t": "手伝って",
+     "r": "てつだって",
+     "w": "1328190"
+    },
+    {
+     "t": "ください",
+     "w": "1184270"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Aidez-moi un instant, s'il vous plaît.",
+   "register": "poli",
+   "origin": {
+    "type": "tatoeba",
+    "id": "202753",
+    "author": "small_snow"
+   },
+   "shows": [
+    "te-kudasai"
+   ],
+   "review": "ok",
+   "speaker": "leo"
+  },
+  {
+   "id": "l20-asoko",
    "seg": [
     {
      "t": "はい",
@@ -663,32 +681,53 @@
      "t": "。"
     },
     {
-     "t": "ありがとうございます",
-     "w": "1586820"
+     "t": "駅",
+     "r": "えき",
+     "w": "1175140"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "あそこ",
+     "w": "1000320"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
     },
     {
      "t": "。"
     }
    ],
-   "fr": "D'accord. Merci.",
+   "fr": "Oui, la gare est là-bas.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
-   "shows": [
-    "sumimasen-arigatou"
-   ],
-   "review": "ok"
+   "shows": [],
+   "review": "ok",
+   "speaker": "mori"
   }
  ],
  "dialogue": [
   {
+   "speaker": "mori",
+   "sentence": "l20-yakitori"
+  },
+  {
    "speaker": "leo",
-   "sentence": "l20-chuumon"
+   "sentence": "l20-sanbon"
   },
   {
    "speaker": "mori",
-   "sentence": "l20-nedan"
+   "sentence": "l20-matte"
+  },
+  {
+   "speaker": "mori",
+   "sentence": "l20-sara"
   },
   {
    "speaker": "leo",
@@ -696,105 +735,90 @@
   },
   {
    "speaker": "mori",
-   "sentence": "l20-yakitori"
+   "sentence": "l20-osara-wa"
   },
   {
    "speaker": "leo",
-   "sentence": "l20-hai-arigatou"
+   "sentence": "l20-ohashi"
+  },
+  {
+   "speaker": "mori",
+   "sentence": "l20-douzo"
   },
   {
    "speaker": "leo",
-   "sentence": "l20-ippon"
-  },
-  {
-   "speaker": "yuki",
-   "sentence": "l20-yatai"
-  },
-  {
-   "speaker": "leo",
-   "sentence": "l20-hankachi"
-  },
-  {
-   "speaker": "yuki",
-   "sentence": "l20-ee-douzo"
-  },
-  {
-   "speaker": "leo",
-   "sentence": "l20-orei"
+   "sentence": "l20-arigatou"
   }
  ],
  "explanations": [
   {
    "grammar": "te-kudasai",
-   "title": "Demander un service : 〜てください",
-   "body": "Prends la forme en て, que tu connais, et ajoute ください : {待|ま}つ → {待|ま}って → {待|ま}ってください, « attendez, s'il vous plaît ». De la même façon : {手伝|てつだ}う → {手伝|てつだ}ってください, {貸|か}す → {貸|か}してください, {見|み}せる → {見|み}せてください, {取|と}る → {取|と}ってください. La chose concernée se place avant, avec を : ハンカチを{貸|か}してください. Ne confonds pas avec 〜をください, « donnez-moi… », sans verbe en て : là, on demande la chose elle-même.",
-   "trap": "En français, « vous pouvez répéter ? » est une question. 〜てください n'en est pas une : c'est une demande directe, « répétez, s'il vous plaît ». C'est aussi ce que dit le dentiste, {口|くち}を{開|あ}けてください, « ouvrez la bouche ». Avec un inconnu, ouvre par すみません ; pour un petit service, ちょっと adoucit aussi. Pour une vraie faveur, les Japonais préfèrent souvent une question, que tu verras plus tard.",
-   "register": "Poli. On l'entend des commerçants, des professeurs, et entre personnes qui se parlent poliment. Pour offrir ou inviter, il ne sonne pas comme un ordre mais comme une attention : どうぞ、{食|た}べてください, « je vous en prie, mangez ». Avant un service plus gros, tu peux prévenir : {一|ひと}つお{願|ねが}いがあります, « j'ai un service à vous demander ».",
+   "title": "Demander qu'on fasse quelque chose : 〜てください",
+   "body": "Mets le verbe à la forme en て et ajoute ください. {待|ま}ちます donne {待|ま}ってください, {取|と}ります donne {取|と}ってください, {開|あ}けます donne {開|あ}けてください, {教|おし}えます donne {教|おし}えてください. Pour une chose, tu connaissais déjà を + ください, comme dans お{茶|ちゃ}をください. Ici, c'est une action que tu demandes, et la chose touchée garde を : その{塩|しお}を{取|と}ってください. Pour un coup de main, tu entendras aussi {手|て}を{貸|か}してください, mot à mot « prêtez la main ». Chez le dentiste, ce sera {口|くち}を{開|あ}けてください, « ouvrez la bouche » ; sur un appareil, ここを{押|お}してください, « appuyez ici ».",
+   "trap": "ください ne se colle pas à la forme en ます : on dit {待|ま}ってください, pas {待|ま}ちますください. Pour demander un renseignement, comme un nom ou un chemin, le verbe est {教|おし}えます, « indiquer » : お{名前|なまえ}を{教|おし}えてください. Le お va au nom de l'autre, pas au tien.",
+   "register": "La forme est polie, mais la demande reste directe : commence par すみません. ちょっと placé devant l'adoucit, comme dans ちょっと{手伝|てつだ}ってください. Pour adoucir davantage, même pour un petit service, les Japonais disent souvent {手伝|てつだ}ってくれませんか ou {手伝|てつだ}ってもらえますか : reconnais-les, tu les apprendras plus tard.",
    "examples": [
-    "l20-tetsudatte",
     "l20-matte",
-    "l20-shio",
-    "l20-ippon"
+    "l20-eki-michi",
+    "l20-tetsudatte"
    ],
    "refs": [
     "https://www.tofugu.com/japanese-grammar/kudasai/",
-    "https://guidetojapanese.org/learn/grammar/requests"
+    "https://guidetojapanese.org/learn/grammar/requests",
+    "https://www.tofugu.com/japanese/chotto/"
    ]
   },
   {
    "grammar": "sumimasen-arigatou",
-   "title": "すみません et ありがとうございます",
-   "body": "すみません sert au moins à trois choses. Appeler quelqu'un ou l'aborder : すみません、{焼|や}き{鳥|とり}を{二本|にほん}ください. T'excuser. Et remercier quelqu'un qui s'est donné du mal pour toi : à la fin de la scène, Léo le dit à Yuki, qui lui a prêté son mouchoir, puis il ajoute ありがとうございます. Ce dernier ne sert qu'à remercier ; どうも devant le renforce : どうもありがとうございます.",
-   "trap": "En français, on ne dit pas « pardon » pour remercier. En japonais, si : すみません reconnaît le dérangement que l'autre a pris. Si personne ne s'est dérangé pour toi, dis plutôt ありがとう ou ありがとうございます. Et ごめんなさい, que tu connais, sert d'ordinaire à s'excuser : pour appeler ou remercier, garde すみません ou ありがとうございます.",
-   "register": "すみません et ありがとうございます sont polis, bons avec un inconnu comme avec un commerçant. ありがとう, plus court, se dit plutôt entre proches. Pour une faute grave, il existe des excuses plus fortes que すみません.",
+   "title": "すみません ou ありがとうございます ?",
+   "body": "すみません a plusieurs emplois : appeler quelqu'un, s'excuser, et aussi remercier une personne qui se donne de la peine pour toi. ありがとうございます remercie, simplement. Quand le service est terminé, tu entendras souvent la forme au passé, ありがとうございました.",
+   "trap": "Pour interpeller, le français dit « s'il vous plaît ! » : le japonais dit すみません, pas ください. Et ごめんなさい sert à demander pardon : il ne sert pas à appeler un vendeur.",
+   "register": "ありがとうございます est le choix sûr avec un inconnu ou un aîné. ありがとう tout court est plus familier : garde-le d'abord pour les proches.",
    "examples": [
-    "l20-orei",
-    "l20-doumo",
-    "l20-chuumon",
-    "l20-yatai"
+    "l20-arigatou",
+    "l20-mouichido",
+    "l20-eki-michi"
    ],
    "refs": [
-    "https://www.tofugu.com/japanese/sumimasen/"
+    "https://www.tofugu.com/japanese/sumimasen/",
+    "https://imabi.org/expressions-of-gratitude%e3%80%80%e6%84%9f%e8%ac%9d%e3%81%ae%e8%a1%a8%e7%8f%be/"
    ]
   },
   {
    "grammar": "mou-ichido",
-   "title": "Encore une fois : もう一度",
-   "body": "もう{一度|いちど} veut dire « encore une fois ». Il se place avant le verbe : もう{一度|いちど}{見|み}せてください. Avec ゆっくり, tu obtiens une phrase qui te servira très souvent : すみません、もう{一度|いちど}ゆっくり{言|い}ってください.",
-   "trap": "Le français met « encore une fois » après le verbe : « répétez encore une fois ». En japonais, dans l'ordre de base, il vient avant. Et もう{一度|いちど} compte les fois, pas les objets : pour une brochette de plus, on dit もう{一本|いっぽん}ください.",
-   "register": "もう{一度|いちど} ne change pas le registre : c'est la fin de la phrase qui le donne. すみません devant rend la demande plus douce.",
+   "title": "Faire répéter : もう一度",
+   "body": "もう{一度|いちど} veut dire « encore une fois ». Tu peux le faire suivre de お{願|ねが}いします, ou du verbe à la forme en て : もう{一度|いちど}{言|い}ってください. Ajoute ゆっくり, « lentement », avant le verbe : もう{一度|いちど}ゆっくり{言|い}ってください. Et si c'est seulement le débit qui te perd : もっとゆっくり{話|はな}してください. Attention, cette phrase peut sonner comme un reproche ; もう{少|すこ}しゆっくり{話|はな}してください, « un peu plus lentement », est plus doux.",
+   "trap": "もう{一度|いちど} porte sur une action qu'on refait. Pour te faire resservir à boire ou à manger, le mot est おかわり.",
+   "register": "もう{一度|いちど}お{願|ねが}いします est poli et court : c'est la phrase à avoir toujours prête. À l'oral, tu entendras aussi もう{一回|いっかい}, au même sens.",
    "examples": [
-    "l20-mouichido",
-    "l20-misete"
+    "l20-onegai",
+    "l20-mouichido"
    ],
    "refs": [
-    "https://imabi.org/counters-for-frequency-%ef%bd%9e%e5%ba%a6%e3%83%bb%e5%9b%9e%e3%83%bb%e9%81%8d/"
+    "https://imabi.org/counters-for-frequency-%ef%bd%9e%e5%ba%a6%e3%83%bb%e5%9b%9e%e3%83%bb%e9%81%8d/",
+    "https://guidetojapanese.org/learn/grammar/requests"
    ]
   }
  ],
  "guided": {
   "sentence": "l20-mouichido",
-  "intro": "Au stand, Mme Mori a donné le prix trop vite. Demande-lui de répéter lentement. On construit la phrase morceau par morceau.",
+  "intro": "Mme Mori a parlé trop vite. Demande-lui de répéter lentement. On construit la phrase morceau par morceau.",
   "steps": [
    {
     "upto": 1,
-    "text": "すみません ouvre la demande : il attire son attention et l'adoucit."
+    "text": "Commence par すみません : tu attires son attention et tu t'excuses de la déranger."
    },
    {
     "upto": 3,
-    "text": "もう{一度|いちど}, « encore une fois », se place avant le verbe, contrairement au français."
+    "text": "もう{一度|いちど} : « encore une fois »."
    },
    {
     "upto": 4,
-    "text": "ゆっくり, « lentement », précise la manière. Lui aussi se met avant le verbe."
-   },
-   {
-    "upto": 5,
-    "text": "{言|い}う, « dire », à la forme en て : {言|い}って. Le う devient って."
+    "text": "ゆっくり : « lentement ». Il se place avant le verbe."
    },
    {
     "upto": 6,
-    "text": "ください transforme le tout en demande polie. La phrase est complète."
+    "text": "{言|い}ってください : la forme en て de {言|い}います, puis ください."
    }
   ]
  },
@@ -803,22 +827,22 @@
    "id": "l20-e1",
    "part": "A",
    "type": "choice",
-   "instruction": "Tu n'as pas compris ce que Mme Mori vient de dire. Demande-lui de le redire.",
-   "because": "もう{一度|いちど}, « encore une fois », puis le verbe en て et ください.",
+   "instruction": "Demande à quelqu'un d'attendre.",
+   "because": "{待|ま}ちます a pour forme en て {待|ま}って.",
    "options": [
     {
-     "text": "すみません、一つ言ってください。",
-     "correct": false,
-     "why": "{一|ひと}つ compte des objets : tu demandes d'en « dire un », pas de répéter."
-    },
-    {
-     "text": "すみません、もう一度言ってください。",
+     "text": "待ってください。",
      "correct": true
     },
     {
-     "text": "すみません、もう一度{言|い}います。",
+     "text": "{待|ま}ちてください。",
      "correct": false,
-     "why": "{言|い}います annonce ce que tu vas faire toi : « je vais le redire ». C'est à elle de répéter."
+     "why": "La forme en て de {待|ま}ちます est {待|ま}って, avec un petit っ."
+    },
+    {
+     "text": "{待|ま}ちますください。",
+     "correct": false,
+     "why": "ください suit la forme en て, pas la forme en ます."
     }
    ]
   },
@@ -826,22 +850,22 @@
    "id": "l20-e2",
    "part": "A",
    "type": "choice",
-   "instruction": "Tu veux que Yuki t'attende un instant. Complète : ちょっと＿ください。",
-   "because": "{待|ま}つ finit en つ : la forme en て est {待|ま}って.",
+   "instruction": "Tu veux qu'on te montre quelque chose. Que dis-tu ?",
+   "because": "{見|み}せます, c'est montrer : {見|み}せてください.",
    "options": [
     {
-     "text": "{待|ま}ちて",
+     "text": "それを{見|み}てください。",
      "correct": false,
-     "why": "Cette forme ne se dit pas aujourd'hui : {待|ま}つ, qui fait {待|ま}ちます, donne {待|ま}って devant ください."
+     "why": "{見|み}ます, c'est regarder : tu demandes à l'autre de regarder."
     },
     {
-     "text": "{待|ま}ちます",
-     "correct": false,
-     "why": "ます termine la phrase : ください ne peut pas suivre. Il faut la forme en て."
-    },
-    {
-     "text": "待って",
+     "text": "それを{見|み}せてください。",
      "correct": true
+    },
+    {
+     "text": "それを{見|み}せますください。",
+     "correct": false,
+     "why": "ください suit la forme en て : {見|み}せて."
     }
    ]
   },
@@ -849,27 +873,22 @@
    "id": "l20-e3",
    "part": "A",
    "type": "choice",
-   "instruction": "Yuki a un mouchoir, toi non. Demande-lui de te le prêter.",
-   "because": "{貸|か}す, « prêter », à la forme en て : {貸|か}して, puis ください.",
+   "instruction": "Demande son nom à quelqu'un, poliment.",
+   "because": "お devant {名前|なまえ} : c'est le nom de l'autre. Un renseignement se demande avec {教|おし}えます.",
    "options": [
     {
-     "text": "ハンカチを貸してください。",
+     "text": "お{名前|なまえ}を{学|まな}んでください。",
+     "correct": false,
+     "why": "{学|まな}びます, c'est apprendre, étudier : tu demandes à l'autre d'apprendre un nom."
+    },
+    {
+     "text": "お{名前|なまえ}を{聞|き}いてください。",
+     "correct": false,
+     "why": "{聞|き}いてください demande à l'autre d'écouter ou d'aller poser la question, pas de te répondre."
+    },
+    {
+     "text": "お名前を教えてください。",
      "correct": true
-    },
-    {
-     "text": "ハンカチを見せてください。",
-     "correct": false,
-     "why": "{見|み}せて, c'est « montrer » : elle te le ferait voir, sans te le prêter."
-    },
-    {
-     "text": "ハンカチをください。",
-     "correct": false,
-     "why": "Sans verbe en て, tu demandes qu'elle te donne le mouchoir, pas qu'elle te le prête."
-    },
-    {
-     "text": "ハンカチを{貸|か}します。",
-     "correct": false,
-     "why": "{貸|か}します : « je te prête le mouchoir ». C'est l'inverse."
     }
    ]
   },
@@ -877,22 +896,22 @@
    "id": "l20-e4",
    "part": "A",
    "type": "choice",
-   "instruction": "Yuki a fouillé tout son sac pour te trouver un mouchoir. Quel mot reconnaît qu'elle s'est donné du mal et sert aussi de merci ?",
-   "because": "すみません remercie en reconnaissant le dérangement. On peut ajouter ありがとうございます.",
+   "instruction": "Au stand, la vendeuse a le dos tourné. Appelle-la.",
+   "because": "すみません sert à attirer l'attention de quelqu'un.",
    "options": [
-    {
-     "text": "ごめんなさい。",
-     "correct": false,
-     "why": "C'est d'ordinaire une excuse : on n'y entend pas le merci."
-    },
-    {
-     "text": "どうぞ。",
-     "correct": false,
-     "why": "どうぞ sert à offrir ou inviter : « tiens, vas-y ». Ce n'est pas un merci."
-    },
     {
      "text": "すみません。",
      "correct": true
+    },
+    {
+     "text": "ごめんなさい。",
+     "correct": false,
+     "why": "ごめんなさい demande pardon pour une faute. Il ne sert pas à appeler."
+    },
+    {
+     "text": "ありがとうございます。",
+     "correct": false,
+     "why": "Tu la remercies avant qu'elle ait rien fait : cela ne l'appelle pas."
     }
    ]
   },
@@ -900,22 +919,22 @@
    "id": "l20-e5",
    "part": "A",
    "type": "choice",
-   "instruction": "Tu as pris deux brochettes. Offres-en une à Yuki.",
-   "because": "どうぞ offre, {食|た}べてください invite : ici, la forme en てください sonne accueillante.",
+   "instruction": "Tu n'as pas compris ce qu'on vient de te dire. Fais répéter.",
+   "because": "もう{一度|いちど}お{願|ねが}いします : « encore une fois, s'il vous plaît ».",
    "options": [
     {
-     "text": "どうぞ。食べます。",
+     "text": "おかわりをお願いします。",
      "correct": false,
-     "why": "{食|た}べます annonce que c'est toi qui vas manger."
+     "why": "おかわり demande à être resservi, pas à entendre de nouveau."
     },
     {
-     "text": "どうぞ。食べてください。",
+     "text": "もう一度お願いします。",
      "correct": true
     },
     {
-     "text": "一本ください。",
+     "text": "一つお願いします。",
      "correct": false,
-     "why": "{一本|いっぽん}ください demande qu'on t'en donne une, à toi."
+     "why": "{一つ|ひとつ} compte un objet : tu commandes quelque chose."
     }
    ]
   },
@@ -923,24 +942,24 @@
    "id": "l20-e6",
    "part": "B",
    "type": "choice",
-   "instruction": "Écoute Léo. Que demande-t-il à Mme Mori ?",
-   "because": "もう{一度|いちど} ゆっくり{言|い}ってください : répéter, et lentement.",
+   "instruction": "Écoute Léo. Que demande-t-il ?",
+   "because": "もう{一度|いちど}, « encore une fois », ゆっくり, « lentement », {言|い}ってください, « dites ».",
    "sentence": "l20-mouichido",
    "listen": true,
    "options": [
     {
-     "text": "D'attendre un moment.",
+     "text": "Qu'on parle plus fort.",
      "correct": false,
-     "why": "Pour faire attendre, tu aurais entendu {待|ま}ってください."
+     "why": "Il n'est pas question de volume : ゆっくり veut dire « lentement »."
     },
     {
-     "text": "De montrer quelque chose encore une fois.",
-     "correct": false,
-     "why": "Il y a bien もう{一度|いちど}, mais le verbe est {言|い}って, « dire », pas {見|み}せて."
-    },
-    {
-     "text": "De répéter lentement.",
+     "text": "Qu'on répète, lentement.",
      "correct": true
+    },
+    {
+     "text": "Qu'on lui donne une deuxième assiette.",
+     "correct": false,
+     "why": "もう{一度|いちど} porte sur une action à refaire, ici {言|い}います, « dire »."
     }
    ]
   },
@@ -948,24 +967,24 @@
    "id": "l20-e7",
    "part": "B",
    "type": "choice",
-   "instruction": "Écoute Léo. Que veut-il ?",
-   "because": "{手伝|てつだ}ってください : « aide-moi ». ちょっと adoucit la demande.",
-   "sentence": "l20-tetsudatte",
+   "instruction": "Écoute Mme Mori. Que demande-t-elle ?",
+   "because": "お{皿|さら}、いりますか : « vous voulez une assiette ? ».",
+   "sentence": "l20-sara",
    "listen": true,
    "options": [
     {
-     "text": "Qu'on lui donne un coup de main.",
+     "text": "Si tu peux lui passer une assiette.",
+     "correct": false,
+     "why": "Tu aurais entendu {取|と}ってください. Ici, elle pose une question avec いりますか."
+    },
+    {
+     "text": "Si tu as fini avec ton assiette.",
+     "correct": false,
+     "why": "いりますか demande si tu en as besoin, pas si tu as fini."
+    },
+    {
+     "text": "S'il te faut une assiette.",
      "correct": true
-    },
-    {
-     "text": "Qu'on l'attende un moment.",
-     "correct": false,
-     "why": "Attendre, c'est {待|ま}ってください. Tu as entendu {手伝|てつだ}って."
-    },
-    {
-     "text": "Proposer son aide.",
-     "correct": false,
-     "why": "ください demande à l'autre d'agir : c'est Léo qui a besoin d'aide."
     }
    ]
   },
@@ -973,51 +992,41 @@
    "id": "l20-e8",
    "part": "B",
    "type": "order",
-   "instruction": "Yuki t'a montré une photo un peu vite. Demande à la revoir, en commençant par すみません.",
-   "because": "もう{一度|いちど} se place avant le verbe, et ください suit directement la forme en て.",
+   "instruction": "Demande qu'on parle plus lentement. Commence par « plus ».",
+   "because": "もっと, puis ゆっくり, puis le verbe à la forme en て et ください.",
+   "sentence": "l20-yukkuri",
    "pieces": [
-    "見せて",
-    "もう一度",
-    "すみません、",
+    "{話|はな}して",
+    "ゆっくり",
     "ください",
-    "写真を"
+    "もっと"
    ],
    "accepted": [
     [
-     "すみません、",
-     "もう一度",
-     "写真を",
-     "見せて",
-     "ください"
-    ],
-    [
-     "すみません、",
-     "写真を",
-     "もう一度",
-     "見せて",
+     "もっと",
+     "ゆっくり",
+     "{話|はな}して",
      "ください"
     ]
    ],
    "mistakes": [
     {
      "order": [
-      "すみません、",
-      "写真を",
-      "見せて",
-      "もう一度",
-      "ください"
+      "もっと",
+      "ゆっくり",
+      "ください",
+      "{話|はな}して"
      ],
-     "why": "Rien ne se glisse entre la forme en て et ください : {見|み}せてください forme un bloc."
+     "why": "ください vient après la forme en て, à la fin."
     },
     {
      "order": [
-      "すみません、",
-      "もう一度",
-      "写真を",
-      "ください",
-      "見せて"
+      "ゆっくり",
+      "{話|はな}して",
+      "もっと",
+      "ください"
      ],
-     "why": "ください vient après le verbe en て : {見|み}せてください."
+     "why": "もっと se place devant ゆっくり, et rien ne sépare {話|はな}して de ください."
     }
    ]
   },
@@ -1025,40 +1034,40 @@
    "id": "l20-e9",
    "part": "B",
    "type": "order",
-   "instruction": "À table, demande à Yuki de te passer l'assiette. Commence par son nom.",
-   "because": "La chose avec を, puis {取|と}って et ください.",
+   "instruction": "Interpelle Mme Mori, puis demande-lui de te passer le sel.",
+   "because": "すみません d'abord, puis la chose avec を, puis {取|と}って et ください.",
    "pieces": [
-    "取って",
-    "ゆきさん、",
+    "{塩|しお}を",
     "ください",
-    "お皿を"
+    "すみません、",
+    "{取|と}って"
    ],
    "accepted": [
     [
-     "ゆきさん、",
-     "お皿を",
-     "取って",
+     "すみません、",
+     "{塩|しお}を",
+     "{取|と}って",
      "ください"
     ]
    ],
    "mistakes": [
     {
      "order": [
-      "ゆきさん、",
-      "お皿を",
-      "ください",
-      "取って"
+      "{塩|しお}を",
+      "{取|と}って",
+      "すみません、",
+      "ください"
      ],
-     "why": "ください vient après la forme en て : {取|と}ってください."
+     "why": "Rien ne sépare {取|と}って de ください, et すみません ouvre la demande."
     },
     {
      "order": [
-      "ゆきさん、",
-      "取って",
-      "お皿を",
+      "すみません、",
+      "{取|と}って",
+      "{塩|しお}を",
       "ください"
      ],
-     "why": "お{皿|さら}を se place avant le verbe, et {取|と}って reste collé à ください."
+     "why": "La chose avec を se place avant le verbe."
     }
    ]
   },
@@ -1066,718 +1075,28 @@
    "id": "l20-e10",
    "part": "B",
    "type": "input",
-   "instruction": "Dans la rue, aborde un inconnu et demande-lui de t'indiquer le chemin jusqu'à la gare. Utilise {教|おし}えてください.",
-   "because": "すみません pour l'aborder, puis {駅|えき}までの{道|みち}を{教|おし}えてください. {教|おし}える veut aussi dire « indiquer un renseignement ».",
+   "instruction": "Écoute et écris ce que tu entends.",
+   "because": "ちょっと{待|ま}ってくださいね : « attendez un instant, s'il vous plaît ». Le ね final adoucit la demande.",
+   "sentence": "l20-matte",
+   "listen": true,
    "accepted": [
-    "すみません、駅までの道を教えてください",
-    "すみません、駅までの道を教えて下さい",
-    "すみません、駅までの道をおしえてください",
-    "すみません、駅までの道をおしえて下さい",
-    "すみません、駅までのみちを教えてください",
-    "すみません、駅までのみちを教えて下さい",
-    "すみません、駅までのみちをおしえてください",
-    "すみません、駅までのみちをおしえて下さい",
-    "すみません、駅への道を教えてください",
-    "すみません、駅への道を教えて下さい",
-    "すみません、駅への道をおしえてください",
-    "すみません、駅への道をおしえて下さい",
-    "すみません、駅へのみちを教えてください",
-    "すみません、駅へのみちを教えて下さい",
-    "すみません、駅へのみちをおしえてください",
-    "すみません、駅へのみちをおしえて下さい",
-    "すみません、駅へ行く道を教えてください",
-    "すみません、駅へ行く道を教えて下さい",
-    "すみません、駅へ行く道をおしえてください",
-    "すみません、駅へ行く道をおしえて下さい",
-    "すみません、駅へ行くみちを教えてください",
-    "すみません、駅へ行くみちを教えて下さい",
-    "すみません、駅へ行くみちをおしえてください",
-    "すみません、駅へ行くみちをおしえて下さい",
-    "すみません、駅に行く道を教えてください",
-    "すみません、駅に行く道を教えて下さい",
-    "すみません、駅に行く道をおしえてください",
-    "すみません、駅に行く道をおしえて下さい",
-    "すみません、駅に行くみちを教えてください",
-    "すみません、駅に行くみちを教えて下さい",
-    "すみません、駅に行くみちをおしえてください",
-    "すみません、駅に行くみちをおしえて下さい",
-    "すみません、えきまでの道を教えてください",
-    "すみません、えきまでの道を教えて下さい",
-    "すみません、えきまでの道をおしえてください",
-    "すみません、えきまでの道をおしえて下さい",
-    "すみません、えきまでのみちを教えてください",
-    "すみません、えきまでのみちを教えて下さい",
-    "すみません、えきまでのみちをおしえてください",
-    "すみません、えきまでのみちをおしえて下さい",
-    "すみません、えきへの道を教えてください",
-    "すみません、えきへの道を教えて下さい",
-    "すみません、えきへの道をおしえてください",
-    "すみません、えきへの道をおしえて下さい",
-    "すみません、えきへのみちを教えてください",
-    "すみません、えきへのみちを教えて下さい",
-    "すみません、えきへのみちをおしえてください",
-    "すみません、えきへのみちをおしえて下さい",
-    "すみません、えきへいく道を教えてください",
-    "すみません、えきへいく道を教えて下さい",
-    "すみません、えきへいく道をおしえてください",
-    "すみません、えきへいく道をおしえて下さい",
-    "すみません、えきへいくみちを教えてください",
-    "すみません、えきへいくみちを教えて下さい",
-    "すみません、えきへいくみちをおしえてください",
-    "すみません、えきへいくみちをおしえて下さい",
-    "すみません、えきにいく道を教えてください",
-    "すみません、えきにいく道を教えて下さい",
-    "すみません、えきにいく道をおしえてください",
-    "すみません、えきにいく道をおしえて下さい",
-    "すみません、えきにいくみちを教えてください",
-    "すみません、えきにいくみちを教えて下さい",
-    "すみません、えきにいくみちをおしえてください",
-    "すみません、えきにいくみちをおしえて下さい",
-    "すみませんが、駅までの道を教えてください",
-    "すみませんが、駅までの道を教えて下さい",
-    "すみませんが、駅までの道をおしえてください",
-    "すみませんが、駅までの道をおしえて下さい",
-    "すみませんが、駅までのみちを教えてください",
-    "すみませんが、駅までのみちを教えて下さい",
-    "すみませんが、駅までのみちをおしえてください",
-    "すみませんが、駅までのみちをおしえて下さい",
-    "すみませんが、駅への道を教えてください",
-    "すみませんが、駅への道を教えて下さい",
-    "すみませんが、駅への道をおしえてください",
-    "すみませんが、駅への道をおしえて下さい",
-    "すみませんが、駅へのみちを教えてください",
-    "すみませんが、駅へのみちを教えて下さい",
-    "すみませんが、駅へのみちをおしえてください",
-    "すみませんが、駅へのみちをおしえて下さい",
-    "すみませんが、駅へ行く道を教えてください",
-    "すみませんが、駅へ行く道を教えて下さい",
-    "すみませんが、駅へ行く道をおしえてください",
-    "すみませんが、駅へ行く道をおしえて下さい",
-    "すみませんが、駅へ行くみちを教えてください",
-    "すみませんが、駅へ行くみちを教えて下さい",
-    "すみませんが、駅へ行くみちをおしえてください",
-    "すみませんが、駅へ行くみちをおしえて下さい",
-    "すみませんが、駅に行く道を教えてください",
-    "すみませんが、駅に行く道を教えて下さい",
-    "すみませんが、駅に行く道をおしえてください",
-    "すみませんが、駅に行く道をおしえて下さい",
-    "すみませんが、駅に行くみちを教えてください",
-    "すみませんが、駅に行くみちを教えて下さい",
-    "すみませんが、駅に行くみちをおしえてください",
-    "すみませんが、駅に行くみちをおしえて下さい",
-    "すみませんが、えきまでの道を教えてください",
-    "すみませんが、えきまでの道を教えて下さい",
-    "すみませんが、えきまでの道をおしえてください",
-    "すみませんが、えきまでの道をおしえて下さい",
-    "すみませんが、えきまでのみちを教えてください",
-    "すみませんが、えきまでのみちを教えて下さい",
-    "すみませんが、えきまでのみちをおしえてください",
-    "すみませんが、えきまでのみちをおしえて下さい",
-    "すみませんが、えきへの道を教えてください",
-    "すみませんが、えきへの道を教えて下さい",
-    "すみませんが、えきへの道をおしえてください",
-    "すみませんが、えきへの道をおしえて下さい",
-    "すみませんが、えきへのみちを教えてください",
-    "すみませんが、えきへのみちを教えて下さい",
-    "すみませんが、えきへのみちをおしえてください",
-    "すみませんが、えきへのみちをおしえて下さい",
-    "すみませんが、えきへいく道を教えてください",
-    "すみませんが、えきへいく道を教えて下さい",
-    "すみませんが、えきへいく道をおしえてください",
-    "すみませんが、えきへいく道をおしえて下さい",
-    "すみませんが、えきへいくみちを教えてください",
-    "すみませんが、えきへいくみちを教えて下さい",
-    "すみませんが、えきへいくみちをおしえてください",
-    "すみませんが、えきへいくみちをおしえて下さい",
-    "すみませんが、えきにいく道を教えてください",
-    "すみませんが、えきにいく道を教えて下さい",
-    "すみませんが、えきにいく道をおしえてください",
-    "すみませんが、えきにいく道をおしえて下さい",
-    "すみませんが、えきにいくみちを教えてください",
-    "すみませんが、えきにいくみちを教えて下さい",
-    "すみませんが、えきにいくみちをおしえてください",
-    "すみませんが、えきにいくみちをおしえて下さい",
-    "すみません、駅までの行き方を教えてください",
-    "すみません、駅までの行き方をおしえてください",
-    "すみません、駅までのいきかたを教えてください",
-    "すみません、駅までのいきかたをおしえてください",
-    "すみません、えきまでの行き方を教えてください",
-    "すみません、えきまでの行き方をおしえてください",
-    "すみません、えきまでのいきかたを教えてください",
-    "すみません、えきまでのいきかたをおしえてください",
-    "すみません、駅はどこか教えてください",
-    "すみません、駅はどこかおしえてください",
-    "すみません、えきはどこか教えてください",
-    "すみません、えきはどこかおしえてください",
-    "すみません、駅までの行き方を教えて下さい",
-    "すみません、駅までの行き方をおしえて下さい",
-    "すみません、駅までのいきかたを教えて下さい",
-    "すみません、駅までのいきかたをおしえて下さい",
-    "すみません、駅への行き方を教えてください",
-    "すみません、駅への行き方を教えて下さい",
-    "すみません、駅への行き方をおしえてください",
-    "すみません、駅への行き方をおしえて下さい",
-    "すみません、駅へのいきかたを教えてください",
-    "すみません、駅へのいきかたを教えて下さい",
-    "すみません、駅へのいきかたをおしえてください",
-    "すみません、駅へのいきかたをおしえて下さい",
-    "すみません、えきまでの行き方を教えて下さい",
-    "すみません、えきまでの行き方をおしえて下さい",
-    "すみません、えきまでのいきかたを教えて下さい",
-    "すみません、えきまでのいきかたをおしえて下さい",
-    "すみません、えきへの行き方を教えてください",
-    "すみません、えきへの行き方を教えて下さい",
-    "すみません、えきへの行き方をおしえてください",
-    "すみません、えきへの行き方をおしえて下さい",
-    "すみません、えきへのいきかたを教えてください",
-    "すみません、えきへのいきかたを教えて下さい",
-    "すみません、えきへのいきかたをおしえてください",
-    "すみません、えきへのいきかたをおしえて下さい",
-    "すみませんが、駅までの行き方を教えてください",
-    "すみませんが、駅までの行き方を教えて下さい",
-    "すみませんが、駅までの行き方をおしえてください",
-    "すみませんが、駅までの行き方をおしえて下さい",
-    "すみませんが、駅までのいきかたを教えてください",
-    "すみませんが、駅までのいきかたを教えて下さい",
-    "すみませんが、駅までのいきかたをおしえてください",
-    "すみませんが、駅までのいきかたをおしえて下さい",
-    "すみませんが、駅への行き方を教えてください",
-    "すみませんが、駅への行き方を教えて下さい",
-    "すみませんが、駅への行き方をおしえてください",
-    "すみませんが、駅への行き方をおしえて下さい",
-    "すみませんが、駅へのいきかたを教えてください",
-    "すみませんが、駅へのいきかたを教えて下さい",
-    "すみませんが、駅へのいきかたをおしえてください",
-    "すみませんが、駅へのいきかたをおしえて下さい",
-    "すみませんが、えきまでの行き方を教えてください",
-    "すみませんが、えきまでの行き方を教えて下さい",
-    "すみませんが、えきまでの行き方をおしえてください",
-    "すみませんが、えきまでの行き方をおしえて下さい",
-    "すみませんが、えきまでのいきかたを教えてください",
-    "すみませんが、えきまでのいきかたを教えて下さい",
-    "すみませんが、えきまでのいきかたをおしえてください",
-    "すみませんが、えきまでのいきかたをおしえて下さい",
-    "すみませんが、えきへの行き方を教えてください",
-    "すみませんが、えきへの行き方を教えて下さい",
-    "すみませんが、えきへの行き方をおしえてください",
-    "すみませんが、えきへの行き方をおしえて下さい",
-    "すみませんが、えきへのいきかたを教えてください",
-    "すみませんが、えきへのいきかたを教えて下さい",
-    "すみませんが、えきへのいきかたをおしえてください",
-    "すみませんが、えきへのいきかたをおしえて下さい",
-    "あのう、すみません、駅までの行き方を教えてください",
-    "あのう、すみません、駅までの行き方を教えて下さい",
-    "あのう、すみません、駅までの行き方をおしえてください",
-    "あのう、すみません、駅までの行き方をおしえて下さい",
-    "あのう、すみません、駅までのいきかたを教えてください",
-    "あのう、すみません、駅までのいきかたを教えて下さい",
-    "あのう、すみません、駅までのいきかたをおしえてください",
-    "あのう、すみません、駅までのいきかたをおしえて下さい",
-    "あのう、すみません、駅までの道を教えてください",
-    "あのう、すみません、駅までの道を教えて下さい",
-    "あのう、すみません、駅までの道をおしえてください",
-    "あのう、すみません、駅までの道をおしえて下さい",
-    "あのう、すみません、駅までのみちを教えてください",
-    "あのう、すみません、駅までのみちを教えて下さい",
-    "あのう、すみません、駅までのみちをおしえてください",
-    "あのう、すみません、駅までのみちをおしえて下さい",
-    "あのう、すみません、駅への行き方を教えてください",
-    "あのう、すみません、駅への行き方を教えて下さい",
-    "あのう、すみません、駅への行き方をおしえてください",
-    "あのう、すみません、駅への行き方をおしえて下さい",
-    "あのう、すみません、駅へのいきかたを教えてください",
-    "あのう、すみません、駅へのいきかたを教えて下さい",
-    "あのう、すみません、駅へのいきかたをおしえてください",
-    "あのう、すみません、駅へのいきかたをおしえて下さい",
-    "あのう、すみません、駅への道を教えてください",
-    "あのう、すみません、駅への道を教えて下さい",
-    "あのう、すみません、駅への道をおしえてください",
-    "あのう、すみません、駅への道をおしえて下さい",
-    "あのう、すみません、駅へのみちを教えてください",
-    "あのう、すみません、駅へのみちを教えて下さい",
-    "あのう、すみません、駅へのみちをおしえてください",
-    "あのう、すみません、駅へのみちをおしえて下さい",
-    "あのう、すみません、えきまでの行き方を教えてください",
-    "あのう、すみません、えきまでの行き方を教えて下さい",
-    "あのう、すみません、えきまでの行き方をおしえてください",
-    "あのう、すみません、えきまでの行き方をおしえて下さい",
-    "あのう、すみません、えきまでのいきかたを教えてください",
-    "あのう、すみません、えきまでのいきかたを教えて下さい",
-    "あのう、すみません、えきまでのいきかたをおしえてください",
-    "あのう、すみません、えきまでのいきかたをおしえて下さい",
-    "あのう、すみません、えきまでの道を教えてください",
-    "あのう、すみません、えきまでの道を教えて下さい",
-    "あのう、すみません、えきまでの道をおしえてください",
-    "あのう、すみません、えきまでの道をおしえて下さい",
-    "あのう、すみません、えきまでのみちを教えてください",
-    "あのう、すみません、えきまでのみちを教えて下さい",
-    "あのう、すみません、えきまでのみちをおしえてください",
-    "あのう、すみません、えきまでのみちをおしえて下さい",
-    "あのう、すみません、えきへの行き方を教えてください",
-    "あのう、すみません、えきへの行き方を教えて下さい",
-    "あのう、すみません、えきへの行き方をおしえてください",
-    "あのう、すみません、えきへの行き方をおしえて下さい",
-    "あのう、すみません、えきへのいきかたを教えてください",
-    "あのう、すみません、えきへのいきかたを教えて下さい",
-    "あのう、すみません、えきへのいきかたをおしえてください",
-    "あのう、すみません、えきへのいきかたをおしえて下さい",
-    "あのう、すみません、えきへの道を教えてください",
-    "あのう、すみません、えきへの道を教えて下さい",
-    "あのう、すみません、えきへの道をおしえてください",
-    "あのう、すみません、えきへの道をおしえて下さい",
-    "あのう、すみません、えきへのみちを教えてください",
-    "あのう、すみません、えきへのみちを教えて下さい",
-    "あのう、すみません、えきへのみちをおしえてください",
-    "あのう、すみません、えきへのみちをおしえて下さい",
-    "あの、すみません、駅までの道を教えてください",
-    "すいません、駅までの道を教えてください",
-    "あの、すみません、駅までの道を教えて下さい",
-    "すいません、駅までの道を教えて下さい",
-    "あの、すみません、駅までの道をおしえてください",
-    "すいません、駅までの道をおしえてください",
-    "あの、すみません、駅までの道をおしえて下さい",
-    "すいません、駅までの道をおしえて下さい",
-    "あの、すみません、駅までのみちを教えてください",
-    "すいません、駅までのみちを教えてください",
-    "あの、すみません、駅までのみちを教えて下さい",
-    "すいません、駅までのみちを教えて下さい",
-    "あの、すみません、駅までのみちをおしえてください",
-    "すいません、駅までのみちをおしえてください",
-    "あの、すみません、駅までのみちをおしえて下さい",
-    "すいません、駅までのみちをおしえて下さい",
-    "あの、すみません、駅への道を教えてください",
-    "すいません、駅への道を教えてください",
-    "あの、すみません、駅への道を教えて下さい",
-    "すいません、駅への道を教えて下さい",
-    "あの、すみません、駅への道をおしえてください",
-    "すいません、駅への道をおしえてください",
-    "あの、すみません、駅への道をおしえて下さい",
-    "すいません、駅への道をおしえて下さい",
-    "あの、すみません、駅へのみちを教えてください",
-    "すいません、駅へのみちを教えてください",
-    "あの、すみません、駅へのみちを教えて下さい",
-    "すいません、駅へのみちを教えて下さい",
-    "あの、すみません、駅へのみちをおしえてください",
-    "すいません、駅へのみちをおしえてください",
-    "あの、すみません、駅へのみちをおしえて下さい",
-    "すいません、駅へのみちをおしえて下さい",
-    "あの、すみません、駅へ行く道を教えてください",
-    "すいません、駅へ行く道を教えてください",
-    "あのう、すみません、駅へ行く道を教えてください",
-    "あの、すみません、駅へ行く道を教えて下さい",
-    "すいません、駅へ行く道を教えて下さい",
-    "あのう、すみません、駅へ行く道を教えて下さい",
-    "あの、すみません、駅へ行く道をおしえてください",
-    "すいません、駅へ行く道をおしえてください",
-    "あのう、すみません、駅へ行く道をおしえてください",
-    "あの、すみません、駅へ行く道をおしえて下さい",
-    "すいません、駅へ行く道をおしえて下さい",
-    "あのう、すみません、駅へ行く道をおしえて下さい",
-    "あの、すみません、駅へ行くみちを教えてください",
-    "すいません、駅へ行くみちを教えてください",
-    "あのう、すみません、駅へ行くみちを教えてください",
-    "あの、すみません、駅へ行くみちを教えて下さい",
-    "すいません、駅へ行くみちを教えて下さい",
-    "あのう、すみません、駅へ行くみちを教えて下さい",
-    "あの、すみません、駅へ行くみちをおしえてください",
-    "すいません、駅へ行くみちをおしえてください",
-    "あのう、すみません、駅へ行くみちをおしえてください",
-    "あの、すみません、駅へ行くみちをおしえて下さい",
-    "すいません、駅へ行くみちをおしえて下さい",
-    "あのう、すみません、駅へ行くみちをおしえて下さい",
-    "あの、すみません、駅に行く道を教えてください",
-    "すいません、駅に行く道を教えてください",
-    "あのう、すみません、駅に行く道を教えてください",
-    "あの、すみません、駅に行く道を教えて下さい",
-    "すいません、駅に行く道を教えて下さい",
-    "あのう、すみません、駅に行く道を教えて下さい",
-    "あの、すみません、駅に行く道をおしえてください",
-    "すいません、駅に行く道をおしえてください",
-    "あのう、すみません、駅に行く道をおしえてください",
-    "あの、すみません、駅に行く道をおしえて下さい",
-    "すいません、駅に行く道をおしえて下さい",
-    "あのう、すみません、駅に行く道をおしえて下さい",
-    "あの、すみません、駅に行くみちを教えてください",
-    "すいません、駅に行くみちを教えてください",
-    "あのう、すみません、駅に行くみちを教えてください",
-    "あの、すみません、駅に行くみちを教えて下さい",
-    "すいません、駅に行くみちを教えて下さい",
-    "あのう、すみません、駅に行くみちを教えて下さい",
-    "あの、すみません、駅に行くみちをおしえてください",
-    "すいません、駅に行くみちをおしえてください",
-    "あのう、すみません、駅に行くみちをおしえてください",
-    "あの、すみません、駅に行くみちをおしえて下さい",
-    "すいません、駅に行くみちをおしえて下さい",
-    "あのう、すみません、駅に行くみちをおしえて下さい",
-    "あの、すみません、えきまでの道を教えてください",
-    "すいません、えきまでの道を教えてください",
-    "あの、すみません、えきまでの道を教えて下さい",
-    "すいません、えきまでの道を教えて下さい",
-    "あの、すみません、えきまでの道をおしえてください",
-    "すいません、えきまでの道をおしえてください",
-    "あの、すみません、えきまでの道をおしえて下さい",
-    "すいません、えきまでの道をおしえて下さい",
-    "あの、すみません、えきまでのみちを教えてください",
-    "すいません、えきまでのみちを教えてください",
-    "あの、すみません、えきまでのみちを教えて下さい",
-    "すいません、えきまでのみちを教えて下さい",
-    "あの、すみません、えきまでのみちをおしえてください",
-    "すいません、えきまでのみちをおしえてください",
-    "あの、すみません、えきまでのみちをおしえて下さい",
-    "すいません、えきまでのみちをおしえて下さい",
-    "あの、すみません、えきへの道を教えてください",
-    "すいません、えきへの道を教えてください",
-    "あの、すみません、えきへの道を教えて下さい",
-    "すいません、えきへの道を教えて下さい",
-    "あの、すみません、えきへの道をおしえてください",
-    "すいません、えきへの道をおしえてください",
-    "あの、すみません、えきへの道をおしえて下さい",
-    "すいません、えきへの道をおしえて下さい",
-    "あの、すみません、えきへのみちを教えてください",
-    "すいません、えきへのみちを教えてください",
-    "あの、すみません、えきへのみちを教えて下さい",
-    "すいません、えきへのみちを教えて下さい",
-    "あの、すみません、えきへのみちをおしえてください",
-    "すいません、えきへのみちをおしえてください",
-    "あの、すみません、えきへのみちをおしえて下さい",
-    "すいません、えきへのみちをおしえて下さい",
-    "あの、すみません、えきへいく道を教えてください",
-    "すいません、えきへいく道を教えてください",
-    "あのう、すみません、えきへいく道を教えてください",
-    "あの、すみません、えきへいく道を教えて下さい",
-    "すいません、えきへいく道を教えて下さい",
-    "あのう、すみません、えきへいく道を教えて下さい",
-    "あの、すみません、えきへいく道をおしえてください",
-    "すいません、えきへいく道をおしえてください",
-    "あのう、すみません、えきへいく道をおしえてください",
-    "あの、すみません、えきへいく道をおしえて下さい",
-    "すいません、えきへいく道をおしえて下さい",
-    "あのう、すみません、えきへいく道をおしえて下さい",
-    "あの、すみません、えきへいくみちを教えてください",
-    "すいません、えきへいくみちを教えてください",
-    "あのう、すみません、えきへいくみちを教えてください",
-    "あの、すみません、えきへいくみちを教えて下さい",
-    "すいません、えきへいくみちを教えて下さい",
-    "あのう、すみません、えきへいくみちを教えて下さい",
-    "あの、すみません、えきへいくみちをおしえてください",
-    "すいません、えきへいくみちをおしえてください",
-    "あのう、すみません、えきへいくみちをおしえてください",
-    "あの、すみません、えきへいくみちをおしえて下さい",
-    "すいません、えきへいくみちをおしえて下さい",
-    "あのう、すみません、えきへいくみちをおしえて下さい",
-    "あの、すみません、えきにいく道を教えてください",
-    "すいません、えきにいく道を教えてください",
-    "あのう、すみません、えきにいく道を教えてください",
-    "あの、すみません、えきにいく道を教えて下さい",
-    "すいません、えきにいく道を教えて下さい",
-    "あのう、すみません、えきにいく道を教えて下さい",
-    "あの、すみません、えきにいく道をおしえてください",
-    "すいません、えきにいく道をおしえてください",
-    "あのう、すみません、えきにいく道をおしえてください",
-    "あの、すみません、えきにいく道をおしえて下さい",
-    "すいません、えきにいく道をおしえて下さい",
-    "あのう、すみません、えきにいく道をおしえて下さい",
-    "あの、すみません、えきにいくみちを教えてください",
-    "すいません、えきにいくみちを教えてください",
-    "あのう、すみません、えきにいくみちを教えてください",
-    "あの、すみません、えきにいくみちを教えて下さい",
-    "すいません、えきにいくみちを教えて下さい",
-    "あのう、すみません、えきにいくみちを教えて下さい",
-    "あの、すみません、えきにいくみちをおしえてください",
-    "すいません、えきにいくみちをおしえてください",
-    "あのう、すみません、えきにいくみちをおしえてください",
-    "あの、すみません、えきにいくみちをおしえて下さい",
-    "すいません、えきにいくみちをおしえて下さい",
-    "あのう、すみません、えきにいくみちをおしえて下さい",
-    "あの、すみません、駅までの行き方を教えてください",
-    "すいません、駅までの行き方を教えてください",
-    "あの、すみません、駅までの行き方をおしえてください",
-    "すいません、駅までの行き方をおしえてください",
-    "あの、すみません、駅までのいきかたを教えてください",
-    "すいません、駅までのいきかたを教えてください",
-    "あの、すみません、駅までのいきかたをおしえてください",
-    "すいません、駅までのいきかたをおしえてください",
-    "あの、すみません、えきまでの行き方を教えてください",
-    "すいません、えきまでの行き方を教えてください",
-    "あの、すみません、えきまでの行き方をおしえてください",
-    "すいません、えきまでの行き方をおしえてください",
-    "あの、すみません、えきまでのいきかたを教えてください",
-    "すいません、えきまでのいきかたを教えてください",
-    "あの、すみません、えきまでのいきかたをおしえてください",
-    "すいません、えきまでのいきかたをおしえてください",
-    "あの、すみません、駅はどこか教えてください",
-    "すいません、駅はどこか教えてください",
-    "あのう、すみません、駅はどこか教えてください",
-    "あの、すみません、駅はどこかおしえてください",
-    "すいません、駅はどこかおしえてください",
-    "あのう、すみません、駅はどこかおしえてください",
-    "あの、すみません、えきはどこか教えてください",
-    "すいません、えきはどこか教えてください",
-    "あのう、すみません、えきはどこか教えてください",
-    "あの、すみません、えきはどこかおしえてください",
-    "すいません、えきはどこかおしえてください",
-    "あのう、すみません、えきはどこかおしえてください",
-    "あの、すみません、駅までの行き方を教えて下さい",
-    "すいません、駅までの行き方を教えて下さい",
-    "あの、すみません、駅までの行き方をおしえて下さい",
-    "すいません、駅までの行き方をおしえて下さい",
-    "あの、すみません、駅までのいきかたを教えて下さい",
-    "すいません、駅までのいきかたを教えて下さい",
-    "あの、すみません、駅までのいきかたをおしえて下さい",
-    "すいません、駅までのいきかたをおしえて下さい",
-    "あの、すみません、駅への行き方を教えてください",
-    "すいません、駅への行き方を教えてください",
-    "あの、すみません、駅への行き方を教えて下さい",
-    "すいません、駅への行き方を教えて下さい",
-    "あの、すみません、駅への行き方をおしえてください",
-    "すいません、駅への行き方をおしえてください",
-    "あの、すみません、駅への行き方をおしえて下さい",
-    "すいません、駅への行き方をおしえて下さい",
-    "あの、すみません、駅へのいきかたを教えてください",
-    "すいません、駅へのいきかたを教えてください",
-    "あの、すみません、駅へのいきかたを教えて下さい",
-    "すいません、駅へのいきかたを教えて下さい",
-    "あの、すみません、駅へのいきかたをおしえてください",
-    "すいません、駅へのいきかたをおしえてください",
-    "あの、すみません、駅へのいきかたをおしえて下さい",
-    "すいません、駅へのいきかたをおしえて下さい",
-    "あの、すみません、えきまでの行き方を教えて下さい",
-    "すいません、えきまでの行き方を教えて下さい",
-    "あの、すみません、えきまでの行き方をおしえて下さい",
-    "すいません、えきまでの行き方をおしえて下さい",
-    "あの、すみません、えきまでのいきかたを教えて下さい",
-    "すいません、えきまでのいきかたを教えて下さい",
-    "あの、すみません、えきまでのいきかたをおしえて下さい",
-    "すいません、えきまでのいきかたをおしえて下さい",
-    "あの、すみません、えきへの行き方を教えてください",
-    "すいません、えきへの行き方を教えてください",
-    "あの、すみません、えきへの行き方を教えて下さい",
-    "すいません、えきへの行き方を教えて下さい",
-    "あの、すみません、えきへの行き方をおしえてください",
-    "すいません、えきへの行き方をおしえてください",
-    "あの、すみません、えきへの行き方をおしえて下さい",
-    "すいません、えきへの行き方をおしえて下さい",
-    "あの、すみません、えきへのいきかたを教えてください",
-    "すいません、えきへのいきかたを教えてください",
-    "あの、すみません、えきへのいきかたを教えて下さい",
-    "すいません、えきへのいきかたを教えて下さい",
-    "あの、すみません、えきへのいきかたをおしえてください",
-    "すいません、えきへのいきかたをおしえてください",
-    "あの、すみません、えきへのいきかたをおしえて下さい",
-    "すいません、えきへのいきかたをおしえて下さい",
-    "あの、駅までの道を教えてください",
-    "あのう、駅までの道を教えてください",
-    "あの、駅までの道を教えて下さい",
-    "あのう、駅までの道を教えて下さい",
-    "あの、駅までの道をおしえてください",
-    "あのう、駅までの道をおしえてください",
-    "あの、駅までの道をおしえて下さい",
-    "あのう、駅までの道をおしえて下さい",
-    "あの、駅までのみちを教えてください",
-    "あのう、駅までのみちを教えてください",
-    "あの、駅までのみちを教えて下さい",
-    "あのう、駅までのみちを教えて下さい",
-    "あの、駅までのみちをおしえてください",
-    "あのう、駅までのみちをおしえてください",
-    "あの、駅までのみちをおしえて下さい",
-    "あのう、駅までのみちをおしえて下さい",
-    "あの、駅への道を教えてください",
-    "あのう、駅への道を教えてください",
-    "あの、駅への道を教えて下さい",
-    "あのう、駅への道を教えて下さい",
-    "あの、駅への道をおしえてください",
-    "あのう、駅への道をおしえてください",
-    "あの、駅への道をおしえて下さい",
-    "あのう、駅への道をおしえて下さい",
-    "あの、駅へのみちを教えてください",
-    "あのう、駅へのみちを教えてください",
-    "あの、駅へのみちを教えて下さい",
-    "あのう、駅へのみちを教えて下さい",
-    "あの、駅へのみちをおしえてください",
-    "あのう、駅へのみちをおしえてください",
-    "あの、駅へのみちをおしえて下さい",
-    "あのう、駅へのみちをおしえて下さい",
-    "あの、駅へ行く道を教えてください",
-    "あのう、駅へ行く道を教えてください",
-    "あの、駅へ行く道を教えて下さい",
-    "あのう、駅へ行く道を教えて下さい",
-    "あの、駅へ行く道をおしえてください",
-    "あのう、駅へ行く道をおしえてください",
-    "あの、駅へ行く道をおしえて下さい",
-    "あのう、駅へ行く道をおしえて下さい",
-    "あの、駅へ行くみちを教えてください",
-    "あのう、駅へ行くみちを教えてください",
-    "あの、駅へ行くみちを教えて下さい",
-    "あのう、駅へ行くみちを教えて下さい",
-    "あの、駅へ行くみちをおしえてください",
-    "あのう、駅へ行くみちをおしえてください",
-    "あの、駅へ行くみちをおしえて下さい",
-    "あのう、駅へ行くみちをおしえて下さい",
-    "あの、駅に行く道を教えてください",
-    "あのう、駅に行く道を教えてください",
-    "あの、駅に行く道を教えて下さい",
-    "あのう、駅に行く道を教えて下さい",
-    "あの、駅に行く道をおしえてください",
-    "あのう、駅に行く道をおしえてください",
-    "あの、駅に行く道をおしえて下さい",
-    "あのう、駅に行く道をおしえて下さい",
-    "あの、駅に行くみちを教えてください",
-    "あのう、駅に行くみちを教えてください",
-    "あの、駅に行くみちを教えて下さい",
-    "あのう、駅に行くみちを教えて下さい",
-    "あの、駅に行くみちをおしえてください",
-    "あのう、駅に行くみちをおしえてください",
-    "あの、駅に行くみちをおしえて下さい",
-    "あのう、駅に行くみちをおしえて下さい",
-    "あの、えきまでの道を教えてください",
-    "あのう、えきまでの道を教えてください",
-    "あの、えきまでの道を教えて下さい",
-    "あのう、えきまでの道を教えて下さい",
-    "あの、えきまでの道をおしえてください",
-    "あのう、えきまでの道をおしえてください",
-    "あの、えきまでの道をおしえて下さい",
-    "あのう、えきまでの道をおしえて下さい",
-    "あの、えきまでのみちを教えてください",
-    "あのう、えきまでのみちを教えてください",
-    "あの、えきまでのみちを教えて下さい",
-    "あのう、えきまでのみちを教えて下さい",
-    "あの、えきまでのみちをおしえてください",
-    "あのう、えきまでのみちをおしえてください",
-    "あの、えきまでのみちをおしえて下さい",
-    "あのう、えきまでのみちをおしえて下さい",
-    "あの、えきへの道を教えてください",
-    "あのう、えきへの道を教えてください",
-    "あの、えきへの道を教えて下さい",
-    "あのう、えきへの道を教えて下さい",
-    "あの、えきへの道をおしえてください",
-    "あのう、えきへの道をおしえてください",
-    "あの、えきへの道をおしえて下さい",
-    "あのう、えきへの道をおしえて下さい",
-    "あの、えきへのみちを教えてください",
-    "あのう、えきへのみちを教えてください",
-    "あの、えきへのみちを教えて下さい",
-    "あのう、えきへのみちを教えて下さい",
-    "あの、えきへのみちをおしえてください",
-    "あのう、えきへのみちをおしえてください",
-    "あの、えきへのみちをおしえて下さい",
-    "あのう、えきへのみちをおしえて下さい",
-    "あの、えきへいく道を教えてください",
-    "あのう、えきへいく道を教えてください",
-    "あの、えきへいく道を教えて下さい",
-    "あのう、えきへいく道を教えて下さい",
-    "あの、えきへいく道をおしえてください",
-    "あのう、えきへいく道をおしえてください",
-    "あの、えきへいく道をおしえて下さい",
-    "あのう、えきへいく道をおしえて下さい",
-    "あの、えきへいくみちを教えてください",
-    "あのう、えきへいくみちを教えてください",
-    "あの、えきへいくみちを教えて下さい",
-    "あのう、えきへいくみちを教えて下さい",
-    "あの、えきへいくみちをおしえてください",
-    "あのう、えきへいくみちをおしえてください",
-    "あの、えきへいくみちをおしえて下さい",
-    "あのう、えきへいくみちをおしえて下さい",
-    "あの、えきにいく道を教えてください",
-    "あのう、えきにいく道を教えてください",
-    "あの、えきにいく道を教えて下さい",
-    "あのう、えきにいく道を教えて下さい",
-    "あの、えきにいく道をおしえてください",
-    "あのう、えきにいく道をおしえてください",
-    "あの、えきにいく道をおしえて下さい",
-    "あのう、えきにいく道をおしえて下さい",
-    "あの、えきにいくみちを教えてください",
-    "あのう、えきにいくみちを教えてください",
-    "あの、えきにいくみちを教えて下さい",
-    "あのう、えきにいくみちを教えて下さい",
-    "あの、えきにいくみちをおしえてください",
-    "あのう、えきにいくみちをおしえてください",
-    "あの、えきにいくみちをおしえて下さい",
-    "あのう、えきにいくみちをおしえて下さい",
-    "あの、駅までの行き方を教えてください",
-    "あのう、駅までの行き方を教えてください",
-    "あの、駅までの行き方をおしえてください",
-    "あのう、駅までの行き方をおしえてください",
-    "あの、駅までのいきかたを教えてください",
-    "あのう、駅までのいきかたを教えてください",
-    "あの、駅までのいきかたをおしえてください",
-    "あのう、駅までのいきかたをおしえてください",
-    "あの、えきまでの行き方を教えてください",
-    "あのう、えきまでの行き方を教えてください",
-    "あの、えきまでの行き方をおしえてください",
-    "あのう、えきまでの行き方をおしえてください",
-    "あの、えきまでのいきかたを教えてください",
-    "あのう、えきまでのいきかたを教えてください",
-    "あの、えきまでのいきかたをおしえてください",
-    "あのう、えきまでのいきかたをおしえてください",
-    "あの、駅はどこか教えてください",
-    "あのう、駅はどこか教えてください",
-    "あの、駅はどこかおしえてください",
-    "あのう、駅はどこかおしえてください",
-    "あの、えきはどこか教えてください",
-    "あのう、えきはどこか教えてください",
-    "あの、えきはどこかおしえてください",
-    "あのう、えきはどこかおしえてください",
-    "あの、駅までの行き方を教えて下さい",
-    "あのう、駅までの行き方を教えて下さい",
-    "あの、駅までの行き方をおしえて下さい",
-    "あのう、駅までの行き方をおしえて下さい",
-    "あの、駅までのいきかたを教えて下さい",
-    "あのう、駅までのいきかたを教えて下さい",
-    "あの、駅までのいきかたをおしえて下さい",
-    "あのう、駅までのいきかたをおしえて下さい",
-    "あの、駅への行き方を教えてください",
-    "あのう、駅への行き方を教えてください",
-    "あの、駅への行き方を教えて下さい",
-    "あのう、駅への行き方を教えて下さい",
-    "あの、駅への行き方をおしえてください",
-    "あのう、駅への行き方をおしえてください",
-    "あの、駅への行き方をおしえて下さい",
-    "あのう、駅への行き方をおしえて下さい",
-    "あの、駅へのいきかたを教えてください",
-    "あのう、駅へのいきかたを教えてください",
-    "あの、駅へのいきかたを教えて下さい",
-    "あのう、駅へのいきかたを教えて下さい",
-    "あの、駅へのいきかたをおしえてください",
-    "あのう、駅へのいきかたをおしえてください",
-    "あの、駅へのいきかたをおしえて下さい",
-    "あのう、駅へのいきかたをおしえて下さい",
-    "あの、えきまでの行き方を教えて下さい",
-    "あのう、えきまでの行き方を教えて下さい",
-    "あの、えきまでの行き方をおしえて下さい",
-    "あのう、えきまでの行き方をおしえて下さい",
-    "あの、えきまでのいきかたを教えて下さい",
-    "あのう、えきまでのいきかたを教えて下さい",
-    "あの、えきまでのいきかたをおしえて下さい",
-    "あのう、えきまでのいきかたをおしえて下さい",
-    "あの、えきへの行き方を教えてください",
-    "あのう、えきへの行き方を教えてください",
-    "あの、えきへの行き方を教えて下さい",
-    "あのう、えきへの行き方を教えて下さい",
-    "あの、えきへの行き方をおしえてください",
-    "あのう、えきへの行き方をおしえてください",
-    "あの、えきへの行き方をおしえて下さい",
-    "あのう、えきへの行き方をおしえて下さい",
-    "あの、えきへのいきかたを教えてください",
-    "あのう、えきへのいきかたを教えてください",
-    "あの、えきへのいきかたを教えて下さい",
-    "あのう、えきへのいきかたを教えて下さい",
-    "あの、えきへのいきかたをおしえてください",
-    "あのう、えきへのいきかたをおしえてください",
-    "あの、えきへのいきかたをおしえて下さい",
-    "あのう、えきへのいきかたをおしえて下さい"
+    "ちょっと待ってくださいね",
+    "ちょっと待って下さいね",
+    "ちょっとまってくださいね",
+    "ちょっとまって下さいね"
    ],
    "mistakes": [
     {
-     "text": "駅までの道を教えてください",
-     "why": "La demande est juste, mais à un inconnu elle arrive sans prévenir : ouvre par すみません."
+     "text": "ちょっと持ってくださいね",
+     "why": "{持|も}って veut dire « tenir ». Tu as entendu まって, avec le kanji de « attendre »."
     },
     {
-     "text": "すみません、駅までの道を教えます",
-     "why": "{教|おし}えます : c'est toi qui indiquerais le chemin."
+     "text": "ちょっとまてくださいね",
+     "why": "Il manque le petit っ : まって."
     },
     {
-     "text": "すみません、駅までの道をください",
-     "why": "Sans {教|おし}えて, tu demandes qu'on te donne le chemin comme un objet."
+     "text": "ちょっと待ってください",
+     "why": "Il manque le ね final, qui s'entend bien."
     }
    ]
   },
@@ -1785,32 +1104,138 @@
    "id": "l20-e11",
    "part": "B",
    "type": "input",
-   "instruction": "Écoute et écris ce que tu entends.",
-   "because": "もう{一度|いちど}{見|み}せてください : « montre encore une fois ».",
-   "sentence": "l20-misete",
-   "listen": true,
+   "instruction": "Tu n'arrives pas à porter tes affaires tout seul. Demande à Ken de t'aider, avec {手伝|てつだ}います et 〜てください.",
+   "because": "{手伝|てつだ}います donne {手伝|てつだ}ってください. ちょっと l'adoucit.",
    "accepted": [
-    "もう一度見せてください",
-    "もういちど見せてください",
-    "もう一度みせてください",
-    "もういちどみせてください",
-    "もう1度見せてください",
-    "もう1度みせてください",
-    "もう一度見せて下さい",
-    "もういちど見せて下さい",
-    "もう一度みせて下さい",
-    "もういちどみせて下さい",
-    "もう1度見せて下さい",
-    "もう1度みせて下さい"
+    "手伝ってください",
+    "手伝って下さい",
+    "てつだってください",
+    "てつだって下さい",
+    "手つだってください",
+    "手つだって下さい",
+    "ちょっと手伝ってください",
+    "ちょっと手伝って下さい",
+    "ちょっとてつだってください",
+    "ちょっとてつだって下さい",
+    "ちょっと手つだってください",
+    "ちょっと手つだって下さい",
+    "すみません、手伝ってください",
+    "すみません、手伝って下さい",
+    "すみません、てつだってください",
+    "すみません、てつだって下さい",
+    "すみません、手つだってください",
+    "すみません、手つだって下さい",
+    "すみません、ちょっと手伝ってください",
+    "すみません、ちょっと手伝って下さい",
+    "すみません、ちょっとてつだってください",
+    "すみません、ちょっとてつだって下さい",
+    "すみません、ちょっと手つだってください",
+    "すみません、ちょっと手つだって下さい",
+    "ケンさん、手伝ってください",
+    "ケンさん、手伝って下さい",
+    "ケンさん、てつだってください",
+    "ケンさん、てつだって下さい",
+    "ケンさん、手つだってください",
+    "ケンさん、手つだって下さい",
+    "ケンさん、ちょっと手伝ってください",
+    "ケンさん、ちょっと手伝って下さい",
+    "ケンさん、ちょっとてつだってください",
+    "ケンさん、ちょっとてつだって下さい",
+    "ケンさん、ちょっと手つだってください",
+    "ケンさん、ちょっと手つだって下さい",
+    "すみません、ケンさん、手伝ってください",
+    "すみません、ケンさん、手伝って下さい",
+    "すみません、ケンさん、てつだってください",
+    "すみません、ケンさん、てつだって下さい",
+    "すみません、ケンさん、手つだってください",
+    "すみません、ケンさん、手つだって下さい",
+    "すみません、ケンさん、ちょっと手伝ってください",
+    "すみません、ケンさん、ちょっと手伝って下さい",
+    "すみません、ケンさん、ちょっとてつだってください",
+    "すみません、ケンさん、ちょっとてつだって下さい",
+    "すみません、ケンさん、ちょっと手つだってください",
+    "すみません、ケンさん、ちょっと手つだって下さい",
+    "ケンさん、すみません、手伝ってください",
+    "ケンさん、すみません、手伝って下さい",
+    "ケンさん、すみません、てつだってください",
+    "ケンさん、すみません、てつだって下さい",
+    "ケンさん、すみません、手つだってください",
+    "ケンさん、すみません、手つだって下さい",
+    "ケンさん、すみません、ちょっと手伝ってください",
+    "ケンさん、すみません、ちょっと手伝って下さい",
+    "ケンさん、すみません、ちょっとてつだってください",
+    "ケンさん、すみません、ちょっとてつだって下さい",
+    "ケンさん、すみません、ちょっと手つだってください",
+    "ケンさん、すみません、ちょっと手つだって下さい",
+    "手伝ってくださいね",
+    "手伝って下さいね",
+    "てつだってくださいね",
+    "てつだって下さいね",
+    "手つだってくださいね",
+    "手つだって下さいね",
+    "ちょっと手伝ってくださいね",
+    "ちょっと手伝って下さいね",
+    "ちょっとてつだってくださいね",
+    "ちょっとてつだって下さいね",
+    "ちょっと手つだってくださいね",
+    "ちょっと手つだって下さいね",
+    "すみません、手伝ってくださいね",
+    "すみません、手伝って下さいね",
+    "すみません、てつだってくださいね",
+    "すみません、てつだって下さいね",
+    "すみません、手つだってくださいね",
+    "すみません、手つだって下さいね",
+    "すみません、ちょっと手伝ってくださいね",
+    "すみません、ちょっと手伝って下さいね",
+    "すみません、ちょっとてつだってくださいね",
+    "すみません、ちょっとてつだって下さいね",
+    "すみません、ちょっと手つだってくださいね",
+    "すみません、ちょっと手つだって下さいね",
+    "ケンさん、手伝ってくださいね",
+    "ケンさん、手伝って下さいね",
+    "ケンさん、てつだってくださいね",
+    "ケンさん、てつだって下さいね",
+    "ケンさん、手つだってくださいね",
+    "ケンさん、手つだって下さいね",
+    "ケンさん、ちょっと手伝ってくださいね",
+    "ケンさん、ちょっと手伝って下さいね",
+    "ケンさん、ちょっとてつだってくださいね",
+    "ケンさん、ちょっとてつだって下さいね",
+    "ケンさん、ちょっと手つだってくださいね",
+    "ケンさん、ちょっと手つだって下さいね",
+    "すみません、ケンさん、手伝ってくださいね",
+    "すみません、ケンさん、手伝って下さいね",
+    "すみません、ケンさん、てつだってくださいね",
+    "すみません、ケンさん、てつだって下さいね",
+    "すみません、ケンさん、手つだってくださいね",
+    "すみません、ケンさん、手つだって下さいね",
+    "すみません、ケンさん、ちょっと手伝ってくださいね",
+    "すみません、ケンさん、ちょっと手伝って下さいね",
+    "すみません、ケンさん、ちょっとてつだってくださいね",
+    "すみません、ケンさん、ちょっとてつだって下さいね",
+    "すみません、ケンさん、ちょっと手つだってくださいね",
+    "すみません、ケンさん、ちょっと手つだって下さいね",
+    "ケンさん、すみません、手伝ってくださいね",
+    "ケンさん、すみません、手伝って下さいね",
+    "ケンさん、すみません、てつだってくださいね",
+    "ケンさん、すみません、てつだって下さいね",
+    "ケンさん、すみません、手つだってくださいね",
+    "ケンさん、すみません、手つだって下さいね",
+    "ケンさん、すみません、ちょっと手伝ってくださいね",
+    "ケンさん、すみません、ちょっと手伝って下さいね",
+    "ケンさん、すみません、ちょっとてつだってくださいね",
+    "ケンさん、すみません、ちょっとてつだって下さいね",
+    "ケンさん、すみません、ちょっと手つだってくださいね",
+    "ケンさん、すみません、ちょっと手つだって下さいね"
    ],
    "mistakes": [
     {
-     "text": "もう一度見てください",
-     "why": "{見|み}てください veut dire « regardez ». Tu as entendu {見|み}せて, « montrez »."
+     "text": "手伝いてください",
+     "why": "La forme en て de {手伝|てつだ}います est {手伝|てつだ}って."
     },
     {
-     "text": "もう一度見せください",
-     "why": "Il manque て : {見|み}せて, puis ください."
+     "text": "手伝いますください",
+     "why": "ください suit la forme en て, pas la forme en ます."
     }
    ]
   },
@@ -1818,22 +1243,22 @@
    "id": "l20-e12",
    "part": "B",
    "type": "choice",
-   "instruction": "Mme Mori te tourne le dos, derrière son stand. Appelle-la avant de commander.",
-   "because": "すみません sert à attirer l'attention poliment.",
+   "instruction": "Un passant a fini de t'indiquer le chemin, vous vous quittez. Que dis-tu ?",
+   "because": "Le service est rendu : ありがとうございました.",
    "options": [
     {
-     "text": "ありがとうございます。",
-     "correct": false,
-     "why": "C'est un remerciement : elle n'a encore rien fait pour toi."
-    },
-    {
-     "text": "すみません。",
+     "text": "ありがとうございました。",
      "correct": true
     },
     {
      "text": "ごめんなさい。",
      "correct": false,
-     "why": "C'est pour demander pardon. Il ne sert pas à appeler quelqu'un."
+     "why": "Tu demandes pardon, comme après une faute. Ici, on remercie."
+    },
+    {
+     "text": "どうぞ。",
+     "correct": false,
+     "why": "どうぞ sert à offrir ou à inviter, pas à remercier."
     }
    ]
   },
@@ -1841,23 +1266,23 @@
    "id": "l20-r1",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Mme Mori t'accueille à son stand, mais tu lis encore la carte. Demande-lui de patienter.",
-   "because": "{待|ま}ってください, précédé de すみません et de ちょっと.",
-   "sentence": "l20-matte",
+   "instruction": "Mme Mori a annoncé le prix très vite. Demande-lui de répéter.",
+   "because": "もう{一度|いちど}お{願|ねが}いします suffit.",
+   "sentence": "l20-onegai",
    "options": [
     {
-     "text": "すみません、ちょっと手伝ってください。",
+     "text": "おかわりをお願いします。",
      "correct": false,
-     "why": "{手伝|てつだ}って demande un coup de main, pas un délai."
+     "why": "Tu demandes à être resservi, alors que tu n'as encore rien."
     },
     {
-     "text": "すみません、ちょっと待ってください。",
+     "text": "もう一度お願いします。",
      "correct": true
     },
     {
-     "text": "すみません、ちょっと{待|ま}ちます。",
+     "text": "もう一度いりますか。",
      "correct": false,
-     "why": "{待|ま}ちます : c'est toi qui attendrais. C'est à elle de patienter."
+     "why": "Tu lui demandes si elle en a besoin encore une fois : いりますか est une question posée à l'autre."
     }
    ]
   },
@@ -1865,22 +1290,22 @@
    "id": "l20-r2",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Plus tard, tes brochettes sont là. Le sel est du côté de Mme Mori. Demande-le-lui.",
-   "because": "{塩|しお}を{取|と}ってください : « passez-moi le sel ».",
-   "sentence": "l20-shio",
+   "instruction": "Commande deux brochettes, puis aborde de nouveau Mme Mori et demande-lui d'ouvrir ta bouteille de jus.",
+   "because": "{二本|にほん}ください, puisqu'elle compte les brochettes avec {本|ほん}. Puis すみません avant de demander : {開|あ}けてください.",
+   "sentence": "l20-akete",
    "options": [
     {
-     "text": "すみません、塩をどうぞ。",
+     "text": "じゃ、二本ください。それから、すみません、このジュースを{閉|し}めてください。",
      "correct": false,
-     "why": "{塩|しお}をどうぞ offre du sel : c'est toi qui en aurais."
+     "why": "{閉|し}めます, c'est fermer."
     },
     {
-     "text": "すみません、{塩|しお}を{取|と}りました。",
+     "text": "じゃ、二本ください。それから、すみません、このジュースを{開|あ}きてください。",
      "correct": false,
-     "why": "{取|と}りました : « j'ai pris le sel ». Ce n'est pas une demande."
+     "why": "La forme en て de {開|あ}けます est {開|あ}けて."
     },
     {
-     "text": "すみません、塩を取ってください。",
+     "text": "じゃ、二本ください。それから、すみません、このジュースを開けてください。",
      "correct": true
     }
    ]
@@ -1889,23 +1314,23 @@
    "id": "l20-r3",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Mme Mori te tend le sel. Remercie-la.",
-   "because": "どうもありがとうございます : un merci complet.",
-   "sentence": "l20-doumo",
+   "instruction": "Tu es servi. Aborde de nouveau Mme Mori et demande-lui le chemin de la gare, en une seule demande avec 〜てください.",
+   "because": "すみません pour l'aborder, puis {駅|えき}までの{道|みち}を{教|おし}えてください : « indiquez-moi le chemin jusqu'à la gare ».",
+   "sentence": "l20-eki-michi",
    "options": [
     {
-     "text": "どうもありがとうございます。",
+     "text": "すみません、駅までの道を教えてください。",
      "correct": true
     },
     {
-     "text": "どうぞ食べてください。",
+     "text": "すみません、駅までの道を見てください。",
      "correct": false,
-     "why": "C'est une invitation à manger : elle ne remercie pas."
+     "why": "Tu lui demandes de regarder le chemin, pas de te l'indiquer."
     },
     {
-     "text": "ごめんなさい。",
+     "text": "ごめんなさい、駅までの道を教えてください。",
      "correct": false,
-     "why": "C'est une excuse, pas un remerciement."
+     "why": "ごめんなさい demande pardon pour une faute. Pour aborder ou déranger quelqu'un, on dit すみません."
     }
    ]
   }
@@ -1918,25 +1343,33 @@
   {
    "exercise": "l20-r1",
    "speaker": "leo",
-   "sentence": "l20-matte"
+   "sentence": "l20-onegai"
   },
   {
    "speaker": "mori",
-   "sentence": "l20-iidesuyo"
+   "sentence": "l20-hyaku"
   },
   {
    "exercise": "l20-r2",
    "speaker": "leo",
-   "sentence": "l20-shio"
+   "sentence": "l20-akete"
   },
   {
    "speaker": "mori",
-   "sentence": "l20-shio-douzo"
+   "sentence": "l20-douzo"
   },
   {
    "exercise": "l20-r3",
    "speaker": "leo",
-   "sentence": "l20-doumo"
+   "sentence": "l20-eki-michi"
+  },
+  {
+   "speaker": "mori",
+   "sentence": "l20-asoko"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "l20-arigatou"
   }
  ]
 }

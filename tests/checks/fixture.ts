@@ -1,5 +1,5 @@
 /** Mini-programme et leçon valides, réservés aux tests. Ce n'est pas du contenu de l'app. */
-import type { Lesson, ModuleTest, Scenario, Story } from "../../schema/content.ts";
+import type { Lesson, ModuleTest } from "../../schema/content.ts";
 import type { Input } from "../../checks/types.ts";
 import { loadGrammar, loadParticles } from "../../checks/load.ts";
 import { readingOf } from "../../checks/japanese.ts";
@@ -55,7 +55,8 @@ export function validInput(): Input {
     lessons: [lesson],
     tests: [],
     stories: [],
-    scenarios: [],
+    encounters: [],
+    sounds: [],
     vocabulary: [],
     kana: { sessions: [], lookalikes: [] },
     themes: ["gens"],
@@ -98,41 +99,5 @@ export function withTest(): Input {
   input.tests = [test];
   input.published.push("M9");
   input.audio.push({ id: "phrase:m9-tomodachi", file: "t.mp3", reading: "ともだちです", voice: "a" });
-  return input;
-}
-
-type S = Lesson["sentences"][number];
-const dite = (id: string, fr: string, seg: S["seg"]): S => ({ id, fr, register: "poli", origin: { type: "generated" }, shows: [], review: "ok", seg });
-const [ami, etudiant, venu, plat] = [
-  [{ t: "友達", r: "ともだち", w: "1540170" }, { t: "です" }, { t: "。" }],
-  [{ t: "学生", r: "がくせい", w: "1206900" }, { t: "です" }, { t: "。" }],
-  [{ t: "昨日", r: "きのう", w: "1579260" }, { t: "来ました", r: "きました", w: "1547720" }, { t: "。" }],
-  [{ t: "食べ物", r: "たべもの", w: "1358340" }, { t: "が" }, { t: "好き", r: "すき", w: "1277450" }, { t: "です" }, { t: "。" }],
-] satisfies S["seg"][];
-
-/** Histoire et jeu de rôle qui suivent L39, tous deux justes. 食べ物, prévu en L40, est le mot nouveau de l'histoire. */
-export function withStories(): Input {
-  const input = validInput();
-  const q = (id: string): Story["questions"][number] => ({ id, part: "A", listen: false, because: "Raison.", type: "choice", instruction: "Qui est venu ?", options: [{ text: "Un ami", correct: true }, { text: "Un élève", correct: false, why: "Ce n'est pas dit." }] });
-  const story: Story = {
-    id: "H01", title: "Essai", place: "sanctuaire", after: "L39", intro: "Une rencontre.", able: "Tu peux lire ceci.", news: ["1358340"],
-    sentences: [dite("h01-ami", "C'est un ami.", ami!), dite("h01-venu", "Il est venu hier.", venu!), dite("h01-plat", "Il aime manger.", plat!)],
-    questions: [q("h01-a"), q("h01-b"), q("h01-c")],
-  };
-  const scenario: Scenario = {
-    id: "S01", title: "Essai", place: "sanctuaire", after: "L39", intro: "Une rencontre.", able: "Tu peux répondre.", role: "leo",
-    sentences: [dite("s01-venu", "Vous êtes venu hier.", venu!), dite("s01-ami", "C'est un ami.", ami!), dite("s01-etudiant", "Je suis étudiant.", etudiant!)],
-    steps: [
-      { id: "debut", lines: [{ speaker: "yuki", sentence: "s01-venu" }], choices: [{ sentence: "s01-ami", next: "fin-a", note: "Tu parles d'un autre." }, { sentence: "s01-etudiant", next: "fin-b", note: "Tu parles de toi." }] },
-      { id: "fin-a", lines: [{ speaker: "yuki", sentence: "s01-venu" }], end: "Elle a compris." },
-      { id: "fin-b", lines: [{ speaker: "yuki", sentence: "s01-venu" }], end: "Elle est surprise." },
-    ],
-  };
-  input.stories = [story];
-  input.scenarios = [scenario];
-  input.published.push("H01", "S01");
-  for (const s of [...story.sentences, ...scenario.sentences]) input.audio.push({ id: `phrase:${s.id}`, file: `${s.id}.mp3`, reading: readingOf(s.seg), voice: "a" });
-  input.audio.push({ id: "mot:1358340", file: "t.mp3", reading: "たべもの", voice: "a" });
-  input.mots.set("1358340", { kanji: ["食べ物"], kana: ["たべもの"], usually_kana: false, fr: ["nourriture"] });
   return input;
 }
