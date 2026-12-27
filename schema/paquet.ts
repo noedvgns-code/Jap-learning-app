@@ -1,5 +1,5 @@
 /** Ce que la construction remet à l'app : un sommaire, et un paquet par leçon. */
-import type { Kana, Lesson, ModuleTest, Place, Sentence, Speaker, Story } from "./content.ts";
+import type { Kana, Lesson, ModuleTest, Place, Sentence, SoundFamily, Speaker, Story } from "./content.ts";
 import type { Lexique } from "./lectures.ts";
 
 export interface Fiche { id: string; kanji: string[]; kana: string[]; usually_kana: boolean; fr: string[]; fr_source: "jmdict" | "generated" | null; level: string | null; note?: string }
@@ -16,6 +16,8 @@ export interface Sommaire {
   themes: Theme[];
   /** Séances de kana relues, et ce qui distingue les signes voisins. */
   kana: Kana;
+  /** Paires de mots qu'un seul son sépare. */
+  sons: SoundFamily[];
   /** Tests de module : la leçon que vérifie chaque question. */
   tests: Record<string, { place: string; questions: Record<string, string> }>;
   histoires: ApercuHistoire[];

@@ -1,0 +1,978 @@
+{
+ "id": "H03",
+ "after": "L12",
+ "place": "shotengai",
+ "title": "Rendez-vous à la はし",
+ "pitch": "Yuki donne rendez-vous à Léo près de la gare. Léo est à l'heure. Yuki aussi.",
+ "words": [
+  "1410590"
+ ],
+ "sentences": [
+  {
+   "id": "h03-shokuji",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "一緒",
+     "r": "いっしょ",
+     "w": "1163400"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "食事",
+     "r": "しょくじ",
+     "w": "1358490"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "しません",
+     "r": "しません",
+     "w": "1157170"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo, ça te dit qu'on mange ensemble samedi ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h03-doko",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "ぜひ",
+     "w": "1374530"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "どこ",
+     "w": "1577140"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "会いましょう",
+     "r": "あいましょう",
+     "w": "1198180"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, avec plaisir. Où est-ce qu'on se retrouve ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h03-hashi",
+   "seg": [
+    {
+     "t": "十二",
+     "r": "じゅうに"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "駅",
+     "r": "えき",
+     "w": "1175140"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "近く",
+     "r": "ちかく",
+     "w": "1242160"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "はし",
+     "w": "1237410"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "ところ",
+     "w": "1343100"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "会いましょう",
+     "r": "あいましょう",
+     "w": "1198180"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Retrouvons-nous à midi du côté de la « はし », près de la gare.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h03-wakarimashita",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "わかりました",
+     "r": "わかりました",
+     "w": "1606560"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "D'accord, j'ai compris.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h03-mise",
+   "seg": [
+    {
+     "t": "駅",
+     "r": "えき",
+     "w": "1175140"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "近く",
+     "r": "ちかく",
+     "w": "1242160"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "箸",
+     "r": "はし",
+     "w": "1476410"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "w": "1582120"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "あります",
+     "w": "1296400"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Près de la gare, il y a une boutique de baguettes.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h03-jitensha",
+   "seg": [
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "自転車",
+     "r": "じてんしゃ",
+     "w": "1318290"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "その",
+     "w": "1006830"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "w": "1582120"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "行きました",
+     "r": "いきました",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Samedi, Léo est allé à cette boutique à vélo.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h03-machimashita",
+   "seg": [
+    {
+     "t": "店",
+     "r": "みせ",
+     "w": "1582120"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "w": "1392580"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "w": "1160790"
+    },
+    {
+     "t": "時間",
+     "r": "じかん",
+     "w": "1315920"
+    },
+    {
+     "t": "待ちました",
+     "r": "まちました",
+     "w": "1410590"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il a attendu une heure devant la boutique.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h03-konai",
+   "seg": [
+    {
+     "t": "ゆき",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "来ません",
+     "r": "きません",
+     "w": "1547720"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Yuki n'est pas venue.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h03-imadoko",
+   "seg": [
+    {
+     "t": "ゆき",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "今",
+     "r": "いま",
+     "w": "1288850"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "どこ",
+     "w": "1577140"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "います",
+     "w": "1577980"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Yuki, tu es où, là ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h03-hashiniimasu",
+   "seg": [
+    {
+     "t": "はし",
+     "w": "1237410"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "ところ",
+     "w": "1343100"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "います",
+     "w": "1577980"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "w": "1160790"
+    },
+    {
+     "t": "時間",
+     "r": "じかん",
+     "w": "1315920"
+    },
+    {
+     "t": "待ちました",
+     "r": "まちました",
+     "w": "1410590"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Je suis à la « はし ». J'ai attendu une heure, moi.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h03-watashimo",
+   "seg": [
+    {
+     "t": "私",
+     "r": "わたし",
+     "w": "1311110"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "箸",
+     "r": "はし",
+     "w": "1476410"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "w": "1582120"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "前",
+     "r": "まえ",
+     "w": "1392580"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "います",
+     "w": "1577980"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Moi aussi, je suis devant la boutique de baguettes.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h03-hashijanai",
+   "seg": [
+    {
+     "t": "箸",
+     "r": "はし",
+     "w": "1476410"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "w": "1582120"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "箸",
+     "r": "はし",
+     "w": "1476410"
+    },
+    {
+     "t": "じゃ"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "橋",
+     "r": "はし",
+     "w": "1237410"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "fr": "La boutique de baguettes ? … Pas les baguettes, Léo : le pont !",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h03-kaimashita",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "店",
+     "r": "みせ",
+     "w": "1582120"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "箸",
+     "r": "はし",
+     "w": "1476410"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "買いました",
+     "r": "かいました",
+     "w": "1473740"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo a acheté des baguettes à la boutique.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h03-hashimade",
+   "seg": [
+    {
+     "t": "自転車",
+     "r": "じてんしゃ",
+     "w": "1318290"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "橋",
+     "r": "はし",
+     "w": "1237410"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "行きました",
+     "r": "いきました",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Puis il est allé au pont à vélo.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h03-douzo",
+   "seg": [
+    {
+     "t": "ゆき",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "どうぞ",
+     "w": "1189130"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "箸",
+     "r": "はし",
+     "w": "1476410"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Yuki, désolé. Tiens, des baguettes.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h03-arigatou",
+   "seg": [
+    {
+     "t": "ありがとう",
+     "w": "1586820"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "この",
+     "w": "1582920"
+    },
+    {
+     "t": "箸",
+     "r": "はし",
+     "w": "1476410"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "食事",
+     "r": "しょくじ",
+     "w": "1358490"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "しましょう",
+     "r": "しましょう",
+     "w": "1157170"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Merci. Eh bien, allons manger avec ces baguettes.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "yuki",
+   "sentence": "h03-shokuji",
+   "para": true
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h03-doko"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "h03-hashi"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h03-wakarimashita"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h03-mise",
+   "para": true
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h03-jitensha"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h03-machimashita"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h03-konai"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h03-imadoko",
+   "para": true
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "h03-hashiniimasu"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h03-watashimo"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "h03-hashijanai"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h03-kaimashita",
+   "para": true
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h03-hashimade"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h03-douzo"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "h03-arigatou"
+  }
+ ],
+ "questions": [
+  {
+   "id": "h03-q1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Où Yuki veut-elle retrouver Léo ?",
+   "because": "Elle pense au pont, 橋. Elle le dit quand elle corrige Léo : 箸じゃないです。橋です。",
+   "options": [
+    {
+     "text": "Au pont près de la gare.",
+     "correct": true
+    },
+    {
+     "text": "À la boutique de baguettes près de la gare.",
+     "correct": false,
+     "why": "C'est ce que Léo a compris : 箸, « baguettes », s'écrit aussi はし en kana."
+    },
+    {
+     "text": "Devant la gare.",
+     "correct": false,
+     "why": "駅の近くの veut dire « près de la gare » : はし est l'endroit précis."
+    }
+   ]
+  },
+  {
+   "id": "h03-q2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Pourquoi Léo et Yuki ne se trouvent-ils pas ?",
+   "because": "橋 « pont » et 箸 « baguettes » s'écrivent tous les deux はし en kana. À Tokyo, la hauteur de la voix les distingue (箸 : la voix descend après は ; 橋 : elle monte sur し), mais Léo ne l'a pas entendu.",
+   "options": [
+    {
+     "text": "Léo a confondu deux mots qui se ressemblent : 橋 et 箸.",
+     "correct": true
+    },
+    {
+     "text": "Léo est arrivé avec une heure de retard.",
+     "correct": false,
+     "why": "Léo aussi a attendu une heure : 店の前で、一時間待ちました. Il n'était pas en retard, il était au mauvais endroit."
+    },
+    {
+     "text": "Yuki a oublié le rendez-vous.",
+     "correct": false,
+     "why": "Elle dit elle-même qu'elle a attendu une heure : 一時間待ちました."
+    }
+   ]
+  },
+  {
+   "id": "h03-q3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Comment Léo va-t-il à la boutique ?",
+   "because": "自転車でその店へ行きました : で marque le moyen, ici le vélo.",
+   "options": [
+    {
+     "text": "À vélo.",
+     "correct": true
+    },
+    {
+     "text": "En train.",
+     "correct": false,
+     "why": "駅 est seulement un repère : le train serait 電車で."
+    },
+    {
+     "text": "À pied.",
+     "correct": false,
+     "why": "Le texte dit 自転車で, « à vélo »."
+    }
+   ]
+  },
+  {
+   "id": "h03-q4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Tu veux inviter un ami à manger, comme Yuki au début. Quelle phrase ?",
+   "because": "〜ませんか invite, poliment : « ça te dit de… ? ».",
+   "options": [
+    {
+     "text": "一緒に食事をしませんか。",
+     "correct": true
+    },
+    {
+     "text": "一緒に食事をしましたか。",
+     "correct": false,
+     "why": "Avec ました, tu demandes si vous avez déjà mangé ensemble : c'est du passé."
+    },
+    {
+     "text": "一緒に食事をしませんでした。",
+     "correct": false,
+     "why": "Sans か et avec でした, c'est « nous n'avons pas mangé ensemble »."
+    }
+   ]
+  }
+ ]
+}

@@ -6,7 +6,7 @@ import { defineConfig, type Plugin } from "vite";
 import { generateSW } from "workbox-build";
 import { z } from "zod";
 import type { Paquet, PaquetHistoire, PaquetTest, Sommaire, Vocabulaire } from "./schema/paquet.ts";
-import { Kana, Lesson, ModuleTest, Place, ProgrammeLesson, Speaker, Story, unitOf, unitOfStory, VocabularyWord } from "./schema/content.ts";
+import { Kana, Lesson, ModuleTest, Place, ProgrammeLesson, SoundFamily, Speaker, Story, unitOf, unitOfStory, VocabularyWord } from "./schema/content.ts";
 import { annote, lexiqueDe, surTextes } from "./schema/lectures.ts";
 
 const ici = import.meta.dirname;
@@ -107,6 +107,7 @@ export function assemble(brouillons: boolean): { sommaire: Sommaire; paquets: Re
       dico: { courants: empreinte("courants"), reste: empreinte("reste") },
       lecons: apercus, modules, lieux, themes,
       kana: { ...seances, sessions: seances.sessions.filter((s) => s.review === "ok" || (brouillons && s.review === "pending")) },
+      sons: typoTout(z.array(SoundFamily).parse(lis("content/sons.json"))),
       tests: Object.fromEntries(Object.values(tests).map(({ test: t }) => [t.id, { place: t.place, questions: Object.fromEntries(t.questions.map((q) => [q.exercise.id, q.lesson])) }])),
       histoires: recits.map((h) => ({ id: h.id, module: programme[rang.get(h.after)!]!.module, apres: h.after, titre: h.title, place: h.place, accroche: h.pitch, neufs: h.words, mots: [...new Set(h.sentences.flatMap((s) => s.seg.flatMap((g) => g.w ?? [])))] })),
       ajoutables: [...connus].filter((w) => !apercus.some((a) => a.bases.includes(`mot:${w}`))),

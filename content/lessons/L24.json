@@ -42,7 +42,7 @@
    "shows": [
     "ni-suru-choix"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l24-suteeki",
@@ -96,7 +96,7 @@
    "shows": [
     "ni-suru-choix"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l24-niku",
@@ -138,7 +138,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l24-buta",
@@ -176,18 +176,11 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
-   "id": "l24-irenai",
+   "id": "l24-irenai-riyuu",
    "seg": [
-    {
-     "t": "じゃ",
-     "w": "1005900"
-    },
-    {
-     "t": "、"
-    },
     {
      "t": "サラダ",
      "w": "1057850"
@@ -203,12 +196,30 @@
      "t": "。"
     },
     {
+     "t": "でも",
+     "w": "1008460"
+    },
+    {
+     "t": "、"
+    },
+    {
      "t": "豚肉",
      "r": "ぶたにく",
      "w": "1457440"
     },
     {
      "t": "は"
+    },
+    {
+     "t": "食べません",
+     "r": "たべません",
+     "w": "1358280"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "、"
     },
     {
      "t": "入れないでください",
@@ -219,7 +230,7 @@
      "t": "。"
     }
    ],
-   "fr": "Alors je prends la salade. Mais sans porc, s'il te plaît.",
+   "fr": "Je prends la salade. Mais je ne mange pas de porc, donc n'en mets pas, s'il te plaît.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -228,7 +239,7 @@
     "ni-suru-choix",
     "nai-de-kudasai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l24-wakarimashita",
@@ -263,11 +274,39 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
+  },
+  {
+   "id": "l24-oishikatta",
+   "seg": [
+    {
+     "t": "おいしかった",
+     "w": "1486650"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "C'était bon, n'est-ce pas ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
   },
   {
    "id": "l24-kaikei",
    "seg": [
+    {
+     "t": "お"
+    },
     {
      "t": "会計",
      "r": "かいけい",
@@ -285,15 +324,15 @@
      "t": "。"
     }
    ],
-   "fr": "L'addition, s'il vous plaît.",
+   "fr": "L'addition, s'il te plaît.",
    "register": "poli",
    "origin": {
     "type": "tatoeba",
-    "id": "185330",
-    "author": "bunbuku"
+    "id": "12890072",
+    "author": "small_snow"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l24-issho",
@@ -333,7 +372,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l24-betsubetsu",
@@ -356,7 +395,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l24-nomimono",
@@ -396,7 +435,7 @@
    "shows": [
     "ni-suru-choix"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "yuki"
   },
   {
@@ -441,7 +480,7 @@
    "shows": [
     "ni-suru-choix"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -499,15 +538,15 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
    "id": "l24-takusan",
    "seg": [
     {
-     "t": "ええ",
-     "w": "1001140"
+     "t": "はい",
+     "w": "1010080"
     },
     {
      "t": "、"
@@ -522,9 +561,6 @@
      "w": "1465590"
     },
     {
-     "t": "よ"
-    },
-    {
      "t": "。"
     }
    ],
@@ -534,7 +570,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending",
+   "review": "ok",
    "speaker": "yuki"
   },
   {
@@ -586,7 +622,7 @@
    "shows": [
     "dake-shika"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -637,7 +673,7 @@
    "shows": [
     "nai-de-kudasai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l24-senen",
@@ -671,7 +707,7 @@
    "shows": [
     "dake-shika"
    ],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "dialogue": [
@@ -693,11 +729,15 @@
   },
   {
    "speaker": "leo",
-   "sentence": "l24-irenai"
+   "sentence": "l24-irenai-riyuu"
   },
   {
    "speaker": "yuki",
    "sentence": "l24-wakarimashita"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l24-oishikatta"
   },
   {
    "speaker": "leo",
@@ -718,11 +758,11 @@
    "title": "« Je prends… » : 〜にします",
    "body": "Pour annoncer ton choix, ajoute に puis します après la chose : サラダにします, « je prends la salade ». En montrant : これにします. Pour demander : {何|なに}にしますか, « qu'est-ce que vous prenez ? », ou {飲|の}み{物|もの}は{何|なに}にしますか. する veut dire « faire », mais avec に il veut dire ici « arrêter son choix sur ».",
    "trap": "Ne remplace pas に par を : サラダをします ne veut pas dire « je prends la salade ». Avec 〜をください, tu demandes qu'on te donne la chose ; avec 〜にします, tu dis ce que tu as décidé.",
-   "register": "にします est poli et courant entre clients comme au comptoir. Le personnel emploie souvent des formules plus polies, que tu apprendras plus tard.",
+   "register": "にします est poli et courant entre clients comme au comptoir. Le personnel emploie souvent des formules plus polies. Au moment de payer, tu entendras ainsi ご{一緒|いっしょ}ですか, version polie de {一緒|いっしょ}ですか : reconnais-la.",
    "examples": [
     "l24-nani",
     "l24-suteeki",
-    "l24-irenai",
+    "l24-irenai-riyuu",
     "l24-ocha"
    ],
    "refs": [
@@ -732,7 +772,7 @@
   {
    "grammar": "dake-shika",
    "title": "Seulement : だけ et しか…ない",
-   "body": "だけ se place juste après ce qu'on limite : お{茶|ちゃ}だけください, « juste le thé, s'il vous plaît ». La phrase reste affirmative. しか se place au même endroit, mais veut un verbe à la forme négative, et la phrase se comprend « ne… que » : {千円|せんえん}しかありません, « je n'ai que mille yens ». しか prend la place de が et de を.",
+   "body": "だけ se place juste après ce qu'on limite : お{茶|ちゃ}だけください, « juste le thé, s'il te plaît ». La phrase reste affirmative. しか se place au même endroit, mais veut un verbe à la forme négative, et la phrase se comprend « ne… que » : {千円|せんえん}しかありません, « je n'ai que mille yens ». しか prend la place de が et de を.",
    "trap": "« Je ne bois que de l'eau » : {水|みず}しか{飲|の}みません, avec un verbe négatif, ou {水|みず}だけ{飲|の}みます. Ne croise pas les deux : {水|みず}だけ{飲|の}みません veut dire « c'est seulement l'eau que je ne bois pas ».",
    "register": "だけ constate. しか…ない insiste sur le fait que c'est peu : {千円|せんえん}しかありません, « je n'ai que mille yens, pas plus ».",
    "examples": [
@@ -747,11 +787,11 @@
   {
    "grammar": "nai-de-kudasai",
    "title": "Demander de ne pas faire : 〜ないでください",
-   "body": "Il faut une nouvelle forme du verbe, la forme en ない, puis でください. Pars de la forme du dictionnaire. Les verbes en る du groupe 2 perdent る : {入|い}れる donne {入|い}れない, {食|た}べる donne {食|た}べない. Dans le groupe 1, le dernier son passe en « a » : {飲|の}む donne {飲|の}まない, {行|い}く donne {行|い}かない, {撮|と}る donne {撮|と}らない ; う devient わ : {使|つか}う donne {使|つか}わない. Enfin, する donne しない et {来|く}る donne {来|こ}ない. {入|い}れないでください : « n'en mettez pas, s'il vous plaît ».",
-   "trap": "N'oublie pas で : {入|い}れないください n'existe pas. Et la forme en ない ne se fait pas sur la forme en ます : {食|た}べますないで est faux. En cas d'allergie, ne compte pas seulement sur cette demande : dis le nom de l'aliment avec アレルギーがあります, et pose la question.",
-   "register": "ください en fait une demande polie. Elle reste directe : on dit clairement ce qu'on ne veut pas. Pour un plat, c'est ce qu'il faut.",
+   "body": "Il faut une nouvelle forme du verbe, la forme en ない, puis でください. Pars de la forme du dictionnaire. Les verbes en る du groupe 2 perdent る : {入|い}れる donne {入|い}れない, {食|た}べる donne {食|た}べない. Dans le groupe 1, le dernier son passe en « a » : {飲|の}む donne {飲|の}まない, {行|い}く donne {行|い}かない, {撮|と}る donne {撮|と}らない ; う devient わ : {使|つか}う donne {使|つか}わない. する donne しない, {来|く}る donne {来|こ}ない. Une exception : ある donne ない, tout court. {入|い}れないでください : « n'en mets pas, s'il te plaît ».",
+   "trap": "Pour une allergie grave ou un interdit strict, ces phrases ne suffisent pas. Un aliment peut se cacher dans une sauce ou un bouillon, ou passer par un ustensile, et « viande » ne fait pas toujours penser au jambon ou au bacon. Montre une fiche écrite en japonais, préparée à l'avance, demande qu'on vérifie en cuisine, et au moindre doute, ne mange pas. Côté grammaire : n'oublie pas で : {入|い}れないください n'existe pas. Et la forme en ない ne se fait pas sur la forme en ます : {食|た}べますないで est faux.",
+   "register": "Dit à une personne sur ce qu'elle fait, ないでください est poli mais ferme. Pour un ingrédient dans une commande, il convient très bien.",
    "examples": [
-    "l24-irenai",
+    "l24-irenai-riyuu",
     "l24-satou"
    ],
    "refs": [
@@ -761,19 +801,19 @@
   }
  ],
  "guided": {
-  "sentence": "l24-irenai",
-  "intro": "La salade contient du porc. Dis que tu la prends quand même, mais sans porc. On construit la phrase morceau par morceau.",
+  "sentence": "l24-irenai-riyuu",
+  "intro": "La salade contient du porc. Dis que tu la prends, mais que tu ne manges pas de porc et qu'il ne faut pas en mettre. On construit la phrase morceau par morceau.",
   "steps": [
    {
-    "upto": 5,
-    "text": "じゃ、サラダにします : « alors je prends la salade ». に désigne ce que tu choisis."
-   },
-   {
-    "upto": 8,
-    "text": "{豚肉|ぶたにく}は : « le porc, lui ». は met à part l'aliment dont tu vas parler."
+    "upto": 4,
+    "text": "サラダにします : « je prends la salade ». に désigne ce que tu choisis."
    },
    {
     "upto": 10,
+    "text": "でも, « mais », puis {豚肉|ぶたにく}は{食|た}べませんから : « comme je ne mange pas de porc ». は met l'aliment à part, から donne la raison."
+   },
+   {
+    "upto": 13,
     "text": "{入|い}れないでください : {入|い}れる, « mettre dedans », perd る, prend ない, puis でください."
    }
   ]
@@ -897,31 +937,137 @@
    ]
   },
   {
-   "id": "l24-e5",
+   "id": "l24-e13",
    "part": "A",
-   "type": "order",
-   "instruction": "Dis à Yuki : « Juste de l'eau, s'il te plaît. »",
-   "because": "La chose, だけ juste après, puis ください.",
-   "pieces": [
-    "ください",
-    "{水|みず}",
-    "だけ"
-   ],
+   "type": "input",
+   "instruction": "Dis à Yuki que tu ne manges pas de porc, avec {食|た}べません.",
+   "because": "{豚肉|ぶたにく}は{食|た}べません : « le porc, je n'en mange pas ».",
    "accepted": [
-    [
-     "{水|みず}",
-     "だけ",
-     "ください"
-    ]
+    "私は豚肉は食べませんよ",
+    "私は豚肉は食べません",
+    "私は豚肉はたべませんよ",
+    "私は豚肉はたべません",
+    "私は豚肉を食べませんよ",
+    "私は豚肉を食べません",
+    "私は豚肉をたべませんよ",
+    "私は豚肉をたべません",
+    "私はぶたにくは食べませんよ",
+    "私はぶたにくは食べません",
+    "私はぶたにくはたべませんよ",
+    "私はぶたにくはたべません",
+    "私はぶたにくを食べませんよ",
+    "私はぶたにくを食べません",
+    "私はぶたにくをたべませんよ",
+    "私はぶたにくをたべません",
+    "わたしは豚肉は食べませんよ",
+    "わたしは豚肉は食べません",
+    "わたしは豚肉はたべませんよ",
+    "わたしは豚肉はたべません",
+    "わたしは豚肉を食べませんよ",
+    "わたしは豚肉を食べません",
+    "わたしは豚肉をたべませんよ",
+    "わたしは豚肉をたべません",
+    "わたしはぶたにくは食べませんよ",
+    "わたしはぶたにくは食べません",
+    "わたしはぶたにくはたべませんよ",
+    "わたしはぶたにくはたべません",
+    "わたしはぶたにくを食べませんよ",
+    "わたしはぶたにくを食べません",
+    "わたしはぶたにくをたべませんよ",
+    "わたしはぶたにくをたべません",
+    "僕は豚肉は食べませんよ",
+    "僕は豚肉は食べません",
+    "僕は豚肉はたべませんよ",
+    "僕は豚肉はたべません",
+    "僕は豚肉を食べませんよ",
+    "僕は豚肉を食べません",
+    "僕は豚肉をたべませんよ",
+    "僕は豚肉をたべません",
+    "僕はぶたにくは食べませんよ",
+    "僕はぶたにくは食べません",
+    "僕はぶたにくはたべませんよ",
+    "僕はぶたにくはたべません",
+    "僕はぶたにくを食べませんよ",
+    "僕はぶたにくを食べません",
+    "僕はぶたにくをたべませんよ",
+    "僕はぶたにくをたべません",
+    "ぼくは豚肉は食べませんよ",
+    "ぼくは豚肉は食べません",
+    "ぼくは豚肉はたべませんよ",
+    "ぼくは豚肉はたべません",
+    "ぼくは豚肉を食べませんよ",
+    "ぼくは豚肉を食べません",
+    "ぼくは豚肉をたべませんよ",
+    "ぼくは豚肉をたべません",
+    "ぼくはぶたにくは食べませんよ",
+    "ぼくはぶたにくは食べません",
+    "ぼくはぶたにくはたべませんよ",
+    "ぼくはぶたにくはたべません",
+    "ぼくはぶたにくを食べませんよ",
+    "ぼくはぶたにくを食べません",
+    "ぼくはぶたにくをたべませんよ",
+    "ぼくはぶたにくをたべません",
+    "豚肉は食べませんよ",
+    "豚肉は食べません",
+    "豚肉はたべませんよ",
+    "豚肉はたべません",
+    "豚肉を食べませんよ",
+    "豚肉を食べません",
+    "豚肉をたべませんよ",
+    "豚肉をたべません",
+    "ぶたにくは食べませんよ",
+    "ぶたにくは食べません",
+    "ぶたにくはたべませんよ",
+    "ぶたにくはたべません",
+    "ぶたにくを食べませんよ",
+    "ぶたにくを食べません",
+    "ぶたにくをたべませんよ",
+    "ぶたにくをたべません",
+    "豚肉は私は食べませんよ",
+    "豚肉は私は食べません",
+    "豚肉は私はたべませんよ",
+    "豚肉は私はたべません",
+    "豚肉はわたしは食べませんよ",
+    "豚肉はわたしは食べません",
+    "豚肉はわたしはたべませんよ",
+    "豚肉はわたしはたべません",
+    "豚肉は僕は食べませんよ",
+    "豚肉は僕は食べません",
+    "豚肉は僕はたべませんよ",
+    "豚肉は僕はたべません",
+    "豚肉はぼくは食べませんよ",
+    "豚肉はぼくは食べません",
+    "豚肉はぼくはたべませんよ",
+    "豚肉はぼくはたべません",
+    "ぶたにくは私は食べませんよ",
+    "ぶたにくは私は食べません",
+    "ぶたにくは私はたべませんよ",
+    "ぶたにくは私はたべません",
+    "ぶたにくはわたしは食べませんよ",
+    "ぶたにくはわたしは食べません",
+    "ぶたにくはわたしはたべませんよ",
+    "ぶたにくはわたしはたべません",
+    "ぶたにくは僕は食べませんよ",
+    "ぶたにくは僕は食べません",
+    "ぶたにくは僕はたべませんよ",
+    "ぶたにくは僕はたべません",
+    "ぶたにくはぼくは食べませんよ",
+    "ぶたにくはぼくは食べません",
+    "ぶたにくはぼくはたべませんよ",
+    "ぶたにくはぼくはたべません"
    ],
    "mistakes": [
     {
-     "order": [
-      "だけ",
-      "{水|みず}",
-      "ください"
-     ],
-     "why": "だけ se place après le mot qu'il limite, pas avant comme « juste » en français."
+     "text": "豚肉を食べないでください",
+     "why": "Cela demande à l'autre de ne pas manger de porc. Tu parles de toi : {食|た}べません."
+    },
+    {
+     "text": "豚肉は食べます",
+     "why": "Tu dis que tu en manges."
+    },
+    {
+     "text": "豚肉は入っていません",
+     "why": "Cela dit qu'il n'y a pas de porc dans le plat, pas que tu n'en manges pas."
     }
    ]
   },
@@ -1043,8 +1189,8 @@
    "id": "l24-e10",
    "part": "B",
    "type": "input",
-   "instruction": "Le repas est fini. Demande l'addition, avec le mot {会計|かいけい}.",
-   "because": "{会計|かいけい}をお{願|ねが}いします. On entend aussi お{会計|かいけい}.",
+   "instruction": "Le repas est fini. Demande l'addition, avec {会計|かいけい} et お{願|ねが}いします.",
+   "because": "お{会計|かいけい}をお{願|ねが}いします. {会計|かいけい} sans お se dit aussi.",
    "accepted": [
     "すみません、お会計をお願いします",
     "すみません、お会計をおねがいします",
@@ -1176,7 +1322,87 @@
     "みずしか飲みませんよ",
     "みずしか飲みません",
     "みずしかのみませんよ",
-    "みずしかのみません"
+    "みずしかのみません",
+    "私はお水しか飲まないですよ",
+    "私はお水しか飲まないです",
+    "私はお水しかのまないですよ",
+    "私はお水しかのまないです",
+    "私はおみずしか飲まないですよ",
+    "私はおみずしか飲まないです",
+    "私はおみずしかのまないですよ",
+    "私はおみずしかのまないです",
+    "私は水しか飲まないですよ",
+    "私は水しか飲まないです",
+    "私は水しかのまないですよ",
+    "私は水しかのまないです",
+    "私はみずしか飲まないですよ",
+    "私はみずしか飲まないです",
+    "私はみずしかのまないですよ",
+    "私はみずしかのまないです",
+    "わたしはお水しか飲まないですよ",
+    "わたしはお水しか飲まないです",
+    "わたしはお水しかのまないですよ",
+    "わたしはお水しかのまないです",
+    "わたしはおみずしか飲まないですよ",
+    "わたしはおみずしか飲まないです",
+    "わたしはおみずしかのまないですよ",
+    "わたしはおみずしかのまないです",
+    "わたしは水しか飲まないですよ",
+    "わたしは水しか飲まないです",
+    "わたしは水しかのまないですよ",
+    "わたしは水しかのまないです",
+    "わたしはみずしか飲まないですよ",
+    "わたしはみずしか飲まないです",
+    "わたしはみずしかのまないですよ",
+    "わたしはみずしかのまないです",
+    "僕はお水しか飲まないですよ",
+    "僕はお水しか飲まないです",
+    "僕はお水しかのまないですよ",
+    "僕はお水しかのまないです",
+    "僕はおみずしか飲まないですよ",
+    "僕はおみずしか飲まないです",
+    "僕はおみずしかのまないですよ",
+    "僕はおみずしかのまないです",
+    "僕は水しか飲まないですよ",
+    "僕は水しか飲まないです",
+    "僕は水しかのまないですよ",
+    "僕は水しかのまないです",
+    "僕はみずしか飲まないですよ",
+    "僕はみずしか飲まないです",
+    "僕はみずしかのまないですよ",
+    "僕はみずしかのまないです",
+    "ぼくはお水しか飲まないですよ",
+    "ぼくはお水しか飲まないです",
+    "ぼくはお水しかのまないですよ",
+    "ぼくはお水しかのまないです",
+    "ぼくはおみずしか飲まないですよ",
+    "ぼくはおみずしか飲まないです",
+    "ぼくはおみずしかのまないですよ",
+    "ぼくはおみずしかのまないです",
+    "ぼくは水しか飲まないですよ",
+    "ぼくは水しか飲まないです",
+    "ぼくは水しかのまないですよ",
+    "ぼくは水しかのまないです",
+    "ぼくはみずしか飲まないですよ",
+    "ぼくはみずしか飲まないです",
+    "ぼくはみずしかのまないですよ",
+    "ぼくはみずしかのまないです",
+    "お水しか飲まないですよ",
+    "お水しか飲まないです",
+    "お水しかのまないですよ",
+    "お水しかのまないです",
+    "おみずしか飲まないですよ",
+    "おみずしか飲まないです",
+    "おみずしかのまないですよ",
+    "おみずしかのまないです",
+    "水しか飲まないですよ",
+    "水しか飲まないです",
+    "水しかのまないですよ",
+    "水しかのまないです",
+    "みずしか飲まないですよ",
+    "みずしか飲まないです",
+    "みずしかのまないですよ",
+    "みずしかのまないです"
    ],
    "mistakes": [
     {
@@ -1197,7 +1423,7 @@
    "id": "l24-e12",
    "part": "B",
    "type": "input",
-   "instruction": "Au moment de payer, demande si tu peux payer par carte, avec {払|はら}う.",
+   "instruction": "Au moment de payer, demande à Yuki si tu peux payer par carte, avec {払|はら}う et 〜てもいいですか.",
    "because": "カードで, le moyen, puis {払|はら}う à la forme en て suivi de もいいですか.",
    "accepted": [
     "すみません、カードで払ってもいいですか",
@@ -1259,7 +1485,67 @@
     "ぼくはカードで払ってもよいですか",
     "ぼくはカードではらってもいいですか",
     "ぼくはカードではらっても良いですか",
-    "ぼくはカードではらってもよいですか"
+    "ぼくはカードではらってもよいですか",
+    "すみません、クレジットカードで払ってもいいですか",
+    "すみません、クレジットカードで払っても良いですか",
+    "すみません、クレジットカードで払ってもよいですか",
+    "すみません、クレジットカードではらってもいいですか",
+    "すみません、クレジットカードではらっても良いですか",
+    "すみません、クレジットカードではらってもよいですか",
+    "クレジットカードで払ってもいいですか",
+    "クレジットカードで払っても良いですか",
+    "クレジットカードで払ってもよいですか",
+    "クレジットカードではらってもいいですか",
+    "クレジットカードではらっても良いですか",
+    "クレジットカードではらってもよいですか",
+    "すみません、私はクレジットカードで払ってもいいですか",
+    "すみません、私はクレジットカードで払っても良いですか",
+    "すみません、私はクレジットカードで払ってもよいですか",
+    "すみません、私はクレジットカードではらってもいいですか",
+    "すみません、私はクレジットカードではらっても良いですか",
+    "すみません、私はクレジットカードではらってもよいですか",
+    "すみません、わたしはクレジットカードで払ってもいいですか",
+    "すみません、わたしはクレジットカードで払っても良いですか",
+    "すみません、わたしはクレジットカードで払ってもよいですか",
+    "すみません、わたしはクレジットカードではらってもいいですか",
+    "すみません、わたしはクレジットカードではらっても良いですか",
+    "すみません、わたしはクレジットカードではらってもよいですか",
+    "すみません、僕はクレジットカードで払ってもいいですか",
+    "すみません、僕はクレジットカードで払っても良いですか",
+    "すみません、僕はクレジットカードで払ってもよいですか",
+    "すみません、僕はクレジットカードではらってもいいですか",
+    "すみません、僕はクレジットカードではらっても良いですか",
+    "すみません、僕はクレジットカードではらってもよいですか",
+    "すみません、ぼくはクレジットカードで払ってもいいですか",
+    "すみません、ぼくはクレジットカードで払っても良いですか",
+    "すみません、ぼくはクレジットカードで払ってもよいですか",
+    "すみません、ぼくはクレジットカードではらってもいいですか",
+    "すみません、ぼくはクレジットカードではらっても良いですか",
+    "すみません、ぼくはクレジットカードではらってもよいですか",
+    "私はクレジットカードで払ってもいいですか",
+    "私はクレジットカードで払っても良いですか",
+    "私はクレジットカードで払ってもよいですか",
+    "私はクレジットカードではらってもいいですか",
+    "私はクレジットカードではらっても良いですか",
+    "私はクレジットカードではらってもよいですか",
+    "わたしはクレジットカードで払ってもいいですか",
+    "わたしはクレジットカードで払っても良いですか",
+    "わたしはクレジットカードで払ってもよいですか",
+    "わたしはクレジットカードではらってもいいですか",
+    "わたしはクレジットカードではらっても良いですか",
+    "わたしはクレジットカードではらってもよいですか",
+    "僕はクレジットカードで払ってもいいですか",
+    "僕はクレジットカードで払っても良いですか",
+    "僕はクレジットカードで払ってもよいですか",
+    "僕はクレジットカードではらってもいいですか",
+    "僕はクレジットカードではらっても良いですか",
+    "僕はクレジットカードではらってもよいですか",
+    "ぼくはクレジットカードで払ってもいいですか",
+    "ぼくはクレジットカードで払っても良いですか",
+    "ぼくはクレジットカードで払ってもよいですか",
+    "ぼくはクレジットカードではらってもいいですか",
+    "ぼくはクレジットカードではらっても良いですか",
+    "ぼくはクレジットカードではらってもよいですか"
    ],
    "mistakes": [
     {
@@ -1301,7 +1587,7 @@
    "part": "jeu",
    "type": "choice",
    "instruction": "Tu voudrais aussi une salade, mais tu es allergique aux œufs. Dis-le et pose la question.",
-   "because": "{卵|たまご}アレルギーがあります, puis la question avec {入|はい}っていますか.",
+   "because": "{卵|たまご}アレルギーがあります, puis la question avec {入|はい}っていますか. Pour une allergie grave, cela ne suffit pas : sauces, bouillons et ustensiles peuvent en contenir. Montre une fiche écrite en japonais, demande qu'on vérifie en cuisine, et au moindre doute, ne mange pas.",
    "sentence": "l24-arerugii",
    "options": [
     {

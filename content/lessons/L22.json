@@ -52,7 +52,7 @@
    "shows": [
     "te-iru-action"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-matteiru",
@@ -89,7 +89,7 @@
    "shows": [
     "te-iru-action"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-doko",
@@ -155,7 +155,7 @@
    "shows": [
     "te-iru-etat"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-apaato",
@@ -213,7 +213,7 @@
    "shows": [
     "te-iru-etat"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-hitori",
@@ -246,7 +246,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-uchi",
@@ -259,59 +259,11 @@
      "t": "。"
     },
     {
-     "t": "佐藤",
-     "r": "さとう",
-     "name": true
-    },
-    {
-     "t": "さん"
-    },
-    {
-     "t": "の"
-    },
-    {
      "t": "うち",
      "w": "1191740"
     },
     {
      "t": "は"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "この",
-     "w": "1582920"
-    },
-    {
-     "t": "辺",
-     "r": "へん",
-     "w": "1512070"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Oui. Et chez vous, madame Satō, c'est dans le coin ?",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "pending"
-  },
-  {
-   "id": "l22-honya",
-   "seg": [
-    {
-     "t": "ええ",
-     "w": "1001140"
     },
     {
      "t": "、"
@@ -341,6 +293,46 @@
     },
     {
      "t": "。"
+    }
+   ],
+   "fr": "Oui. C'est juste à côté de la librairie, là-bas.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "l22-honya",
+   "seg": [
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "この",
+     "w": "1582920"
+    },
+    {
+     "t": "辺",
+     "r": "へん",
+     "w": "1512070"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "お"
     },
     {
      "t": "友達",
@@ -369,7 +361,7 @@
      "t": "。"
     }
    ],
-   "fr": "Oui, juste à côté de la librairie, là-bas. Dites, votre ami n'est toujours pas là.",
+   "fr": "Alors, c'est dans le coin. Dites, votre ami n'est toujours pas là.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -377,7 +369,7 @@
    "shows": [
     "mada-mou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-denwa",
@@ -418,7 +410,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-hikkoshi",
@@ -454,7 +446,7 @@
    "shows": [
     "mada-mou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-hai",
@@ -487,7 +479,7 @@
    "shows": [
     "mada-mou"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -522,7 +514,7 @@
    "shows": [
     "te-iru-etat"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "sato"
   },
   {
@@ -572,7 +564,7 @@
    "shows": [
     "te-iru-etat"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-kurashi",
@@ -618,7 +610,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-ryouri",
@@ -676,12 +668,19 @@
    "shows": [
     "mada-mou"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
    "id": "l22-kodomo",
    "seg": [
+    {
+     "t": "うち",
+     "w": "1191740"
+    },
+    {
+     "t": "の"
+    },
     {
      "t": "子供",
      "r": "こども",
@@ -748,7 +747,7 @@
     "te-iru-etat",
     "mada-mou"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "sato"
   },
   {
@@ -793,7 +792,7 @@
    "shows": [
     "te-iru-etat"
    ],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "dialogue": [
@@ -836,7 +835,7 @@
    "title": "Être en train de : 〜ています",
    "body": "Mets le verbe à la forme en て, puis ajoute います : {待|ま}つ donne {待|ま}っています, « j'attends, je suis en train d'attendre ». La forme en て est celle que tu connais : {読|よ}む donne ainsi {読|よ}んでいます, « je suis en train de lire ». Pour demander : {何|なに}をしていますか. C'est いる, à la fin, qui porte la négation et le passé : {待|ま}っていません, {待|ま}っていました.",
    "trap": "La forme en ます seule ne veut pas dire « en train de » : テレビを{見|み}ます parle d'une habitude ou de ce que tu vas faire. Pour ce qui se passe au moment où tu parles, il faut テレビを{見|み}ています. Le présent français cache la différence : demande-toi si l'action est en cours.",
-   "register": "ています est poli. À l'oral, entre proches, le い tombe souvent (してる) : sache le reconnaître, mais garde しています pour l'instant.",
+   "register": "ています est poli. À l'oral, entre proches, le い tombe souvent (してる) : sache le reconnaître, mais garde しています pour l'instant. Dans la rue, tu entendras aussi {何|なに}をしているんですか, plus courant pour montrer qu'on s'intéresse.",
    "examples": [
     "l22-nani",
     "l22-matteiru"
@@ -866,9 +865,9 @@
   {
    "grammar": "mada-mou",
    "title": "Déjà, pas encore : もう et まだ",
-   "body": "Dans une phrase affirmative au passé ou en ている, もう veut dire « déjà » : もう{引|ひ}っ{越|こ}しました, « j'ai déjà déménagé ». まだ veut dire « encore » : まだ{難|むずか}しいです. Avec une négation, まだ donne « pas encore » ({友達|ともだち}はまだ{来|き}ません, « mon ami n'est pas encore là ») et もう donne « ne… plus » (もうここに{住|す}んでいません, « je n'habite plus ici »). À la question もう…ましたか, la réponse courte « pas encore » est いいえ、まだです.",
+   "body": "Dans une phrase affirmative au passé ou en ている, もう veut dire « déjà » : もう{引|ひ}っ{越|こ}しました, « j'ai déjà déménagé ». まだ veut dire « encore » : まだ{難|むずか}しいです. Avec une négation, まだ donne « pas encore » ({友達|ともだち}はまだ{来|き}ません, « mon ami n'est pas encore là ») et もう donne « ne… plus » (もうここに{住|す}んでいません, « je n'habite plus ici »). Pour ce qui reste à faire, « pas encore » se dit d'ordinaire まだ〜ていません : まだ{食|た}べていません, « je n'ai pas encore mangé ». À la question もう…ましたか, la réponse courte « pas encore » est いいえ、まだです.",
    "trap": "« Non, pas encore » ne se dit pas avec もう. Et à もう{引|ひ}っ{越|こ}しましたか, ne réponds pas par un passé négatif, {引|ひ}っ{越|こ}しませんでした : on comprendrait plutôt que l'affaire est close et que tu n'as pas déménagé. Dis まだです, ou まだ{引|ひ}っ{越|こ}していません.",
-   "register": "もう et まだ ne sont ni familiers ni soutenus. まだです suffit comme réponse polie.",
+   "register": "もう et まだ ne sont ni familiers ni soutenus. まだです suffit comme réponse polie. Dans le dialogue, Mme Satō dit お{友達|ともだち} : ce お rend plus poli un mot qui touche à ton interlocuteur. Pour ton ami à toi, dis {友達|ともだち}, sans お.",
    "examples": [
     "l22-honya",
     "l22-hikkoshi",
@@ -1112,7 +1111,7 @@
    "id": "l22-e8",
    "part": "B",
    "type": "order",
-   "instruction": "Mme Satō est devant chez elle. Demande-lui ce qu'elle fait en ce moment.",
+   "instruction": "Tu appelles Yuki au téléphone. Demande-lui ce qu'elle fait en ce moment.",
    "because": "{今|いま} et {何|なに}を peuvent changer de place ; して et いますか restent ensemble, à la fin.",
    "pieces": [
     "して",
@@ -1227,6 +1226,12 @@
     "いえまだです",
     "まだですよ",
     "まだです",
+    "いいえまだしていませんよ",
+    "いいえまだしていません",
+    "いえまだしていませんよ",
+    "いえまだしていません",
+    "まだしていませんよ",
+    "まだしていません",
     "いいえまだ引っ越していませんよ",
     "いいえまだ引っ越していません",
     "いいえまだひっこしていませんよ",
@@ -1256,7 +1261,77 @@
     "いえまだです。まだひっこしていませんよ",
     "いえまだです。まだひっこしていません",
     "いえまだです。まだ引越していませんよ",
-    "いえまだです。まだ引越していません"
+    "いえまだです。まだ引越していません",
+    "まだ引っ越ししていません",
+    "まだ引っ越ししていませんよ",
+    "まだ引っ越しをしていません",
+    "まだ引っ越しをしていませんよ",
+    "まだひっこししていません",
+    "まだひっこししていませんよ",
+    "まだひっこしをしていません",
+    "まだひっこしをしていませんよ",
+    "まだ引越ししていません",
+    "まだ引越ししていませんよ",
+    "まだ引越しをしていません",
+    "まだ引越しをしていませんよ",
+    "まだ引越をしていません",
+    "まだ引越をしていませんよ",
+    "いいえまだ引っ越ししていません",
+    "いいえまだ引っ越ししていませんよ",
+    "いいえまだ引っ越しをしていません",
+    "いいえまだ引っ越しをしていませんよ",
+    "いいえまだひっこししていません",
+    "いいえまだひっこししていませんよ",
+    "いいえまだひっこしをしていません",
+    "いいえまだひっこしをしていませんよ",
+    "いいえまだ引越ししていません",
+    "いいえまだ引越ししていませんよ",
+    "いいえまだ引越しをしていません",
+    "いいえまだ引越しをしていませんよ",
+    "いいえまだ引越をしていません",
+    "いいえまだ引越をしていませんよ",
+    "いえまだ引っ越ししていません",
+    "いえまだ引っ越ししていませんよ",
+    "いえまだ引っ越しをしていません",
+    "いえまだ引っ越しをしていませんよ",
+    "いえまだひっこししていません",
+    "いえまだひっこししていませんよ",
+    "いえまだひっこしをしていません",
+    "いえまだひっこしをしていませんよ",
+    "いえまだ引越ししていません",
+    "いえまだ引越ししていませんよ",
+    "いえまだ引越しをしていません",
+    "いえまだ引越しをしていませんよ",
+    "いえまだ引越をしていません",
+    "いえまだ引越をしていませんよ",
+    "いいえまだです。まだ引っ越ししていません",
+    "いいえまだです。まだ引っ越ししていませんよ",
+    "いいえまだです。まだ引っ越しをしていません",
+    "いいえまだです。まだ引っ越しをしていませんよ",
+    "いいえまだです。まだひっこししていません",
+    "いいえまだです。まだひっこししていませんよ",
+    "いいえまだです。まだひっこしをしていません",
+    "いいえまだです。まだひっこしをしていませんよ",
+    "いいえまだです。まだ引越ししていません",
+    "いいえまだです。まだ引越ししていませんよ",
+    "いいえまだです。まだ引越しをしていません",
+    "いいえまだです。まだ引越しをしていませんよ",
+    "いいえまだです。まだ引越をしていません",
+    "いいえまだです。まだ引越をしていませんよ",
+    "いえまだです。まだ引っ越ししていません",
+    "いえまだです。まだ引っ越ししていませんよ",
+    "いえまだです。まだ引っ越しをしていません",
+    "いえまだです。まだ引っ越しをしていませんよ",
+    "いえまだです。まだひっこししていません",
+    "いえまだです。まだひっこししていませんよ",
+    "いえまだです。まだひっこしをしていません",
+    "いえまだです。まだひっこしをしていませんよ",
+    "いえまだです。まだ引越ししていません",
+    "いえまだです。まだ引越ししていませんよ",
+    "いえまだです。まだ引越しをしていません",
+    "いえまだです。まだ引越しをしていませんよ",
+    "いえまだです。まだ引越をしていません",
+    "いえまだです。まだ引越をしていませんよ"
    ],
    "mistakes": [
     {
@@ -1277,7 +1352,7 @@
    "id": "l22-e12",
    "part": "B",
    "type": "input",
-   "instruction": "Dis à Mme Satō que tu habites à la campagne.",
+   "instruction": "Dis à Mme Satō que tu habites à la campagne, avec {住|す}む.",
    "because": "{田舎|いなか}に, puis {住|す}んでいます.",
    "accepted": [
     "私は今田舎に住んでいますよ",

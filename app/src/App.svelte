@@ -14,13 +14,14 @@
   import Serie from "./ecrans/Serie.svelte";
   import Themes from "./ecrans/Themes.svelte";
   import { charge, chargeTout, panne, paquet, pret } from "./lib/chargement.svelte.ts";
-  import { fiches, histoires, kanas, lecons, phrases, tests } from "./lib/contenu.ts";
+  import { fiches, histoires, kanas, lecons, phrases, sons, tests } from "./lib/contenu.ts";
   import Barre from "./lib/Barre.svelte";
   import { etat, ui } from "./lib/etat.svelte.ts";
   import FicheMot from "./lib/FicheMot.svelte";
   import FichePhrase from "./lib/FichePhrase.svelte";
   import { lumiere } from "./lib/lumiere.svelte.ts";
   import { ETAPES, route, type Etape } from "./lib/route.svelte.ts";
+  import Sons from "./ecrans/Sons.svelte";
   import Test from "./ecrans/Test.svelte";
   import TableKana from "./lib/TableKana.svelte";
 
@@ -28,7 +29,7 @@
   const demande = $derived(ecran === "lecon" ? lecons.find((l) => l.id === a)?.id : undefined);
   const lecon = $derived(demande ? paquet(demande)?.lecon : undefined);
   /** Les autres pages piochent dans toutes les leçons. */
-  const attend = $derived(demande ? !lecon : ["revisions", "kana", "ecriture", "ecoute", "mots", "reglages", "test", "histoire"].includes(ecran ?? "") && !pret());
+  const attend = $derived(demande ? !lecon : ["revisions", "kana", "ecriture", "ecoute", "mots", "reglages", "test", "histoire", "sons"].includes(ecran ?? "") && !pret());
   const cherche = () => (demande ? charge(demande) : chargeTout()).catch(() => {});
   $effect(() => { if (attend) cherche(); });
   const etape = $derived<Etape>(ETAPES.find((e) => e.id === b)?.id ?? "scene");
@@ -56,6 +57,7 @@
   {:else if ecran === "kana"}<Kana />
   {:else if ecran === "ecriture"}<EcritureLibre signe={a} />
   {:else if ecran === "ecoute"}<Ecoute />
+  {:else if ecran === "sons" && sons.some((s) => s.id === a)}{#key a}<Sons id={a!} />{/key}
   {:else if ecran === "test" && a && tests[a]}{#key a}<Test id={a} />{/key}
   {:else if ecran === "histoire" && histoires.some((h) => h.id === a)}{#key a}<Histoire id={a!} />{/key}
   {:else if ecran === "mots" && a === "apprendre"}<Themes theme={b} />

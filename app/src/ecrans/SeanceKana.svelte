@@ -4,6 +4,7 @@
   import Barre from "../lib/Barre.svelte";
   import { fiches, kanas } from "../lib/contenu.ts";
   import Ecouter from "../lib/Ecouter.svelte";
+  import LigneMot from "../lib/LigneMot.svelte";
   import { etat } from "../lib/etat.svelte.ts";
   import { aTracer, difference, ecriture, leurresSigne, voixKana } from "../lib/kana.ts";
   import { va } from "../lib/route.svelte.ts";
@@ -138,7 +139,7 @@
           <ul class="options">{#each q.entre as f}<li><button data-mot={f.id} class={["option", choix && (f.id === q.lit.id ? "juste" : f.id === choix && "faux")]} disabled={!!choix} onclick={() => (choix = f.id)}><span class="ja" lang="ja">{f.kana[0]}</span></button></li>{/each}</ul>
           {#if choix}
             <div class="retour" aria-live="polite"><p>{#if choix === q.lit.id}<strong class="oui">Oui.</strong>{:else}<strong class="non">Non.</strong> Écoute les deux à la suite.{/if}</p>
-              {#each q.entre as f}<p class="ligne"><span class="ja" lang="ja">{f.kana[0]}</span><span>{f.fr.join("\u00a0; ")}</span><Ecouter id={`mot:${f.id}`} quoi={f.kana[0]!} lent /></p>{/each}
+              <ul>{#each q.entre as f}<LigneMot {f} />{/each}</ul>
             </div>
           {/if}
         {:else}
@@ -176,7 +177,7 @@
   .signes .actif { background: var(--mot); color: var(--papier); } .signes .juste { background: var(--juste-fond); } .signes .faux { background: var(--faux-fond); }
   .enorme { font-size: 6rem; line-height: 1.3; text-align: center; } .mot { font-size: clamp(2.4rem, 13vw, 4rem); }
   .sens { font-size: 1.4rem; font-weight: 700; text-align: center; }
-  .retour, .compare { display: grid; gap: 8px; } .compare p, .ligne { display: flex; align-items: center; gap: 12px; } .compare .ja, .ligne .ja { font-size: 1.6rem; white-space: nowrap; } .compare p > :global(:last-child), .ligne > :global(:last-child) { margin-left: auto; }
+  .retour, .compare { display: grid; gap: 8px; } .compare p { display: flex; align-items: center; gap: 12px; } .compare .ja { font-size: 1.6rem; white-space: nowrap; } .compare p > :global(:last-child) { margin-left: auto; }
   .options .ja { font-size: 1.6rem; }
   .pied { display: grid; padding-top: 16px; } .pied .lien { text-align: center; }
   .deux { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }

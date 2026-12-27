@@ -230,7 +230,7 @@ test("dictée : la cause de l'erreur est nommée, la séance va au bout", async 
   for (let i = 1; i < lecon.dialogue.length; i++) await bouton(page, "Suite").click();
   await bouton(page, "Le récap").click();
   await page.goto("#/ecoute");
-  await bouton(page, "Commencer").click();
+  await bouton(page, "Commencer la dictée").click();
   const champ = page.getByLabel("Ce que tu entends");
   await champ.fill("はじめましてゆっきです");
   await bouton(page, "Vérifier").click();
@@ -249,6 +249,28 @@ test("dictée : la cause de l'erreur est nommée, la séance va au bout", async 
   }
   await expect(page.getByText("0 sur 8 sans écart")).toBeVisible();
   expect(await dehors(page)).toEqual([]);
+});
+
+test("sons proches : une erreur fait réécouter les deux mots, et revient à la série suivante @affichage", async ({ page }) => {
+  await page.goto("#/ecoute");
+  await page.getByRole("button", { name: /^Le petit っ/ }).click();
+  await bouton(page, "Commencer").click();
+  const total = 8;
+  let rate = "";
+  for (let i = 1; i <= total; i++) {
+    await expect(page.getByText(`Mot ${i} sur ${total}`)).toBeVisible();
+    const dit = (await page.locator("[data-dit]").getAttribute("data-dit"))!;
+    if (i === 1) rate = dit;
+    await page.locator(i === 1 ? `.option:not([data-mot="${dit}"])` : `.option[data-mot="${dit}"]`).click();
+    await expect(page.locator(".retour")).toContainText(i === 1 ? "Non." : "Oui.");
+    await expect(page.locator(".retour li")).toHaveCount(2);
+    expect(await dehors(page)).toEqual([]);
+    await bouton(page, "Suite").click();
+  }
+  await expect(page.getByRole("heading", { name: `${total - 1} sur ${total} du premier coup` })).toBeVisible();
+  await page.getByRole("button", { name: "Tous les exercices d'écoute" }).click();
+  await expect(page.getByRole("button", { name: /^Le petit っ/ })).toContainText("3 sur 4");
+  expect(rate).not.toBe("");
 });
 
 test("une erreur est expliquée, une réponse inconnue n'est pas déclarée fausse", async ({ page }) => {

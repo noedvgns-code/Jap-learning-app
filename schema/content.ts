@@ -50,6 +50,15 @@ export const Kana = z.strictObject({
 });
 export type Kana = z.infer<typeof Kana>;
 
+/** Paires de vrais mots qu'un seul son sépare. Le premier mot porte le son difficile, le second ne l'a pas. */
+export const SoundFamily = z.strictObject({
+  id: z.enum(["longue", "petit-tsu", "n", "h", "tsu"]),
+  title: text,
+  text,
+  pairs: z.array(z.tuple([wordId, wordId])).min(4),
+});
+export type SoundFamily = z.infer<typeof SoundFamily>;
+
 export const Sentence = z.strictObject({
   id: slug,
   seg: z.array(Segment).min(1),

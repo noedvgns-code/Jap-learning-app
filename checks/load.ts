@@ -33,6 +33,7 @@ export function loadContent(): Input {
     stories: dossier("content/stories"),
     vocabulary: read("content/vocabulaire.json") as unknown[],
     kana: read("content/kana.json"),
+    sounds: read("content/sons.json"),
     themes: (read("content/themes.json") as { id: string }[]).map((t) => t.id),
     programme: z.array(ProgrammeLesson).parse(read("content/programme.json")),
     grammar: loadGrammar(),

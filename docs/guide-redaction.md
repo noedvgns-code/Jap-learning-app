@@ -88,6 +88,11 @@ Aucune faute de japonais bloquante à la relecture finale, mais des dialogues à
 33. **Le jeu de rôle s'enchaîne** : relis-le d'une traite, sans les énoncés. La réplique de l'élève doit appeler la suivante.
 34. **Deux phrases différentes n'ont pas la même traduction**, et la même phrase se traduit partout pareil.
 35. **Les contrôles ne connaissent que ce qu'on leur a appris.** S'ils refusent un mot juste, change le mot ou signale-le ; ne contourne pas.
+36. **Rien qui touche à la santé ne se présente comme sûr.** Une phrase apprise ne protège pas d'une allergie : dis-le en tête, avec le bon réflexe (fiche écrite, vérification en cuisine, renoncer au moindre doute).
+37. **L'élève ne lance pas une forme qu'on lui dit seulement de reconnaître.** 〜てはいけません se lit sur un panneau ou sort de la bouche d'un responsable, pas de la sienne.
+38. **お devant ce qui touche à l'autre** (お名前, お友達, お会計) : sans lui, une question polie devient sèche. À partir de L22, il s'écrit en segment à part devant un mot connu.
+39. **Le compteur ne change pas en route** : si la vendeuse compte en 本, la réponse aussi.
+40. **La vie des personnages est fixée par les leçons** (Léo a vingt ans et est en deuxième année, Mme Satō est sa voisine) : cherche avant d'inventer un détail.
 
 ## Petites histoires
 
@@ -97,6 +102,7 @@ Référence : `content/stories/H06.json`. Champs : `after` (la leçon après laq
 - **Une vraie petite histoire** : une habitude, un accroc, une chute. Pas une description, pas une leçon de morale. Ce qui arrive se comprend par le texte, pas par la traduction.
 - La chute repose sur le japonais (un nom, un mot à deux sens, une réponse inattendue) quand c'est naturel.
 - 3 ou 4 questions en français, en choix : ce qui se passe, pourquoi, puis une réplique à trouver. Chaque mauvaise réponse part d'une vraie confusion de lecture et l'explique.
+- Un mot écrit en kana qui a un jumeau de même son (はし) : signale-le, son accent se règle à la main.
 - は pour ce dont on parle déjà, が pour ce qui apparaît : c'est la première faute à chercher dans un récit.
 
 ## Vocabulaire et grammaire

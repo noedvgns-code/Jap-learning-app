@@ -44,7 +44,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-biiru-ga",
@@ -86,7 +86,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-nado",
@@ -157,7 +157,7 @@
    "shows": [
     "ya-nado"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-shimashou",
@@ -215,7 +215,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-sumimasen",
@@ -247,7 +247,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-chuumon",
@@ -327,7 +327,7 @@
     "compteurs",
     "quantite-avant-verbe"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-kanpai",
@@ -349,7 +349,7 @@
     "author": "bunbuku"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-oishii",
@@ -391,7 +391,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-futari",
@@ -423,7 +423,7 @@
    "shows": [
     "compteurs"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -460,7 +460,7 @@
     "compteurs",
     "quantite-avant-verbe"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -500,7 +500,7 @@
    "shows": [
     "ya-nado"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "ken"
   },
   {
@@ -535,7 +535,7 @@
     "author": "bunbuku"
    },
    "shows": [],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -573,19 +573,12 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending",
+   "review": "ok",
    "speaker": "ken"
   },
   {
    "id": "l19-osake-futatsu",
    "seg": [
-    {
-     "t": "じゃ",
-     "w": "1005900"
-    },
-    {
-     "t": "、"
-    },
     {
      "t": "すみません",
      "w": "1295060"
@@ -618,7 +611,7 @@
      "t": "。"
     }
    ],
-   "fr": "Alors… excusez-moi, deux verres de ce saké, s'il vous plaît.",
+   "fr": "Excusez-moi, deux verres de ce saké, s'il vous plaît.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -627,7 +620,7 @@
     "compteurs",
     "quantite-avant-verbe"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -668,7 +661,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending",
+   "review": "ok",
    "speaker": "ken"
   },
   {
@@ -712,7 +705,7 @@
    "shows": [
     "ya-nado"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   }
  ],
@@ -754,8 +747,8 @@
   {
    "grammar": "compteurs",
    "title": "Compter : 〜つ, 〜{人|にん}, 〜{本|ほん}",
-   "body": "Pour compter, le japonais ajoute au nombre un mot qui dépend de ce qu'on compte. Trois suffisent pour commencer. 〜つ compte les objets et les portions, jusqu'à neuf : {一つ|ひとつ}, {二つ|ふたつ}, {三つ|みっつ}, {四つ|よっつ}, {五つ|いつつ}, {六つ|むっつ}, {七つ|ななつ}, {八つ|やっつ}, {九つ|ここのつ}. À dix, on dit {十|とお}, et pour demander combien, いくつ. 〜{人|にん} compte les gens : {一人|ひとり}, {二人|ふたり}, puis {三人|さんにん}, {四人|よにん} ; combien : {何人|なんにん}. 〜{本|ほん} compte les choses longues et minces, comme une bouteille ou une brochette. Sa lecture change avec le nombre : {一本|いっぽん}, {二本|にほん}, {三本|さんぼん}, {四本|よんほん}, {五本|ごほん}, {六本|ろっぽん} ; combien : {何本|なんぼん}.",
-   "trap": "{一つ|ひとつ} ne se lit pas いちつ, ni {一人|ひとり} いちにん. {四人|よにん} se lit よにん, sans ん après よ. Et le kanji des personnes change de lecture : après un nombre, にん ({三人|さんにん}) ; après un pays, じん (フランス{人|じん}). Au restaurant, 〜つ suffit le plus souvent, même pour ce qui a un compteur à lui.",
+   "body": "Pour compter, le japonais ajoute au nombre un mot qui dépend de ce qu'on compte. Trois suffisent pour commencer. 〜つ compte les objets et les portions, jusqu'à neuf : {一つ|ひとつ}, {二つ|ふたつ}, {三つ|みっつ}, {四つ|よっつ}, {五つ|いつつ}, {六つ|むっつ}, {七つ|ななつ}, {八つ|やっつ}, {九つ|ここのつ}. À dix, on dit {十|とお}, et pour demander combien, いくつ. 〜{人|にん} compte les gens. {一人|ひとり} et {二人|ふたり} ont une lecture à part ; à partir de trois, on dit にん : {三人|さんにん}, {四人|よにん}. Combien : {何人|なんにん}. 〜{本|ほん} compte les choses longues et minces, comme une bouteille ou une brochette. Sa lecture change avec le nombre : {一本|いっぽん}, {二本|にほん}, {三本|さんぼん}, {四本|よんほん}, {五本|ごほん}, {六本|ろっぽん}, {七本|ななほん}, {八本|はっぽん}, {九本|きゅうほん}, {十本|じゅっぽん} ; combien : {何本|なんぼん}.",
+   "trap": "{一つ|ひとつ} ne se lit pas いちつ, ni {一人|ひとり} いちにん. {四人|よにん} se lit よにん, sans ん après よ. Et le kanji des personnes change de lecture : à partir de trois, にん ({三人|さんにん}) ; après un pays, じん (フランス{人|じん}). Au restaurant, 〜つ suffit le plus souvent, même pour ce qui a un compteur à lui.",
    "register": "Les compteurs ne changent pas avec la politesse. À l'entrée d'un restaurant, on te demandera souvent {何名様|なんめいさま}ですか : c'est « combien de personnes ? » en plus poli. Réponds simplement par le nombre de personnes : {二人|ふたり}です.",
    "examples": [
     "l19-futari",
@@ -790,7 +783,7 @@
    "title": "Des exemples, pas toute la liste : や et など",
    "body": "や relie des noms, comme と, mais laisse la liste ouverte : {焼き鳥|やきとり}や{刺身|さしみ}, « des brochettes, du sashimi, entre autres ». など, placé après le dernier nom, le souligne : {焼き鳥|やきとり}や{刺身|さしみ}など. La particule de la phrase vient ensuite : などがおいしいです.",
    "trap": "と donne la liste complète, や donne des exemples. {日本酒|にほんしゅ}とワイン, c'est ces deux-là ; {日本酒|にほんしゅ}やワイン laisse entendre qu'il y a autre chose. Et や relie des noms : il ne sert pas à enchaîner deux actions.",
-   "register": "や et など se disent comme ils s'écrivent. Dans la conversation familière, など est souvent remplacé par なんか.",
+   "register": "や et など sont corrects à l'oral, mais un peu soignés. Entre amis, on entend surtout とか : {焼き鳥|やきとり}とか{刺身|さしみ}とか.",
    "examples": [
     "l19-nado",
     "l19-nihonshu",
@@ -888,9 +881,9 @@
      "correct": true
     },
     {
-     "text": "に",
+     "text": "で",
      "correct": false,
-     "why": "に indique un moment ou une direction : il ne fait pas une liste."
+     "why": "で marque le lieu ou le moyen d'une action : il ne relie pas deux noms dans une liste."
     }
    ]
   },
@@ -1092,7 +1085,7 @@
    "part": "B",
    "type": "input",
    "instruction": "Commande au serveur trois brochettes. Compte-les avec 本.",
-   "because": "{焼き鳥|やきとり}を{三本|さんぼん}ください. 三 fait passer 本 à ぼん.",
+   "because": "{焼き鳥|やきとり}を{三本|さんぼん}ください. 三 fait passer 本 à ぼん. {三本|さんぼん}の{焼き鳥|やきとり} se comprend aussi, mais pour commander on met d'ordinaire la quantité après を.",
    "accepted": [
     "焼き鳥を三本ください",
     "焼き鳥を三本下さい",
@@ -1421,8 +1414,8 @@
    "id": "l19-r1",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Ken vient de dire qu'il y a aussi du saké et du vin. La carte sous les yeux, demande-lui lequel il conseille.",
-   "because": "おすすめはどれですか : « lequel conseillez-vous ? ». どれ choisit parmi des choses qu'on a sous les yeux ou qu'on vient de citer.",
+   "instruction": "La carte sous les yeux, avec plusieurs boissons, demande à Ken laquelle il conseille.",
+   "because": "おすすめはどれですか : « lequel conseillez-vous ? ». どれ, parce que la carte propose plusieurs choses, trois ou plus. Entre deux seulement, on dirait どちら.",
    "sentence": "l19-osusume",
    "options": [
     {
@@ -1450,17 +1443,17 @@
    "sentence": "l19-osake-futatsu",
    "options": [
     {
-     "text": "じゃ、すみません、このお酒を二人ください。",
+     "text": "すみません、このお酒を二人ください。",
      "correct": false,
      "why": "{二人|ふたり} compte des personnes."
     },
     {
-     "text": "じゃ、すみません、このお酒は二つありますか。",
+     "text": "すみません、このお酒は二つありますか。",
      "correct": false,
      "why": "Tu demandes s'il y en a deux, sans rien commander."
     },
     {
-     "text": "じゃ、すみません、このお酒を二つください。",
+     "text": "すみません、このお酒を二つください。",
      "correct": true
     }
    ]
@@ -1517,6 +1510,10 @@
    "exercise": "l19-r3",
    "speaker": "leo",
    "sentence": "l19-sashimi-ya"
+  },
+  {
+   "speaker": "ken",
+   "sentence": "l19-sumimasen"
   }
  ]
 }

@@ -2,13 +2,14 @@
   /** Dictée sur les phrases des leçons déjà ouvertes, puis répétition à voix haute. */
   import * as wanakana from "wanakana";
   import Barre from "../lib/Barre.svelte";
-  import { audio, lecons, paquets, phrases } from "../lib/contenu.ts";
+  import { audio, lecons, paquets, phrases, sons } from "../lib/contenu.ts";
   import { choisit, corrige } from "../lib/dictee.ts";
   import { etat } from "../lib/etat.svelte.ts";
   import Icone from "../lib/Icone.svelte";
   import Phrase from "../lib/Phrase.svelte";
   import { va } from "../lib/route.svelte.ts";
   import { joue, prepare, son } from "../lib/son.svelte.ts";
+  import { sues } from "../lib/sons.ts";
   import Voix from "../lib/Voix.svelte";
 
   const PAR_SEANCE = 8;
@@ -43,16 +44,25 @@
   $effect(() => { if (resultat) { retour?.focus({ preventScroll: true }); retour?.scrollIntoView({ block: "nearest" }); } });
 </script>
 
+{#snippet proches()}
+  <h2>Sons proches</h2>
+  <p>Deux vrais mots, un seul son d'écart. Tu en entends un : lequel ?</p>
+  <ul class="familles">{#each sons as f (f.id)}{const n = $derived(sues(f, etat.journal))}<li><button onclick={() => va(`sons/${f.id}`)}><strong>{f.title}</strong><small class={{ oui: n === f.pairs.length }}>{#if n === f.pairs.length}<Icone nom="coche" taille={18} />{:else if n}{n} sur {f.pairs.length}{:else}{f.pairs.length} paires{/if}</small><Icone nom="droite" taille={20} /></button></li>{/each}</ul>
+{/snippet}
+
 <Barre titre="Écouter" />
 <main>
   {#if !ouvertes.length}
+    {@render proches()}
+    <h2>Dictée</h2>
     <p>La dictée reprend les phrases des scènes que tu as déjà vues. Va d'abord au bout d'une scène.</p>
-    <button class="bouton" onclick={() => va("")}>Choisir une leçon</button>
+    <button class="bouton second" onclick={() => va("")}>Choisir une leçon</button>
   {:else if !liste.length}
     <h2>Dictée</h2>
     <p>Tu entends une phrase que tu connais, tu l'écris en kana. L'app te montre ce que ton oreille a manqué : une voyelle longue, un petit っ, un ん.</p>
     <p class="discret">{parPhrase.size} phrases disponibles, {Math.min(PAR_SEANCE, parPhrase.size)} par séance, environ 5 min.</p>
-    <button class="bouton" onclick={commence}>Commencer</button>
+    <button class="bouton" onclick={commence}>Commencer la dictée</button>
+    {@render proches()}
   {:else if phrase}
     <p class="discret">Phrase {n + 1} sur {liste.length}</p>
     <div class="ecoute"><button class="bouton second" aria-pressed={son.en === `phrase:${id}`} onclick={() => joue(`phrase:${id}`)}><Icone nom="son" /> Écouter</button><button class="bouton second" onclick={() => joue(`phrase:${id}`, true)}><Icone nom="lent" taille={26} /> Lentement</button></div>
@@ -93,6 +103,7 @@
   .pas { font-size: 1.5rem; line-height: 1.7; overflow-wrap: anywhere; }
   .ecart { background: var(--faux-fond); border-radius: 6px; padding: 0 3px; margin: 0 1px; }
   s { color: var(--encre-2); font-size: 0.8em; } b { color: var(--faux); text-decoration: underline; text-underline-offset: 0.25em; }
-  li { padding-left: 14px; border-left: 4px solid var(--trait); } li + li { margin-top: 8px; }
+  .familles button { width: 100%; min-height: 56px; display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 10px; text-align: left; border-bottom: 2px dotted var(--trait); } .familles strong { font-size: 1.15rem; } .familles small { font-size: 1rem; color: var(--encre-2); } .familles .oui { color: var(--juste); }
+  .retour li { padding-left: 14px; border-left: 4px solid var(--trait); } .retour li + li { margin-top: 8px; }
   .phrase { padding: 4px 0 4px 14px; border-left: 4px solid var(--trait); } .jp { font-size: 1.3rem; line-height: 1.9; }
 </style>
