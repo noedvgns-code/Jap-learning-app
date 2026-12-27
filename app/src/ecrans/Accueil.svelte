@@ -67,6 +67,7 @@
         <button onclick={() => va("mots")}><Icone nom="liste" /> Mots</button>
         <button onclick={() => va("reglages")}><Icone nom="reglages" /> Réglages</button>
       </nav>
+      {#if etat.appris.size || etat.etapes.size}<button class="test progres" onclick={() => va("progres")}><Icone nom="progres" /><span><strong>Où tu en es</strong><small>Ce que tu sais, ce qui revient bientôt, ce qui résiste</small></span></button>{/if}
 
       <section class="parcours">
         <h2>Toutes les leçons</h2>
@@ -114,7 +115,7 @@
   .lecon .bouton { width: 100%; }
   .tour { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 14px 0; margin-top: 12px; border-top: 2px dotted var(--trait); }
   .tour h2 { font-size: 1.2rem; }
-  nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin: 8px 0 30px; }
+  nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin: 8px 0 14px; }
   nav button { min-height: 66px; display: grid; justify-items: center; align-content: center; gap: 2px; color: var(--mot); font-weight: 500; border-radius: 14px 18px 15px 20px; background: var(--papier-2); }
   article { padding: 12px 0; } article + article { border-top: 2px dotted var(--trait); }
   h3 { font: inherit; }
@@ -127,9 +128,10 @@
   img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin-bottom: 4px; border-radius: 9px 13px 8px 14px / 12px 8px 13px 9px; }
   li strong { font-size: 1.12rem; line-height: 1.2; }
   li small { display: flex; align-items: center; gap: 4px; } li small.oui { color: var(--juste); }
-  .test { width: 100%; display: flex; align-items: center; gap: 12px; margin: 16px 0 6px; padding: 12px 16px; text-align: left; color: var(--mot); background: var(--papier-2); border-radius: 14px 18px 15px 20px; } .test small { display: block; }
+  .test { width: 100%; display: flex; align-items: center; gap: 12px; margin: 16px 0 6px; padding: 12px 16px; text-align: left; color: var(--mot); background: var(--papier-2); border-radius: 14px 18px 15px 20px; } .test small { display: block; } .test.progres { margin: 0; }
   h4 { font-size: 1.1rem; margin-top: 12px; }
   .sait li { display: flex; gap: 8px; align-items: baseline; margin: 4px 0; }
+  .parcours { margin-top: 30px; }
   .venir { margin-top: 28px; padding-top: 18px; border-top: 2px dotted var(--trait); }
   dl { display: grid; gap: 12px; margin-top: 10px; } dt { font-weight: 700; } dd { color: var(--encre-2); line-height: 1.35; }
   .vide { padding: 24px; }

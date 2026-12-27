@@ -1,6 +1,6 @@
 # Avancement
 
-**Pilote validé par l'utilisateur. Production autorisée. Les modules 1 à 4 (leçons 1 à 24), les tests des modules 1 et 2, six petites histoires, les séances de kana, les sons proches, le vocabulaire par thème et le dictionnaire complet sont en ligne.** Suite : tests des modules 3 et 4, module 5, jeux de rôle à embranchements, progression, bilans de niveau.
+**Pilote validé par l'utilisateur. Production autorisée. Les modules 1 à 4 (leçons 1 à 24), les tests des modules 1 et 2, six petites histoires, les séances de kana, les sons proches, le vocabulaire par thème et le dictionnaire complet sont en ligne.** Suite : tests des modules 3 et 4, module 5, jeux de rôle à embranchements, bilans de niveau.
 
 **Questions à l'utilisateur : dans `questions.md`, jamais dans la conversation.** Il répond quand il peut ; on avance avec le choix par défaut écrit sous chaque question.
 
@@ -17,6 +17,7 @@
 - **Séances de kana** (écran « Lire et écrire les kana », `content/kana.json`) : 9 séances. Chaque signe s'entend, se lit, puis s'écrit de mémoire (les 92 signes simples) ; viennent ensuite de vrais mots et des paires à l'oreille. Les signes sus rejoignent les révisions. Contrôles K01 à K04 (`checks/kana.ts`).
 - **Petites histoires** (`content/stories/`, six publiées, écran `Histoire`) : tout est connu à la leçon `after`, sauf quelques mots annoncés. Lecture suivie, français passage par passage, questions, mots nouveaux ajoutables aux révisions. L'accueil dit combien de mots l'élève connaît déjà. Contrôles H01 à H03. Règles d'écriture : `docs/guide-redaction.md`.
 - **Sons proches** (« Écouter », `content/sons.json`, écran `Sons`) : 44 paires de vrais mots en cinq familles (voyelle longue, っ, ん, h, つ et す). On entend un mot, on choisit entre deux ; un mot manqué revient à la série suivante. Contrôles P01 et P02 : la paire ne diffère que par le son annoncé.
+- **Où tu en es** (écran `Progres`, calculs dans `app/src/lib/progres.ts`) : mots, kana, kanji et formes, solides ou en cours ; révisions des sept prochains jours ; ce qui a été oublié au moins deux fois ; leçons où un quart des dernières réponses étaient fausses. Aucun point, aucune série.
 - **Moteur en place** : choix, réponse écrite, remise en ordre, compréhension orale, jeu de rôle, écriture au doigt, révisions FSRS, export et import.
 - **Moteur à faire** : tests de niveau et de placement, jeux de rôle à embranchements, synchronisation.
 - **Décors** : les 21 lieux sont dessinés, 4 plans, moins de 400 Ko par format.

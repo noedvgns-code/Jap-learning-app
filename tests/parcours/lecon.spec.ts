@@ -251,6 +251,33 @@ test("dictée : la cause de l'erreur est nommée, la séance va au bout", async 
   expect(await dehors(page)).toEqual([]);
 });
 
+test("où tu en es : ce qui tient, la semaine, ce qui résiste, les leçons à reprendre @affichage", async ({ page }) => {
+  const J = 86400e3, T = Date.now() - 60 * J;
+  let n = 0;
+  const ev = (jours: number, x: object) => ({ id: `parcours-${++n}`, d: "essai", t: Math.round(T + jours * J) + n, ...x });
+  const mots = [...new Set(lecon.sentences.flatMap((s) => s.seg.flatMap((g) => g.w ?? [])))];
+  const journal = [
+    ev(0, { k: "apprend", lecon: "L01" }),
+    ...[0, 1, 4, 12, 35].map((j) => ev(j, { k: "revue", carte: `mot:${mots[0]}:lire`, note: 3 })),
+    ...[3, 3, 1, 3, 1, 3].map((note, i) => ev(i * 5, { k: "revue", carte: `mot:${mots[1]}:lire`, note })),
+    ...["l01-e1", "l01-e2", "l01-e3"].map((exercice) => ev(1, { k: "exercice", exercice, juste: false })),
+  ];
+  await page.goto("#/progres");
+  await expect(page.getByText("Rien à montrer encore")).toBeVisible();
+  await page.goto("#/reglages");
+  await page.locator('input[type="file"]').setInputFiles({ name: "s.json", mimeType: "application/json", buffer: Buffer.from(JSON.stringify({ app: "japonais", version: 1, journal })) });
+  await expect(page.getByText("entrées ajoutées")).toBeVisible();
+  await page.goto("#/");
+  await page.getByRole("button", { name: /^Où tu en es/ }).click();
+  await expect(page.getByText("1 solide, 1 en cours")).toBeVisible();
+  await expect(page.locator(".semaine li")).toHaveCount(7);
+  await expect(page.locator(".tenaces button")).toHaveCount(1);
+  expect((await page.locator(".tenaces .ja").boundingBox())!.height).toBeLessThan(60);
+  expect(await dehors(page)).toEqual([]);
+  await page.getByRole("button", { name: /3 erreurs sur 3/ }).click();
+  await expect(page).toHaveURL(/lecon\/L01\/recap$/);
+});
+
 test("sons proches : une erreur fait réécouter les deux mots, et revient à la série suivante @affichage", async ({ page }) => {
   await page.goto("#/ecoute");
   await page.getByRole("button", { name: /^Le petit っ/ }).click();

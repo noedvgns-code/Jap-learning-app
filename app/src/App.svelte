@@ -9,6 +9,7 @@
   import Lecon from "./ecrans/Lecon.svelte";
   import Hasard from "./ecrans/Hasard.svelte";
   import Mots from "./ecrans/Mots.svelte";
+  import Progres from "./ecrans/Progres.svelte";
   import Reglages from "./ecrans/Reglages.svelte";
   import Revisions from "./ecrans/Revisions.svelte";
   import Serie from "./ecrans/Serie.svelte";
@@ -29,7 +30,7 @@
   const demande = $derived(ecran === "lecon" ? lecons.find((l) => l.id === a)?.id : undefined);
   const lecon = $derived(demande ? paquet(demande)?.lecon : undefined);
   /** Les autres pages piochent dans toutes les leçons. */
-  const attend = $derived(demande ? !lecon : ["revisions", "kana", "ecriture", "ecoute", "mots", "reglages", "test", "histoire", "sons"].includes(ecran ?? "") && !pret());
+  const attend = $derived(demande ? !lecon : ["revisions", "kana", "ecriture", "ecoute", "mots", "reglages", "test", "histoire", "sons", "progres"].includes(ecran ?? "") && !pret());
   const cherche = () => (demande ? charge(demande) : chargeTout()).catch(() => {});
   $effect(() => { if (attend) cherche(); });
   const etape = $derived<Etape>(ETAPES.find((e) => e.id === b)?.id ?? "scene");
@@ -56,6 +57,7 @@
   {:else if ecran === "kana" && kanas.sessions.some((s) => s.id === a)}{#key a}<SeanceKana id={a!} />{/key}
   {:else if ecran === "kana"}<Kana />
   {:else if ecran === "ecriture"}<EcritureLibre signe={a} />
+  {:else if ecran === "progres"}<Progres />
   {:else if ecran === "ecoute"}<Ecoute />
   {:else if ecran === "sons" && sons.some((s) => s.id === a)}{#key a}<Sons id={a!} />{/key}
   {:else if ecran === "test" && a && tests[a]}{#key a}<Test id={a} />{/key}
