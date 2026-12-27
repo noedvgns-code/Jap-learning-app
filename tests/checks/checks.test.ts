@@ -2,8 +2,8 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { runChecks } from "../../checks/checks.ts";
 import { analyse } from "../../checks/load.ts";
 import type { Analysis, Input } from "../../checks/types.ts";
-import type { Lesson, ModuleTest } from "../../schema/content.ts";
-import { validInput, withTest } from "./fixture.ts";
+import type { Lesson, ModuleTest, Scenario, Story } from "../../schema/content.ts";
+import { validInput, withStories, withTest } from "./fixture.ts";
 
 type Edit = (lesson: Lesson, input: Input) => void;
 const sentence = (l: Lesson, id: string) => l.sentences.find((s) => s.id === id)!;
@@ -104,6 +104,33 @@ const MODULE: [string, string, (t: ModuleTest, input: Input) => void][] = [
   ["voix absente", "A01", (_, i) => { i.audio = i.audio.filter((a) => a.id !== "phrase:m9-tomodachi"); }],
   ["mauvaise réponse sans explication", "E03", (t) => { const e = t.questions[0]!.exercise; if (e.type === "choice") delete e.options[1]!.why; }],
 ];
+/** Erreurs dans une histoire ou un jeu de rôle ; la première ligne n'en contient aucune. */
+const SUITES: [string, string, (h: Story, s: Scenario, input: Input) => void][] = [
+  ["histoire et jeu de rôle justes", "", () => {}],
+  ["histoire de forme fausse", "S01", (h) => { h.id = "h1"; }],
+  ["jeu de rôle de forme fausse", "S01", (_, s) => { delete (s as Partial<Scenario>).role; }],
+  ["leçon d'attache inconnue", "I01", (h) => { h.after = "L99"; }],
+  ["publiée avant sa leçon", "H01", (h) => { h.after = "L38"; }],
+  ["mot nouveau non annoncé", "V01", (h) => { h.news = []; }],
+  ["mot annoncé mais déjà vu", "H01", (h) => { h.news.push("1540170"); }],
+  ["mot annoncé jamais employé", "H01", (h) => { h.sentences.pop(); }],
+  ["mot nouveau sans traduction", "H01", (_h, _s, i) => { i.mots.delete("1358340"); }],
+  ["deux mots nouveaux dans une phrase", "H01", (h, _, i) => { i.programme.find((p) => p.id === "L01")!.words = i.programme[0]!.words.filter((w) => w !== "1277450"); i.programme.find((p) => p.id === "L40")!.words.push("1277450"); i.mots.set("1277450", { kanji: ["好き"], kana: ["すき"], usually_kana: false, fr: ["aimé"] }); h.news.push("1277450"); }],
+  ["trop peu de questions", "H01", (h) => { h.questions.pop(); }],
+  ["voix du mot nouveau absente", "A01", (_h, _s, i) => { i.audio.pop(); }],
+  ["phrase d'histoire sans relecture", "R01", (h) => { h.sentences[0]!.review = "pending"; }],
+  ["phrase écrite deux fois dans l'histoire", "I02", (h) => { h.sentences.push({ ...structuredClone(h.sentences[0]!), id: "h01-copie" }); }],
+  ["kanji sans lecture dans la note d'un choix", "F04", (_, s) => { s.steps[0]!.choices![0]!.note = "On dit 先生."; }],
+  ["étape inconnue", "J01", (_, s) => { s.steps[0]!.choices![0]!.next = "nulle-part"; }],
+  ["étape jamais atteinte", "J01", (_, s) => { s.steps[0]!.choices![0]!.next = "fin-b"; }],
+  ["conversation qui tourne en rond", "J01", (_, s) => { const { end: _fin, ...e } = s.steps[1]!; s.steps[1] = { ...e, choices: [{ sentence: "s01-ami", next: "debut", note: "x" }, { sentence: "s01-etudiant", next: "fin-b", note: "x" }] }; }],
+  ["étape sans suite ni fin", "J01", (_, s) => { delete s.steps[1]!.end; }],
+  ["un seul choix", "J01", (_, s) => { s.steps[0]!.choices!.pop(); }],
+  ["phrase jamais dite", "J01", (_, s) => { s.steps[0]!.lines[0]!.sentence = "s01-ami"; for (const e of s.steps) e.lines[0]!.sentence = "s01-ami"; }],
+  ["réplique inconnue", "I01", (_, s) => { s.steps[1]!.lines[0]!.sentence = "s01-rien"; }],
+  ["une phrase, deux voix", "A04", (_, s) => { s.steps[1]!.lines.unshift({ speaker: "yuki", sentence: "s01-ami" }); }],
+];
+const buildSuite = (edit: (typeof SUITES)[number][2]) => { const input = withStories(); edit(input.stories[0] as Story, input.scenarios[0] as Scenario, input); return input; };
 const buildTest = (edit: (typeof MODULE)[number][2]) => { const input = withTest(); edit(input.tests[0] as ModuleTest, input); return input; };
 
 const build = (edit: Edit) => {
@@ -111,7 +138,7 @@ const build = (edit: Edit) => {
   edit(input.lessons[0] as Lesson, input);
   return input;
 };
-const inputs = [() => {}, ...ERRORS.map((e) => e[2]), ...FINE.map((e) => e[1])].map(build).concat(MODULE.map((e) => buildTest(e[2])));
+const inputs = [() => {}, ...ERRORS.map((e) => e[2]), ...FINE.map((e) => e[1])].map(build).concat(MODULE.map((e) => buildTest(e[2])), SUITES.map((e) => buildSuite(e[2])));
 let codes: string[][];
 
 beforeAll(() => {
@@ -143,6 +170,14 @@ describe("tests de module", () => {
   const debut = 1 + ERRORS.length + FINE.length;
   it("un test juste passe sans aucun problème", () => expect(codes[debut]).toEqual([]));
   it.each(MODULE.slice(1).map(([label, code], i) => [label, code, debut + 1 + i] as const))("%s → %s", (_, code, i) => {
+    expect(codes[i]!.map((c) => c.slice(0, 3))).toContain(code);
+  });
+});
+
+describe("histoires et jeux de rôle", () => {
+  const debut = 1 + ERRORS.length + FINE.length + MODULE.length;
+  it("ce qui est juste passe sans aucun problème", () => expect(codes[debut]).toEqual([]));
+  it.each(SUITES.slice(1).map(([label, code], i) => [label, code, debut + 1 + i] as const))("%s → %s", (_, code, i) => {
     expect(codes[i]!.map((c) => c.slice(0, 3))).toContain(code);
   });
 });

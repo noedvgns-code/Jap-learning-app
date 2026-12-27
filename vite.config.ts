@@ -5,8 +5,8 @@ import { svelte } from "@sveltejs/vite-plugin-svelte";
 import { defineConfig, type Plugin } from "vite";
 import { generateSW } from "workbox-build";
 import { z } from "zod";
-import type { Paquet, PaquetTest, Sommaire, Vocabulaire } from "./schema/paquet.ts";
-import { Kana, Lesson, ModuleTest, Place, ProgrammeLesson, Speaker, unitOf, VocabularyWord } from "./schema/content.ts";
+import type { Paquet, PaquetSuite, PaquetTest, Sommaire, Vocabulaire } from "./schema/paquet.ts";
+import { Kana, Lesson, ModuleTest, Place, ProgrammeLesson, Scenario, Speaker, Story, unitOf, unitOfScenario, unitOfStory, VocabularyWord } from "./schema/content.ts";
 import { annote, lexiqueDe, surTextes } from "./schema/lectures.ts";
 
 const ici = import.meta.dirname;
@@ -22,7 +22,7 @@ const typoTout = <T>(v: T): T => JSON.parse(JSON.stringify(v), (_, x: unknown) =
  * Rassemble le contenu des leçons publiées, et rien d'autre : un sommaire léger, lu à l'ouverture,
  * et un paquet complet par leçon. BROUILLONS=1 montre aussi les leçons pas encore relues, pour les essais.
  */
-export function assemble(brouillons: boolean): { sommaire: Sommaire; paquets: Record<string, Paquet>; tests: Record<string, PaquetTest>; vocabulaire: Vocabulaire } {
+export function assemble(brouillons: boolean): { sommaire: Sommaire; paquets: Record<string, Paquet>; tests: Record<string, PaquetTest>; suites: Record<string, PaquetSuite>; vocabulaire: Vocabulaire } {
   interface Mot { id: string; pos: string[]; kanji: string[]; kana: string[]; usually_kana: boolean; fr: string[]; fr_source: "jmdict" | "generated" | null; level: string | null }
   const publiees = lis<string[]>("content/published.json");
   const lecons = readdirSync(join(ici, "content/lessons")).sort().filter((f) => brouillons || publiees.includes(f.replace(".json", ""))).map((f) => typoTout(Lesson.parse(lis(`content/lessons/${f}`))));
@@ -73,6 +73,23 @@ export function assemble(brouillons: boolean): { sommaire: Sommaire; paquets: Re
     const exercises = surTextes(u, (x) => annote(x, lexique)).exercises, lettres = JSON.stringify([t.questions, t.sentences]);
     return [t.id, { test: { ...t, questions: t.questions.map((q, i) => ({ ...q, exercise: exercises[i]! })) }, audio: sons(t.sentences.map((s) => `phrase:${s.id}`)), lexique: lexique.filter(([e]) => lettres.includes(e)) } satisfies PaquetTest];
   }));
+  const suites: Record<string, PaquetSuite> = {}, annonces: Sommaire["suites"] = [];
+  const dossier = (d: string) => (existsSync(join(ici, `content/${d}`)) ? readdirSync(join(ici, `content/${d}`)).sort() : []).filter((f) => brouillons || publiees.includes(f.replace(".json", ""))).map((f) => typoTout(lis(`content/${d}/${f}`)));
+  for (const s of [...dossier("histoires").map((x) => Story.parse(x)), ...dossier("scenarios").map((x) => Scenario.parse(x))]) {
+    const histoire = "questions" in s ? s : null, u = histoire ? unitOfStory(histoire) : unitOfScenario(s as Scenario), fin = rang.get(s.after)!, news = u.news ?? [];
+    const lexique = lexiqueDe([...lecons.filter((x) => rang.get(x.id)! <= fin), u], [...news.map((w) => mots.get(w)!), ...programme.slice(0, fin + 1).reverse().flatMap((p) => p.words.map((w) => mots.get(w)!))]);
+    const a = surTextes(u, (t) => annote(t, lexique)), t = a.textes!, lettres = JSON.stringify([a.exercises, s.sentences]);
+    const commun = {
+      fiches: Object.fromEntries(news.map((id) => { const { kanji, kana, usually_kana, fr, fr_source, level } = mots.get(id)!; return [id, { id, kanji, kana, usually_kana, fr: fr.map(typo), fr_source, level }]; })),
+      audio: sons([...s.sentences.map((x) => `phrase:${x.id}`), ...news.map((w) => `mot:${w}`)]), lexique: lexique.filter(([e]) => lettres.includes(e)),
+    };
+    suites[s.id] = histoire ? { ...commun, histoire: { ...histoire, intro: t["intro"]!, able: t["able"]!, questions: a.exercises } }
+      : { ...commun, jeu: { ...(s as Scenario), intro: t["intro"]!, able: t["able"]!, steps: (s as Scenario).steps.map((e) => ({ ...e, ...(e.end && { end: t[`${e.id}/end`]! }), ...(e.choices && { choices: e.choices.map((c, i) => ({ ...c, note: t[`${e.id}/${i}`]! })) }) })) } };
+    for (const w of news) connus.add(w);
+    lieux[s.place] ??= Place.parse(lis(`content/places/${s.place}.json`));
+    annonces.push({ id: s.id, genre: histoire ? "histoire" : "jeu", module: programme[fin]!.module, title: s.title, place: s.place, after: s.after, intro: s.intro, mots: [...new Set(s.sentences.flatMap((x) => x.seg.flatMap((g) => g.w ?? [])))] });
+  }
+  annonces.sort((x, y) => rang.get(x.after)! - rang.get(y.after)! || (x.id < y.id ? -1 : 1));
   const vocabulaire: Vocabulaire = { mots: {}, fiches: {}, phrases: [], audio: {} };
   const rangMot = new Map([...new Set(programme.flatMap((p) => p.words))].map((w, i) => [w, i]));
   const fiches = z.array(VocabularyWord).parse(lis("content/vocabulaire.json")).filter((v) => v.review === "ok" || (brouillons && v.review === "pending"));
@@ -96,12 +113,13 @@ export function assemble(brouillons: boolean): { sommaire: Sommaire; paquets: Re
       lecons: apercus, modules, lieux, themes,
       kana: { ...seances, sessions: seances.sessions.filter((s) => s.review === "ok" || (brouillons && s.review === "pending")) },
       tests: Object.fromEntries(Object.values(tests).map(({ test: t }) => [t.id, { place: t.place, questions: Object.fromEntries(t.questions.map((q) => [q.exercise.id, q.lesson])) }])),
+      suites: annonces,
       ajoutables: [...connus].filter((w) => !apercus.some((a) => a.bases.includes(`mot:${w}`))),
       aEcrire: [...aEcrire].filter((k) => apercus.some((a) => a.bases.includes(`kanji:${k}`))).join(""),
       traces: Object.fromEntries(kana), audio: sons([...son.keys()].filter((k) => k.startsWith("kana:"))),
       personnages: z.record(z.string(), Speaker).parse(lis("content/speakers.json")),
     },
-    paquets, tests, vocabulaire,
+    paquets, tests, suites, vocabulaire,
   };
 }
 
@@ -115,8 +133,8 @@ function contenu(): Plugin {
     resolveId: (s) => (s === nom ? id : undefined),
     load(s) {
       if (s !== id) return;
-      const { sommaire, paquets, tests, vocabulaire } = assemble(process.env["BROUILLONS"] === "1");
-      const urls = Object.entries({ ...paquets, ...tests, vocabulaire }).map(([n, p]) => {
+      const { sommaire, paquets, tests, suites, vocabulaire } = assemble(process.env["BROUILLONS"] === "1");
+      const urls = Object.entries({ ...paquets, ...tests, ...suites, vocabulaire }).map(([n, p]) => {
         const source = JSON.stringify(p);
         return `${JSON.stringify(n)}: ${construit ? `import.meta.ROLLUP_FILE_URL_${this.emitFile({ type: "asset", name: `lecon-${n}.json`, source })}` : JSON.stringify(`data:application/json;base64,${Buffer.from(source).toString("base64")}`)}`;
       });

@@ -64,7 +64,9 @@ def main() -> None:
     pin = "--pin" in sys.argv
     sources = load_sources()
     every = pin or "--all" in sys.argv
-    names = [n for n, s in sources.items() if every or not s.get("volatile")]
+    # « voix » ne prend que les sources dont le nom commence ainsi : le moteur de synthèse, inutile sinon.
+    voulues = tuple(a for a in sys.argv[1:] if not a.startswith("--"))
+    names = [n for n, s in sources.items() if (n.startswith(voulues) if voulues else every or not s.get("volatile"))]
     with ThreadPoolExecutor(6) as ex:
         paths = dict(zip(names, ex.map(lambda n: fetch(n, pin), names)))
     if pin:
