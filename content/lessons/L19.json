@@ -579,6 +579,23 @@
      "t": "。"
     },
     {
+     "t": "ワイン",
+     "w": "1148850"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "一本",
+     "r": "いっぽん"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "、"
+    },
+    {
      "t": "焼き鳥",
      "r": "やきとり",
      "w": "1605410"
@@ -592,6 +609,9 @@
     },
     {
      "t": "と"
+    },
+    {
+     "t": "、"
     },
     {
      "t": "刺身",
@@ -614,7 +634,7 @@
      "t": "。"
     }
    ],
-   "fr": "Excusez-moi ! Trois brochettes et une assiette de sashimi, s'il vous plaît.",
+   "fr": "Excusez-moi ! Une bouteille de vin, trois brochettes et une assiette de sashimi, s'il vous plaît.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -768,7 +788,7 @@
    "grammar": "compteurs",
    "title": "Compter : 〜つ, 〜人, 〜本",
    "body": "D'ordinaire, pour dire combien, le japonais ajoute au nombre un compteur, choisi selon ce qu'on compte. 〜つ sert pour les objets et les plats en général : {一つ|ひとつ}, {二つ|ふたつ}, {三つ|みっつ}, {四つ|よっつ}, {五つ|いつつ}, {六つ|むっつ}, {七つ|ななつ}, {八つ|やっつ}, {九つ|ここのつ}. Pour dix, on dit {十|とお}, sans つ. « Combien ? » se dit いくつ. 〜{本|ほん} sert pour ce qui est long et mince, comme une bouteille ou une brochette, et son premier son change selon le nombre : {一本|いっぽん}, {二本|にほん}, {三本|さんぼん}, {四本|よんほん}, {五本|ごほん}, {六本|ろっぽん}, {七本|ななほん}, {八本|はっぽん}, {九本|きゅうほん}, {十本|じゅっぽん} ; « combien ? » : {何本|なんぼん}. 〜{人|にん} compte les gens : {一人|ひとり}, {二人|ふたり}, puis {三人|さんにん}, {四人|よにん}, {五人|ごにん} ; « combien ? » : {何人|なんにん}.",
-   "trap": "{一人|ひとり} et {二人|ふたり} ne suivent pas le modèle des autres : pour compter des gens, on ne dit pas « いちにん » ni « ににん ». {四人|よにん} se dit avec よ, pas よん. Les gens ne se comptent pas avec 〜つ. Et 〜{本|ほん} n'a ici rien à voir avec « livre » : ビールを{一本|いっぽん}, c'est une bouteille de bière.",
+   "trap": "{一人|ひとり} et {二人|ふたり} ne suivent pas le modèle des autres : pour compter des gens, on ne dit pas « いちにん » ni « ににん ». {四人|よにん} se dit avec よ, pas よん. Les gens ne se comptent pas avec 〜つ. Et 〜{本|ほん} n'a ici rien à voir avec « livre » : ビールを{一本|いっぽん}, c'est une bouteille (ou une canette) de bière.",
    "register": "Ces compteurs ne changent pas avec la politesse. Un verre plein se compte avec 〜{杯|はい}, que tu verras à la leçon 24 : ビールを{一杯|いっぱい}, « un verre de bière ». Le verre lui-même, l'objet, reste avec 〜つ : コップを{二つ|ふたつ}. En commandant, ビールを{二つ|ふたつ}ください se dit aussi couramment : 〜{本|ほん} n'est donc pas la seule façon de compter des bières. À l'entrée, on te demandera souvent {何名様|なんめいさま}ですか, « vous êtes combien ? » en très poli ; réponds simplement {二人|ふたり}です.",
    "examples": [
     "l19-futari",
@@ -801,7 +821,7 @@
   {
    "grammar": "ya-nado",
    "title": "Donner des exemples : や et など",
-   "body": "や relie des noms qu'on cite comme exemples : {刺身|さしみ}や{焼き鳥|やきとり}, « du sashimi, des brochettes… », et peut-être autre chose. Pour un troisième nom, on répète や. など se place après le dernier nom et dit « et ce genre de choses ». La particule du groupe (を, が) vient après など : {焼き鳥|やきとり}や{枝豆|えだまめ}などを{食|た}べましょう. や et など vont souvent ensemble, mais や peut se passer de など.",
+   "body": "や relie des noms qu'on cite comme exemples : {刺身|さしみ}や{焼き鳥|やきとり}, « du sashimi, des brochettes… », et peut-être autre chose. Pour un troisième nom, on peut répéter や. など se place après le dernier nom et dit « et ce genre de choses ». La particule du groupe (を, が) vient après など : {焼き鳥|やきとり}や{枝豆|えだまめ}などを{食|た}べましょう. や et など vont souvent ensemble, mais や peut se passer de など.",
    "trap": "と, vu à la leçon 6, présente la liste comme complète : ビールとワイン, ce sont ces deux-là. や laisse la liste ouverte. Pour une commande précise, emploie と avec les quantités : avec や, la personne qui sert ne saurait pas quoi apporter. や relie des noms, pas des verbes ni des phrases.",
    "register": "や et など conviennent à une conversation polie comme à l'écrit. Dans la conversation, on entend aussi souvent とか à la place de や.",
    "examples": [
@@ -872,26 +892,26 @@
    "id": "l19-e2",
    "part": "A",
    "type": "choice",
-   "instruction": "Au personnel, demande deux assiettes.",
-   "because": "La chose, を, puis la quantité : お皿を{二つ|ふたつ}. 〜つ passe pour une assiette ; il existe aussi un compteur pour les objets plats, 〜{枚|まい}.",
+   "instruction": "Au personnel, demande deux verres vides.",
+   "because": "La chose, を, puis la quantité : コップを{二つ|ふたつ}. Le verre, comme objet, se compte avec 〜つ.",
    "options": [
     {
-     "text": "お皿を{二本|にほん}ください。",
+     "text": "コップを{二本|にほん}ください。",
      "correct": false,
-     "why": "〜{本|ほん} compte ce qui est long et mince. Une assiette ne l'est pas."
+     "why": "〜{本|ほん} compte ce qui est long et mince, comme une bouteille. Un verre se compte avec 〜つ."
     },
     {
-     "text": "{二つ|ふたつ}をお皿ください。",
+     "text": "{二つ|ふたつ}をコップください。",
      "correct": false,
-     "why": "を suit la chose demandée, お皿 ; la quantité vient après."
+     "why": "を suit la chose demandée, コップ ; la quantité vient après."
     },
     {
-     "text": "お皿を{二人|ふたり}ください。",
+     "text": "コップを{二人|ふたり}ください。",
      "correct": false,
      "why": "〜{人|にん} compte les gens : cela demanderait deux personnes."
     },
     {
-     "text": "お皿を{二つ|ふたつ}ください。",
+     "text": "コップを{二つ|ふたつ}ください。",
      "correct": true
     }
    ]
@@ -1029,11 +1049,11 @@
    "id": "l19-e8",
    "part": "B",
    "type": "order",
-   "instruction": "Commande une bouteille de vin et trois verres. Commence par le vin et place chaque quantité après を.",
+   "instruction": "Commande une bouteille de bière et trois verres. Commence par la bière et place chaque quantité après を.",
    "because": "Deux groupes « chose + を + quantité », reliés par と, puis ください.",
    "pieces": [
     "{三つ|みっつ}",
-    "ワインを",
+    "ビールを",
     "と",
     "ください",
     "コップを",
@@ -1041,7 +1061,7 @@
    ],
    "accepted": [
     [
-     "ワインを",
+     "ビールを",
      "{一本|いっぽん}",
      "と",
      "コップを",
@@ -1052,7 +1072,7 @@
    "mistakes": [
     {
      "order": [
-      "ワインを",
+      "ビールを",
       "{三つ|みっつ}",
       "と",
       "コップを",
@@ -1064,7 +1084,7 @@
     {
      "order": [
       "{一本|いっぽん}",
-      "ワインを",
+      "ビールを",
       "と",
       "{三つ|みっつ}",
       "コップを",
@@ -1200,6 +1220,10 @@
    ],
    "mistakes": [
     {
+     "text": "二名様です",
+     "why": "{様|さま} honore les autres : on ne le dit pas de soi. Réponds {二人|ふたり}です."
+    },
+    {
      "text": "二つです",
      "why": "〜つ compte des objets. Pour des gens : {二人|ふたり}."
     },
@@ -1244,7 +1268,7 @@
    "id": "l19-e12",
    "part": "B",
    "type": "choice",
-   "instruction": "Devant la carte, tu hésites. Demande au personnel quel plat il conseille.",
+   "instruction": "Le serveur est à ta table et tu hésites devant la carte. Demande-lui quel plat il conseille.",
    "because": "おすすめ, « recommandation » : {おすすめの料理|おすすめのりょうり}, « le plat conseillé ».",
    "sentence": "l19-osusume",
    "options": [
@@ -1316,22 +1340,22 @@
    "id": "l19-r3",
    "part": "jeu",
    "type": "choice",
-   "instruction": "Ken te laisse commander. Demande au personnel trois brochettes et une assiette de sashimi.",
-   "because": "Les brochettes avec 〜{本|ほん}, l'assiette de sashimi avec 〜つ, chaque quantité après sa chose.",
+   "instruction": "Ken te laisse commander. Demande au personnel une bouteille de vin, trois brochettes et une assiette de sashimi.",
+   "because": "La bouteille et les brochettes avec 〜{本|ほん}, l'assiette de sashimi avec 〜つ, chaque quantité après sa chose.",
    "sentence": "l19-sanbon",
    "options": [
     {
-     "text": "すみません。{焼き鳥|やきとり}を{一本|いっぽん}と{刺身|さしみ}を{三つ|みっつ}ください。",
+     "text": "すみません。ワインを{三本|さんぼん}と、{焼き鳥|やきとり}を{一本|いっぽん}と、{刺身|さしみ}を{一つ|ひとつ}ください。",
      "correct": false,
-     "why": "Les quantités sont échangées : cela demande une brochette et trois sashimis."
+     "why": "Deux quantités sont échangées : cela demande trois bouteilles de vin et une seule brochette."
     },
     {
-     "text": "すみません。{焼き鳥|やきとり}を{三本|さんぼん}と{刺身|さしみ}を{一本|いっぽん}ください。",
+     "text": "すみません。ワインを{一本|いっぽん}と、{焼き鳥|やきとり}を{三本|さんぼん}と、{刺身|さしみ}を{一本|いっぽん}ください。",
      "correct": false,
      "why": "Une assiette de sashimi n'est pas un objet long : on la compte avec {一つ|ひとつ}."
     },
     {
-     "text": "すみません。焼き鳥を三本と刺身を一つください。",
+     "text": "すみません。ワインを一本と、焼き鳥を三本と、刺身を一つください。",
      "correct": true
     }
    ]

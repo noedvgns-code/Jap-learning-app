@@ -81,6 +81,23 @@ Aucune faute de japonais bloquante à la relecture finale, mais des dialogues à
 29. **Dis ce que la forme ne fait pas** quand le français pousse à l'erreur : ます n'est pas « en train de ».
 30. **何 se lit なに devant を, が, に, も.** Le contrôle F06 refuse なん.
 
+## Vérités apprises sur le module 4
+
+Aucune faute de japonais bloquante à la première relecture, mais des explications trop sûres d'elles et des scènes qui se contredisent.
+
+31. **La consigne n'est pas une source.** « Maladroit envers un aîné », « sonne comme un reproche » : même si la consigne le souffle, sans page qui le dise, la nuance sort, et l'exercice qui compte faux sur cette seule base aussi.
+32. **Relis la scène avec une montre.** こんにちは puis « avez-vous déjà dîné ? » ne tiennent pas ensemble.
+33. **Un mot compté d'une façon l'est partout.** Si la leçon commande des brochettes avec 〜本, l'explication ne dit pas もう一つ.
+34. **Réagis avant de changer de sujet** : そうですか, いいですね. C'est le défaut le plus fréquent du jeu de rôle.
+35. **« 〜てください » n'est pas une question.** Traduis « répétez, s'il vous plaît », pas « vous pouvez répéter ? », sinon l'élève croit poser une question.
+36. **« Ne marche que pour… » se vérifie sur toute la conjugaison** : remplacer ます par て marche pour le groupe 2, mais aussi pour 話します et します.
+
+## Histoires et jeux de rôle à embranchements
+
+- **Histoire** (`content/histoires/`, schéma `Story`) : 8 à 12 phrases, une situation, un imprévu, une fin. Un seul mot nouveau par phrase, annoncé dans `news` (contrôle H01). Au moins trois questions de compréhension en français.
+- **Jeu de rôle** (`content/scenarios/`, schéma `Scenario`) : chaque réponse proposée est juste et polie, elle change seulement la suite. Relis chaque chemin du début à la fin. Le contrôle J01 refuse une étape perdue, une boucle ou une fin unique.
+- Même parcours de relecture qu'une leçon, avec `npm run relecture -- H01 dossier`.
+
 ## Vocabulaire et grammaire
 
 Seulement ce que `cherche -- lecon` liste comme déjà vu ou nouveau. **Emploie en contexte autant de mots nouveaux que le naturel le permet**, au moins un tiers ; les autres vivent dans leurs fiches et les révisions. Ne tords jamais une phrase pour caser un mot. Si une phrase naturelle demande une forme pas encore vue, change de phrase.

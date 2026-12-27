@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { expect, test as base, type Page } from "@playwright/test";
-import type { Exercise, Kana, Lesson, ModuleTest } from "../../schema/content.ts";
+import type { Exercise, Kana, Lesson, ModuleTest, Scenario, Story } from "../../schema/content.ts";
 import { sansMarques } from "../../schema/lectures.ts";
 import { points } from "../../app/src/lib/traits.ts";
 
@@ -174,6 +174,58 @@ for (const id of testsDeModule) test(`test du module ${id} : tout se répond, un
   await page.goto("#/");
   await deplie();
   await expect(sien.getByText(`Dernier résultat : ${bonnes.length} sur ${t.questions.length}`)).toBeVisible();
+});
+
+const suitesDe = <T extends { id: string }>(d: string) => (existsSync(`content/${d}`) ? readdirSync(`content/${d}`) : []).map((f) => lit<T>(`content/${d}/${f}`)).filter((x) => process.env.BROUILLONS || lit<string[]>("content/published.json").includes(x.id));
+
+for (const h of suitesDe<Story>("histoires")) test(`histoire ${h.id} : se lit phrase par phrase, chaque question accepte sa réponse @affichage`, async ({ page }) => {
+  await page.goto("");
+  await page.getByRole("button", { name: `Lire : ${h.title}` }).click();
+  await bouton(page, "Commencer").click();
+  for (const [i, x] of h.sentences.entries()) {
+    await expect(page.locator(".recit li")).toHaveCount(i + 1);
+    expect(nu((await page.locator(".recit li").nth(i).locator(".jp").evaluate((e) => { const c = e.cloneNode(true) as Element; c.querySelectorAll("rt").forEach((r) => r.remove()); return c.textContent!; })))).toBe(nu(x.seg.map((g) => g.t).join("")));
+    expect(await dehors(page)).toEqual([]);
+    await page.getByRole("button", { name: i + 1 < h.sentences.length ? "Phrase suivante" : /As-tu tout compris/ }).click();
+  }
+  for (const q of h.questions) await repond(page, q);
+  await expect(page.getByText(`${h.questions.length} réponses justes du premier coup sur ${h.questions.length}.`)).toBeVisible();
+  if (h.news.length) { await page.getByRole("button", { name: /à mes révisions/ }).click(); await expect(page.getByText("Dans tes révisions.")).toBeVisible(); }
+  await bouton(page, "Accueil").click();
+  await expect(page.getByRole("button", { name: `Lire : ${h.title}` })).toContainText("Déjà lue");
+});
+
+for (const s of suitesDe<Scenario>("scenarios")) test(`jeu de rôle ${s.id} : chaque réponse de chaque étape mène où elle doit, toutes les fins se voient @affichage`, async ({ page }) => {
+  test.setTimeout(120_000);
+  const etapes = new Map(s.steps.map((e) => [e.id, e])), texte = (id: string) => s.sentences.find((x) => x.id === id)!.seg.map((g) => g.t).join("");
+  // Assez de parcours pour prendre chaque réponse au moins une fois.
+  const prises = new Set<string>(), fins = new Set<string>(), total = s.steps.reduce((n, e) => n + (e.choices?.length ?? 0), 0);
+  await page.goto("");
+  await page.getByRole("button", { name: `Jouer : ${s.title}` }).click();
+  await bouton(page, "Commencer").click();
+  const vers = (id: string): boolean => !!etapes.get(id)!.choices?.some((c) => !prises.has(c.sentence + id) || vers(c.next));
+  while (prises.size < total) {
+    let e = s.steps[0]!;
+    for (;;) {
+      for (const [i, l] of e.lines.entries()) {
+        await expect.poll(async () => nu(await page.locator(".bulle .jp").evaluate((x) => { const c = x.cloneNode(true) as Element; c.querySelectorAll("rt").forEach((r) => r.remove()); return c.textContent!; }))).toBe(nu(texte(l.sentence)));
+        if (i < e.lines.length - 1) await bouton(page, "Suite").click();
+      }
+      expect(await dehors(page)).toEqual([]);
+      if (!e.choices) break;
+      const c = e.choices.find((x) => !prises.has(x.sentence + e.id)) ?? e.choices.find((x) => vers(x.next)) ?? e.choices[0]!;
+      prises.add(c.sentence + e.id);
+      await touche(page, ".option", texte(c.sentence));
+      await expect(page.locator(".note")).toBeVisible();
+      await bouton(page, "Suite").click();
+      e = etapes.get(c.next)!;
+    }
+    fins.add(e.id);
+    await expect(page.getByRole("heading", { name: s.able })).toBeVisible();
+    if (prises.size < total) await bouton(page, "Rejouer autrement").click();
+  }
+  expect(fins.size).toBe(s.steps.filter((e) => e.end).length);
+  await expect(page.getByText("Tu as vu toutes les fins.")).toBeVisible();
 });
 
 test("un double appui sur « suite » n'enjambe pas une étape", async ({ page }) => {
