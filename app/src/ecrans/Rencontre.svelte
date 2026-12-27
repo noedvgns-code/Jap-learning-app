@@ -24,6 +24,8 @@
   let etape = $state.raw<Etape | null>(null);
   /** Répliques de l'étape déjà entendues. */
   let k = $state(0);
+  /** La dernière réplique a été lue : on peut montrer la fin. */
+  let clos = $state(false);
   let traduit = $state(false);
   let panneau = $state<HTMLElement>();
   const ici = $derived(dit.at(-1)), p = $derived(ici && phrases.get(ici.sentence)!);
@@ -31,7 +33,7 @@
   const note = $derived(ici?.note);
   const reste = $derived(etape !== null && k < etape.says.length);
   const choix = $derived(etape && !reste && !note ? (etape.choices ?? null) : null);
-  const fin = $derived(etape && !reste && !note ? (etape.end ?? null) : null);
+  const fin = $derived(clos ? (etape?.end ?? null) : null);
   const presents = $derived([...new Set([...(ici && ici.speaker !== j.role ? [ici.speaker] : dit.findLast((x) => x.speaker !== j.role) ? [dit.findLast((x) => x.speaker !== j.role)!.speaker] : []), j.role])]);
   const vues = $derived(fins.filter((f) => etat.etapes.has(`${id}/fin-${f}`)).length);
 
@@ -39,15 +41,15 @@
   function repart() { tick().then(() => { if (document.activeElement === document.body) panneau?.focus({ preventScroll: true }); panneau?.scrollTo(0, 0); }); }
   function parle(d: Dite) { dit = [...dit, d]; traduit = false; joue(`phrase:${d.sentence}`); repart(); }
   function entre(e: Etape) {
-    etape = e; k = 0;
+    etape = e; k = 0; clos = false;
     prepare([...e.says, ...(e.choices ?? [])].map((x) => `phrase:${x.sentence}`));
-    if (e.end) etat.note({ k: "etape", lecon: id, etape: `fin-${e.id}` });
-    if (e.says.length) suite(); else if (e.to) entre(etapes.get(e.to)!); else repart();
+    if (e.says.length || !e.choices) suite(); else repart();
   }
   function suite() {
     const e = etape!;
     if (k < e.says.length) { const d = e.says[k]!; k++; parle(d); }
     else if (e.to) entre(etapes.get(e.to)!);
+    else if (e.end) { clos = true; etat.note({ k: "etape", lecon: id, etape: `fin-${e.id}` }); repart(); }
   }
   function choisit(c: NonNullable<Etape["choices"]>[number]) { vers = c.to; parle({ speaker: j.role, sentence: c.sentence, note: c.note }); }
   let vers = "";
