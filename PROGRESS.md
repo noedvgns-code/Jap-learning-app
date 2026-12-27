@@ -1,21 +1,27 @@
 # Avancement
 
-**Pilote validé par l'utilisateur. Production autorisée. Les modules 1 à 3 (leçons 1 à 18), les tests des modules 1 et 2 et le dictionnaire complet sont en ligne.** Suite : test du module 3, module 4, et le moteur manquant (phase 3). Les questions en attente de l'utilisateur sont dans `questions.md`.
+**Pilote validé par l'utilisateur. Production autorisée.**
+
+- **En ligne (`main`)** : leçons 1 à 18, tests des modules 1 et 2, dictionnaire complet.
+- **Prêt sur la branche `claude/optimistic-turing-k725x6`, pas encore en ligne** : leçons 19 à 24 (module 4 entier), test du module 3, première histoire (H01), premier jeu de rôle à embranchements (S01), séances de kana, sons proches, test de placement. La mise en ligne attend une réponse dans `questions.md`.
+- **Suite** : test du module 4, puis module 5 (leçons 25 à 30), puis d'autres histoires et jeux de rôle.
 
 ## État
 
-- **Leçons** : 18 publiées sur 60. Chaque leçon a eu au moins deux relectures indépendantes, la seconde après corrections. Aucun natif n'a relu.
+- **Leçons** : 24 prêtes sur 60, dont 18 en ligne. Chaque leçon a eu au moins deux relectures indépendantes, la seconde après corrections. Aucun natif n'a relu.
 - **Accueil** : leçon à reprendre, révisions, outils, toutes les leçons par module, capacités acquises, modules en préparation.
-- **Contenu à la demande** : un sommaire à l'ouverture, un paquet par leçon. JavaScript de départ : 113 Ko compressés.
+- **Contenu à la demande** : un sommaire à l'ouverture, un paquet par leçon. JavaScript de départ : 156 Ko compressés (budget : 200).
 - **Dictée** (« Écouter ») : phrases des scènes déjà ouvertes, écart montré kana par kana, cause nommée (voyelle longue, っ, ん, particule). Puis répétition à voix haute : on s'enregistre et on compare à l'oreille, rien n'est gardé.
-- **Test de module** (`content/tests/M1.json` et `M2.json`, écran `Test`) : 18 questions sur des phrases nouvelles, 3 par leçon. Une seule réponse, aucun corrigé en route ; à la fin, corrigé et leçons à revoir. Une réponse inconnue de l'app se tranche par l'élève (« J'avais juste »). Sert aussi à sauter des leçons connues.
+- **Test de module** (`content/tests/M1.json` à `M3.json`, écran `Test`) : 18 questions sur des phrases nouvelles, 3 par leçon. Une seule réponse, aucun corrigé en route ; à la fin, corrigé et leçons à revoir. Une réponse inconnue de l'app se tranche par l'élève (« J'avais juste »). Sert aussi à sauter des leçons connues.
 - **Dictionnaire** (écran « Mots ») : tout JMdict, 219 543 entrées. Les 22 685 mots courants (0,7 Mo) à l'ouverture, le reste (6,7 Mo) sur demande, gardés hors ligne. 15 417 entrées en français, les autres en anglais, signalé. Fichiers produits par `npm run dictionnaire`, à relancer après `build_data.py` quand `french.json` change.
 - **Vocabulaire hors leçons** (écran « Mots ») : 1 677 mots en 26 thèmes (`content/themes.json`, `content/vocabulaire.json`), 1 561 avec une phrase de natif. Séries de 8 : découverte (mot, sens, exemple, voix), puis quatre exercices par mot (sens, oreille, retrouver le mot, le dire de mémoire). Un mot réussi rejoint les révisions comme ceux des leçons. Aussi : « Réviser au bon moment » (FSRS, mots seulement) et « Test au hasard » (tous, derniers, « Ceux que j'oublie », par leçon) ; une erreur fait revenir le mot plus tôt.
 - **Produire du vocabulaire** : `pipeline/exemples.py candidats dossier`, choix des phrases par agents (`res*.jsonl`), relecture (`corr*.jsonl`), `pipeline/exemples.py integre dossier`, seconde relecture, puis `review: ok`. Le japonais ne reste jamais dans une traduction (elle sert de question) : il passe dans `note`.
 - **Moteur en place** : choix, réponse écrite, remise en ordre, compréhension orale, jeu de rôle, écriture au doigt, révisions FSRS, export et import.
-- **Moteur à faire** : tests de niveau et de placement, histoires i+1, jeux de rôle à embranchements, séances kana, sons proches, synchronisation.
+- **Histoires** (`content/histoires/`, écran `Histoire`, route `#/histoire/H01`) : une phrase à la fois, au plus un mot nouveau par phrase, français caché, puis questions. Rattachées à une leçon, proposées dans son module sur l'accueil.
+- **Jeux de rôle à embranchements** (`content/scenarios/`, écran `JeuLibre`, route `#/jeu/S01`) : toutes les réponses sont justes, certaines changent la suite. S01 a 5 fins.
+- **Moteur à faire** : tests de niveau, synchronisation (phase 6).
 - **Décors** : 17 lieux dessinés sur 21 (en plus des 10 du départ : librairie, salon-de-the, plage, ruelle-izakaya, yatai, temple, festival), 4 plans, moins de 400 Ko par format.
-- **Audio** : 671 fichiers VOICEVOX Nemo, lecture contrôlée. Une question monte, un écho retombe (`content/accents.json`, « retombe »). **Aucun humain n'a vérifié l'intonation.**
+- **Audio** : 3 712 fichiers VOICEVOX Nemo (leçons, vocabulaire, kana), lecture contrôlée. Une question monte, un écho retombe (`content/accents.json`, « retombe »). **Aucun humain n'a vérifié l'intonation.**
 - **Tests** : unitaires (`npm test`, `npm run test:pipeline`), parcours simulés sur téléphone et iPad, où chaque leçon est jouée en entier (`npm run build`, puis `npm run parcours`).
 - **Site** : `.github/workflows/pages.yml` publie depuis `main`.
 
@@ -24,7 +30,7 @@
 1. `redacteur` : `docs/guide-redaction.md`, `npm run cherche`. Leçon, notes, traductions proposées.
 2. `npm run relecture -- Lxx dossier`, puis `relecteur-japonais` : exercices à l'aveugle, puis tout le reste.
 3. Le rédacteur corrige. Une seconde relecture, par un autre agent, porte sur la version corrigée.
-4. Le chef de projet relit, passe `review` à `ok`, lance `npm run audio`, `npm run police`, ajoute la leçon à `content/published.json`.
+4. Ce qui change après la seconde relecture est revu par un troisième agent. Le chef de projet relit, passe `review` à `ok`, lance `npm run audio`, `npm run police`, ajoute la leçon à `content/published.json`.
 
 Pour travailler sur une leçon non publiée : `BROUILLONS=1 npm run build`. Après un changement de texte : `npm run police`, sinon un test échoue.
 
@@ -34,7 +40,7 @@ Pour travailler sur une leçon non publiée : `BROUILLONS=1 npm run build`. Apr�
 - **Extraits** (`data/`) : 3 184 mots, 1 506 kanji, tracés des kana et des kanji (sauf 々), 115 061 phrases de natifs déclarés, dont 16 448 avec une traduction française.
 - **Programme** (`content/programme.json`, produit par script) : 60 leçons, 1 656 mots tous traduits, 300 kanji dont 100 à écrire, 168 points de grammaire. Le script refuse un mot introuvable, ambigu, doublé ou oublié.
 - **Grammaire** : 161 formes détectables, chacune avec au moins 2 phrases de natifs lues et vérifiées par un test. 7 points sans forme repérable. **Les explications ne sont pas écrites.**
-- **Contrôles** (`npm run verifier`) : 27 codes d'erreur, chacun prouvé par des erreurs volontaires, toutes attrapées ; une leçon juste passe sans alerte.
+- **Contrôles** (`npm run verifier`) : 29 codes d'erreur, chacun prouvé par des erreurs volontaires, toutes attrapées ; une leçon juste passe sans alerte.
 - **Automatisation** : contrôles à chaque envoi, vérification mensuelle de JMdict.
 
 ## Trouvé en route
@@ -62,6 +68,8 @@ Pour travailler sur une leçon non publiée : `BROUILLONS=1 npm run build`. Apr�
 | A01, A02, A04 | audio absent ; audio qui dit autre chose ; phrase dite par deux personnages |
 | W01 à W04 | vocabulaire : mot en double, inconnu ou sans traduction ; exemple qui ne contient pas le mot ; thème inconnu ; même phrase écrite de deux façons |
 | I01 à I03 | référence cassée ; doublon ; phrase Tatoeba modifiée ou mal créditée |
+| H01 | histoire publiée avant sa leçon ; deux mots nouveaux dans une phrase ; mot nouveau déjà vu, sans fiche ou jamais employé ; moins de trois questions |
+| J01 | jeu de rôle : étape inconnue ou jamais atteinte, conversation en boucle, choix unique ou en double, une seule fin, phrase jamais dite |
 | T01 | question hors du module ; moins de deux questions sur une leçon ; test publié avant ses leçons |
 | R01, X01 | contenu publié sans relecture ; exception devenue inutile |
 
@@ -71,6 +79,8 @@ Pour travailler sur une leçon non publiée : `BROUILLONS=1 npm run build`. Apr�
 - `content/forms.json` choisit l'écriture et la lecture montrées en premier (四 よん, 二十歳), parmi celles du dictionnaire.
 - Après un changement de `content/words-by-lesson.txt` ou `content/programme.txt` : `pipeline/programme.py`, puis `pipeline/build_data.py`. Après un changement de grammaire : `pipeline/grammar_evidence.py`.
 - Domaines ajoutés à l'environnement cloud : `www.edrdg.org`, `tatoeba.org`, `downloads.tatoeba.org`, `voicevox.hiroshiba.jp`, `noedvgns-code.github.io`, `imabi.org`, `guidetojapanese.org`, `www.tofugu.com`, `www.jpf.go.jp`.
+- `build_data.py` finit par `HashMismatch tatoeba-users` : Tatoeba a changé son export hebdomadaire. Les mots, kanji et tracés sont reconstruits avant cette étape ; les phrases versionnées restent celles d'avant. Contrôle d'empreinte laissé en place : mettre à jour les empreintes demande de revérifier les phrases citées.
+- `pipeline/fetch.py voix` installe les voix. `npm run audio` prend 1 à 2 minutes et ne refait que ce qui a changé.
 - VOICEVOX, combinaison qui marche : `voicevox_core` 0.17.1 (wheel Linux), `voicevox_onnxruntime` 1.23.2, modèles de `VOICEVOX/voicevox_vvm`, dictionnaire Open JTalk 1.11 de `r9y9/open_jtalk`. Le cœur 0.16.4 refuse les modèles actuels. Lecture imposée avec `create_audio_query_from_kana`.
 - L'API GitHub est refusée pour les dépôts tiers ; les téléchargements directs et `git clone` passent.
 

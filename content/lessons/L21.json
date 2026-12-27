@@ -54,7 +54,7 @@
    "shows": [
     "te-mo-ii"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l21-soto",
@@ -136,7 +136,7 @@
    "shows": [
     "te-wa-ikenai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l21-hairu",
@@ -186,7 +186,7 @@
    "shows": [
     "te-mo-ii"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l21-kutsu",
@@ -239,7 +239,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l21-kazari",
@@ -295,7 +295,7 @@
    "shows": [
     "te-mo-ii"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l21-chotto",
@@ -346,7 +346,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l21-suwaru",
@@ -402,7 +402,7 @@
    "shows": [
     "te-mo-ii"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l21-yasumu",
@@ -455,7 +455,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l21-yuumei",
@@ -514,7 +514,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l21-toire",
@@ -576,7 +576,7 @@
    "shows": [
     "te-mo-ii"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l21-boushi",
@@ -649,7 +649,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l21-niwa",
@@ -707,7 +707,7 @@
    "shows": [
     "te-mo-ii"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l21-dame",
@@ -772,7 +772,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l21-toranai",
@@ -810,7 +810,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l21-tabako",
@@ -855,7 +855,7 @@
    "shows": [
     "te-wa-ikenai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l21-heya",
@@ -902,7 +902,7 @@
    "shows": [
     "te-wa-ikenai"
    ],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "dialogue": [

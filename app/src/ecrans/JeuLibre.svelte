@@ -60,7 +60,7 @@
         {#if !e}
           <h2>{jeu.title}</h2>
           <p><Texte t={jeu.intro} /></p>
-          <p class="discret">Tu joues {personnages[jeu.role]!.name}. Aucune réponse n'est fausse : chacune mène ailleurs. {fins.length} fins possibles{#if vues}, {vues} déjà {vues > 1 ? "vues" : "vue"}{/if}.</p>
+          <p class="discret">Tu joues {personnages[jeu.role]!.name}. Aucune réponse n'est fausse, et certaines changent la suite. {fins.length} fins possibles{#if vues}, {vues} déjà {vues > 1 ? "vues" : "vue"}{/if}.</p>
           <button class="bouton" onclick={() => entre(jeu.steps[0]!.id)}>Commencer</button>
         {:else if dit}
           <p class="note"><Texte t={dit.note} /></p>
@@ -74,7 +74,7 @@
         {:else}
           <h2>{jeu.able}</h2>
           <p><Texte t={e.end!} /></p>
-          <p class="discret">{vues < fins.length ? `Tu as vu ${vues} ${vues > 1 ? "fins" : "fin"} sur ${fins.length}. Une autre réponse change la suite.` : "Tu as vu toutes les fins."}</p>
+          <p class="discret">{vues < fins.length ? `Tu as vu ${vues} ${vues > 1 ? "fins" : "fin"} sur ${fins.length}. D'autres réponses mènent à une autre fin.` : "Tu as vu toutes les fins."}</p>
           <button class="bouton" onclick={() => entre(jeu.steps[0]!.id)}>Rejouer autrement</button>
           <button class="bouton second" onclick={() => va("")}>Accueil</button>
         {/if}

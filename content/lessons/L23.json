@@ -73,7 +73,7 @@
    "shows": [
     "tai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l23-kakigoori",
@@ -133,7 +133,7 @@
    "shows": [
     "tai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l23-ikimashou",
@@ -188,7 +188,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l23-yukata",
@@ -267,7 +267,7 @@
    "shows": [
     "ga-hoshii"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l23-arigatou",
@@ -312,7 +312,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l23-hanabi",
@@ -372,7 +372,7 @@
    "shows": [
     "tai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l23-odoru",
@@ -466,7 +466,7 @@
    "shows": [
     "tsumori"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l23-chotto",
@@ -534,7 +534,7 @@
    "shows": [
     "tai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l23-kyou",
@@ -579,7 +579,7 @@
    "shows": [
     "tai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l23-taiko",
@@ -620,7 +620,7 @@
    "shows": [
     "tai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l23-nomimono",
@@ -682,7 +682,7 @@
    "shows": [
     "ga-hoshii"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l23-mizu",
@@ -717,7 +717,7 @@
    "shows": [
     "tai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l23-rainen",
@@ -779,7 +779,7 @@
    "shows": [
     "tsumori"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l23-kuru",
@@ -843,7 +843,7 @@
     "tsumori",
     "tai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l23-tanoshimi",
@@ -876,7 +876,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l23-hanami",
@@ -919,7 +919,7 @@
    "shows": [
     "tai"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -963,7 +963,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "dialogue": [

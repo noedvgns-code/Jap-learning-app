@@ -43,7 +43,7 @@
    "shows": [
     "sumimasen-arigatou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l20-nedan",
@@ -77,7 +77,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l20-mouichido",
@@ -122,7 +122,7 @@
     "te-kudasai",
     "mou-ichido"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l20-yakitori",
@@ -177,7 +177,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l20-ippon",
@@ -224,7 +224,7 @@
    "shows": [
     "te-kudasai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l20-yatai",
@@ -281,7 +281,7 @@
    "shows": [
     "sumimasen-arigatou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l20-hankachi",
@@ -335,7 +335,7 @@
    "shows": [
     "te-kudasai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l20-ee-douzo",
@@ -361,7 +361,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l20-orei",
@@ -389,7 +389,7 @@
    "shows": [
     "sumimasen-arigatou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l20-tetsudatte",
@@ -421,7 +421,7 @@
    "shows": [
     "te-kudasai"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -456,7 +456,7 @@
     "te-kudasai",
     "mou-ichido"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -476,7 +476,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l20-matte",
@@ -513,7 +513,7 @@
    "shows": [
     "te-kudasai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l20-iidesuyo",
@@ -545,7 +545,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l20-shio",
@@ -586,7 +586,7 @@
    "shows": [
     "te-kudasai"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l20-shio-douzo",
@@ -623,7 +623,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l20-doumo",
@@ -650,7 +650,7 @@
    "shows": [
     "sumimasen-arigatou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l20-hai-arigatou",
@@ -678,7 +678,7 @@
    "shows": [
     "sumimasen-arigatou"
    ],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "dialogue": [

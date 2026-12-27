@@ -53,7 +53,45 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
+  },
+  {
+   "id": "s01-kaimono",
+   "seg": [
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "買い物",
+     "r": "かいもの",
+     "w": "1589730"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Samedi, je vais faire des courses.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "ni-iku"
+   ],
+   "review": "ok"
   },
   {
    "id": "s01-doyou-baito",
@@ -99,7 +137,7 @@
      "t": "。"
     }
    ],
-   "fr": "J'ai mon petit boulot, alors samedi, je suis un peu pris.",
+   "fr": "J'ai mon job, alors samedi, je suis un peu pris.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -107,45 +145,7 @@
    "shows": [
     "kara-cause"
    ],
-   "review": "pending"
-  },
-  {
-   "id": "s01-kaimono",
-   "seg": [
-    {
-     "t": "土曜日",
-     "r": "どようび",
-     "w": "1445590"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "買い物",
-     "r": "かいもの",
-     "w": "1589730"
-    },
-    {
-     "t": "に"
-    },
-    {
-     "t": "行きます",
-     "r": "いきます",
-     "w": "1578850"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Samedi, je vais faire des courses.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "ni-iku"
-   ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "s01-sasoi",
@@ -206,7 +206,7 @@
    "shows": [
     "masen-ka"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "s01-zehi",
@@ -232,10 +232,10 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
-   "id": "s01-chotto",
+   "id": "s01-ami",
    "seg": [
     {
      "t": "すみません",
@@ -261,228 +261,48 @@
     },
     {
      "t": "。"
+    },
+    {
+     "t": "フランス",
+     "w": "1652680"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "友達",
+     "r": "ともだち",
+     "w": "1540170"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "来ます",
+     "r": "きます",
+     "w": "1547720"
+    },
+    {
+     "t": "。"
     }
    ],
-   "fr": "Désolé, dimanche, ça tombe mal…",
+   "fr": "Désolé, dimanche, ça tombe mal… J'ai un ami qui vient de France.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
-   "id": "s01-gozen-gogo",
+   "id": "s01-ja-eiga",
    "seg": [
     {
-     "t": "いい",
-     "w": "2820690"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "ね"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "午前",
-     "r": "ごぜん",
-     "w": "1269060"
-    },
-    {
-     "t": "と"
-    },
-    {
-     "t": "午後",
-     "r": "ごご",
-     "w": "1268990"
+     "t": "じゃ",
+     "w": "1005900"
     },
     {
      "t": "、"
-    },
-    {
-     "t": "どちら",
-     "w": "1189360"
-    },
-    {
-     "t": "が"
-    },
-    {
-     "t": "いい",
-     "w": "2820690"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Super. Le matin ou l'après-midi, qu'est-ce que tu préfères ?",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "to-et"
-   ],
-   "review": "pending"
-  },
-  {
-   "id": "s01-gogo",
-   "seg": [
-    {
-     "t": "午後",
-     "r": "ごご",
-     "w": "1268990"
-    },
-    {
-     "t": "の"
-    },
-    {
-     "t": "ほう",
-     "w": "1516930"
-    },
-    {
-     "t": "が"
-    },
-    {
-     "t": "いい",
-     "w": "2820690"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "午前",
-     "r": "ごぜん",
-     "w": "1269060"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "掃除",
-     "r": "そうじ",
-     "w": "1399790"
-    },
-    {
-     "t": "と"
-    },
-    {
-     "t": "洗濯",
-     "r": "せんたく",
-     "w": "1390980"
-    },
-    {
-     "t": "を"
-    },
-    {
-     "t": "します",
-     "w": "1157170"
-    },
-    {
-     "t": "から"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Plutôt l'après-midi. Le matin, je fais le ménage et la lessive.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "no-hou-ga",
-    "kara-cause"
-   ],
-   "review": "pending"
-  },
-  {
-   "id": "s01-gozen",
-   "seg": [
-    {
-     "t": "午前",
-     "r": "ごぜん",
-     "w": "1269060"
-    },
-    {
-     "t": "の"
-    },
-    {
-     "t": "ほう",
-     "w": "1516930"
-    },
-    {
-     "t": "が"
-    },
-    {
-     "t": "いい",
-     "w": "2820690"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "午後",
-     "r": "ごご",
-     "w": "1268990"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "宿題",
-     "r": "しゅくだい",
-     "w": "1337270"
-    },
-    {
-     "t": "を"
-    },
-    {
-     "t": "します",
-     "w": "1157170"
-    },
-    {
-     "t": "から"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Plutôt le matin. L'après-midi, je fais mes devoirs.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [
-    "no-hou-ga",
-    "kara-cause"
-   ],
-   "review": "pending"
-  },
-  {
-   "id": "s01-eiga-dou",
-   "seg": [
-    {
-     "t": "わかりました",
-     "w": "1606560"
-    },
-    {
-     "t": "。"
     },
     {
      "t": "映画",
@@ -506,13 +326,13 @@
      "t": "。"
     }
    ],
-   "fr": "D'accord. Un film, ça te dit ?",
+   "fr": "Alors, un film, ça te dit ?",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "s01-eiga-ikou",
@@ -564,7 +384,7 @@
     "ni-iku",
     "mashou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "s01-kouen",
@@ -671,31 +491,225 @@
     "masen-ka",
     "ni-iku"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
-   "id": "s01-eigakan",
+   "id": "s01-dochira",
    "seg": [
     {
-     "t": "映画館",
-     "r": "えいがかん",
-     "w": "1173750"
+     "t": "じゃ",
+     "w": "1005900"
     },
     {
-     "t": "は"
+     "t": "、"
     },
     {
-     "t": "駅",
-     "r": "えき",
-     "w": "1175140"
+     "t": "午前",
+     "r": "ごぜん",
+     "w": "1269060"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "午後",
+     "r": "ごご",
+     "w": "1268990"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "どちら",
+     "w": "1189360"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Alors, le matin ou l'après-midi, qu'est-ce que tu préfères ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "to-et"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "s01-gogo-asa",
+   "seg": [
+    {
+     "t": "午後",
+     "r": "ごご",
+     "w": "1268990"
     },
     {
      "t": "の"
     },
     {
-     "t": "近く",
-     "r": "ちかく",
-     "w": "1242160"
+     "t": "ほう",
+     "w": "1516930"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "朝",
+     "r": "あさ",
+     "w": "1428280"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "掃除",
+     "r": "そうじ",
+     "w": "1399790"
+    },
+    {
+     "t": "と"
+    },
+    {
+     "t": "洗濯",
+     "r": "せんたく",
+     "w": "1390980"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "します",
+     "w": "1157170"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Plutôt l'après-midi. Le matin, je fais le ménage et la lessive.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "no-hou-ga",
+    "kara-cause"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "s01-gozen",
+   "seg": [
+    {
+     "t": "午前",
+     "r": "ごぜん",
+     "w": "1269060"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "ほう",
+     "w": "1516930"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "午後",
+     "r": "ごご",
+     "w": "1268990"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "宿題",
+     "r": "しゅくだい",
+     "w": "1337270"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "します",
+     "w": "1157170"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Plutôt le matin. L'après-midi, je fais mes devoirs.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "no-hou-ga",
+    "kara-cause"
+   ],
+   "review": "ok"
+  },
+  {
+   "id": "s01-sou-daijoubu",
+   "seg": [
+    {
+     "t": "そう",
+     "w": "2137720"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "大丈夫",
+     "r": "だいじょうぶ",
+     "w": "1414150"
     },
     {
      "t": "です"
@@ -707,23 +721,187 @@
      "t": "。"
     }
    ],
-   "fr": "Le cinéma est près de la gare, tu sais.",
+   "fr": "Ah, d'accord. Pas de souci.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "s01-raishuu-doyou",
+   "seg": [
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "来週",
+     "r": "らいしゅう",
+     "w": "1548010"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どう",
+     "w": "1008910"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Et samedi de la semaine prochaine, alors ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "s01-doyou-ok",
+   "seg": [
+    {
+     "t": "はい",
+     "w": "1010080"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "大丈夫",
+     "r": "だいじょうぶ",
+     "w": "1414150"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, samedi, ça me va.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "s01-sumimasen-nichiyou",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "土曜日",
+     "r": "どようび",
+     "w": "1445590"
+    },
+    {
+     "t": "より"
+    },
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "w": "1464900"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "ほう",
+     "w": "1516930"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "いい",
+     "w": "2820690"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Désolé, je préfère dimanche à samedi.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [
-    "yo"
+    "yori",
+    "no-hou-ga"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
-   "id": "s01-au",
+   "id": "s01-niji",
    "seg": [
+    {
+     "t": "わかりました",
+     "w": "1606560"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
     {
      "t": "日曜日",
      "r": "にちようび",
      "w": "1464900"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "二",
+     "r": "に"
+    },
+    {
+     "t": "時",
+     "r": "じ"
     },
     {
      "t": "に"
@@ -745,7 +923,7 @@
      "t": "。"
     }
    ],
-   "fr": "Retrouvons-nous à la gare dimanche.",
+   "fr": "D'accord. Alors, retrouvons-nous à la gare dimanche à deux heures.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -754,7 +932,72 @@
     "mashou",
     "de-lieu"
    ],
-   "review": "pending"
+   "review": "ok"
+  },
+  {
+   "id": "s01-juuji",
+   "seg": [
+    {
+     "t": "わかりました",
+     "w": "1606560"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "じゃ",
+     "w": "1005900"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "w": "1464900"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "十",
+     "r": "じゅう",
+     "w": "1579840"
+    },
+    {
+     "t": "時",
+     "r": "じ"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "駅",
+     "r": "えき",
+     "w": "1175140"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "会いましょう",
+     "r": "あいましょう",
+     "w": "1198180"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "D'accord. Alors, retrouvons-nous à la gare dimanche à dix heures.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [
+    "mashou",
+    "de-lieu"
+   ],
+   "review": "ok"
   },
   {
    "id": "s01-hare",
@@ -809,7 +1052,7 @@
      "t": "。"
     }
    ],
-   "fr": "Il va faire beau ? Alors, c'est mieux d'aller au parc.",
+   "fr": "Ah, il va faire beau. Alors, c'est mieux d'aller au parc.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -817,180 +1060,61 @@
    "shows": [
     "no-hou-ga"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
-   "id": "s01-isogashii-ka",
+   "id": "s01-kouen-juuji",
    "seg": [
-    {
-     "t": "そう",
-     "w": "2137720"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    },
     {
      "t": "日曜日",
      "r": "にちようび",
      "w": "1464900"
     },
     {
-     "t": "は"
+     "t": "の"
     },
     {
-     "t": "忙しい",
-     "r": "いそがしい",
-     "w": "1519290"
+     "t": "十",
+     "r": "じゅう",
+     "w": "1579840"
     },
     {
-     "t": "です"
+     "t": "時",
+     "r": "じ"
     },
     {
-     "t": "か"
+     "t": "に"
     },
     {
-     "t": "。"
-    }
-   ],
-   "fr": "Ah bon. Tu es pris, dimanche ?",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "pending"
-  },
-  {
-   "id": "s01-asa-ban",
-   "seg": [
-    {
-     "t": "ええ",
-     "w": "1001140"
+     "t": "公園",
+     "r": "こうえん",
+     "w": "1273270"
     },
     {
-     "t": "。"
+     "t": "で"
     },
     {
-     "t": "朝",
-     "r": "あさ",
-     "w": "1428280"
-    },
-    {
-     "t": "から"
-    },
-    {
-     "t": "晩",
-     "r": "ばん",
-     "w": "1482110"
-    },
-    {
-     "t": "まで"
-    },
-    {
-     "t": "アルバイト",
-     "w": "1019420"
-    },
-    {
-     "t": "が"
-    },
-    {
-     "t": "あります",
-     "w": "1296400"
+     "t": "会いましょう",
+     "r": "あいましょう",
+     "w": "1198180"
     },
     {
      "t": "。"
     }
    ],
-   "fr": "Oui. J'ai mon job du matin au soir.",
+   "fr": "Retrouvons-nous au parc dimanche à dix heures.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [
-    "kara-made"
+    "mashou",
+    "de-lieu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
-   "id": "s01-furansu",
-   "seg": [
-    {
-     "t": "ええ",
-     "w": "1001140"
-    },
-    {
-     "t": "。"
-    },
-    {
-     "t": "フランス",
-     "w": "1652680"
-    },
-    {
-     "t": "から"
-    },
-    {
-     "t": "友達",
-     "r": "ともだち",
-     "w": "1540170"
-    },
-    {
-     "t": "が"
-    },
-    {
-     "t": "来ます",
-     "r": "きます",
-     "w": "1547720"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Oui, j'ai un ami qui vient de France.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "pending"
-  },
-  {
-   "id": "s01-daijoubu",
-   "seg": [
-    {
-     "t": "大丈夫",
-     "r": "だいじょうぶ",
-     "w": "1414150"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "よ"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Ne t'inquiète pas, ça va.",
-   "register": "poli",
-   "origin": {
-    "type": "tatoeba",
-    "id": "137492",
-    "author": "bunbuku"
-   },
-   "shows": [
-    "yo"
-   ],
-   "review": "pending"
-  },
-  {
-   "id": "s01-raishuu",
+   "id": "s01-au-doyou",
    "seg": [
     {
      "t": "じゃ",
@@ -1005,81 +1129,7 @@
      "w": "1548010"
     },
     {
-     "t": "は"
-    },
-    {
-     "t": "どう",
-     "w": "1008910"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "か"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Et la semaine prochaine, alors ?",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "pending"
-  },
-  {
-   "id": "s01-raishuu-ok",
-   "seg": [
-    {
-     "t": "はい",
-     "w": "1010080"
-    },
-    {
-     "t": "、"
-    },
-    {
-     "t": "来週",
-     "r": "らいしゅう",
-     "w": "1548010"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "大丈夫",
-     "r": "だいじょうぶ",
-     "w": "1414150"
-    },
-    {
-     "t": "です"
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "fr": "Oui, la semaine prochaine, ça me va.",
-   "register": "poli",
-   "origin": {
-    "type": "generated"
-   },
-   "shows": [],
-   "review": "pending"
-  },
-  {
-   "id": "s01-nichiyou",
-   "seg": [
-    {
-     "t": "来週",
-     "r": "らいしゅう",
-     "w": "1548010"
-    },
-    {
-     "t": "は"
-    },
-    {
-     "t": "、"
+     "t": "の"
     },
     {
      "t": "土曜日",
@@ -1087,47 +1137,29 @@
      "w": "1445590"
     },
     {
-     "t": "より"
+     "t": "に"
     },
     {
-     "t": "日曜日",
-     "r": "にちようび",
-     "w": "1464900"
-    },
-    {
-     "t": "の"
-    },
-    {
-     "t": "ほう",
-     "w": "1516930"
-    },
-    {
-     "t": "が"
-    },
-    {
-     "t": "いい",
-     "w": "2820690"
-    },
-    {
-     "t": "です"
+     "t": "会いましょう",
+     "r": "あいましょう",
+     "w": "1198180"
     },
     {
      "t": "。"
     }
    ],
-   "fr": "La semaine prochaine, je préfère dimanche à samedi.",
+   "fr": "Alors, on se voit samedi de la semaine prochaine.",
    "register": "poli",
    "origin": {
     "type": "generated"
    },
    "shows": [
-    "yori",
-    "no-hou-ga"
+    "mashou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
-   "id": "s01-raishuu-ikou",
+   "id": "s01-au-nichiyou",
    "seg": [
     {
      "t": "わかりました",
@@ -1149,15 +1181,26 @@
      "w": "1548010"
     },
     {
-     "t": "出かけましょう",
-     "r": "でかけましょう",
-     "w": "1598550"
+     "t": "の"
+    },
+    {
+     "t": "日曜日",
+     "r": "にちようび",
+     "w": "1464900"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "会いましょう",
+     "r": "あいましょう",
+     "w": "1198180"
     },
     {
      "t": "。"
     }
    ],
-   "fr": "D'accord. Alors, on sortira la semaine prochaine.",
+   "fr": "D'accord. Alors, on se voit dimanche de la semaine prochaine.",
    "register": "poli",
    "origin": {
     "type": "generated"
@@ -1165,7 +1208,7 @@
    "shows": [
     "mashou"
    ],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "steps": [
@@ -1201,34 +1244,13 @@
    "choices": [
     {
      "sentence": "s01-zehi",
-     "next": "moment",
+     "next": "activite",
      "note": "Tu acceptes avec chaleur. ええ、ぜひ suffit : inutile de répéter le verbe de l'invitation."
     },
     {
-     "sentence": "s01-chotto",
-     "next": "empechement",
-     "note": "Tu refuses sans dire non : après ちょっと, tu laisses la phrase en suspens. Ici, cela ne veut pas dire « oui, un peu »."
-    }
-   ]
-  },
-  {
-   "id": "moment",
-   "lines": [
-    {
-     "speaker": "yuki",
-     "sentence": "s01-gozen-gogo"
-    }
-   ],
-   "choices": [
-    {
-     "sentence": "s01-gogo",
-     "next": "activite",
-     "note": "Tu choisis l'après-midi avec のほうが, puis tu donnes la raison dans une seconde phrase qui finit par から."
-    },
-    {
-     "sentence": "s01-gozen",
-     "next": "activite",
-     "note": "Tu choisis le matin : nom + の + ほうが désigne celui des deux que tu retiens. La raison suit, fermée par から."
+     "sentence": "s01-ami",
+     "next": "report",
+     "note": "Tu refuses sans dire non : après ちょっと, tu laisses la phrase en suspens. Tu ajoutes ensuite ce que tu as de prévu, si tu veux : ici, から dit d'où vient ton ami, pas « parce que »."
     }
    ]
   },
@@ -1237,13 +1259,13 @@
    "lines": [
     {
      "speaker": "yuki",
-     "sentence": "s01-eiga-dou"
+     "sentence": "s01-ja-eiga"
     }
    ],
    "choices": [
     {
      "sentence": "s01-eiga-ikou",
-     "next": "fin-cinema",
+     "next": "moment",
      "note": "Tu acceptes son idée et tu la reprends avec ましょう. {見|み}に{行|い}きます veut dire « aller voir »."
     },
     {
@@ -1254,23 +1276,23 @@
    ]
   },
   {
-   "id": "empechement",
+   "id": "moment",
    "lines": [
     {
      "speaker": "yuki",
-     "sentence": "s01-isogashii-ka"
+     "sentence": "s01-dochira"
     }
    ],
    "choices": [
     {
-     "sentence": "s01-asa-ban",
-     "next": "report",
-     "note": "Tu confirmes avec ええ et tu précises : {朝|あさ}から{晩|ばん}まで, « du matin au soir ». Ici, から veut dire « depuis », pas « parce que »."
+     "sentence": "s01-gogo-asa",
+     "next": "fin-deux-heures",
+     "note": "Tu choisis l'après-midi avec のほうが, puis tu donnes la raison dans une seconde phrase qui finit par から."
     },
     {
-     "sentence": "s01-furansu",
-     "next": "report",
-     "note": "Tu confirmes avec ええ et tu dis ce que tu as de prévu. Ici, から dit d'où vient ton ami, pas « parce que »."
+     "sentence": "s01-gozen",
+     "next": "fin-dix-heures",
+     "note": "Tu choisis le matin : nom + の + ほうが désigne celui des deux que tu retiens. La raison suit, fermée par から."
     }
    ]
   },
@@ -1279,39 +1301,45 @@
    "lines": [
     {
      "speaker": "yuki",
-     "sentence": "s01-daijoubu"
+     "sentence": "s01-sou-daijoubu"
     },
     {
      "speaker": "yuki",
-     "sentence": "s01-raishuu"
+     "sentence": "s01-raishuu-doyou"
     }
    ],
    "choices": [
     {
-     "sentence": "s01-raishuu-ok",
-     "next": "fin-semaine",
+     "sentence": "s01-doyou-ok",
+     "next": "fin-samedi",
      "note": "Tu acceptes de remettre la sortie : {大丈夫|だいじょうぶ}です, « ça me va »."
     },
     {
-     "sentence": "s01-nichiyou",
-     "next": "fin-semaine",
-     "note": "Tu acceptes et tu précises ce qui t'arrange : より suit ce que tu écartes, samedi, et のほうが suit ce que tu préfères, dimanche."
+     "sentence": "s01-sumimasen-nichiyou",
+     "next": "fin-dimanche",
+     "note": "Tu proposes l'autre jour : より suit ce que tu écartes, samedi, et のほうが suit ce que tu préfères, dimanche."
     }
    ]
   },
   {
-   "id": "fin-cinema",
+   "id": "fin-deux-heures",
    "lines": [
     {
      "speaker": "yuki",
-     "sentence": "s01-eigakan"
-    },
-    {
-     "speaker": "yuki",
-     "sentence": "s01-au"
+     "sentence": "s01-niji"
     }
    ],
-   "end": "Dimanche, vous irez au cinéma. Vous vous retrouvez à la gare."
+   "end": "Dimanche, vous irez au cinéma. Vous vous retrouvez à la gare à deux heures de l'après-midi."
+  },
+  {
+   "id": "fin-dix-heures",
+   "lines": [
+    {
+     "speaker": "yuki",
+     "sentence": "s01-juuji"
+    }
+   ],
+   "end": "Dimanche, vous irez au cinéma. Vous vous retrouvez à la gare à dix heures du matin."
   },
   {
    "id": "fin-parc",
@@ -1322,20 +1350,30 @@
     },
     {
      "speaker": "yuki",
-     "sentence": "s01-au"
+     "sentence": "s01-kouen-juuji"
     }
    ],
-   "end": "Ta proposition est retenue : dimanche, vous irez vous promener au parc. Vous vous retrouvez à la gare."
+   "end": "Ta proposition est retenue : dimanche, vous irez vous promener au parc. Vous vous y retrouvez à dix heures."
   },
   {
-   "id": "fin-semaine",
+   "id": "fin-samedi",
    "lines": [
     {
      "speaker": "yuki",
-     "sentence": "s01-raishuu-ikou"
+     "sentence": "s01-au-doyou"
     }
    ],
-   "end": "Pas de sortie ce week-end : elle est remise à la semaine prochaine."
+   "end": "Pas de sortie dimanche : elle est remise au samedi de la semaine prochaine."
+  },
+  {
+   "id": "fin-dimanche",
+   "lines": [
+    {
+     "speaker": "yuki",
+     "sentence": "s01-au-nichiyou"
+    }
+   ],
+   "end": "Pas de sortie ce week-end : elle est remise au dimanche de la semaine prochaine."
   }
  ]
 }

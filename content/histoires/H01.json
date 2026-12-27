@@ -70,7 +70,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "h01-sakana",
@@ -128,7 +128,7 @@
    "shows": [
     "ni-iku"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "h01-bench",
@@ -181,7 +181,7 @@
    "shows": [
     "de-lieu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "h01-kaban",
@@ -236,7 +236,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "h01-komarimashita",
@@ -277,7 +277,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "h01-modotte",
@@ -346,7 +346,7 @@
    "shows": [
     "te-forme"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "h01-sato",
@@ -378,7 +378,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "h01-kagi-desuka",
@@ -457,7 +457,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "h01-watashi-kagi",
@@ -503,7 +503,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "h01-tsukimashita",
@@ -582,7 +582,7 @@
    "shows": [
     "arimasu-imasu"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "h01-yuki-tsukuri",
@@ -656,7 +656,7 @@
    "shows": [
     "mashou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "h01-futaride",
@@ -718,7 +718,7 @@
    "shows": [
     "te-forme"
    ],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "news": [

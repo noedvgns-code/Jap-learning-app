@@ -45,7 +45,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-matte",
@@ -123,7 +123,7 @@
     "te-iru-action",
     "te-iru-etat"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-shirimasen",
@@ -174,7 +174,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-onaji",
@@ -252,7 +252,7 @@
    "shows": [
     "te-iru-etat"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-kougai",
@@ -334,7 +334,7 @@
     "te-iru-etat",
     "te-iru-action"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-hirugohan",
@@ -384,7 +384,7 @@
    "shows": [
     "mada-mou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-mada-desu",
@@ -415,7 +415,7 @@
    "shows": [
     "mada-mou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-issho",
@@ -479,7 +479,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-ikimashou",
@@ -508,7 +508,7 @@
     "author": "small_snow"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-nani",
@@ -560,7 +560,7 @@
    "shows": [
     "te-iru-action"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-basu",
@@ -594,7 +594,7 @@
    "shows": [
     "te-iru-action"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-kekkon",
@@ -649,7 +649,7 @@
    "shows": [
     "te-iru-etat"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-dokushin",
@@ -706,7 +706,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-yuuhan",
@@ -766,7 +766,7 @@
    "shows": [
     "mada-mou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-tabeteimasen",
@@ -802,7 +802,7 @@
    "shows": [
     "mada-mou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-ame",
@@ -845,7 +845,7 @@
     "te-iru-action",
     "mada-mou"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-ken-matte",
@@ -880,7 +880,7 @@
    "shows": [
     "te-iru-action"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l22-kimashita",
@@ -926,7 +926,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "dialogue": [

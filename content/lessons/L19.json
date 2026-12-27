@@ -53,7 +53,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-tabemashou",
@@ -104,7 +104,7 @@
    "shows": [
     "ya-nado"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-nomimono",
@@ -147,7 +147,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-chuumon",
@@ -209,7 +209,7 @@
     "compteurs",
     "quantite-avant-verbe"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-sorekara",
@@ -266,7 +266,7 @@
     "compteurs",
     "quantite-avant-verbe"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-kanpai",
@@ -288,7 +288,7 @@
     "author": "bunbuku"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-oishii-ne",
@@ -330,7 +330,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-wain-nomimasen",
@@ -381,7 +381,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-wain-ippon",
@@ -441,7 +441,7 @@
    "shows": [
     "compteurs"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-ryouri",
@@ -478,7 +478,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-sashimi",
@@ -521,7 +521,7 @@
    "shows": [
     "ya-nado"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-onegai",
@@ -566,7 +566,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-sanbon",
@@ -643,7 +643,7 @@
     "compteurs",
     "quantite-avant-verbe"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "l19-mittsu",
@@ -679,7 +679,7 @@
     "compteurs",
     "quantite-avant-verbe"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -723,7 +723,7 @@
     "author": "bunbuku"
    },
    "shows": [],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   },
   {
@@ -749,7 +749,7 @@
    "shows": [
     "compteurs"
    ],
-   "review": "pending",
+   "review": "ok",
    "speaker": "leo"
   }
  ],

@@ -198,7 +198,7 @@ for (const h of suitesDe<Story>("histoires")) test(`histoire ${h.id} : se lit ph
   for (const q of h.questions) await repond(page, q);
   await expect(page.getByText(`${h.questions.length} réponses justes du premier coup sur ${h.questions.length}.`)).toBeVisible();
   if (h.news.length) { await page.getByRole("button", { name: /à mes révisions/ }).click(); await expect(page.getByText("Dans tes révisions.")).toBeVisible(); }
-  await bouton(page, "Accueil").click();
+  await page.locator("main").getByRole("button", { name: "Accueil", exact: true }).click();
   await expect(await ouvreDepuisAccueil(page, `Lire : ${h.title}`)).toContainText("Déjà lue");
 });
 

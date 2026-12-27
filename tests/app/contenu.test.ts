@@ -57,6 +57,7 @@ it("chaque lieu a sa petite image", () => {
 it("aucune leçon non publiée n'entre dans l'app", () => {
   const publiees = JSON.parse(readFileSync("content/published.json", "utf8")) as string[], a = assemble(false);
   expect(a.sommaire.lecons.map((l) => l.id)).toEqual(publiees.filter((x) => x.startsWith("L")));
-  expect([...Object.keys(a.paquets), ...Object.keys(a.tests)]).toEqual(publiees);
+  expect([...Object.keys(a.paquets), ...Object.keys(a.tests), ...Object.keys(a.suites)]).toEqual(publiees);
+  expect(a.sommaire.suites.map((s) => s.id)).toEqual(Object.keys(a.suites));
   expect(Object.keys(a.sommaire.tests)).toEqual(Object.keys(a.tests));
 });

@@ -52,7 +52,7 @@
    "shows": [
     "ga-suki"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m3-kuni-uta",
@@ -102,7 +102,7 @@
     "ga-suki",
     "adj-na"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m3-donna-hon",
@@ -146,7 +146,7 @@
     "donna",
     "ga-suki"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m3-atatakai",
@@ -185,7 +185,7 @@
    "shows": [
     "adj-i"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m3-ashita-yuki",
@@ -225,7 +225,7 @@
     "type": "generated"
    },
    "shows": [],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m3-hotel",
@@ -284,7 +284,7 @@
    "shows": [
     "na-nom-passe"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m3-natsuyasumi",
@@ -320,7 +320,7 @@
    "shows": [
     "dou-deshita-ka"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m3-yuube",
@@ -381,7 +381,7 @@
    "shows": [
     "te-forme"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m3-oyoide",
@@ -432,7 +432,7 @@
    "shows": [
     "te-forme"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m3-shashin",
@@ -479,7 +479,7 @@
    "shows": [
     "ni-iku"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m3-kaimono",
@@ -540,7 +540,7 @@
    "shows": [
     "kara-cause"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m3-konshuu",
@@ -593,7 +593,7 @@
     "yori",
     "no-hou-ga"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m3-soccer",
@@ -652,7 +652,7 @@
    "shows": [
     "ichiban"
    ],
-   "review": "pending"
+   "review": "ok"
   },
   {
    "id": "m3-umi-yama",
@@ -704,7 +704,7 @@
    "shows": [
     "ga-suki"
    ],
-   "review": "pending"
+   "review": "ok"
   }
  ],
  "questions": [

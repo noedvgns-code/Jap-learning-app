@@ -3,7 +3,7 @@
   import { etat, ui } from "./etat.svelte.ts";
   import { decoupe } from "./furigana.ts";
 
-  /** `jusqua` : nombre de segments affichés, pour l'exemple guidé. `nue` : sans fiches ni lectures. */
+  /** `jusqua` : nombre de segments affichés, pour l'exemple guidé. `nue` : sans fiches au toucher, quand la phrase est elle-même un bouton. */
   let { phrase, jusqua = 99, nue = false }: { phrase: Sentence; jusqua?: number; nue?: boolean } = $props();
   type Seg = Sentence["seg"][number];
   /** Une ligne ne se coupe jamais dans un mot ni avant ce qui s'y attache (です, particules, ponctuation). */
@@ -12,7 +12,7 @@
     else l[l.length - 1]!.push(s);
     return l;
   }, []));
-  const lu = (s: Seg) => !nue && s.r && (etat.reglages.lectures === "toujours" || (etat.reglages.lectures === "inconnus" && !(s.w && etat.connu(s.w))));
+  const lu = (s: Seg) => s.r && (etat.reglages.lectures === "toujours" || (etat.reglages.lectures === "inconnus" && !(s.w && etat.connu(s.w))));
 </script>
 
 {#snippet texte(s: Seg)}{#if s.r && lu(s)}{#each [decoupe(s.t, s.r)] as [a, k, l, b]}{a}<ruby>{k}<rt>{l}</rt></ruby>{b}{/each}{:else}{s.t}{/if}{/snippet}

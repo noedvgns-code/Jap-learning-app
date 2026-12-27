@@ -11,7 +11,7 @@ Le site se met à jour quand le travail passe sur la branche `main`. Tout ce qui
 - **B.** Publier seulement quand tu le dis, à la fin de chaque lot.
 
 Ma recommandation : A. Les contrôles bloquent déjà ce qui n'est pas relu deux fois, et tu testes plus tôt sur ton téléphone.
-En attendant : rien de nouveau n'est publié, le site reste à 18 leçons.
+En attendant : rien de nouveau n'est publié, le site reste à 18 leçons. Sont prêts sur la branche de travail : les leçons 19 à 24, le test du module 3, une première histoire, un premier jeu de rôle, les séances de kana, les sons proches et le test de placement.
 Bloqué : voir les nouveautés sur ton téléphone.
 
 Réponse :
