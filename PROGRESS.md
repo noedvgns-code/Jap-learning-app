@@ -1,21 +1,25 @@
 # Avancement
 
-**Pilote validé par l'utilisateur. Production autorisée. Les modules 1 et 2 (leçons 1 à 12), le test du module 1 et le dictionnaire complet sont en ligne.** Suite : test du module 2, module 3 par lots, et le moteur manquant (phase 3).
+**Pilote validé par l'utilisateur. Production autorisée. Les modules 1 à 3 (leçons 1 à 18), les tests des modules 1 et 2, les séances de kana, le vocabulaire par thème, une première petite histoire et le dictionnaire complet sont en ligne.** Suite : module 4 (rédigé, en relecture), cinq autres histoires, tests des modules 3 et 4, puis le moteur manquant (phase 3).
+
+**Questions à l'utilisateur : dans `questions.md`, jamais dans la conversation.** Il répond quand il peut ; on avance avec le choix par défaut écrit sous chaque question.
 
 ## État
 
-- **Leçons** : 12 publiées sur 60. Chaque leçon a eu au moins deux relectures indépendantes, la seconde après corrections. Aucun natif n'a relu.
+- **Leçons** : 18 publiées sur 60. Chaque leçon a eu au moins deux relectures indépendantes, la seconde après corrections. Aucun natif n'a relu.
 - **Accueil** : leçon à reprendre, révisions, outils, toutes les leçons par module, capacités acquises, modules en préparation.
-- **Contenu à la demande** : un sommaire à l'ouverture, un paquet par leçon. JavaScript de départ : 113 Ko compressés.
+- **Contenu à la demande** : un sommaire à l'ouverture, un paquet par leçon. JavaScript de départ : 138 Ko compressés.
 - **Dictée** (« Écouter ») : phrases des scènes déjà ouvertes, écart montré kana par kana, cause nommée (voyelle longue, っ, ん, particule). Puis répétition à voix haute : on s'enregistre et on compare à l'oreille, rien n'est gardé.
-- **Test de module** (`content/tests/M1.json`, écran `Test`) : 18 questions sur des phrases nouvelles, 3 par leçon. Une seule réponse, aucun corrigé en route ; à la fin, corrigé et leçons à revoir. Une réponse inconnue de l'app se tranche par l'élève (« J'avais juste »). Sert aussi à sauter des leçons connues.
+- **Test de module** (`content/tests/M1.json` et `M2.json`, écran `Test`) : 18 questions sur des phrases nouvelles, 3 par leçon. Une seule réponse, aucun corrigé en route ; à la fin, corrigé et leçons à revoir. Une réponse inconnue de l'app se tranche par l'élève (« J'avais juste »). Sert aussi à sauter des leçons connues.
 - **Dictionnaire** (écran « Mots ») : tout JMdict, 219 543 entrées. Les 22 685 mots courants (0,7 Mo) à l'ouverture, le reste (6,7 Mo) sur demande, gardés hors ligne. 15 417 entrées en français, les autres en anglais, signalé. Fichiers produits par `npm run dictionnaire`, à relancer après `build_data.py` quand `french.json` change.
 - **Vocabulaire hors leçons** (écran « Mots ») : 1 677 mots en 26 thèmes (`content/themes.json`, `content/vocabulaire.json`), 1 561 avec une phrase de natif. Séries de 8 : découverte (mot, sens, exemple, voix), puis quatre exercices par mot (sens, oreille, retrouver le mot, le dire de mémoire). Un mot réussi rejoint les révisions comme ceux des leçons. Aussi : « Réviser au bon moment » (FSRS, mots seulement) et « Test au hasard » (tous, derniers, « Ceux que j'oublie », par leçon) ; une erreur fait revenir le mot plus tôt.
 - **Produire du vocabulaire** : `pipeline/exemples.py candidats dossier`, choix des phrases par agents (`res*.jsonl`), relecture (`corr*.jsonl`), `pipeline/exemples.py integre dossier`, seconde relecture, puis `review: ok`. Le japonais ne reste jamais dans une traduction (elle sert de question) : il passe dans `note`.
+- **Séances de kana** (écran « Lire et écrire les kana », `content/kana.json`) : 9 séances. Chaque signe s'entend, se lit, puis s'écrit de mémoire (les 92 signes simples) ; viennent ensuite de vrais mots et des paires à l'oreille. Les signes sus rejoignent les révisions. Contrôles K01 à K04 (`checks/kana.ts`).
+- **Petites histoires** (`content/stories/H06.json`, écran `Histoire`) : tout est connu à la leçon `after`, sauf quelques mots annoncés. Lecture suivie, français passage par passage, questions, mots nouveaux ajoutables aux révisions. L'accueil dit combien de mots l'élève connaît déjà. Contrôles H01 à H03. Règles d'écriture : `docs/guide-redaction.md`.
 - **Moteur en place** : choix, réponse écrite, remise en ordre, compréhension orale, jeu de rôle, écriture au doigt, révisions FSRS, export et import.
-- **Moteur à faire** : tests de niveau et de placement, histoires i+1, jeux de rôle à embranchements, séances kana, sons proches, synchronisation.
-- **Décors** : 17 lieux dessinés sur 21 (en plus des 10 du départ : librairie, salon-de-the, plage, ruelle-izakaya, yatai, temple, festival), 4 plans, moins de 400 Ko par format.
-- **Audio** : 671 fichiers VOICEVOX Nemo, lecture contrôlée. Une question monte, un écho retombe (`content/accents.json`, « retombe »). **Aucun humain n'a vérifié l'intonation.**
+- **Moteur à faire** : tests de niveau et de placement, jeux de rôle à embranchements, sons proches, synchronisation.
+- **Décors** : les 21 lieux sont dessinés, 4 plans, moins de 400 Ko par format.
+- **Audio** : 3 678 fichiers VOICEVOX Nemo, lecture contrôlée. Une question monte, un écho retombe (`content/accents.json`, « retombe »). **Aucun humain n'a vérifié l'intonation.**
 - **Tests** : unitaires (`npm test`, `npm run test:pipeline`), parcours simulés sur téléphone et iPad, où chaque leçon est jouée en entier (`npm run build`, puis `npm run parcours`).
 - **Site** : `.github/workflows/pages.yml` publie depuis `main`.
 
@@ -61,6 +65,8 @@ Pour travailler sur une leçon non publiée : `BROUILLONS=1 npm run build`. Apr�
 | E01 à E05 | pas de bonne réponse ; fausse réponse acceptable ou double ; explication absente ; particules interchangeables ; morceaux incohérents |
 | A01, A02, A04 | audio absent ; audio qui dit autre chose ; phrase dite par deux personnages |
 | W01 à W04 | vocabulaire : mot en double, inconnu ou sans traduction ; exemple qui ne contient pas le mot ; thème inconnu ; même phrase écrite de deux façons |
+| K01 à K04 | kana : signe enseigné deux fois ; mot inconnu ; mot qui demande un signe pas encore vu ; paire au même son |
+| H01 à H03 | histoire : deux mots nouveaux dans une phrase ; mot nouveau déjà enseigné, sans traduction ou lu moins de deux fois ; phrase absente du texte, ou histoire publiée avant sa leçon |
 | I01 à I03 | référence cassée ; doublon ; phrase Tatoeba modifiée ou mal créditée |
 | T01 | question hors du module ; moins de deux questions sur une leçon ; test publié avant ses leçons |
 | R01, X01 | contenu publié sans relecture ; exception devenue inutile |

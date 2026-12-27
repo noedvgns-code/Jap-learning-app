@@ -1,0 +1,1145 @@
+{
+ "id": "H06",
+ "after": "L17",
+ "place": "quai-de-gare",
+ "title": "Le chat du quai",
+ "pitch": "Chaque matin, Léo voit le même chat sur le quai. Sauf hier.",
+ "words": [
+  "1474910",
+  "1410590",
+  "1347750"
+ ],
+ "sentences": [
+  {
+   "id": "h06-daigaku",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "毎朝",
+     "r": "まいあさ",
+     "w": "1524700"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "w": "1443530"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "w": "1413240"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "行きます",
+     "r": "いきます",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Chaque matin, Léo va à l'université en train.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-itsumo",
+   "seg": [
+    {
+     "t": "駅",
+     "r": "えき",
+     "w": "1175140"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "ホーム",
+     "w": "1121740"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "いつも",
+     "w": "1188890"
+    },
+    {
+     "t": "白い",
+     "r": "しろい",
+     "w": "1474910"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "います",
+     "w": "1577980"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Sur le quai de la gare, il y a toujours un chat blanc.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-ame",
+   "seg": [
+    {
+     "t": "昨日",
+     "r": "きのう",
+     "w": "1579260"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "朝",
+     "r": "あさ",
+     "w": "1428280"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "雨",
+     "r": "あめ",
+     "w": "1171900"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Hier matin, il pleuvait.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-hoomu",
+   "seg": [
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "ホーム",
+     "w": "1121740"
+    },
+    {
+     "t": "へ"
+    },
+    {
+     "t": "行きました",
+     "r": "いきました",
+     "w": "1578850"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Léo est allé sur le quai.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-inai",
+   "seg": [
+    {
+     "t": "でも",
+     "w": "1008460"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "白い",
+     "r": "しろい",
+     "w": "1474910"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "いません",
+     "w": "1577980"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Mais le chat blanc n'était pas là.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-satou",
+   "seg": [
+    {
+     "t": "ホーム",
+     "w": "1121740"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "佐藤",
+     "r": "さとう",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "いました",
+     "w": "1577980"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il y avait Mme Satō sur le quai.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-doko",
+   "seg": [
+    {
+     "t": "すみません",
+     "w": "1295060"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "白い",
+     "r": "しろい",
+     "w": "1474910"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "どこ",
+     "w": "1577140"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Excusez-moi, où est le chat blanc ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-kippu-ka",
+   "seg": [
+    {
+     "t": "ああ",
+     "w": "2085080"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "きっぷ",
+     "name": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "入り口",
+     "r": "いりぐち",
+     "w": "1582820"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ah, Kippu ? À l'entrée.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-iie",
+   "seg": [
+    {
+     "t": "いいえ",
+     "w": "1583250"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "切符",
+     "r": "きっぷ",
+     "w": "1385170"
+    },
+    {
+     "t": "じゃ"
+    },
+    {
+     "t": "ない"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Non, pas un billet. Un chat.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-namae",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "あの",
+     "w": "1000420"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "名前",
+     "r": "なまえ",
+     "w": "1531710"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "きっぷ",
+     "name": true
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "入り口",
+     "r": "いりぐち",
+     "w": "1582820"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "傘",
+     "r": "かさ",
+     "w": "1301940"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "下",
+     "r": "した",
+     "w": "1184140"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "います",
+     "w": "1577980"
+    },
+    {
+     "t": "よ"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, Kippu, c'est le nom de ce chat. Il est à l'entrée, sous le parapluie.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-kasa",
+   "seg": [
+    {
+     "t": "傘",
+     "r": "かさ",
+     "w": "1301940"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "下",
+     "r": "した",
+     "w": "1184140"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "きっぷ",
+     "name": true
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "いました",
+     "w": "1577980"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "隣",
+     "r": "となり",
+     "w": "1555830"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "小さい",
+     "r": "ちいさい",
+     "w": "1347750"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "も"
+    },
+    {
+     "t": "いました",
+     "w": "1577980"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Sous le parapluie, il y avait Kippu. À côté, il y avait aussi des petits chats.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-kodomo",
+   "seg": [
+    {
+     "t": "きっぷ",
+     "name": true
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "子供",
+     "r": "こども",
+     "w": "1307850"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ce sont les petits de Kippu ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-umareta",
+   "seg": [
+    {
+     "t": "ええ",
+     "w": "1001140"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "今朝",
+     "r": "けさ",
+     "w": "1579100"
+    },
+    {
+     "t": "生まれました",
+     "r": "うまれました",
+     "w": "1378690"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "小さい",
+     "r": "ちいさい",
+     "w": "1347750"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "ね"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Oui, ils sont nés ce matin. Ils sont petits, hein ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-kimashita",
+   "seg": [
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "w": "1443530"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "来ました",
+     "r": "きました",
+     "w": "1547720"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "でも",
+     "w": "1008460"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "レオ",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "は"
+    },
+    {
+     "t": "乗りません",
+     "r": "のりません",
+     "w": "1355120"
+    },
+    {
+     "t": "でした"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Le train est arrivé. Mais Léo n'est pas monté.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-shashin",
+   "seg": [
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "写真",
+     "r": "しゃしん",
+     "w": "1321900"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "撮って",
+     "r": "とって",
+     "w": "1298790"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "次",
+     "r": "つぎ",
+     "w": "1316380"
+    },
+    {
+     "t": "の"
+    },
+    {
+     "t": "電車",
+     "r": "でんしゃ",
+     "w": "1443530"
+    },
+    {
+     "t": "を"
+    },
+    {
+     "t": "待ちました",
+     "r": "まちました",
+     "w": "1410590"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Il a pris les chats en photo, puis il a attendu le train suivant.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-yuki",
+   "seg": [
+    {
+     "t": "大学",
+     "r": "だいがく",
+     "w": "1413240"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "ゆき",
+     "name": true
+    },
+    {
+     "t": "さん"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "会いました",
+     "r": "あいました",
+     "w": "1198180"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "À l'université, il a vu Yuki.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-matta",
+   "seg": [
+    {
+     "t": "今朝",
+     "r": "けさ",
+     "w": "1579100"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "駅",
+     "r": "えき",
+     "w": "1175140"
+    },
+    {
+     "t": "で"
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "w": "1160790"
+    },
+    {
+     "t": "時間",
+     "r": "じかん",
+     "w": "1315920"
+    },
+    {
+     "t": "待ちました",
+     "r": "まちました",
+     "w": "1410590"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ce matin, j'ai attendu une heure à la gare.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-doushite",
+   "seg": [
+    {
+     "t": "へえ",
+     "w": "2019590"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "一",
+     "r": "いち",
+     "w": "1160790"
+    },
+    {
+     "t": "時間",
+     "r": "じかん",
+     "w": "1315920"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "どうして",
+     "w": "1466940"
+    },
+    {
+     "t": "です"
+    },
+    {
+     "t": "か"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Ah oui ? Une heure ? Pourquoi ?",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  },
+  {
+   "id": "h06-kara",
+   "seg": [
+    {
+     "t": "駅",
+     "r": "えき",
+     "w": "1175140"
+    },
+    {
+     "t": "に"
+    },
+    {
+     "t": "小さい",
+     "r": "ちいさい",
+     "w": "1347750"
+    },
+    {
+     "t": "猫",
+     "r": "ねこ",
+     "w": "1467640"
+    },
+    {
+     "t": "が"
+    },
+    {
+     "t": "いました",
+     "w": "1577980"
+    },
+    {
+     "t": "から"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "fr": "Parce qu'à la gare, il y avait des petits chats.",
+   "register": "poli",
+   "origin": {
+    "type": "generated"
+   },
+   "shows": [],
+   "review": "ok"
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "recit",
+   "sentence": "h06-daigaku",
+   "para": true
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h06-itsumo"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h06-ame",
+   "para": true
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h06-hoomu"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h06-inai"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h06-satou",
+   "para": true
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h06-doko"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "h06-kippu-ka"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h06-iie"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "h06-namae"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h06-kasa",
+   "para": true
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h06-kodomo"
+  },
+  {
+   "speaker": "sato",
+   "sentence": "h06-umareta"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h06-kimashita",
+   "para": true
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h06-shashin"
+  },
+  {
+   "speaker": "recit",
+   "sentence": "h06-yuki",
+   "para": true
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h06-matta"
+  },
+  {
+   "speaker": "yuki",
+   "sentence": "h06-doushite"
+  },
+  {
+   "speaker": "leo",
+   "sentence": "h06-kara"
+  }
+ ],
+ "questions": [
+  {
+   "id": "h06-q1",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Qu'est-ce qui change ce matin-là ?",
+   "because": "でも、白い猫はいませんでした : le chat blanc n'est pas à sa place.",
+   "options": [
+    {
+     "text": "Le train ne vient pas.",
+     "correct": false,
+     "why": "Il arrive plus tard : 電車が来ました."
+    },
+    {
+     "text": "Le chat n'est pas sur le quai.",
+     "correct": true
+    },
+    {
+     "text": "Léo n'est pas à la gare.",
+     "correct": false,
+     "why": "Si, il va sur le quai : ホームへ行きました."
+    }
+   ]
+  },
+  {
+   "id": "h06-q2",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Que comprend d'abord Léo quand Mme Satō dit きっぷですか ?",
+   "because": "{切符|きっぷ} veut dire « billet ». Léo répond donc : 切符じゃないです。猫です。",
+   "options": [
+    {
+     "text": "Qu'elle parle d'un billet de train.",
+     "correct": true
+    },
+    {
+     "text": "Que le chat s'appelle Kippu.",
+     "correct": false,
+     "why": "Il ne le sait pas encore : elle le lui apprend juste après, avec あの猫の名前はきっぷです."
+    },
+    {
+     "text": "Que le chat a pris le train.",
+     "correct": false,
+     "why": "Personne ne parle de monter dans le train : le verbe serait 乗る."
+    }
+   ]
+  },
+  {
+   "id": "h06-q3",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Où est le chat ?",
+   "because": "入り口の傘の下にいますよ : à l'entrée, sous le parapluie.",
+   "options": [
+    {
+     "text": "Sous un parapluie, à l'entrée.",
+     "correct": true
+    },
+    {
+     "text": "Sous un banc, sur le quai.",
+     "correct": false,
+     "why": "下 veut bien dire « sous », mais c'est sous le parapluie, 傘, et à l'entrée, 入り口."
+    },
+    {
+     "text": "À côté d'un parapluie, à l'entrée.",
+     "correct": false,
+     "why": "隣, « à côté », c'est la place des petits par rapport à Kippu. Kippu est 傘の下, sous le parapluie."
+    }
+   ]
+  },
+  {
+   "id": "h06-q4",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Pourquoi Léo prend-il le train d'après ?",
+   "because": "猫の写真を撮って、次の電車を待ちました : il s'arrête pour les photos.",
+   "options": [
+    {
+     "text": "Il a perdu son billet.",
+     "correct": false,
+     "why": "Écrit {切符|きっぷ}, c'est bien un billet. Mais Léo n'en cherche pas : il cherche きっぷ, en kana, le nom du chat."
+    },
+    {
+     "text": "Il prend les chats en photo.",
+     "correct": true
+    },
+    {
+     "text": "Il attend Yuki.",
+     "correct": false,
+     "why": "Il voit Yuki plus tard, à l'université : 大学でゆきさんに会いました."
+    }
+   ]
+  },
+  {
+   "id": "h06-q5",
+   "part": "A",
+   "type": "choice",
+   "instruction": "Yuki demande : どうしてですか。 Tu es Léo. Que réponds-tu ?",
+   "because": "いました dit qu'il y avait des petits chats, et から en fait la raison.",
+   "options": [
+    {
+     "text": "駅に小さい猫がいましたから。",
+     "correct": true
+    },
+    {
+     "text": "駅に小さい猫がいましたか。",
+     "correct": false,
+     "why": "Avec か, tu poses la question : « Il y avait des petits chats à la gare ? » Pour donner la raison, c'est から."
+    },
+    {
+     "text": "駅に小さい猫がいませんでしたから。",
+     "correct": false,
+     "why": "C'est le contraire : « parce qu'il n'y avait pas de petits chats à la gare »."
+    }
+   ]
+  }
+ ]
+}

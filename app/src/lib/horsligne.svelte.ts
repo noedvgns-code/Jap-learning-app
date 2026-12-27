@@ -1,6 +1,6 @@
 /** Garde les images et les voix d'une leçon sur l'appareil. L'app elle-même est gardée par le service worker. */
 import { chargeTout } from "./chargement.svelte.ts";
-import { audio, decor, infos, lecons, paquets, paquetsTests, PLANS } from "./contenu.ts";
+import { audio, decor, infos, lecons, paquets, paquetsHistoires, paquetsTests, PLANS } from "./contenu.ts";
 import { urlSon } from "./son.svelte.ts";
 
 const CACHE = "lecons";
@@ -31,8 +31,8 @@ async function telecharge(urls: string[]) {
   await Promise.all(Array.from({ length: 6 }, suite));
 }
 
-const fichiersTest = (id: string) => Object.keys(paquetsTests.get(id)!.audio).flatMap((s) => urlSon(s) ?? []);
-/** Les voix d'un test : son décor vient d'une leçon et se garde avec elle. */
+const fichiersTest = (id: string) => Object.keys((paquetsTests.get(id) ?? paquetsHistoires.get(id)!).audio).flatMap((s) => urlSon(s) ?? []);
+/** Les voix d'un test ou d'une histoire : son décor vient d'une leçon et se garde avec elle. */
 export async function gardeTest(id: string) {
   if (!("caches" in globalThis)) return;
   await telecharge(fichiersTest(id));
@@ -54,7 +54,7 @@ export async function inventaire() {
   if (!("caches" in globalThis)) return;
   await chargeTout();
   const c = await caches.open(CACHE), la = new Set((await c.keys()).map((r) => r.url));
-  const utiles = new Set([...lecons.flatMap((l) => fichiers(l.id)), ...[...paquetsTests.keys()].flatMap(fichiersTest),
+  const utiles = new Set([...lecons.flatMap((l) => fichiers(l.id)), ...[...paquetsTests.keys(), ...paquetsHistoires.keys()].flatMap(fichiersTest),
     // Les voix du vocabulaire ne sont gardées que si l'élève les a déjà entendues.
     ...Object.entries(infos).flatMap(([m, i]) => [`mot:${m}`, `phrase:${i.exemple}`]).flatMap((s) => urlSon(s) ?? [])]);
   await Promise.all([...la].filter((u) => !utiles.has(u)).map((u) => c.delete(u)));

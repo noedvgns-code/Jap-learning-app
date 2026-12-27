@@ -54,6 +54,7 @@ export function validInput(): Input {
   return {
     lessons: [lesson],
     tests: [],
+    stories: [],
     vocabulary: [],
     kana: { sessions: [], lookalikes: [] },
     themes: ["gens"],

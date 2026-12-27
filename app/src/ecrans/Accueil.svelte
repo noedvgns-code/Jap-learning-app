@@ -1,7 +1,7 @@
 <script lang="ts">
   import Barre from "../lib/Barre.svelte";
   import { chargeTout } from "../lib/chargement.svelte.ts";
-  import { kanas, lecons, modules, tests, vignette, type Apercu } from "../lib/contenu.ts";
+  import { histoires, kanas, lecons, modules, tests, vignette, type Apercu } from "../lib/contenu.ts";
   import { etat } from "../lib/etat.svelte.ts";
   import Feuille from "../lib/Feuille.svelte";
   import { horsLigne } from "../lib/horsligne.svelte.ts";
@@ -85,6 +85,9 @@
                   <li><button onclick={() => ouvre(l)}><img src={vignette(l.place)} alt="" width="540" height="360" loading="lazy" /><strong>{l.title}</strong>{#if e}<small class={{ oui: e === "finie" }}>{#if e === "finie"}<Icone nom="coche" taille={18} />{/if}{e}</small>{/if}</button></li>
                 {/each}
               </ol>
+              {#each histoires.filter((h) => h.module === m.id) as h (h.id)}{const su = $derived(h.mots.filter((w) => etat.appris.has(`mot:${w}`)).length)}
+                <button class="test" onclick={() => va(`histoire/${h.id}`)}><Icone nom="livre" /><span><strong>Lire : {h.titre}</strong><small>{etat.etapes.has(`${h.id}/lue`) ? "Histoire lue" : su ? `Tu connais ${su} de ses ${h.mots.length} mots` : `Une petite histoire, après la leçon «\u00a0${lecons.find((l) => l.id === h.apres)?.title}\u00a0»`}</small></span></button>
+              {/each}
               {#if tests[m.id]}{const r = $derived(resultatDe(m.id, tests[m.id]!.questions, etat.journal))}
                 <button class="test" onclick={() => va(`test/${m.id}`)}><Icone nom="coche" /><span><strong>Test du module</strong><small>{r ? `Dernier résultat : ${r.justes} sur ${r.total}` : "Pour vérifier, ou pour sauter ce que tu sais déjà"}</small></span></button>
               {/if}

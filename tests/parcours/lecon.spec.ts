@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { expect, test as base, type Page } from "@playwright/test";
-import type { Exercise, Kana, Lesson, ModuleTest } from "../../schema/content.ts";
+import type { Exercise, Kana, Lesson, ModuleTest, Story } from "../../schema/content.ts";
 import { sansMarques } from "../../schema/lectures.ts";
 import { points } from "../../app/src/lib/traits.ts";
 
@@ -174,6 +174,36 @@ for (const id of testsDeModule) test(`test du module ${id} : tout se répond, un
   await page.goto("#/");
   await deplie();
   await expect(sien.getByText(`Dernier résultat : ${bonnes.length} sur ${t.questions.length}`)).toBeVisible();
+});
+
+const recits = existsSync("content/stories") ? readdirSync("content/stories").map((f) => f.replace(".json", "")).filter((id) => process.env.BROUILLONS || lit<string[]>("content/published.json").includes(id)) : [];
+for (const id of recits) test(`histoire ${id} : on lit, on traduit, on répond, les mots nouveaux rejoignent les révisions @affichage`, async ({ page }) => {
+  const h = lit<Story>(`content/stories/${id}.json`);
+  await page.goto(`#/histoire/${id}`);
+  await expect(page.getByRole("heading", { name: h.title })).toBeVisible();
+  for (const b of await page.getByRole("button", { name: "Voir en français" }).all().then((l) => l.map((_, i) => i).reverse())) await page.getByRole("button", { name: "Voir en français" }).nth(b).click();
+  for (const s of h.sentences) await expect(page.locator(".para .discret").filter({ hasText: s.fr.slice(0, 12).replace(/[ \u00a0].*$/, "") }).first()).toBeAttached();
+  expect(await dehors(page)).toEqual([]);
+  // La lecture suivie passe d'elle-même à la phrase d'après, et s'arrête quand on le demande.
+  await bouton(page, "Écouter toute l'histoire").click();
+  await expect(bouton(page, "Arrêter la lecture")).toBeVisible();
+  await expect(page.locator(".dite")).toHaveCount(1);
+  await bouton(page, "Arrêter la lecture").click();
+  await expect(page.locator(".dite")).toHaveCount(0);
+  await bouton(page, "Répondre aux questions").click();
+  for (const [i, q] of h.questions.entries()) {
+    await expect(page.getByText(`Question ${i + 1} sur ${h.questions.length}`)).toBeVisible();
+    if (q.type === "choice") for (const o of q.options.filter((x) => !x.correct)) { await touche(page, ".option", o.text); await expect(page.locator(".retour")).not.toBeEmpty(); }
+    expect(await dehors(page)).toEqual([]);
+    await repond(page, q);
+  }
+  if (h.words.length) {
+    const ajoute = page.getByRole("button", { name: /^Ajouter ce/ });
+    await ajoute.click();
+    await expect(ajoute).toHaveCount(0);
+  }
+  await page.goto("#/mots");
+  await expect(page.locator("main li .mot")).toHaveCount(h.words.length);
 });
 
 test("un double appui sur « suite » n'enjambe pas une étape", async ({ page }) => {

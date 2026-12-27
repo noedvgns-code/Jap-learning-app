@@ -81,6 +81,24 @@ Aucune faute de japonais bloquante à la relecture finale, mais des dialogues à
 29. **Dis ce que la forme ne fait pas** quand le français pousse à l'erreur : ます n'est pas « en train de ».
 30. **何 se lit なに devant を, が, に, も.** Le contrôle F06 refuse なん.
 
+## Vérités apprises sur le module 3
+
+31. **L'énoncé nomme la forme attendue** quand plusieurs se disent : « avec より », « en deux phrases ». Sinon, accepte toutes les autres.
+32. **Un homme peut dire 僕は.** Une saisie qui accepte 私は accepte aussi 僕は et la phrase sans sujet.
+33. **Le jeu de rôle s'enchaîne** : relis-le d'une traite, sans les énoncés. La réplique de l'élève doit appeler la suivante.
+34. **Deux phrases différentes n'ont pas la même traduction**, et la même phrase se traduit partout pareil.
+35. **Les contrôles ne connaissent que ce qu'on leur a appris.** S'ils refusent un mot juste, change le mot ou signale-le ; ne contourne pas.
+
+## Petites histoires
+
+Référence : `content/stories/H06.json`. Champs : `after` (la leçon après laquelle on la lit), `pitch` (une ou deux phrases, sans la fin), `words` (0 à 5 mots nouveaux), `sentences`, `lines` (`speaker: "recit"` pour le narrateur, `para: true` pour ouvrir un paragraphe), `questions`.
+
+- 12 à 20 phrases courtes. Tout est connu à la leçon `after`, sauf `words` : **un seul mot nouveau par phrase**, et chacun revient au moins deux fois. Son sens se devine presque.
+- **Une vraie petite histoire** : une habitude, un accroc, une chute. Pas une description, pas une leçon de morale. Ce qui arrive se comprend par le texte, pas par la traduction.
+- La chute repose sur le japonais (un nom, un mot à deux sens, une réponse inattendue) quand c'est naturel.
+- 3 ou 4 questions en français, en choix : ce qui se passe, pourquoi, puis une réplique à trouver. Chaque mauvaise réponse part d'une vraie confusion de lecture et l'explique.
+- は pour ce dont on parle déjà, が pour ce qui apparaît : c'est la première faute à chercher dans un récit.
+
 ## Vocabulaire et grammaire
 
 Seulement ce que `cherche -- lecon` liste comme déjà vu ou nouveau. **Emploie en contexte autant de mots nouveaux que le naturel le permet**, au moins un tiers ; les autres vivent dans leurs fiches et les révisions. Ne tords jamais une phrase pour caser un mot. Si une phrase naturelle demande une forme pas encore vue, change de phrase.

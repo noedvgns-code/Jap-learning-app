@@ -18,10 +18,12 @@ export function caracteres(): Set<string> {
   const lessons = readdirSync(join(ROOT, "content/lessons")).filter((f) => f.endsWith(".json"));
   const programme = JSON.parse(read("content/programme.json")) as { id: string; words: string[]; kanji?: string[] }[];
   const plan = programme.filter((p) => lessons.includes(`${p.id}.json`));
-  const words = new Set([...plan.flatMap((p) => p.words), ...readdirSync(join(ROOT, "content/places")).flatMap((f) => [...read(`content/places/${f}`).matchAll(/"(\d{7})"/g)].map((m) => m[1]!))]);
+  const stories = existsSync(join(ROOT, "content/stories")) ? readdirSync(join(ROOT, "content/stories")).filter((f) => f.endsWith(".json")) : [];
+  const words = new Set([...plan.flatMap((p) => p.words), ...stories.flatMap((f) => (JSON.parse(read(`content/stories/${f}`)) as { words: string[] }).words), ...readdirSync(join(ROOT, "content/places")).flatMap((f) => [...read(`content/places/${f}`).matchAll(/"(\d{7})"/g)].map((m) => m[1]!))]);
   const texte = [
     ...lessons.map((f) => read(`content/lessons/${f}`)),
     ...(existsSync(join(ROOT, "content/tests")) ? readdirSync(join(ROOT, "content/tests")).map((f) => read(`content/tests/${f}`)) : []),
+    ...stories.map((f) => read(`content/stories/${f}`)),
     read("content/word-notes.json"),
     ...readdirSync(join(ROOT, "content/notes")).map((f) => read(`content/notes/${f}`)),
     JSON.stringify((JSON.parse(read("data/words.json")) as { id: string }[]).filter((w) => words.has(w.id))),

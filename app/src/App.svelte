@@ -5,6 +5,7 @@
   import EcritureLibre from "./ecrans/EcritureLibre.svelte";
   import Kana from "./ecrans/Kana.svelte";
   import SeanceKana from "./ecrans/SeanceKana.svelte";
+  import Histoire from "./ecrans/Histoire.svelte";
   import Lecon from "./ecrans/Lecon.svelte";
   import Hasard from "./ecrans/Hasard.svelte";
   import Mots from "./ecrans/Mots.svelte";
@@ -13,7 +14,7 @@
   import Serie from "./ecrans/Serie.svelte";
   import Themes from "./ecrans/Themes.svelte";
   import { charge, chargeTout, panne, paquet, pret } from "./lib/chargement.svelte.ts";
-  import { fiches, kanas, lecons, phrases, tests } from "./lib/contenu.ts";
+  import { fiches, histoires, kanas, lecons, phrases, tests } from "./lib/contenu.ts";
   import Barre from "./lib/Barre.svelte";
   import { etat, ui } from "./lib/etat.svelte.ts";
   import FicheMot from "./lib/FicheMot.svelte";
@@ -27,7 +28,7 @@
   const demande = $derived(ecran === "lecon" ? lecons.find((l) => l.id === a)?.id : undefined);
   const lecon = $derived(demande ? paquet(demande)?.lecon : undefined);
   /** Les autres pages piochent dans toutes les leçons. */
-  const attend = $derived(demande ? !lecon : ["revisions", "kana", "ecriture", "ecoute", "mots", "reglages", "test"].includes(ecran ?? "") && !pret());
+  const attend = $derived(demande ? !lecon : ["revisions", "kana", "ecriture", "ecoute", "mots", "reglages", "test", "histoire"].includes(ecran ?? "") && !pret());
   const cherche = () => (demande ? charge(demande) : chargeTout()).catch(() => {});
   $effect(() => { if (attend) cherche(); });
   const etape = $derived<Etape>(ETAPES.find((e) => e.id === b)?.id ?? "scene");
@@ -56,6 +57,7 @@
   {:else if ecran === "ecriture"}<EcritureLibre signe={a} />
   {:else if ecran === "ecoute"}<Ecoute />
   {:else if ecran === "test" && a && tests[a]}{#key a}<Test id={a} />{/key}
+  {:else if ecran === "histoire" && histoires.some((h) => h.id === a)}{#key a}<Histoire id={a!} />{/key}
   {:else if ecran === "mots" && a === "apprendre"}<Themes theme={b} />
   {:else if ecran === "mots" && a === "serie"}{#key b}<Serie theme={b} />{/key}
   {:else if ecran === "mots" && a === "hasard"}<Hasard />

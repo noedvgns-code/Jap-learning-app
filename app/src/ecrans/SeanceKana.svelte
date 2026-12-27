@@ -98,8 +98,8 @@
         <p class="discret">{groupe.length - enJeu.length} {groupe.length - enJeu.length > 1 ? "signes sus" : "signe su"} sur {groupe.length}</p>
         {#if palier === 0}
           <h2>Quel signe entends-tu&#8239;?</h2>
-          <Ecouter id={voixKana(signe)} quoi="ce son" lent />
-          <div class="signes">{#each options as o}<button class={["option", choix && (o === signe ? "juste" : o === choix && "faux")]} disabled={!!choix} onclick={() => { choix = o; if (o === signe) joue(voixKana(o)); }}><span class="ja" lang="ja">{o}</span></button>{/each}</div>
+          <div class="sons"><Ecouter id={voixKana(signe)} quoi="ce son" lent /></div>
+          <div class="signes quatre">{#each options as o}<button class={["option", choix && (o === signe ? "juste" : o === choix && "faux")]} disabled={!!choix} onclick={() => { choix = o; if (o === signe) joue(voixKana(o)); }}><span class="ja" lang="ja">{o}</span></button>{/each}</div>
           <div class="retour" aria-live="polite">
             {#if choix === signe}<p><strong class="oui">Oui.</strong></p>
             {:else if choix}
@@ -111,10 +111,10 @@
         {:else if palier === 1}
           <h2>Lis ce signe à voix haute, puis vérifie</h2>
           <p class="ja enorme" lang="ja">{signe}</p>
-          {#if vu}<Ecouter id={voixKana(signe)} quoi="ce son" lent />{/if}
+          {#if vu}<div class="sons"><Ecouter id={voixKana(signe)} quoi="ce son" lent /></div>{/if}
         {:else}
           <h2>Écoute, puis écris-le de mémoire, en {ecriture(signe)}</h2>
-          <Ecouter id={voixKana(signe)} quoi="ce son" lent />
+          <div class="sons"><Ecouter id={voixKana(signe)} quoi="ce son" lent /></div>
           <Tracer {signe} modele={false} fini={(e, montre) => (choix = e || montre ? "repris" : "su")} />
           {#if choix}<p aria-live="polite">{#if choix === "su"}<strong class="oui">Juste, de mémoire.</strong>{:else}Tracé jusqu'au bout. Il reviendra dans un instant, pour l'écrire d'un coup.{/if}</p>{/if}
         {/if}
@@ -134,7 +134,7 @@
         <p class="discret">Mot {m + 1} sur {questions.length}</p>
         {#if q.entre}
           <h2>Quel mot entends-tu&#8239;?</h2>
-          <Ecouter id={`mot:${q.lit.id}`} quoi="le mot" lent />
+          <div class="sons"><Ecouter id={`mot:${q.lit.id}`} quoi="le mot" lent /></div>
           <ul class="options">{#each q.entre as f}<li><button data-mot={f.id} class={["option", choix && (f.id === q.lit.id ? "juste" : f.id === choix && "faux")]} disabled={!!choix} onclick={() => (choix = f.id)}><span class="ja" lang="ja">{f.kana[0]}</span></button></li>{/each}</ul>
           {#if choix}
             <div class="retour" aria-live="polite"><p>{#if choix === q.lit.id}<strong class="oui">Oui.</strong>{:else}<strong class="non">Non.</strong> Écoute les deux à la suite.{/if}</p>
@@ -144,7 +144,7 @@
         {:else}
           <h2>Lis ce mot à voix haute, puis vérifie</h2>
           <p class="ja enorme mot" lang="ja">{q.lit.kana[0]}</p>
-          {#if vu}<p class="sens">{q.lit.fr.join("\u00a0; ")}</p><Ecouter id={`mot:${q.lit.id}`} quoi="le mot" lent />{/if}
+          {#if vu}<p class="sens">{q.lit.fr.join("\u00a0; ")}</p><div class="sons"><Ecouter id={`mot:${q.lit.id}`} quoi="le mot" lent /></div>{/if}
         {/if}
       </div>
       <div class="pied">
@@ -169,12 +169,14 @@
   .haut { flex: 1; display: grid; gap: 14px; align-content: start; }
   h2 { font-size: 1.35rem; line-height: 1.25; } h3 { font-size: 1.1rem; } section { display: grid; gap: 4px; }
   .signes { display: grid; grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); gap: 8px; }
+  .signes.quatre { grid-template-columns: repeat(4, 1fr); } @media (max-width: 480px) { .signes.quatre { grid-template-columns: 1fr 1fr; } }
+  .sons { display: flex; justify-content: center; gap: 14px; }
   .signes button { min-height: 92px; text-align: center; justify-content: center; border-radius: 14px 18px 13px 19px; background: var(--papier-2); }
   .signes .ja { font-size: 2.5rem; line-height: 1.2; white-space: nowrap; }
   .signes .actif { background: var(--mot); color: var(--papier); } .signes .juste { background: var(--juste-fond); } .signes .faux { background: var(--faux-fond); }
   .enorme { font-size: 6rem; line-height: 1.3; text-align: center; } .mot { font-size: clamp(2.4rem, 13vw, 4rem); }
   .sens { font-size: 1.4rem; font-weight: 700; text-align: center; }
-  .retour, .compare { display: grid; gap: 8px; } .compare p, .ligne { display: flex; align-items: center; gap: 12px; } .compare .ja, .ligne .ja { font-size: 1.6rem; } .compare p > :global(:last-child), .ligne > :global(:last-child) { margin-left: auto; }
+  .retour, .compare { display: grid; gap: 8px; } .compare p, .ligne { display: flex; align-items: center; gap: 12px; } .compare .ja, .ligne .ja { font-size: 1.6rem; white-space: nowrap; } .compare p > :global(:last-child), .ligne > :global(:last-child) { margin-left: auto; }
   .options .ja { font-size: 1.6rem; }
   .pied { display: grid; padding-top: 16px; } .pied .lien { text-align: center; }
   .deux { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }

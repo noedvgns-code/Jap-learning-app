@@ -35,6 +35,7 @@ export interface Input {
   lessons: unknown[];
   /** Tests de module, dans le même état. */
   tests: unknown[];
+  stories: unknown[];
   /** Mots hors des leçons, dans le même état, et thèmes admis. */
   vocabulary: unknown[];
   kana: unknown;

@@ -30,6 +30,7 @@ export function loadContent(): Input {
   return {
     lessons: dossier("content/lessons"),
     tests: dossier("content/tests"),
+    stories: dossier("content/stories"),
     vocabulary: read("content/vocabulaire.json") as unknown[],
     kana: read("content/kana.json"),
     themes: (read("content/themes.json") as { id: string }[]).map((t) => t.id),

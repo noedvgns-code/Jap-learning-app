@@ -70,10 +70,11 @@ def demandes() -> list[dict]:
     reglages = json.loads((ROOT / "content/accents.json").read_text("utf-8"))
     names, retombe = reglages.get("noms", {}), set(reglages.get("retombe", []))
     out, ids = [], []
-    for f in [*sorted((ROOT / "content/lessons").glob("*.json")), *sorted((ROOT / "content/tests").glob("*.json"))]:
+    for f in [*sorted((ROOT / "content/lessons").glob("*.json")), *sorted((ROOT / "content/tests").glob("*.json")), *sorted((ROOT / "content/stories").glob("*.json"))]:
         lesson = json.loads(f.read_text("utf-8"))
         # Une phrase est dite par le personnage qui la prononce dans la leçon.
-        who = {t["sentence"]: t["speaker"] for t in lesson.get("dialogue", []) + lesson.get("roleplay", [])}
+        who = {t["sentence"]: t["speaker"] for t in lesson.get("dialogue", []) + lesson.get("roleplay", []) + lesson.get("lines", [])}
+        ids += lesson.get("words", [])
         for s in lesson["sentences"]:
             v = speakers[who.get(s["id"]) or s.get("speaker") or PAR_DEFAUT]["voice"]
             text = "".join(names.get(x["t"], x["t"]) if x.get("name") else x["t"] for x in s["seg"])

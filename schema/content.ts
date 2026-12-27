@@ -143,6 +143,24 @@ export const ModuleTest = z.strictObject({
   questions: z.array(z.strictObject({ lesson: lessonId, exercise: Exercise })).min(1),
 });
 
+/**
+ * Petite histoire à lire. Tout y est déjà connu à la leçon `after`, sauf `words` : un seul mot nouveau par phrase, et chacun revient.
+ * Mêmes contrôles qu'une leçon.
+ */
+export const Story = z.strictObject({
+  id: z.string().regex(/^H\d{1,2}$/),
+  after: lessonId,
+  place: slug,
+  title: text,
+  /** De quoi il s'agit, sans dévoiler la fin. */
+  pitch: text,
+  words: z.array(wordId).max(5),
+  sentences: z.array(Sentence).min(6),
+  /** Le texte, dans l'ordre. Le personnage « recit » raconte ; les autres parlent. `para` ouvre un paragraphe. */
+  lines: z.array(z.strictObject({ speaker: slug, sentence: slug, para: z.literal(true).optional() })).min(6),
+  questions: z.array(Exercise).min(3),
+});
+
 export const GrammarPoint = z.strictObject({
   id: slug,
   title: text,
@@ -199,6 +217,8 @@ export type ModuleTest = z.infer<typeof ModuleTest>;
 /** Ce que les contrôles et la pose des lectures savent traiter : une leçon, ou un test ramené à la même forme. */
 export type Unit = Omit<Lesson, "guided"> & { guided: Lesson["guided"] | null };
 export const unitOf = (t: ModuleTest): Unit => ({ id: t.id, title: t.id, place: t.place, goal: "", able: "", sentences: t.sentences, dialogue: [], explanations: [], guided: null, roleplay: [], exercises: t.questions.map((q) => q.exercise) });
+export type Story = z.infer<typeof Story>;
+export const unitOfStory = (h: Story): Unit => ({ id: h.id, title: h.title, place: h.place, goal: "", able: "", sentences: h.sentences, dialogue: h.lines.map(({ speaker, sentence }) => ({ speaker, sentence })), explanations: [], guided: null, roleplay: [], exercises: h.questions });
 export type GrammarPoint = z.infer<typeof GrammarPoint>;
 export type Particle = z.infer<typeof Particle>;
 export type ProgrammeLesson = z.infer<typeof ProgrammeLesson>;

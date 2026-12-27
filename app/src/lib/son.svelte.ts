@@ -6,7 +6,9 @@ export const urlSon = (id: string) => (audio[id] ? new URL(`audio/${audio[id]}`,
 
 const lecteur = new Audio();
 const prets = new Map<string, string>();
-lecteur.addEventListener("ended", () => (son.en = null));
+/** Ce qui reste à dire dans une lecture suivie. */
+let reste: string[] = [];
+lecteur.addEventListener("ended", () => { son.en = null; const id = reste.shift(); if (id) lance(id); });
 
 /** iPhone et iPad n'autorisent le son qu'après un geste : le premier toucher débloque le lecteur. */
 const SILENCE = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=";
@@ -25,8 +27,18 @@ async function charge(id: string): Promise<string> {
 
 export const prepare = (ids: string[]) => Promise.allSettled(ids.map(charge));
 
-export async function joue(id: string, lent = false) {
+export function joue(id: string, lent = false) {
   if (son.en === id && !lent) return arrete();
+  reste = [];
+  return lance(id, lent);
+}
+/** Dit les phrases l'une après l'autre. */
+export function enchaine(ids: readonly string[]) {
+  const [premier, ...suite] = ids;
+  reste = suite;
+  if (premier) return lance(premier);
+}
+async function lance(id: string, lent = false) {
   son.en = id;
   son.muet = false;
   try {
@@ -43,4 +55,4 @@ export async function joue(id: string, lent = false) {
     if ((e as Error).name !== "NotAllowedError" && (e as Error).name !== "AbortError") son.muet = true;
   }
 }
-export function arrete() { lecteur.pause(); son.en = null; }
+export function arrete() { reste = []; lecteur.pause(); son.en = null; }

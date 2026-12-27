@@ -2,7 +2,7 @@
  * Contrôles bloquants. Une leçon ne sort que si la liste rendue est vide.
  * Chaque code a au moins une erreur volontaire dans tests/checks/.
  */
-import { EVERYWHERE, Lesson, ModuleTest, unitOf, type Exercise, type Segment, type Unit } from "../schema/content.ts";
+import { EVERYWHERE, Lesson, ModuleTest, Story, unitOf, unitOfStory, type Exercise, type Segment, type Unit } from "../schema/content.ts";
 import { hasKanji, isNumber, matchesWord, normalize, numberReadings, readingOf, textOf, toHiragana } from "./japanese.ts";
 import { annote, lexiqueDe, parties, surTextes } from "../schema/lectures.ts";
 import type { Analyse, Input, Issue, Token } from "./types.ts";
@@ -49,10 +49,38 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
     if (input.published.includes(t.id)) for (const p of module) if (!input.published.includes(p.id)) add("T01", t.id, `test publié avant la leçon ${p.id}`);
   }
 
+  /** Mots nouveaux de chaque histoire : les seuls qu'elle a le droit d'employer avant leur leçon. */
+  const nouveaux = new Map<string, readonly string[]>();
+  const wordLesson = new Map(input.programme.flatMap((l) => l.words.map((w) => [w, l.id] as const)));
+  for (const [i, raw] of input.stories.entries()) {
+    const r = Story.safeParse(raw);
+    if (!r.success) {
+      const id = (raw as { id?: unknown } | null)?.id;
+      for (const e of r.error.issues) add("S01", String(id ?? `histoire n° ${i + 1}`), `${e.path.join(".")} : ${e.message}`);
+      continue;
+    }
+    const h = r.data, ici = rank.get(h.after);
+    if (ici === undefined) { add("I01", h.id, `leçon inconnue : ${h.after}`); continue; }
+    rank.set(h.id, ici);
+    nouveaux.set(h.id, h.words);
+    units.push(unitOfStory(h));
+    const texte = h.lines.flatMap((l) => h.sentences.filter((s) => s.id === l.sentence));
+    for (const s of texte) {
+      const n = new Set(s.seg.flatMap((g) => (g.w && h.words.includes(g.w) ? [g.w] : [])));
+      if (n.size > 1) add("H01", `${h.id}/${s.id}`, "deux mots nouveaux dans la même phrase");
+    }
+    for (const w of h.words) {
+      if ((rank.get(wordLesson.get(w) ?? "") ?? Infinity) <= ici) add("H02", h.id, `mot annoncé nouveau, mais déjà enseigné : ${w}`);
+      if (texte.filter((s) => s.seg.some((g) => g.w === w)).length < 2) add("H02", h.id, `mot nouveau lu moins de deux fois : ${w}`);
+      if (!input.mots.get(w)?.fr?.length) add("H02", h.id, `mot nouveau sans traduction française : ${w}`);
+    }
+    for (const s of h.sentences) if (!h.lines.some((l) => l.sentence === s.id)) add("H03", `${h.id}/${s.id}`, "phrase absente du texte");
+    if (input.published.includes(h.id) && !input.published.includes(h.after)) add("H03", h.id, `histoire publiée avant la leçon ${h.after}`);
+  }
+
   duplicates(input, units, add);
 
   const grammar = new Map(input.grammar.map((g) => [g.id, g]));
-  const wordLesson = new Map(input.programme.flatMap((l) => l.words.map((w) => [w, l.id] as const)));
   const cited = units.flatMap((l) => citations(l, units, input, rank));
   const analysis = analyse({
     sentences: [...units.flatMap((l) => l.sentences.map((s) => ({ id: s.id, text: textOf(s.seg) }))), ...cited.map((c, i) => ({ id: `cite:${i}`, text: c.text }))],
@@ -79,8 +107,8 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
   }
 
   for (const lesson of units) {
-    const here = rank.get(lesson.id), isTest = lesson.id.startsWith("M");
-    const plan = here === undefined ? undefined : isTest ? { words: [], grammar: [] } : input.programme[here];
+    const here = rank.get(lesson.id), isTest = /^[MH]/.test(lesson.id), neufs = nouveaux.get(lesson.id) ?? [];
+    const plan = here === undefined ? undefined : isTest ? { words: neufs, grammar: [] } : input.programme[here];
     if (here === undefined || !plan) {
       add("I01", lesson.id, isTest ? "module absent du programme" : "leçon absente du programme");
       continue;
@@ -181,7 +209,7 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
         else if (!matchesWord(seg, inside, word.pairs)) {
           add("M02", at, `${seg.t} (${seg.r ?? toHiragana(seg.t)}) n'est pas une forme de ${word.pairs[0]?.[0]} « ${word.gloss} »`);
         }
-        if (!isKnown(wordLesson.get(seg.w))) add("V01", at, `mot pas encore vu : ${seg.t} (${wordLesson.get(seg.w) ?? "hors programme"})`);
+        if (!isKnown(wordLesson.get(seg.w)) && !neufs.includes(seg.w)) add("V01", at, `mot pas encore vu : ${seg.t} (${wordLesson.get(seg.w) ?? "hors programme"})`);
       } else {
         const inForm = new Set(
           analysis.sentences[sid]!.grammar.filter((h) => isKnown(grammar.get(h.id)?.lesson)).flatMap((h) => h.literal),
@@ -251,8 +279,8 @@ export function runChecks(input: Input, analyse: Analyse): Issue[] {
   return issues;
 }
 
-/** Phrases qui donnent leurs lectures aux textes de cette page : les leçons déjà vues, et les siennes. Un test n'influence jamais une leçon. */
-export const vuesDe = <T extends { id: string }>(ici: T, toutes: readonly T[], rank: ReadonlyMap<string, number>) => toutes.filter((l) => l.id === ici.id || (!l.id.startsWith("M") && (rank.get(l.id) ?? Infinity) <= rank.get(ici.id)!));
+/** Phrases qui donnent leurs lectures aux textes de cette page : les leçons déjà vues, et les siennes. Un test ou une histoire n'influence jamais une leçon. */
+export const vuesDe = <T extends { id: string }>(ici: T, toutes: readonly T[], rank: ReadonlyMap<string, number>) => toutes.filter((l) => l.id === ici.id || (!/^[MH]/.test(l.id) && (rank.get(l.id) ?? Infinity) <= rank.get(ici.id)!));
 
 /** 何 se lit なん devant です et les compteurs, なに devant ces particules. Ni l'analyse ni les leçons passées ne le garantissent. */
 const nanFaux = (t: string, r: string | undefined, suite: string) => t === "何" && r === "なん" && /^[をがにも]/.test(suite);
