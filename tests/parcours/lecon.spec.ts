@@ -763,8 +763,8 @@ test.describe("depuis TikTok", () => {
     const { adresse } = lit<{ adresse: string }>("content/site.json");
     await page.addInitScript(() => { Object.defineProperty(navigator, "clipboard", { value: { writeText: async (t: string) => { (window as unknown as { copie: string }).copie = t; } } }); });
     await page.goto("");
-    await expect(page.getByRole("heading", { name: "Ouvre Komichi dans ton navigateur" })).toBeVisible();
-    await expect(page.getByText("Tu es dans le navigateur de TikTok.")).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Passe dans ton navigateur" })).toBeVisible();
+    await expect(page.getByText("Ici, dans TikTok, tes progrès risquent de se perdre.")).toBeVisible();
     await expect(page.getByRole("button", { name: /Installer l'app/ })).toHaveCount(0);
     expect(await dehors(page)).toEqual([]);
     await bouton(page, "Copier l'adresse").click();

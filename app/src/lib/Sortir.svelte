@@ -12,8 +12,7 @@
   }
 </script>
 
-<p>Tu es dans le navigateur de {hote}. Tes progrès risquent d'y rester, et l'app ne peut pas s'y installer.</p>
-<p>Touche le menu, souvent trois points en haut de l'écran, puis «&nbsp;Ouvrir dans le navigateur&nbsp;». Ou copie l'adresse et colle-la dans {iPhone ? "Safari" : "Chrome"}.</p>
+<p>Ici, dans {hote}, tes progrès risquent de se perdre. Touche le menu, souvent trois points en haut, puis «&nbsp;Ouvrir dans le navigateur&nbsp;», ou colle l'adresse dans {iPhone ? "Safari" : "Chrome"}.</p>
 <button class="bouton second" onclick={copieAdresse}>Copier l'adresse</button>
 <p class="adresse" role="status">{#if copie === "oui"}<span class="oui">Adresse copiée.</span>{:else if copie === "non"}La copie n'a pas marché. L'adresse est&nbsp;: <strong>{site.adresse}</strong>{/if}</p>
 

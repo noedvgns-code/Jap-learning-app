@@ -48,10 +48,10 @@
   {#if lecon}
     {const s = $derived(suivante(lecon.id))}
     <Feuille lieu={lecon.place} haut={42} glisse>
-      {#if hote}<section class="accueil sortir"><h2>Ouvre {site.nom} dans ton navigateur</h2><Sortir /></section>{/if}
       {#if !etat.reglages.commence && !etat.journal.length}
         <section class="accueil"><p>Apprends le japonais avec des scènes de la vie au Japon, à lire, à écouter et à jouer. {site.nom} est fait pour toi si tu parles français et que tu pars de zéro.</p><button class="lien" onclick={() => va("apropos")}>En savoir plus</button></section>
       {/if}
+      {#if hote}<section class="accueil sortir"><h2>Passe dans ton navigateur</h2><Sortir /></section>{/if}
       <section class="lecon">
         <h2 class="grand">{lecon.title}</h2>
         <p>{lecon.goal}</p>
