@@ -159,6 +159,8 @@ for (const id of testsDeModule) test(`test du module ${id} : tout se répond, un
     await bouton(page, "Valider").click();
   }
   await expect(page.getByRole("heading", { name: `${bonnes.length - 1} sur ${t.questions.length}` })).toBeVisible();
+  // On ne parle de la suite payante qu'à la fin du dernier module gratuit.
+  await expect(page.getByRole("heading", { name: /Et la suite/ })).toHaveCount(id === "M1" ? 1 : 0);
   await expect(page.locator(".faute")).toHaveCount(2);
   expect(await dehors(page)).toEqual([]);
   // La réponse inconnue de l'app : c'est l'élève qui compare et tranche.
