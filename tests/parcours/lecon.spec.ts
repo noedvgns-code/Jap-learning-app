@@ -756,3 +756,26 @@ test("le lien partagé a son titre, sa description et son image", async ({ page,
   const image = await request.get("partage.jpg");
   expect(image.headers()["content-type"]).toBe("image/jpeg");
 });
+
+test.describe("depuis TikTok", () => {
+  test.use({ userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 musical_ly_35.3.0 BytedanceWebview/d8a21c6" });
+  test("l'accueil invite à passer au vrai navigateur, sans bloquer la leçon @affichage", async ({ page }) => {
+    const { adresse } = lit<{ adresse: string }>("content/site.json");
+    await page.addInitScript(() => { Object.defineProperty(navigator, "clipboard", { value: { writeText: async (t: string) => { (window as unknown as { copie: string }).copie = t; } } }); });
+    await page.goto("");
+    await expect(page.getByRole("heading", { name: "Ouvre Komichi dans ton navigateur" })).toBeVisible();
+    await expect(page.getByText("Tu es dans le navigateur de TikTok.")).toBeVisible();
+    await expect(page.getByRole("button", { name: /Installer l'app/ })).toHaveCount(0);
+    expect(await dehors(page)).toEqual([]);
+    await bouton(page, "Copier l'adresse").click();
+    await expect(page.getByText("Adresse copiée.")).toBeVisible();
+    expect(await page.evaluate(() => (window as unknown as { copie: string }).copie)).toBe(adresse);
+    // Copie refusée : l'adresse s'affiche, pour la recopier à la main.
+    await page.evaluate(() => { navigator.clipboard.writeText = () => Promise.reject(new Error("refus")); });
+    await bouton(page, "Copier l'adresse").click();
+    await expect(page.getByText(adresse)).toBeVisible();
+    expect(await dehors(page)).toEqual([]);
+    await bouton(page, "Entrer dans la scène").click();
+    await expect(page).toHaveURL(/lecon\/L01\/scene/);
+  });
+});

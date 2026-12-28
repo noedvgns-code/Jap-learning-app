@@ -3,6 +3,7 @@ import { loadImage } from "@napi-rs/canvas";
 import { describe, expect, it } from "vitest";
 import { dernierGratuit, payant, prix } from "../../app/src/lib/acces.ts";
 import { lienAvis } from "../../app/src/lib/avis.ts";
+import { navigateurInterne } from "../../app/src/lib/navigateur.ts";
 import { Sauvegarde } from "../../app/src/lib/journal.ts";
 import { Offre, Site } from "../../schema/content.ts";
 
@@ -46,5 +47,19 @@ describe("site", () => {
   it("une sauvegarde d'avant le changement de nom reste lisible", () => {
     const ancienne = { app: "japonais", version: 1, journal: [{ k: "etape", lecon: "L01", etape: "scene", id: "ancien-1", t: 1766500000000, d: "vieux" }] };
     expect(Sauvegarde.parse(ancienne)).toEqual(ancienne);
+  });
+});
+
+describe("navigateur interne", () => {
+  const iphone = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko)";
+  const android = "Mozilla/5.0 (Linux; Android 14; SM-A546B Build/UP1A.231005.007; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/126.0.0.0 Mobile Safari/537.36";
+  it("reconnaît TikTok et Instagram, sur iPhone et Android", () => {
+    expect(navigateurInterne(`${iphone} Mobile/15E148 musical_ly_35.3.0 JsSdk/2.0 NetType/WIFI Channel/App Store ByteLocale/fr Region/FR`)).toBe("TikTok");
+    expect(navigateurInterne(`${android} trill_2023503030 BytedanceWebview/d8a21c6`)).toBe("TikTok");
+    expect(navigateurInterne(`${iphone} Mobile/22F76 Instagram 385.0.0.31.71 (iPhone15,4; iOS 18_5; fr_FR)`)).toBe("Instagram");
+    expect(navigateurInterne(`${android} Instagram 340.0.0.22.109 Android`)).toBe("Instagram");
+  });
+  it("ne dérange pas les vrais navigateurs", () => {
+    for (const a of [`${iphone} Version/18.5 Mobile/15E148 Safari/604.1`, `${iphone} CriOS/126.0.0.0 Mobile/15E148 Safari/604.1`, "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36", "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"]) expect(navigateurInterne(a), a).toBeNull();
   });
 });

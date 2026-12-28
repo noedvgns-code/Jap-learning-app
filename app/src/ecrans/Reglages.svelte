@@ -3,6 +3,7 @@
   import Barre from "../lib/Barre.svelte";
   import { site } from "../lib/contenu.ts";
   import { etat, type Reglages } from "../lib/etat.svelte.ts";
+  import Sortir, { hote } from "../lib/Sortir.svelte";
   import Installer, { installee } from "../lib/Installer.svelte";
 
   const CHOIX = [
@@ -75,7 +76,7 @@
   {#if !installee}
     <section>
       <h2>Installer l'app</h2>
-      <Installer />
+      {#if hote}<Sortir />{:else}<Installer />{/if}
     </section>
   {/if}
 

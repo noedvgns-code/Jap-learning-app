@@ -9,6 +9,7 @@
   import { horsLigne } from "../lib/horsligne.svelte.ts";
   import Icone from "../lib/Icone.svelte";
   import Installer, { iPhone, installee } from "../lib/Installer.svelte";
+  import Sortir, { hote } from "../lib/Sortir.svelte";
   import { resultatDe } from "../lib/resultats.ts";
   import { duree } from "../lib/revisions.ts";
   import { ETAPES, va } from "../lib/route.svelte.ts";
@@ -47,6 +48,7 @@
   {#if lecon}
     {const s = $derived(suivante(lecon.id))}
     <Feuille lieu={lecon.place} haut={42} glisse>
+      {#if hote}<section class="accueil sortir"><h2>Ouvre {site.nom} dans ton navigateur</h2><Sortir /></section>{/if}
       {#if !etat.reglages.commence && !etat.journal.length}
         <section class="accueil"><p>Apprends le japonais avec des scènes de la vie au Japon, à lire, à écouter et à jouer. {site.nom} est fait pour toi si tu parles français et que tu pars de zéro.</p><button class="lien" onclick={() => va("apropos")}>En savoir plus</button></section>
       {/if}
@@ -76,7 +78,7 @@
       </nav>
       {#if etat.appris.size || etat.etapes.size}<button class="test progres" onclick={() => va("progres")}><Icone nom="progres" /><span><strong>Où tu en es</strong><small>Ce que tu sais, ce qui revient bientôt, ce qui résiste</small></span></button>{/if}
 
-      {#if iPhone && !installee}<button class="test progres" onclick={() => (installe = true)}><Icone nom="maison" /><span><strong>Installer l'app</strong><small>Pour ne pas perdre tes progrès</small></span></button>{/if}
+      {#if iPhone && !installee && !hote}<button class="test progres" onclick={() => (installe = true)}><Icone nom="maison" /><span><strong>Installer l'app</strong><small>Pour ne pas perdre tes progrès</small></span></button>{/if}
 
       <section class="parcours">
         <h2>Toutes les leçons</h2>
@@ -129,6 +131,7 @@
 
 <style>
   .accueil { margin-bottom: 14px; padding-bottom: 6px; border-bottom: 2px dotted var(--trait); font-size: 1.15rem; }
+  .sortir { display: grid; gap: 10px; padding-bottom: 14px; }
   .pied { margin-top: 22px; }
   .test.progres + .test.progres { margin-top: 8px; }
   h2 { font-size: 1.35rem; line-height: 1.2; }
