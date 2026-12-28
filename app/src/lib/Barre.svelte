@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { site } from "./contenu.ts";
   import { ETAPES, va, type Etape } from "./route.svelte.ts";
   import { etat, ui } from "./etat.svelte.ts";
   import Fenetre from "./Fenetre.svelte";
@@ -7,7 +8,7 @@
   let { titre, lecon, etape, retour }: { /** Page au-dessus, quand ce n'est pas l'accueil. */ retour?: { vers: string; nom: string }; titre: string; lecon?: string; etape?: Etape } = $props();
   let plan = $state(false);
   const n = $derived(ETAPES.findIndex((e) => e.id === etape));
-  $effect(() => { document.title = titre === "Japonais" ? titre : `${titre}, Japonais`; });
+  $effect(() => { document.title = titre === site.nom ? titre : `${titre}, ${site.nom}`; });
 </script>
 
 <header class="barre">

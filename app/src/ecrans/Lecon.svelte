@@ -18,6 +18,7 @@
   const n = $derived(ETAPES.findIndex((e) => e.id === etape));
   $effect(() => { for (const p of new Set(lecon.dialogue.map((d) => d.speaker))) new Image().src = portrait(p); });
   $effect(() => { garde(lecon.id); prepare(lecon.sentences.map((s) => `phrase:${s.id}`)); });
+  $effect(() => { if (!etat.reglages.commence) etat.regle({ commence: true }); });
   $effect(() => { void etape; return arrete; });
 
   async function apres() {

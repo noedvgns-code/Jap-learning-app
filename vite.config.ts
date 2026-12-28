@@ -6,7 +6,7 @@ import { defineConfig, type Plugin } from "vite";
 import { generateSW } from "workbox-build";
 import { z } from "zod";
 import type { Paquet, PaquetHistoire, PaquetRencontre, PaquetTest, Sommaire, Vocabulaire } from "./schema/paquet.ts";
-import { Encounter, Kana, Lesson, ModuleTest, Place, ProgrammeLesson, SoundFamily, Speaker, Story, unitOf, unitOfEncounter, unitOfStory, VocabularyWord } from "./schema/content.ts";
+import { Encounter, Kana, Lesson, ModuleTest, Offre, Place, ProgrammeLesson, Site, SoundFamily, Speaker, Story, unitOf, unitOfEncounter, unitOfStory, VocabularyWord } from "./schema/content.ts";
 import { annote, lexiqueDe, surTextes } from "./schema/lectures.ts";
 
 const ici = import.meta.dirname;
@@ -17,6 +17,8 @@ const empreinte = (f: string) => { const b = readFileSync(join(ici, `public/dico
 /** Espaces insécables de la typographie française. */
 const typo = (s: string) => s.replace(/« /g, "«\u00a0").replace(/ »/g, "\u00a0»").replace(/ ([?!;])/g, "\u202f$1").replace(/ :/g, "\u00a0:");
 const typoTout = <T>(v: T): T => JSON.parse(JSON.stringify(v), (_, x: unknown) => (typeof x === "string" ? typo(x) : x)) as T;
+
+export const site = Site.parse(lis("content/site.json"));
 
 /**
  * Rassemble le contenu des leçons publiées, et rien d'autre : un sommaire léger, lu à l'ouverture,
@@ -116,6 +118,7 @@ export function assemble(brouillons: boolean): { sommaire: Sommaire; paquets: Re
   const kana = strokes.filter(([c]) => /^[ぁ-ゖァ-ヶ]$/.test(c));
   return {
     sommaire: {
+      site, offre: Offre.parse(lis("content/offre.json")),
       dico: { courants: empreinte("courants"), reste: empreinte("reste") },
       lecons: apercus, modules, lieux, themes,
       kana: { ...seances, sessions: seances.sessions.filter((s) => s.review === "ok" || (brouillons && s.review === "pending")) },
@@ -151,6 +154,12 @@ function contenu(): Plugin {
     },
   };
 }
+
+/** Nom, description et adresses de la page, pris dans content/site.json. Les aperçus de lien demandent des adresses complètes. */
+const entete: Plugin = {
+  name: "entete",
+  transformIndexHtml: { order: "pre", handler: (html) => html.replace(/\{\{(nom|adresse|description)\}\}/g, (_, c: "nom" | "adresse" | "description") => site[c].replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;")) },
+};
 
 /** Retire les polices .woff : tous les navigateurs visés lisent le .woff2. */
 const sansWoff: Plugin = {
@@ -188,7 +197,7 @@ export default defineConfig({
   root: join(ici, "app"),
   publicDir: join(ici, "public"),
   base: "./",
-  plugins: [svelte(), contenu(), sansWoff, travailleur],
+  plugins: [svelte(), contenu(), entete, sansWoff, travailleur],
   build: { outDir: join(ici, "dist"), emptyOutDir: true, target: "es2022" },
   server: { fs: { allow: [ici] } },
 });

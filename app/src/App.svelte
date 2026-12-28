@@ -1,6 +1,7 @@
 <script lang="ts">
   import bord from "../../decors/interface/bord.webp";
   import Accueil from "./ecrans/Accueil.svelte";
+  import APropos from "./ecrans/APropos.svelte";
   import Ecoute from "./ecrans/Ecoute.svelte";
   import EcritureLibre from "./ecrans/EcritureLibre.svelte";
   import Kana from "./ecrans/Kana.svelte";
@@ -17,7 +18,7 @@
   import Serie from "./ecrans/Serie.svelte";
   import Themes from "./ecrans/Themes.svelte";
   import { charge, chargeTout, panne, paquet, pret } from "./lib/chargement.svelte.ts";
-  import { fiches, histoires, kanas, lecons, phrases, rencontres, sons, tests } from "./lib/contenu.ts";
+  import { fiches, histoires, kanas, lecons, phrases, rencontres, site, sons, tests } from "./lib/contenu.ts";
   import Barre from "./lib/Barre.svelte";
   import { etat, ui } from "./lib/etat.svelte.ts";
   import FicheMot from "./lib/FicheMot.svelte";
@@ -32,7 +33,7 @@
   const demande = $derived(ecran === "lecon" ? lecons.find((l) => l.id === a)?.id : undefined);
   const lecon = $derived(demande ? paquet(demande)?.lecon : undefined);
   /** Les autres pages piochent dans toutes les leçons. */
-  const attend = $derived(demande ? !lecon : ["revisions", "kana", "ecriture", "ecoute", "mots", "reglages", "test", "histoire", "scene", "sons", "progres", "placement"].includes(ecran ?? "") && !pret());
+  const attend = $derived(demande ? !lecon : ["revisions", "kana", "ecriture", "ecoute", "mots", "reglages", "test", "histoire", "scene", "sons", "progres", "placement", "apropos"].includes(ecran ?? "") && !pret());
   const cherche = () => (demande ? charge(demande) : chargeTout()).catch(() => {});
   $effect(() => { if (attend) cherche(); });
   const etape = $derived<Etape>(ETAPES.find((e) => e.id === b)?.id ?? "scene");
@@ -53,7 +54,7 @@
 
 <div class="app" style:--bord={`url(${bord})`}>
   {#if etat.sansMemoire}<p class="alerte" role="alert">Ce navigateur ne garde pas tes progrès. Quitte la navigation privée ou libère de la place.</p>{/if}
-  {#if attend}<Barre titre="Japonais" /><main class="attente"><p role="status">{panne.oui ? "La suite n'a pas pu être chargée. Vérifie ta connexion." : "Chargement…"}</p>{#if panne.oui}<button class="bouton" onclick={cherche}>Réessayer</button>{/if}</main>
+  {#if attend}<Barre titre={site.nom} /><main class="attente"><p role="status">{panne.oui ? "La suite n'a pas pu être chargée. Vérifie ta connexion." : "Chargement…"}</p>{#if panne.oui}<button class="bouton" onclick={cherche}>Réessayer</button>{/if}</main>
   {:else if lecon}{#key lecon.id}<Lecon {lecon} {etape} />{/key}
   {:else if ecran === "revisions"}<Revisions mots={a === "mots"} />
   {:else if ecran === "kana" && kanas.sessions.some((s) => s.id === a)}{#key a}<SeanceKana id={a!} />{/key}
@@ -71,6 +72,7 @@
   {:else if ecran === "mots" && a === "hasard"}<Hasard />
   {:else if ecran === "mots"}<Mots />
   {:else if ecran === "reglages"}<Reglages />
+  {:else if ecran === "apropos"}<APropos />
   {:else}<Accueil />{/if}
 
   {#if ui.phrase && phrases.has(ui.phrase)}<FichePhrase id={ui.phrase} />{/if}

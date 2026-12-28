@@ -4,6 +4,17 @@
 
 **Questions à l'utilisateur : dans `questions.md`, jamais dans la conversation.** Il répond quand il peut ; on avance avec le choix par défaut écrit sous chaque question.
 
+## Komichi : partager, puis vendre
+
+Décidé le 28 décembre 2026. Conception : `docs/superpowers/specs/2026-12-28-komichi-phase-1-design.md`.
+
+- **Offre** (`content/offre.json`, lue seulement par `app/src/lib/acces.ts`) : module 1, kana, sons proches, dictionnaire, vocabulaire par thème, révisions et placement gratuits. Modules 2 à 10 et tout ce qui suivra : 5 €, une seule fois. **Un module absent de la liste est payant d'office.** Pour l'instant rien n'est verrouillé ni en vente.
+- **Nom et contacts** : `content/site.json`. `avis` et `don` sont vides : leurs boutons restent cachés jusqu'à ce que l'utilisateur donne les adresses.
+- **Ne jamais changer** la base `japonais` ni le champ `app: "japonais"` des sauvegardes.
+- **Image de partage** : `npx tsx decors/partage.ts`.
+- **Cloudflare** : `wrangler.jsonc` est prêt. L'utilisateur crée le compte et y relie le dépôt (commande de construction `npm run build`, projet nommé `komichi`, branche `main` seule). Ensuite : mettre la nouvelle adresse dans `content/site.json`, puis faire proposer l'export et le renvoi par l'ancienne adresse. Ne partager largement qu'après ce changement.
+- **Phase 2, à prévoir** : le test de placement se sert des tests des modules payants, il lui faudra quelques questions gratuites ; ceux qui ont déjà fait des leçons payantes pendant l'essai ne doivent pas perdre leurs révisions ; le service worker télécharge aujourd'hui tous les paquets ; les traductions `jmdict` sont aussi dans le dictionnaire gratuit.
+
 ## État
 
 - **Leçons** : 24 publiées sur 60. Chaque leçon a eu au moins deux relectures indépendantes, la seconde après corrections. Aucun natif n'a relu.

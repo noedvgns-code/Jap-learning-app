@@ -7,8 +7,8 @@ import { State } from "ts-fsrs";
 import { entrainement } from "./vocabulaire.ts";
 
 export type Lectures = "toujours" | "inconnus" | "jamais";
-export interface Reglages { lectures: Lectures; lumiere: "auto" | "jour" | "nuit"; romaji: boolean; parJour: number; retention: number }
-const DEFAUT: Reglages = { lectures: "toujours", lumiere: "auto", romaji: true, parJour: 10, retention: 0.9 };
+export interface Reglages { lectures: Lectures; lumiere: "auto" | "jour" | "nuit"; romaji: boolean; parJour: number; retention: number; /** Une leçon a été ouverte : la présentation de l'accueil a fait son travail. */ commence: boolean }
+const DEFAUT: Reglages = { lectures: "toujours", lumiere: "auto", romaji: true, parJour: 10, retention: 0.9, commence: false };
 
 type SansCommun<T> = T extends unknown ? Omit<T, "id" | "t" | "d"> : never;
 

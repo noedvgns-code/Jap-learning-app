@@ -1,11 +1,14 @@
 <script lang="ts">
+  import { payant } from "../lib/acces.ts";
   import Barre from "../lib/Barre.svelte";
   import { chargeTout } from "../lib/chargement.svelte.ts";
-  import { histoires, kanas, lecons, modules, rencontres, tests, vignette, type Apercu } from "../lib/contenu.ts";
+  import { histoires, kanas, lecons, modules, offre, rencontres, site, tests, vignette, type Apercu } from "../lib/contenu.ts";
   import { etat } from "../lib/etat.svelte.ts";
+  import Fenetre from "../lib/Fenetre.svelte";
   import Feuille from "../lib/Feuille.svelte";
   import { horsLigne } from "../lib/horsligne.svelte.ts";
   import Icone from "../lib/Icone.svelte";
+  import Installer, { iPhone, installee } from "../lib/Installer.svelte";
   import { resultatDe } from "../lib/resultats.ts";
   import { duree } from "../lib/revisions.ts";
   import { ETAPES, va } from "../lib/route.svelte.ts";
@@ -35,14 +38,18 @@
     const n = faites(l.id);
     return n === ETAPES.length ? "finie" : n ? `${n} étapes sur ${ETAPES.length}` : "";
   }
+  let installe = $state(false);
   const ouvre = (l: Apercu) => va(`lecon/${l.id}/${suivante(l.id)?.id ?? "scene"}`);
 </script>
 
-<Barre titre="Japonais" />
+<Barre titre={site.nom} />
 <main>
   {#if lecon}
     {const s = $derived(suivante(lecon.id))}
     <Feuille lieu={lecon.place} haut={42} glisse>
+      {#if !etat.reglages.commence && !etat.journal.length}
+        <section class="accueil"><p>Apprends le japonais avec des scènes de la vie au Japon, à lire, à écouter et à jouer. {site.nom} est fait pour toi si tu parles français et que tu pars de zéro.</p><button class="lien" onclick={() => va("apropos")}>En savoir plus</button></section>
+      {/if}
       <section class="lecon">
         <h2 class="grand">{lecon.title}</h2>
         <p>{lecon.goal}</p>
@@ -69,6 +76,8 @@
       </nav>
       {#if etat.appris.size || etat.etapes.size}<button class="test progres" onclick={() => va("progres")}><Icone nom="progres" /><span><strong>Où tu en es</strong><small>Ce que tu sais, ce qui revient bientôt, ce qui résiste</small></span></button>{/if}
 
+      {#if iPhone && !installee}<button class="test progres" onclick={() => (installe = true)}><Icone nom="maison" /><span><strong>Installer l'app</strong><small>Pour ne pas perdre tes progrès</small></span></button>{/if}
+
       <section class="parcours">
         <h2>Toutes les leçons</h2>
         <p class="discret">Dans l'ordre, chaque leçon s'appuie sur les précédentes. Tu peux aussi ouvrir celle qui te plaît.</p>
@@ -83,6 +92,7 @@
           <article>
             <h3><button aria-expanded={ouvert} onclick={() => (choisi = ouvert ? null : m.id)}><span>{m.titre}</span><small>{sait.length ? `${sait.length} sur ${m.lecons.length}` : `${m.lecons.length} ${m.lecons.length > 1 ? "leçons" : "leçon"}`}</small><i class={{ bas: ouvert }}><Icone nom="droite" taille={20} /></i></button></h3>
             <p>Pour {m.but}.</p>
+            <p class="discret">{payant(offre, m.id) ? "Ouvert pendant l'essai, payant plus tard." : "Gratuit."}</p>
             {#if ouvert}
               <ol>
                 {#each m.lecons as l (l.id)}{const e = $derived(etatDe(l))}
@@ -107,14 +117,20 @@
       {#if aVenir.length}
         <section class="venir">
           <h2>En préparation</h2>
+          <p class="discret">Ces modules feront partie de la version payante.</p>
           <dl>{#each aVenir as m (m.id)}<div><dt>{m.titre}</dt><dd>Pour {m.but}.</dd></div>{/each}</dl>
         </section>
       {/if}
+      <button class="lien pied" onclick={() => va("apropos")}>À propos de {site.nom}</button>
     </Feuille>
   {:else}<p class="vide">Aucune leçon n'est encore publiée.</p>{/if}
 </main>
+{#if installe}<Fenetre titre="Installer l'app" ferme={() => (installe = false)}><h2>Installer l'app</h2><Installer /></Fenetre>{/if}
 
 <style>
+  .accueil { margin-bottom: 14px; padding-bottom: 6px; border-bottom: 2px dotted var(--trait); font-size: 1.15rem; }
+  .pied { margin-top: 22px; }
+  .test.progres + .test.progres { margin-top: 8px; }
   h2 { font-size: 1.35rem; line-height: 1.2; }
   .grand { font-size: 2.1rem; line-height: 1.15; }
   .lecon { display: grid; gap: 10px; justify-items: start; }

@@ -8,7 +8,7 @@ import { sommaire } from "virtual:contenu";
 
 export type { Apercu, ApercuHistoire, Fiche, Kanji, Paquet, PaquetHistoire, PaquetRencontre, PaquetTest, Plan, Sommaire, Theme, Vocabulaire } from "../../../schema/paquet.ts";
 
-export const { dico, lecons, modules, tests, histoires, rencontres, themes, lieux, personnages, aEcrire, kana: kanas, sons } = sommaire;
+export const { site, offre, dico, lecons, modules, tests, histoires, rencontres, themes, lieux, personnages, aEcrire, kana: kanas, sons } = sommaire;
 export const connus = new Set([...sommaire.ajoutables, ...themes.flatMap((t) => t.mots), ...lecons.flatMap((l) => l.bases.flatMap((b) => (b.startsWith("mot:") ? [b.slice(4)] : [])))]);
 
 export const paquets = new Map<string, Paquet>();

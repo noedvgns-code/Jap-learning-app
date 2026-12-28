@@ -3,14 +3,29 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="robots" content="noindex" />
+    <meta name="description" content="{{description}}" />
+    <link rel="canonical" href="{{adresse}}" />
     <meta name="theme-color" content="#fffdf6" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-title" content="Japonais" />
+    <meta name="apple-mobile-web-app-title" content="{{nom}}" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icones/icone-192.png" />
     <link rel="apple-touch-icon" href="./icones/icone-180.png" />
-    <title>Japonais</title>
+    <title>{{nom}}</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="{{nom}}" />
+    <meta property="og:title" content="{{nom}}, le japonais à partir de zéro" />
+    <meta property="og:description" content="{{description}}" />
+    <meta property="og:url" content="{{adresse}}" />
+    <meta property="og:image" content="{{adresse}}partage.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Une rue de quartier au Japon, dessinée au crayon, et le nom {{nom}}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{nom}}, le japonais à partir de zéro" />
+    <meta name="twitter:description" content="{{description}}" />
+    <meta name="twitter:image" content="{{adresse}}partage.jpg" />
   </head>
   <body>
     <div id="app"></div>

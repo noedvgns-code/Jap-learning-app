@@ -525,6 +525,7 @@ test("signaler une phrase, exporter, puis importer sur un autre appareil sans ri
   await expect(page.getByText("À vérifier")).toBeVisible();
   await page.evaluate(() => { Object.defineProperty(navigator, "canShare", { value: () => false }); });
   const [fichier] = await Promise.all([page.waitForEvent("download"), bouton(page, "Exporter").click()]);
+  expect(fichier.suggestedFilename()).toMatch(/^komichi-\d{4}-\d\d-\d\d\.json$/);
   const chemin = await fichier.path();
 
   const autre = await browser.newPage();
@@ -566,7 +567,7 @@ for (const heure of ["12:00", "22:00"]) {
     await page.reload();
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     await expect.poll(() => page.evaluate(() => document.documentElement.classList.contains("nuit"))).toBe(heure === "22:00");
-    for (const h of ["", ...["scene", "recap", "guide", "entrainement", "ecoute", "ecriture", "jeu", "bilan"].map((e) => `lecon/L01/${e}`), "revisions", "ecriture", "ecriture/前", "mots", "mots/apprendre", "mots/apprendre/manger", "mots/serie/manger", "mots/hasard", ...(kana ? ["kana", "kana/K5", "kana/K6"] : []), "reglages", "placement"]) {
+    for (const h of ["", ...["scene", "recap", "guide", "entrainement", "ecoute", "ecriture", "jeu", "bilan"].map((e) => `lecon/L01/${e}`), "revisions", "ecriture", "ecriture/前", "mots", "mots/apprendre", "mots/apprendre/manger", "mots/serie/manger", "mots/hasard", ...(kana ? ["kana", "kana/K5", "kana/K6"] : []), "reglages", "placement", "apropos"]) {
       await page.goto(`#/${h}`);
       await page.waitForTimeout(60);
       expect(await dehors(page), h).toEqual([]);
@@ -625,7 +626,7 @@ test("Retour ferme la fenêtre ouverte et laisse la page en place", async ({ pag
   await expect(page).toHaveURL(/recap$/);
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Le récap");
   await page.goBack();
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("Japonais");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Komichi");
 });
 
 test("champ vide : l'app le dit, et la réponse peut être demandée", async ({ page }) => {
@@ -699,3 +700,57 @@ if (kana && testsDeModule.length) {
     await expect(page.getByRole("button", { name: /^Trouver où commencer/ })).toHaveCount(0);
   });
 }
+
+test("un nouveau visiteur voit ce qu'est l'app, jusqu'à sa première leçon @affichage", async ({ page }) => {
+  await page.goto("");
+  const presentation = page.getByText("est fait pour toi si tu parles français");
+  await expect(presentation).toBeVisible();
+  await bouton(page, "En savoir plus").click();
+  await expect(page.getByText("Aucun natif ne les a encore relues.")).toBeVisible();
+  await expect(page.getByText("les 6 premières leçons")).toBeVisible();
+  await expect(page).toHaveTitle("À propos, Komichi");
+  // Ni adresse d'avis ni page de don : aucun bouton sans effet.
+  const site = lit<{ avis: string | null; don: string | null }>("content/site.json");
+  await expect(page.getByRole("link", { name: "Envoyer un avis" })).toHaveCount(site.avis ? 1 : 0);
+  await expect(page.getByRole("link", { name: "Faire un don" })).toHaveCount(site.don ? 1 : 0);
+  await bouton(page, "Accueil").click();
+  await expect(presentation).toBeVisible();
+  await bouton(page, "Entrer dans la scène").click();
+  await expect(page).toHaveURL(/lecon\/L01\/scene/);
+  await bouton(page, "Accueil").click();
+  await expect(bouton(page, "À propos de Komichi")).toBeVisible();
+  await expect(presentation).toBeHidden();
+  await page.reload();
+  await expect(bouton(page, "À propos de Komichi")).toBeVisible();
+  await expect(presentation).toBeHidden();
+});
+
+test("l'accueil dit ce qui est gratuit et ce qui deviendra payant, sans rien fermer", async ({ page }) => {
+  await page.goto("");
+  const module = (titre: string) => page.locator("article").filter({ hasText: titre });
+  await expect(module("Se rencontrer").getByText("Gratuit.")).toBeVisible();
+  await expect(module("Le quotidien").getByText("Ouvert pendant l'essai, payant plus tard.")).toBeVisible();
+  await expect(page.getByText("Ces modules feront partie de la version payante.")).toBeVisible();
+  await page.goto("#/lecon/L07/scene");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("La scène");
+});
+
+test("sur iPhone et iPad, l'app explique comment ne pas perdre ses progrès", async ({ page }) => {
+  await page.goto("");
+  await page.getByRole("button", { name: /Installer l'app/ }).click();
+  await expect(page.getByRole("dialog").getByText("sept jours sans visite")).toBeVisible();
+  await expect(page.getByRole("dialog").getByText("Tu as déjà commencé ici.")).toHaveCount(0);
+});
+
+test("le lien partagé a son titre, sa description et son image", async ({ page, request }) => {
+  await page.goto("");
+  const { adresse, description } = lit<{ adresse: string; description: string }>("content/site.json");
+  const balise = (s: string) => page.locator(`head ${s}`);
+  await expect(balise('meta[name="robots"]')).toHaveCount(0);
+  await expect(balise('link[rel="canonical"]')).toHaveAttribute("href", adresse);
+  for (const n of ['name="description"', 'property="og:description"', 'name="twitter:description"']) await expect(balise(`meta[${n}]`)).toHaveAttribute("content", description);
+  for (const n of ['property="og:image"', 'name="twitter:image"']) await expect(balise(`meta[${n}]`)).toHaveAttribute("content", `${adresse}partage.jpg`);
+  expect(readFileSync("dist/index.html", "utf8")).not.toContain("{{");
+  const image = await request.get("partage.jpg");
+  expect(image.headers()["content-type"]).toBe("image/jpeg");
+});

@@ -12,7 +12,7 @@ La demande d'origine est dans [`PROMPT.md`](PROMPT.md). Ce document la précise 
 | Rythme | 20 à 30 min par jour. Une leçon = deux séances d'environ 12 min, étalées avec leurs mots sur environ 5 jours. |
 | Ordre | **Discuter d'abord.** Un seul fil : chaque module part d'une conversation réelle et apporte la grammaire N5 et N4 utile. |
 | Ampleur | **Le plus complet possible, tant que c'est organisé et clair.** Finir avant 2028 n'est pas un but : je vais aussi loin que je peux et je choisis ce qui m'inspire. |
-| Accès | Toutes les leçons et séries sont ouvertes. L'app conseille un ordre et signale les bases utiles, elle ne verrouille rien. |
+| Accès | Toutes les leçons et séries sont ouvertes. L'app conseille un ordre et signale les bases utiles, elle ne verrouille rien. *Prévu depuis le 28 décembre 2026 : le module 1 et les outils restent gratuits, la suite deviendra payante (`content/offre.json`).* |
 | Écriture | De mémoire : tous les kana et environ 100 kanji utiles. Les autres : tracé guidé à la découverte, puis lecture seule. |
 | Relecture par un natif | Aucun disponible. Conséquences au §5. |
 
@@ -39,7 +39,7 @@ Tout ce qui suit a été testé dans l'environnement cloud, pas supposé.
 
 **But.** Tenir une conversation simple, comprendre ce qu'on me répond, régler les situations du quotidien.
 
-**Hors du projet.** Vocabulaire d'ingénieur, app iOS native, comptes, pistage, API payante nécessaire au fonctionnement.
+**Hors du projet.** Vocabulaire d'ingénieur, app iOS native, comptes, pistage. La partie gratuite marche sans aucun service extérieur ; un service de paiement ne sert qu'à débloquer.
 
 **Ce serait un échec si :** l'app enseignait une erreur sans la signaler ; elle poussait à revenir par culpabilité ; elle ressemblait à un jeu ou à un gabarit d'IA ; je devinais les réponses sans comprendre.
 

@@ -1,6 +1,6 @@
 # Sources et licences
 
-Versions exactes, adresses et empreintes : [`pipeline/sources.json`](pipeline/sources.json). Ces crédits seront affichés dans l'app.
+Versions exactes, adresses et empreintes : [`pipeline/sources.json`](pipeline/sources.json). Ces crédits sont affichés dans l'app, page « À propos ».
 
 | Source | Usage | Licence | Crédit |
 |---|---|---|---|

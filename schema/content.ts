@@ -239,6 +239,13 @@ export const Speaker = z.strictObject({ name: text, voice: z.strictObject({ styl
 const spot = z.tuple([z.number(), z.number(), z.number()]);
 export const Place = z.strictObject({ /** Lieu couvert ou bord de mer : pas de feuilles qui tombent. */ sansFeuilles: z.literal(true).optional(), objects: z.array(z.strictObject({ w: wordId, portrait: spot, paysage: spot })) });
 
+/** Nom, adresse publique et contacts. Une valeur nulle cache le bouton. Ce fichier est public. */
+export const Site = z.strictObject({ nom: text, adresse: z.url({ protocol: /^https$/ }).endsWith("/"), description: text.max(160), avis: z.email().nullable(), don: z.url({ protocol: /^https$/ }).nullable() });
+/** Modules gratuits et prix en euros. Tout module absent de la liste est payant. */
+export const Offre = z.strictObject({ gratuits: z.array(z.string().regex(/^M\d+$/)).min(1), prix: z.number().positive() });
+
+export type Site = z.infer<typeof Site>;
+export type Offre = z.infer<typeof Offre>;
 export type Speaker = z.infer<typeof Speaker>;
 export type Place = z.infer<typeof Place>;
 export type Segment = z.infer<typeof Segment>;

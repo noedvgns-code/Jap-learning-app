@@ -1,5 +1,5 @@
 /** Ce que la construction remet à l'app : un sommaire, et un paquet par leçon. */
-import type { Encounter, Kana, Lesson, ModuleTest, Place, Sentence, SoundFamily, Speaker, Story } from "./content.ts";
+import type { Encounter, Kana, Lesson, ModuleTest, Offre, Place, Sentence, Site, SoundFamily, Speaker, Story } from "./content.ts";
 import type { Lexique } from "./lectures.ts";
 
 export interface Fiche { id: string; kanji: string[]; kana: string[]; usually_kana: boolean; fr: string[]; fr_source: "jmdict" | "generated" | null; level: string | null; note?: string }
@@ -8,6 +8,9 @@ export interface Plan { id: string; words: string[]; kanji: string[]; grammar: s
 export interface Apercu { id: string; module: string; title: string; place: string; goal: string; able: string; bases: string[] }
 export interface Module { id: string; titre: string; but: string; prevues: number }
 export interface Sommaire {
+  /** Nom et contacts, puis ce qui est gratuit et le prix du reste. */
+  site: Site;
+  offre: Offre;
   /** Empreinte et poids de chaque fichier du dictionnaire. */
   dico: Record<"courants" | "reste", { v: string; octets: number }>;
   lecons: Apercu[];

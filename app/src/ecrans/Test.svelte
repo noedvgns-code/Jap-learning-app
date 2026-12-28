@@ -1,7 +1,9 @@
 <script lang="ts">
   /** Test de module : des phrases jamais vues, puis les leçons à revoir. Sert aussi à sauter ce que l'on sait déjà. */
+  import { dernierGratuit, prix } from "../lib/acces.ts";
+  import { lienAvis } from "../lib/avis.ts";
   import Barre from "../lib/Barre.svelte";
-  import { lecons, modules, paquetsTests, tests } from "../lib/contenu.ts";
+  import { lecons, modules, offre, paquetsTests, site, tests } from "../lib/contenu.ts";
   import { etat } from "../lib/etat.svelte.ts";
   import Exercice from "../lib/Exercice.svelte";
   import Feuille from "../lib/Feuille.svelte";
@@ -70,6 +72,11 @@
           {/each}
         </ul>
         {#if sues.length}<p>{sues.length > 1 ? `Tu maîtrises ${sues.length} leçons que tu n'as pas suivies.` : "Tu maîtrises une leçon que tu n'as pas suivie."} Leurs mots peuvent rejoindre tes révisions, sans refaire le parcours.</p><button class="bouton second" onclick={inscrit}>Ajouter ces mots à mes révisions</button>{/if}
+        {#if id === dernierGratuit(offre)}
+          <h3>Et la suite&nbsp;?</h3>
+          <p>Les modules suivants sont ouverts pendant l'essai. Plus tard, ils seront payants&nbsp;: {prix(offre)}, un seul paiement, sans abonnement. Ce que tu as fait jusqu'ici restera gratuit.</p>
+          {#if site.avis}<p>Est-ce que tu aurais envie de continuer&nbsp;? <a href={lienAvis(site.avis, site.nom)}>Donne ton avis</a>.</p>{/if}
+        {/if}
         {#if aRevoir.length}
           <h3>Le corrigé</h3>
           <ol>
